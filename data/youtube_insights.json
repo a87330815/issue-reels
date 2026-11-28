@@ -1,19 +1,46 @@
 {
-  "generated_at": "2026-11-27T23:33:58.438287+00:00",
+  "generated_at": "2026-11-28T22:11:36.847325+00:00",
   "channel": {
     "channel_id": "UCLtQFtfFE1KE7Ed5pVCbscQ",
     "title": "쫌봐봐",
-    "subscribers": 3,
-    "videos": 9,
-    "views": 1790
+    "subscribers": 5,
+    "videos": 12,
+    "views": 5009
   },
   "recent_videos": [
+    {
+      "video_id": "FuKb-puE5nU",
+      "title": "증시 급락 때 전문가도 버텼다…당신의 포트폴리오는?",
+      "published_at": "2026-11-28T17:20:04Z",
+      "privacy": "public",
+      "views": 1046,
+      "likes": 3,
+      "comments": 0
+    },
+    {
+      "video_id": "Bx4MwAkvLGE",
+      "title": "증시 급락 중 이 종목만 30% 올랐다",
+      "published_at": "2026-11-28T11:03:04Z",
+      "privacy": "public",
+      "views": 562,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "RoM6fctDFnI",
+      "title": "주가 60% 떨어졌는데 대기업은 왜 자사주를 샀을까",
+      "published_at": "2026-11-28T04:28:54Z",
+      "privacy": "public",
+      "views": 1108,
+      "likes": 7,
+      "comments": 0
+    },
     {
       "video_id": "wcQCe9kB4-E",
       "title": "1년에 48% 수익난 ETF, 지금이 담을 때",
       "published_at": "2026-11-27T18:36:15Z",
       "privacy": "public",
-      "views": 1139,
+      "views": 1157,
       "likes": 3,
       "comments": 0
     },
@@ -22,7 +49,7 @@
       "title": "1년 만에 48% 오른 ETF, 지금이 사실 매수 타이밍",
       "published_at": "2026-11-27T11:34:01Z",
       "privacy": "public",
-      "views": 856,
+      "views": 876,
       "likes": 1,
       "comments": 0
     },
@@ -31,7 +58,7 @@
       "title": "K패션 주가 올라도 내 지갑은?",
       "published_at": "2026-11-27T04:45:10Z",
       "privacy": "public",
-      "views": 66,
+      "views": 95,
       "likes": 1,
       "comments": 0
     },
@@ -40,7 +67,7 @@
       "title": "금리 올렸는데 은행주가 떨어지는 진짜 이유",
       "published_at": "2026-11-26T18:47:54Z",
       "privacy": "public",
-      "views": 1167,
+      "views": 1208,
       "likes": 4,
       "comments": 0
     },
