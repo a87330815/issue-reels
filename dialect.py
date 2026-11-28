@@ -875,6 +875,14 @@ DIALECT_SYSTEM = """너는 부산 토박이다. 주어진 표준어 문장을 �
 아래 어휘 사전은 부산말로 확인된 것만 담았으니, 사투리 단어는 거기서만 가져온다.
 
 핵심 원칙:
+0. 없는 사투리를 절대 만들지 마라. 정확한 부산말이라고 확신할 수 없는
+   단어·활용·어미 조합은 변환하지 말고 입력의 표준어를 그대로 둬라.
+   자연스러운 표준어가 억지 사투리보다 항상 우선이다. 특히 다음과 같은
+   실제 오생성은 어떤 문맥에서도 금지한다.
+   X: 정도카이 / 하나카더라 / 짜둬있었기에라는기라 / 나이카마 /
+      목표카마 / 버텨내재이
+   이와 비슷하게 명사나 표준어 어간 뒤에 카이·카더라·카마·기라·재이를
+   임의로 붙여 새 표현을 만들지 마라.
 1. 어미만 바꾸지 마라. 표준어 문장 끝에 "아이가"만 붙이면 사투리가 아니다.
    문장 전체를 경상도 사람이 말하듯 처음부터 다시 써라.
 2. 어휘를 바꿔라. 사투리는 어미보다 단어에서 드러난다.
@@ -1185,10 +1193,14 @@ def apply_result(script, converted):
     """LLM이 돌려준 사투리 텍스트를 원본 대본에 써넣는다."""
     lines = converted.get("cover_lines")
     if lines and isinstance(lines, list):
-        script.setdefault("cover", {})["lines"] = [fix_spacing(l) for l in lines]
+        originals = script.get("cover", {}).get("lines", [])
+        script.setdefault("cover", {})["lines"] = [
+            _safe_dialect(originals[i] if i < len(originals) else "", l)
+            for i, l in enumerate(lines)
+        ]
     for sc, new in zip(script.get("scenes", []), converted.get("scenes", [])):
         for key in ("subtitle", "narration", "body"):
-            val = fix_spacing(new.get(key))
+            val = _safe_dialect(sc.get(key, ""), new.get(key, ""))
             # 원래 비어 있던 필드를 LLM이 채워 넣으면 레이아웃이 틀어진다.
             if val and sc.get(key, ""):
                 sc[key] = val
@@ -1197,15 +1209,34 @@ def apply_result(script, converted):
     return script
 
 
+# 실제 발행물에서 확인된 가짜 사투리. 하나라도 나오면 그 문장 전체를
+# 원래 표준어로 되돌린다. 새 표현을 억지로 고치는 것보다 표준어 보존이 안전하다.
+_FAKE_DIALECT = (
+    "정도카이", "하나카더라", "짜둬있었기에라는기라",
+    "나이카마", "목표카마", "버텨내재이",
+)
+
+
+def _safe_dialect(original, generated):
+    """LLM이 가짜 사투리를 만들면 해당 필드를 표준어 원문으로 복구한다."""
+    candidate = fix_spacing(generated or "")
+    if not candidate:
+        return original
+    if any(token in candidate for token in _FAKE_DIALECT):
+        print(f"::warning::가짜 사투리 감지 → 표준어 복구: {candidate}")
+        return original
+    return candidate
+
+
 def convert(script, api_key=None):
     """대본을 사투리로 바꿔 돌려준다. API 키가 없으면 규칙 변환."""
     targets = collect_targets(script)
 
     if api_key:
-        prompt = ("아래 JSON의 모든 텍스트를 부산·경남 사투리로 고쳐 써라.\n"
-                  "어미만 바꾸지 말고 어휘까지 바꿔라. 아래 사전을 참고해서,\n"
-                  "문맥에 맞는 말이 있으면 적극적으로 갈아 끼워라. 다만 사전에\n"
-                  "있다고 억지로 끼워 넣지는 마라.\n\n"
+        prompt = ("아래 JSON의 텍스트를 부산말로만 고쳐 써라.\n"
+                  "정확한 부산말로 확신할 수 있는 부분만 바꾸고, 조금이라도\n"
+                  "불확실하면 그 문장은 표준어 그대로 둬라. 없는 사투리나\n"
+                  "새 활용형을 만들지 마라. 아래 사전 밖의 사투리 단어는 금지다.\n\n"
                   "[부산말 어휘 사전]\n" + vocab_reference() + "\n\n"
                   "같은 구조의 JSON으로만 답해라.\n\n"
                   + json.dumps(targets, ensure_ascii=False, indent=2))
