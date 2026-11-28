@@ -16,7 +16,12 @@ REPLACEMENTS = {
     "있읍니다": "있습니다",
 }
 # These are not acceptable in a public caption unless explicitly intended.
-SUSPICIOUS = ("�", "안자가 사인", "됬", "않되", "되요", "됬습니다")
+SUSPICIOUS = (
+    "�", "안자가 사인", "됬", "않되", "되요", "됬습니다",
+    # 실제 발행물에서 확인된 가짜 사투리 — 한 건이라도 남으면 게시 차단
+    "정도카이", "하나카더라", "짜둬있었기에라는기라",
+    "나이카마", "목표카마", "버텨내재이",
+)
 # Common 부산 endings allowed after dialect pass; the gate rejects accidental
 # malformed endings while allowing ordinary standard Korean narration.
 BAD_ENDINGS = re.compile(r"(습니더|합니더|했니더|입니더)$")
