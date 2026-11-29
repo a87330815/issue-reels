@@ -1,4 +1,4 @@
-run 46253952694 2026-11-29T10:47:26Z
+run 46255177450 2026-11-29T11:02:28Z
 
 === 20261129_03_숫자훅_수정 ===
   [cover] '증시 급락 때 전문가도 흔들렸다…내 포트폴리오는 안전할까' → "stock market chart decline red numbers"  (네이버: "증시 급락 때 전문가도 흔들렸다…내 포트폴리오는 안전할까")
@@ -42,26 +42,82 @@ run 46253952694 2026-11-29T10:47:26Z
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 3.8초  증시 급락에 전문가도 흔들렸다 내 포트폴리오는 안전...
-  TTS [2/6] [EL·이슈남] 7.2초  증시 급락에 전문가도 흔들렸습니다. 시장을 오래 지...
-  TTS [3/6] [EL·이슈남] 9.2초  최근 증시는 금리 불확실성과 인공지능 산업의 과열 ...
-  TTS [4/6] [EL·이슈남] 9.5초  지금 내 계좌에서 한 종목이나 한 업종의 비중이 절...
-  TTS [5/6] [EL·이슈남] 9.6초  빚을 내서 투자했거나 가까운 시일 안에 써야 할 돈...
-  TTS [6/6] [EL·이슈남] 12.0초  시장은 누구도 정확히 예측할 수 없습니다. 감정적으...
+  TTS [1/6] [EL·이슈남] 3.7초  증시 급락에 전문가도 흔들렸다 내 포트폴리오는 안전...
+  TTS [2/6] [EL·이슈남] 7.3초  증시 급락에 전문가도 흔들렸습니다. 시장을 오래 지...
+  TTS [3/6] [EL·이슈남] 9.8초  최근 증시는 금리 불확실성과 인공지능 산업의 과열 ...
+  TTS [4/6] [EL·이슈남] 9.6초  지금 내 계좌에서 한 종목이나 한 업종의 비중이 절...
+  TTS [5/6] [EL·이슈남] 9.8초  빚을 내서 투자했거나 가까운 시일 안에 써야 할 돈...
+  TTS [6/6] [EL·이슈남] 11.6초  시장은 누구도 정확히 예측할 수 없습니다. 감정적으...
 
 2) 영상 합성
-  세그먼트 [1/7] 4.3초
-  세그먼트 [2/7] 7.7초
-  세그먼트 [3/7] 9.7초
-  세그먼트 [4/7] 10.0초
-  세그먼트 [5/7] 10.1초
-  세그먼트 [6/7] 12.5초
+  세그먼트 [1/7] 4.2초
+  세그먼트 [2/7] 7.8초
+  세그먼트 [3/7] 10.3초
+  세그먼트 [4/7] 10.1초
+  세그먼트 [5/7] 10.3초
+  세그먼트 [6/7] 12.1초
   세그먼트 [7/7] 3.5초
   ♪ BGM 믹싱 완료: lofi_chill_01.mp3
 
   ✓ 릴스 완성: out/reels/20261129_03_숫자훅_수정.mp4
-    길이: 56.6초  /  크기: 9.4MB
+    길이: 57.1초  /  크기: 10.6MB
 
 3) 커버 썸네일 생성
   ✓ 첫 장면 사진 커버: out/reels/20261129_03_숫자훅_수정.jpg
--rw-r--r-- 1 runner runner 9.4M Nov 29 10:49 out/reels/20261129_03_숫자훅_수정.mp4
+-rw-r--r-- 1 runner runner 11M Nov 29 11:03 out/reels/20261129_03_숫자훅_수정.mp4
+codec_name=h264
+width=1080
+height=1920
+codec_name=aac
+duration=57.133008
+저장소 백엔드: GitHub Release
+  미디어 저장소  a87330815/issue-reels
+  토큰           설정됨
+  저장소 확인    a87330815/issue-reels (공개)
+
+설정 완료
+
+업로드 1건 (태그 reels-2026-11-29):
+  20261129_03_숫자훅_수정.mp4  10.6MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_03.mp4
+  20261129_03_숫자훅_수정.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_03.jpg
+
+공개 접근 확인:
+  OK  video_url: 200 application/octet-stream
+  OK  cover_url: 200 application/octet-stream
+
+매니페스트: /home/runner/work/issue-reels/issue-reels/out/uploaded.json
+
+완료: 성공 1건 / 실패 0건
+남은 발행 가능: 96건
+발행 대상: 1건
+
+── 1/1  20261129_03_숫자훅_수정
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_03.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_03.jpg
+  캡션: 증시 급락 때 전문가도 흔들렸다…내 포트폴리오는 안전할까
+  컨테이너: 17981904383973700
+      0초  IN_PROGRESS
+     51초  FINISHED
+  발행 완료: 17961709704266544
+  ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
+     → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
+
+
+발행 기록: /home/runner/work/issue-reels/issue-reels/out/published.json
+완료: 발행 1건 / 실패 0건
+::add-mask::EAAQPueZCifx4BTAVciTS7y9GhyobbzpP3Wq8PLLkUl2xZCgASzBOKFAT3nVosgHfHmQXdKhYmiJqLlKNn79RaXBVJWIUWCex7uL4VJnW9qftHyDE9yHu2acAIsK1BSqlSpJaRQDytwupA8xngaFh00ZCKbAiuICM0Mtst9Xzz0OP4ZALU7fmllH4WM1TUhpZB6quFfTfm
+페이지 토큰 확인: 쫌봐봐
+::add-mask::EAAQPueZCifx4BTAVciTS7y9GhyobbzpP3Wq8PLLkUl2xZCgASzBOKFAT3nVosgHfHmQXdKhYmiJqLlKNn79RaXBVJWIUWCex7uL4VJnW9qftHyDE9yHu2acAIsK1BSqlSpJaRQDytwupA8xngaFh00ZCKbAiuICM0Mtst9Xzz0OP4ZALU7fmllH4WM1TUhpZB6quFfTfm
+페이스북 릴스 발행 접수 완료
+{
+  "success": true,
+  "video_id": "2958176597871832",
+  "post_id": "122126685141484991",
+  "page_id": "1277209758815845"
+}
+{
+  "video_id": "wSal-pp0uD4",
+  "url": "https://youtu.be/wSal-pp0uD4",
+  "privacy": "public",
+  "title": "증시 급락 때 전문가도 흔들렸다…내 포트폴리오는 안전할까"
+}
