@@ -628,14 +628,27 @@ def make_cover(sc, t, photo=None, credit=None):
         draw_glow_circles(ld, seed=42)
         img = composite(img, layer)
 
-    # 이모지 붙이기 (사진 배경일 땐 조금 작게)
-    main_emoji = t.get("emojis", ["📌"])[0]
-    paste_emoji(img, main_emoji, W//2, 300, 150 if photo else 190)
+    # 커버마다 같은 핀 이모지가 반복되면 피드가 복사본처럼 보인다.
+    # 사진 커버는 이모지를 빼고 실제 사진과 큰 훅을 주인공으로 쓴다.
+    if not photo:
+        main_emoji = t.get("emojis", ["📌"])[0]
+        paste_emoji(img, main_emoji, W//2, 300, 190)
 
     # 3단계: 불투명 요소 직접 그리기
     d = ImageDraw.Draw(img, "RGBA")
     cat = sc.get("meta", {}).get("category", "")
     lines = sc.get("cover", {}).get("lines", [sc.get("title", "")])
+
+    # 첫 2초용 시선 고정 장치. 작은 카테고리명보다 먼저 '지금 봐야 할 이유'가
+    # 보이게 하고, 영상마다 동일한 핀 장식 대신 강한 세로 포인트를 둔다.
+    if photo:
+        hook_badges = ("3초 핵심", "숫자 주목", "내 돈 점검", "반전 있음", "오늘 핵심")
+        badge_seed = sum(ord(ch) for ch in (sc.get("title", "") + " ".join(lines)))
+        hook_badge = hook_badges[badge_seed % len(hook_badges)]
+        d.rounded_rectangle((58, 210, 320, 278), radius=28, fill=(235, 54, 63, 238))
+        hf = font(FONT_BLACK, 31)
+        d.text((86, 225), hook_badge, font=hf, fill=WHITE)
+        d.rounded_rectangle((58, 438, 74, 820), radius=8, fill=t["accent"])
 
     # 브랜드 워드마크 — 캐러셀 첫 장마다 계정 이름을 각인시킨다
     if BRAND:
@@ -662,17 +675,26 @@ def make_cover(sc, t, photo=None, credit=None):
     # 메인 타이틀 — 매우 큰 텍스트
     # 사진을 밝게 두기 위해, 전체 농도를 올리는 대신 글자 뒤에만
     # 부드러운 그림자를 깔아 어떤 배경에서도 읽히게 한다.
-    tf_big = font(FONT_BLACK, 94)
-    title_y = 480
+    clean_lengths = [len(re.sub(r"</?[ry]>", "", line)) for line in lines]
+    longest = max(clean_lengths or [1])
+    impact_size = 108 if longest <= 7 else (94 if longest <= 9 else 80)
+    tf_big = font(FONT_BLACK, impact_size if photo else 94)
+    title_y = 470
     placed = []
     for line in lines:
         clean = line.replace("<r>","").replace("</r>","").replace("<y>","").replace("</y>","")
         is_acc = "<r>" in line or "<y>" in line
         bb = d.textbbox((0,0), clean, font=tf_big)
         placed.append(((W-(bb[2]-bb[0]))//2, title_y, clean, is_acc))
-        title_y += 116
+        title_y += 132 if photo else 116
 
     if photo:
+        # 제목 뒤만 어둡게 해 사진은 살리고 글자는 한눈에 들어오게 한다.
+        panel = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        pd = ImageDraw.Draw(panel)
+        pd.rounded_rectangle((38, 420, W-38, min(title_y+34, 1010)),
+                             radius=38, fill=(0, 0, 0, 126))
+        img = composite(img, panel)
         sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         sd = ImageDraw.Draw(sh)
         for x, yy, clean, _ in placed:
