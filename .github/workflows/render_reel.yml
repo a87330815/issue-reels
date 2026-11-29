@@ -144,8 +144,7 @@ jobs:
           STEM: ${{ steps.pick.outputs.stem }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
-          # push로 들어오면 inputs가 비어 있다. 그때도 남녀가 섞이도록
-          # 기본 프리셋 묶음을 둔다.
+          # push로 들어오면 inputs가 비어 있다. 기존 쫌봐봐 남성 음성을 사용한다.
           PRESET: ${{ inputs.preset || '이슈남' }}
           VOICE: ${{ inputs.voice }}
           ALTERNATE: ${{ inputs.alternate }}
