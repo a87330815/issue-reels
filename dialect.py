@@ -1256,17 +1256,47 @@ def convert(script, api_key=None):
     if meta.get("dialect_applied"):
         return script
 
+    # 생성 대본은 ``합니다.``보다 ``흔들렸습니다.``, ``있습니다.``,
+    # ``입니다.``처럼 끝나는 경우가 훨씬 많다. 예전 코드는 정확히
+    # ``합니다.``만 찾았기 때문에 변환 단계가 실행돼도 dialect_count=0이
+    # 되어 사투리가 완전히 사라졌다. 의미를 바꾸지 않는 종결형만 골라
+    # 첫 한 건을 부산식 ``~지예``로 바꾼다.
+    ending_rules = (
+        ("합니다.", "하지예."),
+        ("입니다.", "이지예."),
+        ("됩니다.", "되지예."),
+        ("갑니다.", "가지예."),
+        ("봅니다.", "보지예."),
+        ("줍니다.", "주지예."),
+        ("납니다.", "나지예."),
+        ("습니다.", "지예."),
+    )
+
     applied = False
     for sc in script.get("scenes", []):
         narration = sc.get("narration", "")
-        if not applied and "합니다." in narration:
-            sc["narration"] = narration.replace("합니다.", "하지예.", 1)
-            applied = True
+        if applied or not narration:
+            continue
+        for standard, busan in ending_rules:
+            if standard in narration:
+                sc["narration"] = narration.replace(standard, busan, 1)
+                applied = True
+                break
+
+    # 모든 문장이 명사형·반말이라 종결형을 찾지 못한 경우에도 사투리가
+    # 0개가 되지 않게 첫 나레이션 뒤에 짧은 확인 표현을 한 번만 붙인다.
+    if not applied:
+        for sc in script.get("scenes", []):
+            narration = sc.get("narration", "").strip()
+            if narration:
+                sc["narration"] = narration + " 그렇지예?"
+                applied = True
+                break
 
     meta["dialect_applied"] = True
     meta["dialect_policy"] = "standard_korean_with_single_hajiye"
     meta["dialect_count"] = 1 if applied else 0
-    print("  ✓ 사투리 제한 적용: '하지예' 최대 1회, 나머지는 표준어 유지")
+    print("  ✓ 사투리 제한 적용: 부산식 '~지예' 1회, 나머지는 표준어 유지")
     return script
 
 
