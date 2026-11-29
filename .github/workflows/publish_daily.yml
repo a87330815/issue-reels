@@ -365,6 +365,25 @@ jobs:
             --privacy public 2>&1 | tee -a out/reels/render.log
 
 
+      # Production 심사 전에는 video.upload 권한으로 TikTok 받은편지함에 초안을 보낸다.
+      # 사용자는 TikTok 알림을 눌러 최종 편집·공개 게시를 완료한다.
+      - name: 8) 틱톡 초안 동시 업로드
+        if: steps.gate.outputs.run == 'yes' && steps.pick.outputs.stem != '' && steps.gate.outputs.publish == 'true'
+        continue-on-error: true
+        env:
+          STEM: ${{ steps.pick.outputs.stem }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+        run: |
+          set -o pipefail
+          if [ -z "$TIKTOK_ACCESS_TOKEN" ]; then
+            echo "::warning::TIKTOK_ACCESS_TOKEN 미설정 — 틱톡 업로드를 건너뜁니다"
+            exit 0
+          fi
+          echo "TikTok 쫌봐봐 계정 받은편지함에 같은 영상을 초안으로 업로드합니다"
+          python -u publish_tiktok_draft.py --video "out/reels/${STEM}.mp4" 2>&1 \
+            | tee -a out/reels/render.log
+
+
       # mp4는 커밋하지 않는다. 하루 3건이면 한 해 1.6GB씩 불어난다.
       # 영상은 미디어 저장소 릴리스에 있고 그게 인스타가 가져가는 주소다.
       - name: 발행 기록 커밋
@@ -373,7 +392,7 @@ jobs:
           set -e
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          for p in out/published.json out/published_cards.json out/published_facebook.json out/published_youtube.json out/uploaded.json out/reels/render.log; do
+          for p in out/published.json out/published_cards.json out/published_facebook.json out/published_youtube.json out/published_tiktok.json out/uploaded.json out/reels/render.log; do
             [ -f "$p" ] && git add -f "$p" || true
           done
           git diff --cached --quiet && { echo "커밋할 변경 없음"; exit 0; }
