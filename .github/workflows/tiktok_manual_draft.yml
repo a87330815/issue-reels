@@ -2,6 +2,11 @@ name: 틱톡 최근 영상 수동 업로드
 
 on:
   workflow_dispatch:
+    inputs:
+      video_path:
+        description: "저장소 안 영상 경로 (비우면 최근 공개 영상)"
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -52,28 +57,39 @@ jobs:
           print("TikTok access token refreshed.")
           PY
 
-      - name: 가장 최근 영상 내려받기
+      - name: 업로드 영상 준비
+        env:
+          VIDEO_PATH: ${{ inputs.video_path }}
         run: |
           python - <<'PY'
           import json
           from pathlib import Path
           import requests
 
-          manifest = json.loads(Path("out/uploaded.json").read_text(encoding="utf-8"))
-          items = manifest.get("items") or []
-          if not items:
-              raise SystemExit("out/uploaded.json에 최근 영상이 없습니다.")
-          latest = items[-1]
-          url = latest.get("video_url")
-          if not url:
-              raise SystemExit("최근 영상 URL이 없습니다.")
-          response = requests.get(url, timeout=120)
-          response.raise_for_status()
+          import os
+          video_path = os.environ.get("VIDEO_PATH", "").strip()
           target = Path("/tmp/tiktok-latest.mp4")
-          target.write_bytes(response.content)
+          if video_path:
+              source = Path(video_path)
+              if not source.is_file():
+                  raise SystemExit(f"지정 영상이 없습니다: {video_path}")
+              target.write_bytes(source.read_bytes())
+              print(f"Selected video: {video_path} ({target.stat().st_size} bytes)")
+          else:
+              manifest = json.loads(Path("out/uploaded.json").read_text(encoding="utf-8"))
+              items = manifest.get("items") or []
+              if not items:
+                  raise SystemExit("out/uploaded.json에 최근 영상이 없습니다.")
+              latest = items[-1]
+              url = latest.get("video_url")
+              if not url:
+                  raise SystemExit("최근 영상 URL이 없습니다.")
+              response = requests.get(url, timeout=120)
+              response.raise_for_status()
+              target.write_bytes(response.content)
+              print(f"Latest video: {latest.get('name')} ({target.stat().st_size} bytes)")
           if target.stat().st_size < 100_000:
-              raise SystemExit("내려받은 영상 파일이 너무 작습니다.")
-          print(f"Latest video: {latest.get('name')} ({target.stat().st_size} bytes)")
+              raise SystemExit("준비된 영상 파일이 너무 작습니다.")
           PY
 
       - name: 틱톡 받은편지함으로 초안 전송
