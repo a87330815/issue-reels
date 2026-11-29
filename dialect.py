@@ -1245,45 +1245,37 @@ def _safe_dialect(original, generated):
 
 
 def convert(script, api_key=None):
-    """대본을 사투리로 바꿔 돌려준다. API 키가 없으면 규칙 변환."""
-    targets = collect_targets(script)
+    """표준어를 보존하고, 전체 대본에서 ``하지예``만 최대 한 번 쓴다.
 
-    if api_key:
-        prompt = ("아래 JSON의 텍스트를 부산말로만 고쳐 써라.\n"
-                  "정확한 부산말로 확신할 수 있는 부분만 바꾸고, 조금이라도\n"
-                  "불확실하면 그 문장은 표준어 그대로 둬라. 없는 사투리나\n"
-                  "새 활용형을 만들지 마라. 아래 사전 밖의 사투리 단어는 금지다.\n\n"
-                  "[부산말 어휘 사전]\n" + vocab_reference() + "\n\n"
-                  "같은 구조의 JSON으로만 답해라.\n\n"
-                  + json.dumps(targets, ensure_ascii=False, indent=2))
-        try:
-            converted = _extract_json(_call_anthropic(api_key, prompt))
-            print("  ✓ LLM 사투리 변환 완료")
-            return apply_result(script, converted)
-        except Exception as e:
-            # 실패가 조용히 묻히면 사투리 없이 발행된다. 2026-11-09까지
-            # 그렇게 나갔으니, GitHub Actions 요약에 뜨도록 경고를 남긴다.
-            print(f"  ✗ LLM 변환 실패 ({e}) → 규칙 변환으로 전환")
-            print("::warning::사투리 LLM 변환이 실패해 규칙 변환으로 대체됐습니다. "
-                  "어미 규칙과 어휘 사전이 거의 반영되지 않습니다.")
+    2026-11-29 지점장님 지시: 매일 사투리 확장·LLM 자유 변환을 중단한다.
+    새 활용형을 만들 가능성을 없애기 위해 사전과 ENDINGS는 연구 기록으로만
+    남기고 발행 변환에는 사용하지 않는다. 정확히 일치하는 ``합니다.``가
+    있을 때만 첫 한 건을 ``하지예.``로 바꾸며, 없으면 표준어 그대로 둔다.
+    """
+    meta = script.setdefault("meta", {})
+    if meta.get("dialect_applied"):
+        return script
 
-    print("  · 규칙 기반 변환 (LLM 없음 — 품질이 낮습니다)")
-    cover = script.get("cover", {}).get("lines", [])
-    if cover:
-        script["cover"]["lines"] = [rule_convert(l) for l in cover]
+    applied = False
     for sc in script.get("scenes", []):
-        for key in ("subtitle", "narration", "body"):
-            if sc.get(key):
-                sc[key] = rule_convert(sc[key])
+        narration = sc.get("narration", "")
+        if not applied and "합니다." in narration:
+            sc["narration"] = narration.replace("합니다.", "하지예.", 1)
+            applied = True
+
+    meta["dialect_applied"] = True
+    meta["dialect_policy"] = "standard_korean_with_single_hajiye"
+    meta["dialect_count"] = 1 if applied else 0
+    print("  ✓ 사투리 제한 적용: '하지예' 최대 1회, 나머지는 표준어 유지")
     return script
 
 
 def main():
-    ap = argparse.ArgumentParser(description="대본을 경상도 사투리로 변환")
+    ap = argparse.ArgumentParser(description="대본에 부산식 '하지예'를 최대 한 번 적용")
     ap.add_argument("script", help="대본 JSON")
     ap.add_argument("-o", "--out", help="출력 경로 (기본: 원본 덮어쓰기)")
     ap.add_argument("--dry-run", action="store_true", help="저장하지 않고 미리보기")
-    ap.add_argument("--no-llm", action="store_true", help="규칙 변환만 사용")
+    ap.add_argument("--no-llm", action="store_true", help="호환용 옵션 (현재 LLM을 사용하지 않음)")
     a = ap.parse_args()
 
     with open(a.script, encoding="utf-8") as f:
