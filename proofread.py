@@ -21,6 +21,7 @@ SUSPICIOUS = (
     # 실제 발행물에서 확인된 가짜 사투리 — 한 건이라도 남으면 게시 차단
     "정도카이", "하나카더라", "짜둬있었기에라는기라",
     "나이카마", "목표카마", "버텨내재이",
+    "단순하다카이", "여름들도", "아이 않을까", "세가지라카이",
 )
 # Common 부산 endings allowed after dialect pass; the gate rejects accidental
 # malformed endings while allowing ordinary standard Korean narration.
@@ -59,6 +60,14 @@ def main():
     for token in SUSPICIOUS:
         if token in joined: errors.append(f"suspicious token: {token}")
     if BAD_ENDINGS.search(joined): errors.append("북부/경북식 사투리 어미 감지")
+    # 2026-11-29 이후 공개 대본의 사투리 표지는 '하지예'만 최대 한 번 허용한다.
+    # 특히 ~카이 계열은 정확한 말인지와 무관하게 전부 금지한다.
+    if "카이" in joined: errors.append("금지 사투리 '~카이' 감지")
+    if joined.count("하지예") > 1: errors.append("'하지예' 1회 초과")
+    banned_endings = re.compile(
+        r"(카더라|카마|기라|재이|래이|데이|대이|라예|이라예|는교|아이가|아이라|는갑다|인갑다)"
+    )
+    if banned_endings.search(joined): errors.append("허용되지 않은 사투리 감지")
     if re.search(r"[A-Za-z]{8,}", joined): errors.append("영문 혼입 문장 감지")
     if len(data.get("scenes", [])) != 5: errors.append("장면 수 5개 아님")
     if errors:
