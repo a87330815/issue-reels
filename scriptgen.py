@@ -59,6 +59,33 @@ def load_perf_hints():
 ALLOWED_CATEGORIES = {"재테크", "저축·투자", "보험·연금", "세금·절약", "돈습관", "경제상식", "인물화제"}
 BLOCKED_KEYWORDS = {"정치", "국회", "대통령", "스포츠", "축구", "야구", "부동산", "아파트", "분양", "청약", "전세", "월세", "주택", "집값"}
 
+# ── 세부 주제군: 경제·돈 안에서도 같은 소재 연속 생성을 막는다 ─────────────
+TOPIC_FAMILIES = {
+    "증시급락": {"증시 급락", "주가 급락", "주가 폭락", "폭락", "급락", "하락장", "코스피 급락", "코스닥 급락", "서킷브레이커"},
+    "종목·ETF": {"종목", "ETF", "상장지수", "배당주", "성장주", "가치주"},
+    "금리·예적금": {"금리", "기준금리", "예금", "적금", "이자", "채권"},
+    "환율·달러": {"환율", "원달러", "달러", "엔화", "외환"},
+    "세금·환급": {"세금", "환급", "연말정산", "소득공제", "세액공제"},
+    "절약·소비": {"절약", "할인", "소비", "생활비", "통신비", "구독", "카드값"},
+    "보험·연금": {"보험", "연금", "노후", "보장", "보험료"},
+    "돈습관·공감": {"월급", "돈습관", "통장", "저축", "지출", "재테크 습관"},
+    "기업·산업": {"대기업", "기업", "실적", "매출", "영업이익", "산업"},
+}
+
+def _angle_topic_text(angle):
+    return " ".join(str(angle.get(k, "")) for k in (
+        "hook", "summary", "trend_keyword", "trend_news_title", "trend_snippet"
+    )).lower()
+
+def _angle_topic_family(angle):
+    text = _angle_topic_text(angle)
+    for family, keywords in TOPIC_FAMILIES.items():
+        if any(keyword.lower() in text for keyword in keywords):
+            return family
+    # 분류되지 않은 소재끼리 한 덩어리로 막지 않도록 핵심어를 개별 군으로 사용
+    core = re.sub(r"[^0-9a-z가-힣 ]+", " ", text).split()
+    return "기타:" + " ".join(core[:3])
+
 # ── 커버 제약 ──────────────────────────────────────────────
 MAX_COVER_CHARS = 24          # 커버 전체 글자 수
 MAX_COVER_LINES = 4           # 최대 줄 수
@@ -1391,6 +1418,10 @@ def llm_generate(angle, api_key, provider="anthropic"):
 - 마지막 장면은 시청자가 자기 상황을 점검할 수 있는 질문으로 끝냅니다.
 - 숫자와 단위는 원자료와 정확히 일치해야 하며, 추정·과장은 금지합니다.
 - 콘텐츠는 경제·돈 100% 범위(재테크·저축·투자·보험·연금·세금·절약·돈습관·경제상식)만 사용합니다.
+- 큰 주제는 경제·돈으로 유지하되 같은 사건이나 같은 세부 소재를 반복하지 마세요.
+- 한 번의 생성 묶음에서는 증시 급락·주가 폭락·하락장처럼 의미가 같은 소재는 정확히 1편만 허용합니다.
+- 나머지는 금리·환율·절약·소비·세금·연금·돈습관·기업 등 서로 다른 세부 주제로 구성하세요.
+- 커버 문구와 배경 이미지도 직전 콘텐츠와 유사하게 반복하지 마세요.
 """
 
     system = TIPS_LLM_SYSTEM if is_tips else (FUN_LLM_SYSTEM if is_fun else LLM_SYSTEM)
@@ -1556,31 +1587,36 @@ def main():
     selected_angles = []
     used_types = set()
     used_sources = set()
-    # 1차: type + source 모두 새로운 것 우선
+    used_families = set()
+
+    def _take(angle):
+        selected_angles.append(angle)
+        used_types.add(angle["type"])
+        src = angle.get("data", {}).get("source", angle.get("source", ""))
+        if src:
+            used_sources.add(src)
+        used_families.add(_angle_topic_family(angle))
+
+    # 1차: 포맷·소스·세부 주제군이 모두 다른 콘텐츠 우선
     for angle in angles:
         if len(selected_angles) >= args.count:
             break
         src = angle.get("data", {}).get("source", angle.get("source", ""))
-        if angle["type"] not in used_types and src not in used_sources:
-            selected_angles.append(angle)
-            used_types.add(angle["type"])
-            if src:
-                used_sources.add(src)
-    # 2차: source만이라도 새로운 것
+        family = _angle_topic_family(angle)
+        if angle["type"] not in used_types and src not in used_sources and family not in used_families:
+            _take(angle)
+
+    # 2차: 포맷/소스가 겹쳐도 세부 주제군은 반드시 다르게 유지
     for angle in angles:
         if len(selected_angles) >= args.count:
             break
-        src = angle.get("data", {}).get("source", angle.get("source", ""))
-        if angle not in selected_angles and src not in used_sources:
-            selected_angles.append(angle)
-            if src:
-                used_sources.add(src)
-    # 3차: 그래도 모자라면 남은 것에서 채움
-    for angle in angles:
-        if len(selected_angles) >= args.count:
-            break
-        if angle not in selected_angles:
-            selected_angles.append(angle)
+        family = _angle_topic_family(angle)
+        if angle not in selected_angles and family not in used_families:
+            _take(angle)
+
+    # 동일 세부 주제로는 빈자리를 채우지 않는다. 반복 게시보다 적게 생성하는 것이 낫다.
+    if len(selected_angles) < args.count:
+        print(f"[알림] 중복 세부 주제 제외로 {len(selected_angles)}/{args.count}편만 생성합니다")
 
     # 생성
     scripts = []
