@@ -1,83 +1,99 @@
-run 46169292846 2026-11-28T17:14:54Z
+run 46219953774 2026-11-29T03:23:06Z
 
-=== 20261128_03_숫자훅 ===
-  [cover] '증시 급락 때 전문가도 버텼다…당신의 포트폴리오는?' → "stock market chart decline red downtrend"  (네이버: "증시 급락 때 전문가도 버텼다…당신의 포트폴리오는?")
-    [unsplash] 0건 후보
-    [openverse] 0건 후보
-    [wikimedia] 0건 후보
-    ↻ 재시도: "stock market chart decline red"
+=== 20261129_03_숫자훅 ===
+  [cover] '증시 급락 때 전문가도 눈물…당신의 포트폴리오는 안전한가' → "stock market chart decline red numbers"  (네이버: "증시 급락 때 전문가도 눈물…당신의 포트폴리오는 안전한가")
     [unsplash] 8건 후보
-    [openverse] 1건 후보
+    [openverse] 0건 후보
     [wikimedia] 0건 후보
-    Unsplash 적합도 통과 4/8건
+    Unsplash 적합도 통과 5/8건
     ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '증시 급락으로 시장 난리났다' → "korean stock market KOSPI chart declining"  (네이버: "증시 급락으로 시장 난리났다")
+  [scene1] '증시 급락으로 시장 전문가도 감정 흔들림' → "korean stock exchange trading floor stressed investor"  (네이버: "증시 급락으로 시장 전문가도 감정 흔들림")
     [unsplash] 0건 후보
     [openverse] 0건 후보
     [wikimedia] 0건 후보
-    ↻ 재시도: "korean stock market KOSPI chart"
+    ↻ 재시도: "korean stock exchange trading floor stressed"
+    [unsplash] 0건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    ↻ 재시도: "korean stock exchange trading floor"
+    [unsplash] 0건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    ↻ 재시도: "korean stock exchange trading"
+    [unsplash] 0건 후보
+    [openverse] 2건 후보
+    [wikimedia] 2건 후보
+    적합도 통과 0/4건 (Openverse/Wikimedia)
+    ✗ 적합한 후보 없음 — 사진 없이 진행
+    ↻ 카테고리 대체 검색: "money savings investment planning desk"
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 3/12건
+    Unsplash 적합도 통과 8/12건
     ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '포트폴리오 설계가 답' → "investment portfolio allocation pie chart"  (네이버: "포트폴리오 설계가 답")
-    [unsplash] 11건 후보
+  [scene2] '예상 밖의 급락에 판단 틀림' → "financial analysis charts prediction market uncertainty"  (네이버: "예상 밖의 급락에 판단 틀림")
+    [unsplash] 0건 후보
     [openverse] 0건 후보
     [wikimedia] 0건 후보
-    Unsplash 적합도 통과 2/11건
+    ↻ 재시도: "financial analysis charts prediction market"
+    [unsplash] 0건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    ↻ 재시도: "financial analysis charts prediction"
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 8/12건
     ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '지금 점검하재이' → "investor reviewing portfolio on laptop"  (네이버: "지금 점검하재이")
+  [scene3] '나도 모르는 사이에 위험에 노출' → "personal investment portfolio diversification checking"  (네이버: "나도 모르는 사이에 위험에 노출")
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 9/12건
+    Unsplash 적합도 통과 4/12건
     ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] '자산 배분이 대단한 까닭' → "asset allocation bonds stocks savings mixed"  (네이버: "자산 배분이 대단한 까닭")
+  [scene4] '1) 종목 집중도 50% 이상? 2)' → "portfolio allocation diversification checklist notebook pen"  (네이버: "1) 종목 집중도 50% 이상? 2)")
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 1/12건
+    Unsplash 적합도 통과 11/12건
     ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '계획된 포트폴리오가 답' → "financial planning notebook pen calculator savings"  (네이버: "계획된 포트폴리오가 답")
-    [unsplash] 11건 후보 (부적합 1건 제외)
+  [scene5] '감정 아닌 시스템으로 대비하기' → "financial planning risk management strategy preparation"  (네이버: "감정 아닌 시스템으로 대비하기")
+    [unsplash] 10건 후보 (부적합 2건 제외)
     [openverse] 0건 후보
     [wikimedia] 0건 후보
-    Unsplash 적합도 통과 10/11건
+    Unsplash 적합도 통과 4/10건
     ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/20261128_03_숫자훅/photos.json
+  → 6/6장 저장, 매니페스트: out/photos/20261129_03_숫자훅/photos.json
 
 총 6/6장 수집
   사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_20261128_03_숫자훅
-대본: out/scripts/20261128_03_숫자훅.json
-카드: out/cards_20261128_03_숫자훅 (7장)
+카드뉴스 7장 생성 → out/cards_20261129_03_숫자훅
+대본: out/scripts/20261129_03_숫자훅.json
+카드: out/cards_20261129_03_숫자훅 (7장)
 음성: ko-KR-SunHiNeural (속도 +25%, 프리셋 발랄녀)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·발랄녀] 2.7초  증시 급락할 때 전문가도 눈물을 흘렸다아이가...
-  TTS [2/6] [EL·발랄녀] 11.3초  요새 미국 금리 올라간다카더라 근데 AI 거품론이고...
-  TTS [3/6] [EL·발랄녀] 7.2초  전문가가 버텨낸 까닭은 하나카더라. 단기 변동성에 ...
-  TTS [4/6] [EL·발랄녀] 6.9초  지금 느그 주식 비중이 얼매나 되나? 급락장에서 손...
-  TTS [5/6] [EL·발랄녀] 12.3초  주식이 백 프로에 적금이 영 프로라면 다음에 급락할...
-  TTS [6/6] [EL·발랄녀] 9.1초  전문가도 흔들리는 시장인데이. 미리 계획한 포트폴리...
+  TTS [1/6] [EL·발랄녀] 3.0초  증시 급락에 전문가도 무너졌다 왜일까...
+  TTS [2/6] [EL·발랄녀] 10.1초  지난주 국내 증시가 미국 금리 인상과 AI 거품론으...
+  TTS [3/6] [EL·발랄녀] 7.9초  전문가가 흔들린 이유는 단순하다카이. 오랫동안 '이...
+  TTS [4/6] [EL·발랄녀] 9.9초  이거가 중요한 이유는 여름들도 같은 상황에 처할 수...
+  TTS [5/6] [EL·발랄녀] 13.1초  지금 바로 확인해야 할 세 가지라카이. 첫째, 한 ...
+  TTS [6/6] [EL·발랄녀] 10.9초  전문가도 흔들린다는 것은 시장이 그만큼 예측 불가능...
 
 2) 영상 합성
-  세그먼트 [1/7] 3.2초
-  세그먼트 [2/7] 11.8초
-  세그먼트 [3/7] 7.7초
-  세그먼트 [4/7] 7.4초
-  세그먼트 [5/7] 12.8초
-  세그먼트 [6/7] 9.6초
+  세그먼트 [1/7] 3.5초
+  세그먼트 [2/7] 10.6초
+  세그먼트 [3/7] 8.4초
+  세그먼트 [4/7] 10.4초
+  세그먼트 [5/7] 13.6초
+  세그먼트 [6/7] 11.4초
   세그먼트 [7/7] 3.5초
-  ♪ BGM 믹싱 완료: soft_electronic_03.mp3
+  ♪ BGM 믹싱 완료: ambient_news_02.mp3
 
-  ✓ 릴스 완성: out/reels/20261128_03_숫자훅.mp4
-    길이: 54.8초  /  크기: 11.4MB
+  ✓ 릴스 완성: out/reels/20261129_03_숫자훅.mp4
+    길이: 60.2초  /  크기: 12.0MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261128_03_숫자훅.jpg
--rw-r--r-- 1 runner runner 12M Nov 28 17:16 out/reels/20261128_03_숫자훅.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261129_03_숫자훅.jpg
+-rw-r--r-- 1 runner runner 12M Nov 29 03:25 out/reels/20261129_03_숫자훅.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=54.766341
+duration=60.233008
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -85,9 +101,9 @@ duration=54.766341
 
 설정 완료
 
-업로드 1건 (태그 reels-2026-11-28):
-  20261128_03_숫자훅.mp4  11.4MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-28/20261128_03.mp4
-  20261128_03_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-28/20261128_03.jpg
+업로드 1건 (태그 reels-2026-11-29):
+  20261129_03_숫자훅.mp4  12.0MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_03.mp4
+  20261129_03_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_03.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -99,21 +115,21 @@ duration=54.766341
 남은 발행 가능: 96건
 발행 대상: 1건
 
-── 1/1  20261128_03_숫자훅
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-28/20261128_03.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-28/20261128_03.jpg
-  캡션: 증시 급락 때 전문가도 버텼다…당신의 포트폴리오는?
-  컨테이너: 17981760011973700
+── 1/1  20261129_03_숫자훅
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_03.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_03.jpg
+  캡션: 증시 급락 때 전문가도 눈물…당신의 포트폴리오는 안전한가
+  컨테이너: 17981839634973700
       0초  IN_PROGRESS
-     42초  FINISHED
-  발행 완료: 18647238880045459
+    104초  FINISHED
+  발행 완료: 18011450447990704
   ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
      → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
   인스타그램 스토리 컨테이너 생성
-  스토리 컨테이너: 17981760095973700
+  스토리 컨테이너: 17981840027973700
       0초  IN_PROGRESS
-     42초  FINISHED
-  📱 인스타그램 스토리 발행 완료: 18121825883085234
+     84초  FINISHED
+  📱 인스타그램 스토리 발행 완료: 18131788921830813
 
 
 발행 기록: /home/runner/work/issue-reels/issue-reels/out/published.json
@@ -124,19 +140,19 @@ duration=54.766341
 페이스북 릴스 발행 접수 완료
 {
   "success": true,
-  "video_id": "1219173960638069",
-  "post_id": "122126530197484991",
+  "video_id": "2350159655762337",
+  "post_id": "122126614257484991",
   "page_id": "1277209758815845"
 }
 페이스북 스토리 발행 접수 완료
 {
   "success": true,
-  "video_id": "2050393112289505",
+  "video_id": "1029723216065141",
   "page_id": "1277209758815845"
 }
 {
-  "video_id": "FuKb-puE5nU",
-  "url": "https://youtu.be/FuKb-puE5nU",
+  "video_id": "YFaNbPrsdKQ",
+  "url": "https://youtu.be/YFaNbPrsdKQ",
   "privacy": "public",
-  "title": "증시 급락 때 전문가도 버텼다…당신의 포트폴리오는?"
+  "title": "증시 급락 때 전문가도 눈물…당신의 포트폴리오는 안전한가"
 }
