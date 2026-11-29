@@ -13,7 +13,7 @@ on:
       preset:
         description: "음성 프리셋 (쉼표로 여럿 주면 대본마다 하나를 고름)"
         type: string
-        default: "앵커,발랄녀"
+        default: "이슈남"
       alternate:
         description: "한 영상 안에서 장면마다 목소리 교대 (남녀 번갈아)"
         type: boolean
@@ -146,7 +146,7 @@ jobs:
           ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
           # push로 들어오면 inputs가 비어 있다. 그때도 남녀가 섞이도록
           # 기본 프리셋 묶음을 둔다.
-          PRESET: ${{ inputs.preset || '앵커,발랄녀' }}
+          PRESET: ${{ inputs.preset || '이슈남' }}
           VOICE: ${{ inputs.voice }}
           ALTERNATE: ${{ inputs.alternate }}
         run: |
