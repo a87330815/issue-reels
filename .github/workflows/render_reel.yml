@@ -103,7 +103,7 @@ jobs:
           if [ -n "$IN_STEM" ]; then
             STEM="$IN_STEM"
           else
-            STEM="$(git log -1 --name-only --pretty=format: \
+            STEM="$(git -c core.quotepath=false log -1 --name-only --pretty=format: \
               | grep '^out/scripts/.*\.json$' | head -1 \
               | xargs -r basename | sed 's/\.json$//')"
           fi
