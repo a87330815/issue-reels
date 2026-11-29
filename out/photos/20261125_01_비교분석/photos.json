@@ -1,0 +1,62 @@
+{
+  "photos": {
+    "cover": "cover.jpg",
+    "scene1": "scene1.jpg",
+    "scene2": "scene2.jpg",
+    "scene3": "scene3.jpg",
+    "scene4": "scene4.jpg",
+    "scene5": "scene5.jpg"
+  },
+  "credits": [
+    {
+      "slot": "cover",
+      "query": "korean won bills bond certificate savings account comparison",
+      "source": "Unsplash",
+      "creator": "minho jeong",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-picture-of-a-korean-currency-bill-TFIXbQAv6ag"
+    },
+    {
+      "slot": "scene1",
+      "query": "piggy bank bond investment document korean financial planning",
+      "source": "Unsplash",
+      "creator": "Katie Harp",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-piggy-bank-and-coins-Rel6bBC6AuA"
+    },
+    {
+      "slot": "scene2",
+      "query": "tax calculation korean won finance deduction",
+      "source": "Unsplash",
+      "creator": "minho jeong",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-picture-of-a-korean-currency-bill-TFIXbQAv6ag"
+    },
+    {
+      "slot": "scene3",
+      "query": "bond certificate yield rate korean investment returns chart",
+      "source": "Unsplash",
+      "creator": "minho jeong",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-picture-of-a-korean-currency-bill-TFIXbQAv6ag"
+    },
+    {
+      "slot": "scene4",
+      "query": "risk assessment financial stability credit rating document",
+      "source": "Unsplash",
+      "creator": "Invest Europe",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/hands-pointing-at-data-charts-in-a-document-F_2Q9G7MovY"
+    },
+    {
+      "slot": "scene5",
+      "query": "portfolio diversification savings and investment planning korean",
+      "source": "Unsplash",
+      "creator": "Jakub Żerdzicki",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/trader-analyzing-stock-market-charts-on-tablet-and-monitor-tFecc1boKYc"
+    }
+  ],
+  "wanted": 6,
+  "fetched_at": "2026-11-29T10:41:54Z"
+}
