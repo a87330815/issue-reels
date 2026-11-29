@@ -1,6 +1,6 @@
 name: 틱톡 연결 점검
 
-# 실제 게시 없이 TikTok OAuth 토큰과 크리에이터 권한만 확인한다.
+# 실제 게시 없이 TikTok OAuth 토큰과 업로드 권한만 확인한다.
 on:
   workflow_dispatch:
 
@@ -21,9 +21,39 @@ jobs:
       - name: 의존성 설치
         run: pip install -q requests
 
+      - name: 액세스 토큰 자동 갱신
+        id: token
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json, os, requests
+          r=requests.post(
+              "https://open.tiktokapis.com/v2/oauth/token/",
+              headers={"Content-Type":"application/x-www-form-urlencoded"},
+              data={
+                  "client_key":os.environ["TIKTOK_CLIENT_KEY"],
+                  "client_secret":os.environ["TIKTOK_CLIENT_SECRET"],
+                  "grant_type":"refresh_token",
+                  "refresh_token":os.environ["TIKTOK_REFRESH_TOKEN"],
+              },
+              timeout=30,
+          )
+          data=r.json()
+          if r.status_code != 200 or data.get("error"):
+              raise SystemExit("TikTok token refresh failed: "+str(data.get("error",r.status_code)))
+          token=data["access_token"]
+          print("::add-mask::"+token)
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:
+              f.write("access_token="+token+"\n")
+          print("TikTok access token refreshed")
+          PY
+
       - name: 틱톡 계정·권한 점검
         env:
-          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          TIKTOK_ACCESS_TOKEN: ${{ steps.token.outputs.access_token }}
           TIKTOK_OPEN_ID: ${{ secrets.TIKTOK_OPEN_ID }}
-          TIKTOK_UPLOAD_METHOD: pull
+          TIKTOK_UPLOAD_METHOD: file
         run: python -u publish_tiktok.py --check
