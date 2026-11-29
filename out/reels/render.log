@@ -1,67 +1,67 @@
-run 46253508787 2026-11-29T10:41:46Z
+run 46253952694 2026-11-29T10:47:26Z
 
-=== 20261125_01_비교분석 ===
-  [cover] '적금 vs 채권, 연 4% 이상이면 채권이 답' → "korean won bills bond certificate savings account comparison"  (네이버: "적금 vs 채권, 연 4% 이상이면 채권이 답")
+=== 20261129_03_숫자훅_수정 ===
+  [cover] '증시 급락 때 전문가도 흔들렸다…내 포트폴리오는 안전할까' → "stock market chart decline red numbers"  (네이버: "증시 급락 때 전문가도 흔들렸다…내 포트폴리오는 안전할까")
+    [unsplash] 8건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 5/8건
+    ✓ cover ← Unsplash (Unsplash License)
+  [scene1] '전문가도 예상하지 못한 급락' → "financial market analyst worried stock decline"  (네이버: "전문가도 예상하지 못한 급락")
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 6/12건
+    ✓ scene1 ← Unsplash (Unsplash License)
+  [scene2] '하락보다 위험한 종목 쏠림' → "stock market volatility portfolio concentration chart"  (네이버: "하락보다 위험한 종목 쏠림")
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 7/12건
+    ✓ scene2 ← Unsplash (Unsplash License)
+  [scene3] '한 종목·한 업종이 50% 이상인가' → "investment portfolio allocation checking diversification"  (네이버: "한 종목·한 업종이 50% 이상인가")
     [unsplash] 12건 후보
     Unsplash 적합도 통과 4/12건
-    ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '적금 vs 채권 둘 다 안전한데 와' → "piggy bank bond investment document korean financial planning"  (네이버: "적금 vs 채권 둘 다 안전한데 와")
-    [unsplash] 7건 후보
-    [openverse] 0건 후보
-    [wikimedia] 0건 후보
-    Unsplash 적합도 통과 5/7건
-    ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '적금 연 3% = 실제 수익 약 2.4%' → "tax calculation korean won finance deduction"  (네이버: "적금 연 3% = 실제 수익 약 2.4%")
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 5/12건
-    ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '채권 연 4% 이상이모 적금보다 세후' → "bond certificate yield rate korean investment returns chart"  (네이버: "채권 연 4% 이상이모 적금보다 세후")
-    [unsplash] 5건 후보
-    [openverse] 0건 후보
-    [wikimedia] 0건 후보
-    Unsplash 적합도 통과 2/5건
     ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] '채권의 리스크 1. 발행사 신용도 2.' → "risk assessment financial stability credit rating document"  (네이버: "채권의 리스크 1. 발행사 신용도 2.")
+  [scene4] '대출 투자·단기자금 여부 점검' → "financial risk checklist debt investment planning"  (네이버: "대출 투자·단기자금 여부 점검")
     [unsplash] 11건 후보 (부적합 1건 제외)
     [openverse] 0건 후보
     [wikimedia] 0건 후보
-    Unsplash 적합도 통과 4/11건
+    Unsplash 적합도 통과 2/11건
     ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '지금 절대 적금만 하모 안 돼 채권' → "portfolio diversification savings and investment planning korean"  (네이버: "지금 절대 적금만 하모 안 돼 채권")
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 2/12건
+  [scene5] '예측보다 중요한 분산과 원칙' → "financial planning risk management strategy checklist"  (네이버: "예측보다 중요한 분산과 원칙")
+    [unsplash] 11건 후보 (부적합 1건 제외)
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 1/11건
     ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/20261125_01_비교분석/photos.json
+  → 6/6장 저장, 매니페스트: out/photos/20261129_03_숫자훅_수정/photos.json
 
 총 6/6장 수집
   사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_20261125_01_비교분석
-대본: out/scripts/20261125_01_비교분석.json
-카드: out/cards_20261125_01_비교분석 (7장)
+카드뉴스 7장 생성 → out/cards_20261129_03_숫자훅_수정
+대본: out/scripts/20261129_03_숫자훅_수정.json
+카드: out/cards_20261129_03_숫자훅_수정 (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 2.7초  적금만 하모 손해 채권이 더 크다아이가...
-  TTS [2/6] [EL·이슈남] 6.9초  안주 안 하모 10년 뒤에 후회한다카더라. 적금이랑...
-  TTS [3/6] [EL·이슈남] 11.6초  적금은 금리가 고정되고 세금을 내야 된다카이. 연 ...
-  TTS [4/6] [EL·이슈남] 10.4초  채권은 딴기라. 채권에서 받는 이자는 세금이 훨씬 ...
-  TTS [5/6] [EL·이슈남] 10.2초  채권도 위험이 있다카이. 발행사가 망할 수 있지라....
-  TTS [6/6] [EL·이슈남] 15.0초  결론이다카더라. 금리가 3% 이상인 요즘, 적금만 ...
+  TTS [1/6] [EL·이슈남] 3.8초  증시 급락에 전문가도 흔들렸다 내 포트폴리오는 안전...
+  TTS [2/6] [EL·이슈남] 7.2초  증시 급락에 전문가도 흔들렸습니다. 시장을 오래 지...
+  TTS [3/6] [EL·이슈남] 9.2초  최근 증시는 금리 불확실성과 인공지능 산업의 과열 ...
+  TTS [4/6] [EL·이슈남] 9.5초  지금 내 계좌에서 한 종목이나 한 업종의 비중이 절...
+  TTS [5/6] [EL·이슈남] 9.6초  빚을 내서 투자했거나 가까운 시일 안에 써야 할 돈...
+  TTS [6/6] [EL·이슈남] 12.0초  시장은 누구도 정확히 예측할 수 없습니다. 감정적으...
 
 2) 영상 합성
-  세그먼트 [1/7] 3.2초
-  세그먼트 [2/7] 7.4초
-  세그먼트 [3/7] 12.1초
-  세그먼트 [4/7] 10.9초
-  세그먼트 [5/7] 10.7초
-  세그먼트 [6/7] 15.5초
+  세그먼트 [1/7] 4.3초
+  세그먼트 [2/7] 7.7초
+  세그먼트 [3/7] 9.7초
+  세그먼트 [4/7] 10.0초
+  세그먼트 [5/7] 10.1초
+  세그먼트 [6/7] 12.5초
   세그먼트 [7/7] 3.5초
-  ♪ BGM 믹싱 완료: ambient_news_02.mp3
+  ♪ BGM 믹싱 완료: lofi_chill_01.mp3
 
-  ✓ 릴스 완성: out/reels/20261125_01_비교분석.mp4
-    길이: 62.2초  /  크기: 9.5MB
+  ✓ 릴스 완성: out/reels/20261129_03_숫자훅_수정.mp4
+    길이: 56.6초  /  크기: 9.4MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261125_01_비교분석.jpg
--rw-r--r-- 1 runner runner 9.6M Nov 29 10:43 out/reels/20261125_01_비교분석.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261129_03_숫자훅_수정.jpg
+-rw-r--r-- 1 runner runner 9.4M Nov 29 10:49 out/reels/20261129_03_숫자훅_수정.mp4

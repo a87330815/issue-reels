@@ -1,0 +1,62 @@
+{
+  "photos": {
+    "cover": "cover.jpg",
+    "scene1": "scene1.jpg",
+    "scene2": "scene2.jpg",
+    "scene3": "scene3.jpg",
+    "scene4": "scene4.jpg",
+    "scene5": "scene5.jpg"
+  },
+  "credits": [
+    {
+      "slot": "cover",
+      "query": "stock market chart decline red numbers",
+      "source": "Unsplash",
+      "creator": "Jakub Żerdzicki",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/hand-holding-tablet-showing-stock-market-candlestick-chart-h_H1KtjNOAk"
+    },
+    {
+      "slot": "scene1",
+      "query": "financial market analyst worried stock decline",
+      "source": "Unsplash",
+      "creator": "Jakub Żerdzicki",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/hand-holding-tablet-showing-stock-market-candlestick-chart-h_H1KtjNOAk"
+    },
+    {
+      "slot": "scene2",
+      "query": "stock market volatility portfolio concentration chart",
+      "source": "Unsplash",
+      "creator": "Jakub Żerdzicki",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/hand-pointing-at-stock-market-chart-Pyd-_nId-cY"
+    },
+    {
+      "slot": "scene3",
+      "query": "investment portfolio allocation checking diversification",
+      "source": "Unsplash",
+      "creator": "Jakub Żerdzicki",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/trader-analyzing-stock-market-charts-on-multiple-screens-j_hho1mE47s"
+    },
+    {
+      "slot": "scene4",
+      "query": "financial risk checklist debt investment planning",
+      "source": "Unsplash",
+      "creator": "Jakub Żerdzicki",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/smartphone-calculator-app-on-financial-report-papers-4rTXOMv28VA"
+    },
+    {
+      "slot": "scene5",
+      "query": "financial planning risk management strategy checklist",
+      "source": "Unsplash",
+      "creator": "Jakub Żerdzicki",
+      "license": "Unsplash License",
+      "page": "https://unsplash.com/photos/smartphone-calculator-app-on-financial-report-papers-4rTXOMv28VA"
+    }
+  ],
+  "wanted": 6,
+  "fetched_at": "2026-11-29T10:47:35Z"
+}
