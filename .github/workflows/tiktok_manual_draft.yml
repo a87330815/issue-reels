@@ -1,0 +1,82 @@
+name: 틱톡 최근 영상 수동 업로드
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  upload-tiktok-draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 저장소 받기
+        uses: actions/checkout@v4
+
+      - name: Python 준비
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 필요한 패키지 설치
+        run: python -m pip install --disable-pip-version-check requests
+
+      - name: 틱톡 토큰 갱신
+        id: token
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os
+          import requests
+
+          response = requests.post(
+              "https://open.tiktokapis.com/v2/oauth/token/",
+              headers={"Content-Type": "application/x-www-form-urlencoded"},
+              data={
+                  "client_key": os.environ["TIKTOK_CLIENT_KEY"],
+                  "client_secret": os.environ["TIKTOK_CLIENT_SECRET"],
+                  "grant_type": "refresh_token",
+                  "refresh_token": os.environ["TIKTOK_REFRESH_TOKEN"],
+              },
+              timeout=30,
+          )
+          response.raise_for_status()
+          data = response.json()
+          access_token = data["access_token"]
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"access_token={access_token}\n")
+          print("TikTok access token refreshed.")
+          PY
+
+      - name: 가장 최근 영상 내려받기
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import requests
+
+          manifest = json.loads(Path("out/uploaded.json").read_text(encoding="utf-8"))
+          items = manifest.get("items") or []
+          if not items:
+              raise SystemExit("out/uploaded.json에 최근 영상이 없습니다.")
+          latest = items[-1]
+          url = latest.get("video_url")
+          if not url:
+              raise SystemExit("최근 영상 URL이 없습니다.")
+          response = requests.get(url, timeout=120)
+          response.raise_for_status()
+          target = Path("/tmp/tiktok-latest.mp4")
+          target.write_bytes(response.content)
+          if target.stat().st_size < 100_000:
+              raise SystemExit("내려받은 영상 파일이 너무 작습니다.")
+          print(f"Latest video: {latest.get('name')} ({target.stat().st_size} bytes)")
+          PY
+
+      - name: 틱톡 받은편지함으로 초안 전송
+        env:
+          TIKTOK_ACCESS_TOKEN: ${{ steps.token.outputs.access_token }}
+        run: python publish_tiktok_draft.py --video /tmp/tiktok-latest.mp4
