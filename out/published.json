@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T11:05:15.526127+00:00",
+  "updated_at": "2026-11-29T17:18:17.274566+00:00",
   "items": [
     {
       "name": "20261028_01_숫자훅",
@@ -840,6 +840,17 @@
       "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_03.mp4",
       "ig_id": "17841459210979722",
       "category": "경제·돈",
+      "insights": {
+        "error": "[100/-] (#100) For field 'insights': The parameter metric is required"
+      }
+    },
+    {
+      "name": "20261129_02_숫자훅",
+      "media_id": "17904101805612853",
+      "published_at": "2026-11-29T17:18:16.974146+00:00",
+      "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_02.mp4",
+      "ig_id": "17841459210979722",
+      "category": "재테크",
       "insights": {
         "error": "[100/-] (#100) For field 'insights': The parameter metric is required"
       }
