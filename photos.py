@@ -12,6 +12,7 @@ GitHub Actions 러너에서 실행하는 것을 전제로 한다.
 (로컬 컨테이너는 프록시가 외부 이미지 사이트를 차단함)
 """
 import io
+import hashlib
 import json
 import os
 import re
@@ -119,6 +120,49 @@ CATEGORY_MAP = {
     "인물화제": "Korean public figure portrait career interview",
 }
 DEFAULT_QUERY = "city office desk modern"
+
+# 금융 콘텐츠라고 매번 차트·휴대폰만 보여주면 피드가 복사본처럼 보인다.
+# 같은 경제 주제라도 사람/사물/장소/행동을 번갈아 검색해 첫 장면의 인상을 바꾼다.
+VISUAL_ANGLES = (
+    "dramatic human reaction close up",
+    "hands making difficult money decision",
+    "Korean office worker worried portrait",
+    "Seoul street consumer daily life",
+    "wallet receipt calculator close up",
+    "bank consultation Korean customer",
+    "business meeting tense moment",
+    "shopping cart price comparison",
+)
+
+PHOTO_HISTORY = os.path.join("out", "photo_history.json")
+
+
+def load_photo_history(path=PHOTO_HISTORY):
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, list) else []
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
+
+
+def save_photo_history(rows, path=PHOTO_HISTORY, limit=160):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(rows[-limit:], f, ensure_ascii=False, indent=2)
+
+
+def varied_query(query, stem, slot, category):
+    """경제 커버가 차트 사진으로 고정되지 않도록 시각적 앵글을 섞는다."""
+    if slot != "cover" or category not in {
+            "재테크", "저축·투자", "보험·연금", "세금·절약", "돈습관", "경제상식"}:
+        return query
+    seed = int(hashlib.sha256(f"{stem}:{query}".encode("utf-8")).hexdigest()[:8], 16)
+    angle = VISUAL_ANGLES[seed % len(VISUAL_ANGLES)]
+    # 고유 인물·기관 검색은 훼손하지 않고, 범용 금융 이미지에만 앵글을 더한다.
+    if any(x in query.lower() for x in ("chart", "finance", "market", "economy", "money", "investment")):
+        return f"{angle} {query}"
+    return query
 
 # 카테고리별로 절대 섞이면 안 되는 소재. 무료 이미지 검색이 넓은 쿼리를
 # 외국 화폐·가상자산·부동산 생활정보로 해석하는 문제를 차단한다.
@@ -516,6 +560,9 @@ def fetch_for_script(script_path, out_dir):
     os.makedirs(out_dir, exist_ok=True)
     category = (sc.get("meta") or {}).get("category", "")
     manifest = {"photos": {}, "credits": []}
+    stem = os.path.splitext(os.path.basename(script_path))[0]
+    photo_history = load_photo_history()
+    recent_urls = {r.get("url") for r in photo_history[-100:] if r.get("url")}
 
     # 커스텀 URL 매핑 로드 (뉴스 기사 실제 사진)
     custom_urls = load_custom_urls(script_path)
@@ -590,10 +637,18 @@ def fetch_for_script(script_path, out_dir):
                 continue
             print(f"    ✗ 커스텀 URL 실패, 폴백 검색으로 전환")
         q = explicit or build_query(text, category)
+        q = varied_query(q, stem, slot, category)
         # 네이버에는 한국어 원문(소제목)을 그대로 보내 인물/장소/상품 정확도를 높인다
         kr = text.strip() if text else ""
         print(f"  [{slot}] '{text}' → \"{q}\"" + (f"  (네이버: \"{kr}\")" if kr else ""))
         cands = search_with_fallback(q, category=category, query_kr=kr)
+        fresh = [c for c in cands if c.get("url") not in recent_urls]
+        if fresh:
+            cands = fresh
+        elif cands:
+            print("    ⚠ 최근 사용 사진만 검색됨 — 후보 순서를 바꿔 재사용 최소화")
+            offset = int(hashlib.sha256(f"{stem}:{slot}".encode()).hexdigest()[:4], 16) % len(cands)
+            cands = cands[offset:] + cands[:offset]
         if not cands:
             # 너무 구체적인 뉴스 검색어가 0건이면 허용 카테고리의 넓은
             # 사진 풀에서 다시 찾는다. 사진 없는 카드 생성은 금지하되,
@@ -614,6 +669,12 @@ def fetch_for_script(script_path, out_dir):
                 "creator": meta["creator"], "license": meta["license"], "page": meta["page"],
             })
             print(f"    ✓ {slot} ← {meta['source']} ({meta['license']})")
+            recent_urls.add(meta.get("url"))
+            photo_history.append({
+                "time": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                "stem": stem, "slot": slot, "query": q,
+                "url": meta.get("url", ""), "page": meta.get("page", ""),
+            })
         else:
             print(f"    ✗ {slot}: 다운로드 전부 실패")
         time.sleep(0.4)  # 공용 API 예의
@@ -623,6 +684,7 @@ def fetch_for_script(script_path, out_dir):
     mpath = os.path.join(out_dir, "photos.json")
     with open(mpath, "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
+    save_photo_history(photo_history)
     print(f"  → {len(manifest['photos'])}/{len(targets)}장 저장, 매니페스트: {mpath}")
     return manifest
 
