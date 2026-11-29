@@ -250,12 +250,7 @@ def publish_one(video_url, caption=None, cover_url=None, dry_run=False,
     print(f"  ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요")
     print(f"     → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가")
 
-    # 스토리에 릴스 자동 공유
-    if not dry_run:
-        try:
-            share_to_story(video_url)
-        except Exception as e:
-            print(f"  ⚠️  스토리 공유 실패 (무시): {e}")
+    # 자동 운영 채널에서 스토리는 제외한다.
 
     return media_id
 
