@@ -10,7 +10,7 @@ name: 릴스 자동 발행
 # 화면 재료로만 쓴다).
 #
 # 큰 틀은 out/reels/20261027_12_숫자훅(나연 솔로 컴백)을 기준으로 삼는다.
-# 고정하는 것은 목소리다 — 발랄녀(ko-KR-SunHiNeural) 하나로 간다. 계정
+# 고정하는 것은 목소리다 — 이슈남(ko-KR-HyunsuMultilingualNeural) 하나로 간다. 계정
 # 사운드가 대본마다 남녀로 흔들리면 같은 채널로 안 들린다.
 # 장면 수와 길이는 주제마다 다르게 둔다. 실거래가 묶음은 장면이 많고
 # 단건 주제는 짧은 게 자연스러워서, 일률로 깎지 않고 대본을 그대로 쓴다.
@@ -223,7 +223,7 @@ jobs:
             [ "$COUNT" -eq 7 ] || { echo "::error::카드뉴스는 7장이어야 합니다 ($COUNT장)"; exit 1; }
           fi
 
-      # 음성은 기준 영상과 같은 발랄녀(ko-KR-SunHiNeural) 하나로 고정한다.
+      # 음성은 기준 영상과 같은 이슈남(ko-KR-HyunsuMultilingualNeural) 하나로 고정한다.
       # 앞서 쓰던 "앵커,발랄녀"는 대본마다 남녀가 바뀌어 계정 사운드가
       # 흔들렸다. 바꿀 일이 생기면 저장소 변수 REEL_PRESET 으로 덮는다.
       - name: 3) 릴스 합성 (TTS)
@@ -232,7 +232,7 @@ jobs:
           STEM: ${{ steps.pick.outputs.stem }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
-          PRESET: ${{ vars.REEL_PRESET || '발랄녀' }}
+          PRESET: ${{ vars.REEL_PRESET || '이슈남' }}
         run: |
           set -o pipefail
           python -u render_reels.py "out/scripts/${STEM}.json" \
@@ -365,56 +365,8 @@ jobs:
             --privacy public 2>&1 | tee -a out/reels/render.log
 
 
-      # TikTok 액세스 토큰은 짧게 만료되므로 매 발행 전에 refresh_token으로 갱신한다.
-      - name: 틱톡 토큰 자동 갱신
-        id: tt_token
-        if: steps.gate.outputs.run == 'yes' && steps.pick.outputs.stem != '' && steps.gate.outputs.publish == 'true'
-        continue-on-error: true
-        env:
-          CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
-          CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
-          REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
-        run: |
-          python - <<'PY'
-          import json, os, urllib.parse, urllib.request
-          key=os.getenv("CLIENT_KEY",""); secret=os.getenv("CLIENT_SECRET",""); refresh=os.getenv("REFRESH_TOKEN","")
-          if not all((key, secret, refresh)):
-              print("TikTok 갱신용 Secret 미설정 — 저장된 액세스 토큰으로 시도")
-              raise SystemExit(0)
-          body=urllib.parse.urlencode({
-              "client_key":key, "client_secret":secret,
-              "grant_type":"refresh_token", "refresh_token":refresh
-          }).encode()
-          req=urllib.request.Request("https://open.tiktokapis.com/v2/oauth/token/", data=body,
-              headers={"Content-Type":"application/x-www-form-urlencoded"})
-          data=json.load(urllib.request.urlopen(req, timeout=30))
-          token=data.get("access_token","")
-          if not token:
-              raise SystemExit("TikTok token refresh failed: "+str(data.get("error","unknown")))
-          print("::add-mask::"+token)
-          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:
-              f.write("access_token="+token+"\n")
-          print("TikTok access token refreshed")
-          PY
-
-      # Production 심사 전에는 video.upload 권한으로 TikTok 받은편지함에 초안을 보낸다.
-      # 사용자는 TikTok 알림을 눌러 최종 편집·공개 게시를 완료한다.
-      - name: 8) 틱톡 초안 동시 업로드
-        if: steps.gate.outputs.run == 'yes' && steps.pick.outputs.stem != '' && steps.gate.outputs.publish == 'true'
-        continue-on-error: true
-        env:
-          STEM: ${{ steps.pick.outputs.stem }}
-          TIKTOK_ACCESS_TOKEN: ${{ steps.tt_token.outputs.access_token || secrets.TIKTOK_ACCESS_TOKEN }}
-        run: |
-          set -o pipefail
-          if [ -z "$TIKTOK_ACCESS_TOKEN" ]; then
-            echo "::warning::TIKTOK_ACCESS_TOKEN 미설정 — 틱톡 업로드를 건너뜁니다"
-            exit 0
-          fi
-          echo "TikTok 쫌봐봐 계정 받은편지함에 같은 영상을 초안으로 업로드합니다"
-          python -u publish_tiktok_draft.py --video "out/reels/${STEM}.mp4" 2>&1 \
-            | tee -a out/reels/render.log
-
+      # 운영 채널은 Instagram 릴스·Facebook 릴스·YouTube Shorts로 고정한다.
+      # TikTok 및 스토리 업로드는 자동 발행에서 제외한다.
 
       # mp4는 커밋하지 않는다. 하루 3건이면 한 해 1.6GB씩 불어난다.
       # 영상은 미디어 저장소 릴리스에 있고 그게 인스타가 가져가는 주소다.
