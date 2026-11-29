@@ -1,0 +1,58 @@
+name: 틱톡 수정 영상 수동 업로드
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  upload-corrected-tiktok-draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 저장소 받기
+        uses: actions/checkout@v4
+
+      - name: Python 준비
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 필요한 패키지 설치
+        run: python -m pip install --disable-pip-version-check requests
+
+      - name: 수정 영상 확인
+        run: |
+          test -s "out/reels/20261129_03_숫자훅_수정.mp4"
+          ls -lh "out/reels/20261129_03_숫자훅_수정.mp4"
+
+      - name: 틱톡 토큰 갱신
+        id: token
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os, requests
+          r = requests.post(
+              "https://open.tiktokapis.com/v2/oauth/token/",
+              headers={"Content-Type": "application/x-www-form-urlencoded"},
+              data={
+                  "client_key": os.environ["TIKTOK_CLIENT_KEY"],
+                  "client_secret": os.environ["TIKTOK_CLIENT_SECRET"],
+                  "grant_type": "refresh_token",
+                  "refresh_token": os.environ["TIKTOK_REFRESH_TOKEN"],
+              },
+              timeout=30,
+          )
+          r.raise_for_status()
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write("access_token=" + r.json()["access_token"] + "\n")
+          PY
+
+      - name: 수정 영상을 틱톡 받은편지함으로 전송
+        env:
+          TIKTOK_ACCESS_TOKEN: ${{ steps.token.outputs.access_token }}
+        run: python publish_tiktok_draft.py --video "out/reels/20261129_03_숫자훅_수정.mp4"
