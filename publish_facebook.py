@@ -227,12 +227,7 @@ def main():
     description = caption_from_script(args.script)
     publish(item["video_url"], description, token)
 
-    # 릴스 성공 후 같은 세로 영상을 페이지 스토리에도 올린다.
-    # 스토리 실패는 이미 발행된 릴스를 되돌리지 않는다.
-    try:
-        publish_story(item["video_url"], token)
-    except SystemExit:
-        print("::warning::페이스북 스토리 발행 실패 — 릴스 발행은 유지합니다.")
+    # 자동 운영 채널에서 스토리는 제외한다.
 
 
 if __name__ == "__main__":
