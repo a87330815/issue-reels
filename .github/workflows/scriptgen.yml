@@ -53,20 +53,23 @@ jobs:
               elif any(x in t for x in banned): reason='금지 주제 포함'
               elif len(scenes)!=5: reason=f'본문 장면 {len(scenes)}개 (5개 필요)'
               elif not source: reason='출처 없음'
+              elif '증안펀드' in t: reason='증안펀드를 소비자 가입상품처럼 오인시키는 주제'
+              elif str(source).lower() in ('google_trends','google trends') and any(ch.isdigit() for ch in t):
+                  reason='Google Trends만으로 수치·수익률 주장 검증 불가'
               if reason:
                   print('제외:',os.path.basename(p),reason); os.remove(p)
               else: kept.append(p)
           print('검증 통과:',len(kept),'건')
           if not kept: raise SystemExit('허용 분야·5장 본문·출처 조건을 충족한 대본이 없습니다')
           PY
-      - name: 대본 전체 부산 말끝 적용 (최소 3개 장면)
+      - name: 표준어 유지 · 하지예 최대 1회 적용
         run: |
           for f in out/scripts/*.json; do
             [ -f "$f" ] || continue
             echo "변환: $(basename "$f")"
             python dialect.py "$f"
           done
-      - name: 최종 한글·부산 말끝 분산 검수 (proofread.py)
+      - name: 최종 표준어·사실오류 검수 (proofread.py)
         run: |
           set -e
           for f in out/scripts/*.json; do
