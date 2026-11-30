@@ -1245,77 +1245,23 @@ def _safe_dialect(original, generated):
 
 
 def convert(script, api_key=None):
-    """대본 전체에 검증된 부산 말끝을 자연스럽게 분산 적용한다.
-
-    지점장님 확정 기준:
-    - 마지막 한마디에만 붙이지 않는다.
-    - 5개 장면 기준 최소 3개 장면의 나레이션에 부산 말끝을 넣는다.
-    - 허용 말끝만 기계적으로 적용해 없는 사투리를 만들지 않는다.
-    - '~카이' 계열은 전면 금지한다.
-    """
+    """표준어를 보존하고 전체 대본에서 '하지예'만 최대 한 번 적용한다."""
     meta = script.setdefault("meta", {})
     if meta.get("dialect_applied"):
         return script
 
-    # 긴 표현부터 적용한다. 장면마다 한 문장만 바꿔 과잉 반복을 피하되,
-    # 대본 전체에서는 부산 말투가 분명히 느껴지게 한다.
-    ending_rules = (
-        ("아닙니다.", "아닙니데이."),
-        ("것입니다.", "겁니데이."),
-        ("겁니다.", "겁니데이."),
-        ("알려드릴게요.", "알려드릴게예."),
-        ("드릴게요.", "드릴게예."),
-        ("할게요.", "할게예."),
-        ("합니다.", "하지예."),
-        ("됩니다.", "되지예."),
-        ("있습니다.", "있지예."),
-        ("없습니다.", "없지예."),
-        ("입니다.", "이지예."),
-        ("습니까?", "다 아입니까?"),
-        ("습니다.", "지예."),
-    )
-
-    changed_scenes = 0
-    marker_count = 0
-    scenes = script.get("scenes", [])
-    for sc in scenes:
-        narration = sc.get("narration", "")
-        if not narration:
-            continue
-        converted = narration
-        for standard, busan in ending_rules:
-            if standard in converted:
-                converted = converted.replace(standard, busan, 1)
-                break
-        if converted != narration:
-            sc["narration"] = converted
-            changed_scenes += 1
-            marker_count += 1
-
-    # 표준 종결형이 적어 최소 강도에 못 미치면 장면 끝에 검증된 말끝을
-    # 덧붙인다. 마지막 장면 한 번이 아니라 서로 다른 장면에 분산한다.
-    target = min(3, len([s for s in scenes if s.get("narration", "").strip()]))
-    if changed_scenes < target:
-        for sc in scenes:
-            if changed_scenes >= target:
-                break
-            narration = sc.get("narration", "").strip()
-            if not narration:
-                continue
-            if any(x in narration for x in (
-                "하지예", "아닙니데이", "아입니까", "할게예", "겁니데이",
-                "되지예", "있지예", "없지예", "이지예"
-            )):
-                continue
-            sc["narration"] = narration.rstrip(".!?") + "지예."
-            changed_scenes += 1
-            marker_count += 1
+    applied = 0
+    for scene in script.get("scenes", []):
+        narration = scene.get("narration", "")
+        if applied == 0 and "합니다." in narration:
+            scene["narration"] = narration.replace("합니다.", "하지예.", 1)
+            applied = 1
 
     meta["dialect_applied"] = True
-    meta["dialect_policy"] = "busan_endings_across_script"
-    meta["dialect_count"] = marker_count
-    meta["dialect_scene_count"] = changed_scenes
-    print(f"  ✓ 부산 말끝 적용: {changed_scenes}개 장면 / {marker_count}회")
+    meta["dialect_policy"] = "standard_korean_hajiye_once"
+    meta["dialect_count"] = applied
+    meta["dialect_scene_count"] = applied
+    print(f"  ✓ 표준어 유지 · '하지예' {applied}회 적용")
     return script
 
 def main():
