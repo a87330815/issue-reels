@@ -22,12 +22,9 @@ on:
         description: "TTS 음성 직접 지정 (비우면 프리셋이 정함)"
         type: string
         default: ""
-  push:
-    paths:
-      - "out/scripts/**.json"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: render-reel
@@ -159,36 +156,9 @@ jobs:
             | tee -a out/reels/render.log
           ls -lh "out/reels/${STEM}.mp4" | tee -a out/reels/render.log
 
-      # 실패해도 돌린다. 로그가 올라와야 원인을 볼 수 있다.
-      - name: 결과 커밋
-        if: always() && steps.pick.outputs.stem != ''
-        env:
-          STEM: ${{ steps.pick.outputs.stem }}
-        run: |
-          set -e
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -Af out/reels out/cards_${STEM} out/photos || true
-          git diff --cached --quiet && { echo "변경 없음"; exit 0; }
-          if [ -f "out/reels/${STEM}.mp4" ]; then
-            MSG="릴스 렌더 완료: ${STEM} (사진 + 음성)"
-          else
-            MSG="릴스 렌더 실패 로그: ${STEM}"
-          fi
-          git commit -m "$MSG"
-          # 같은 시간대에 다른 실행이 먼저 밀어넣으면 리베이스가 어긋난다.
-          # 결과물은 실행마다 경로가 같아 충돌하므로 우리 쪽을 택한다.
-          for i in 1 2 3 4 5 6; do
-            git fetch -q origin main
-            if git rebase -X ours origin/main && git push origin main; then
-              echo "푸시 완료 (시도 $i)"; exit 0
-            fi
-            git rebase --abort 2>/dev/null || true
-            sleep $((i * 7))
-          done
-          echo "::error::푸시 실패"; exit 1
-
       - uses: actions/upload-artifact@v4
         with:
-          name: reel-${{ steps.pick.outputs.stem }}
-          path: out/reels/*.mp4
+          name: voice-preview-${{ steps.pick.outputs.stem }}
+          path: |
+            out/reels/*.mp4
+            out/reels/render.log
