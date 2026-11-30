@@ -238,37 +238,44 @@ def post_process_voice(src, dst, voice=DEFAULT_VOICE, preset=None):
 
 
 def _synth_elevenlabs(text, path):
-    """ElevenLabs API로 음성 생성. 성공 True / 실패 False."""
+    """선택한 음성의 저장된 억양 설정을 유지해 한국어 음성을 생성한다."""
     api_key = os.environ.get("ELEVENLABS_API_KEY", "")
     voice_id = os.environ.get("ELEVENLABS_VOICE_ID", "")
     if not api_key or not voice_id:
         return False
     try:
         from elevenlabs.client import ElevenLabs
-        client = ElevenLabs(api_key=api_key)
-        model = os.environ.get("ELEVENLABS_MODEL", "eleven_v3")
         from elevenlabs import VoiceSettings
+        client = ElevenLabs(api_key=api_key)
+        model = os.environ.get("ELEVENLABS_MODEL", "eleven_multilingual_v2")
+        speed = min(1.2, max(0.7, float(os.environ.get("ELEVENLABS_SPEED", "1.15"))))
+        extra = {}
+        if abs(speed - 1.0) > 1e-6:
+            try:
+                voices = client.voices
+                settings = (voices.settings.get(voice_id)
+                            if hasattr(voices, "settings") else voices.get_settings(voice_id))
+                base = settings.model_dump(exclude_none=True)
+            except Exception as e:
+                print(f"  [TTS] 음성 기본 설정 조회 실패, 속도만 지정: {str(e)[:120]}")
+                base = {}
+            base["speed"] = speed
+            extra["voice_settings"] = VoiceSettings(**base)
         audio_iter = client.text_to_speech.convert(
             text=text,
             voice_id=voice_id,
             model_id=model,
             output_format="mp3_44100_128",
-            language_code="ko",          # 한국어 강제 → 음성 원래 억양(경상) 보존
-            voice_settings=VoiceSettings(
-                stability=0.3,           # 낮을수록 억양·감정 변화 큼 (사투리 살림)
-                similarity_boost=0.9,    # 높을수록 원본 음성 특성(경상 억양) 보존
-                style=0.6,               # 스타일 강도
-                use_speaker_boost=True,
-            ),
+            **extra,
         )
         with open(path, "wb") as f:
             for chunk in audio_iter:
                 f.write(chunk)
+        print(f"  [TTS] ElevenLabs {model}, voice settings preserved, speed {speed}")
         return os.path.exists(path) and os.path.getsize(path) > 1000
     except Exception as e:
         print(f"  [경고] ElevenLabs TTS 실패: {e}")
         return False
-
 
 _el_available = None
 
