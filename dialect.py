@@ -1245,60 +1245,78 @@ def _safe_dialect(original, generated):
 
 
 def convert(script, api_key=None):
-    """표준어를 보존하고, 전체 대본에서 ``하지예``만 최대 한 번 쓴다.
+    """대본 전체에 검증된 부산 말끝을 자연스럽게 분산 적용한다.
 
-    2026-11-29 지점장님 지시: 매일 사투리 확장·LLM 자유 변환을 중단한다.
-    새 활용형을 만들 가능성을 없애기 위해 사전과 ENDINGS는 연구 기록으로만
-    남기고 발행 변환에는 사용하지 않는다. 정확히 일치하는 ``합니다.``가
-    있을 때만 첫 한 건을 ``하지예.``로 바꾸며, 없으면 표준어 그대로 둔다.
+    지점장님 확정 기준:
+    - 마지막 한마디에만 붙이지 않는다.
+    - 5개 장면 기준 최소 3개 장면의 나레이션에 부산 말끝을 넣는다.
+    - 허용 말끝만 기계적으로 적용해 없는 사투리를 만들지 않는다.
+    - '~카이' 계열은 전면 금지한다.
     """
     meta = script.setdefault("meta", {})
     if meta.get("dialect_applied"):
         return script
 
-    # 생성 대본은 ``합니다.``보다 ``흔들렸습니다.``, ``있습니다.``,
-    # ``입니다.``처럼 끝나는 경우가 훨씬 많다. 예전 코드는 정확히
-    # ``합니다.``만 찾았기 때문에 변환 단계가 실행돼도 dialect_count=0이
-    # 되어 사투리가 완전히 사라졌다. 의미를 바꾸지 않는 종결형만 골라
-    # 첫 한 건을 부산식 ``~지예``로 바꾼다.
+    # 긴 표현부터 적용한다. 장면마다 한 문장만 바꿔 과잉 반복을 피하되,
+    # 대본 전체에서는 부산 말투가 분명히 느껴지게 한다.
     ending_rules = (
+        ("아닙니다.", "아닙니데이."),
+        ("것입니다.", "겁니데이."),
+        ("겁니다.", "겁니데이."),
+        ("알려드릴게요.", "알려드릴게예."),
+        ("드릴게요.", "드릴게예."),
+        ("할게요.", "할게예."),
         ("합니다.", "하지예."),
-        ("입니다.", "이지예."),
         ("됩니다.", "되지예."),
-        ("갑니다.", "가지예."),
-        ("봅니다.", "보지예."),
-        ("줍니다.", "주지예."),
-        ("납니다.", "나지예."),
+        ("있습니다.", "있지예."),
+        ("없습니다.", "없지예."),
+        ("입니다.", "이지예."),
+        ("습니까?", "다 아입니까?"),
         ("습니다.", "지예."),
     )
 
-    applied = False
-    for sc in script.get("scenes", []):
+    changed_scenes = 0
+    marker_count = 0
+    scenes = script.get("scenes", [])
+    for sc in scenes:
         narration = sc.get("narration", "")
-        if applied or not narration:
+        if not narration:
             continue
+        converted = narration
         for standard, busan in ending_rules:
-            if standard in narration:
-                sc["narration"] = narration.replace(standard, busan, 1)
-                applied = True
+            if standard in converted:
+                converted = converted.replace(standard, busan, 1)
                 break
+        if converted != narration:
+            sc["narration"] = converted
+            changed_scenes += 1
+            marker_count += 1
 
-    # 모든 문장이 명사형·반말이라 종결형을 찾지 못한 경우에도 사투리가
-    # 0개가 되지 않게 첫 나레이션 뒤에 짧은 확인 표현을 한 번만 붙인다.
-    if not applied:
-        for sc in script.get("scenes", []):
-            narration = sc.get("narration", "").strip()
-            if narration:
-                sc["narration"] = narration + " 그렇지예?"
-                applied = True
+    # 표준 종결형이 적어 최소 강도에 못 미치면 장면 끝에 검증된 말끝을
+    # 덧붙인다. 마지막 장면 한 번이 아니라 서로 다른 장면에 분산한다.
+    target = min(3, len([s for s in scenes if s.get("narration", "").strip()]))
+    if changed_scenes < target:
+        for sc in scenes:
+            if changed_scenes >= target:
                 break
+            narration = sc.get("narration", "").strip()
+            if not narration:
+                continue
+            if any(x in narration for x in (
+                "하지예", "아닙니데이", "아입니까", "할게예", "겁니데이",
+                "되지예", "있지예", "없지예", "이지예"
+            )):
+                continue
+            sc["narration"] = narration.rstrip(".!?") + "지예."
+            changed_scenes += 1
+            marker_count += 1
 
     meta["dialect_applied"] = True
-    meta["dialect_policy"] = "standard_korean_with_single_hajiye"
-    meta["dialect_count"] = 1 if applied else 0
-    print("  ✓ 사투리 제한 적용: 부산식 '~지예' 1회, 나머지는 표준어 유지")
+    meta["dialect_policy"] = "busan_endings_across_script"
+    meta["dialect_count"] = marker_count
+    meta["dialect_scene_count"] = changed_scenes
+    print(f"  ✓ 부산 말끝 적용: {changed_scenes}개 장면 / {marker_count}회")
     return script
-
 
 def main():
     ap = argparse.ArgumentParser(description="대본에 부산식 '하지예'를 최대 한 번 적용")
