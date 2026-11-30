@@ -1,81 +1,73 @@
-run 46288317475 2026-11-29T17:14:24Z
+run 46349299336 2026-11-30T03:49:07Z
 
-=== 20261129_02_숫자훅 ===
-  [cover] '내년 상반기 성장주, 하반기 배당주로 갈아타야 하는 이유' → "calendar planning financial strategy seasonal change"  (네이버: "내년 상반기 성장주, 하반기 배당주로 갈아타야 하는 이유")
+=== 20261130_01_비교분석 ===
+  [cover] '증안펀드 vs 적금, 지금 뭐 사야 할까' → "dramatic human reaction close up person holding investment certificate documents comparison"  (네이버: "증안펀드 vs 적금, 지금 뭐 사야 할까")
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 10/12건
+    Unsplash 적합도 통과 9/12건
     ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '상반기 성장주, 하반기 배당주' → "notebook calendar investment planning desk"  (네이버: "상반기 성장주, 하반기 배당주")
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 8/12건
-    ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '1단계: 상반기 성장주 집중' → "chart upward trend arrow growth rising graph"  (네이버: "1단계: 상반기 성장주 집중")
-    [unsplash] 7건 후보 (부적합 2건 제외)
-    [openverse] 0건 후보
-    [wikimedia] 0건 후보
-    Unsplash 적합도 통과 2/7건
-    ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '2단계: 하반기 배당주 전환' → "dividend payment money transfer korean won coins"  (네이버: "2단계: 하반기 배당주 전환")
-    [unsplash] 0건 후보
-    [openverse] 0건 후보
-    [wikimedia] 0건 후보
-    ↻ 재시도: "dividend payment money transfer korean won"
-    [unsplash] 0건 후보
-    [openverse] 0건 후보
-    [wikimedia] 0건 후보
-    ↻ 재시도: "dividend payment money transfer korean"
+  [scene1] '증안펀드 vs 적금
+뭘 선택해야 할까' → "korean government bonds fund application form"  (네이버: "증안펀드 vs 적금
+뭘 선택해야 할까")
     [unsplash] 11건 후보 (부적합 1건 제외)
     [openverse] 0건 후보
     [wikimedia] 0건 후보
-    Unsplash 적합도 통과 4/11건
-    ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] '반년마다 전략을 바꿔야 수익률 올라갑니다' → "smartphone note app writing financial memo"  (네이버: "반년마다 전략을 바꿔야 수익률 올라갑니다")
+    Unsplash 적합도 통과 1/11건
+    ✓ scene1 ← Unsplash (Unsplash License)
+  [scene2] '적금: 연 3% 중반 증안펀드: 변동성' → "interest rate comparison chart fixed deposit"  (네이버: "적금: 연 3% 중반 증안펀드: 변동성")
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 6/12건
+    Unsplash 적합도 통과 2/12건
+    ✓ scene2 ← Unsplash (Unsplash License)
+  [scene3] '증안펀드: 환매가 떨어질 수 있음 적금:' → "fund value fluctuation graph rising falling"  (네이버: "증안펀드: 환매가 떨어질 수 있음 적금:")
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 3/12건
+    ✓ scene3 ← Unsplash (Unsplash License)
+  [scene4] '증안펀드 추천 타입 ① 2년 이상' → "calendar timeline long term investment plan"  (네이버: "증안펀드 추천 타입 ① 2년 이상")
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 11/12건
     ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '지금 점검하고 준비하세요' → "portfolio review investment app analysis checking"  (네이버: "지금 점검하고 준비하세요")
+  [scene5] '적금 추천 타입 ① 1년 내 필요한 돈' → "notebook checklist personal finance planning"  (네이버: "적금 추천 타입 ① 1년 내 필요한 돈")
     [unsplash] 12건 후보
     Unsplash 적합도 통과 7/12건
     ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/20261129_02_숫자훅/photos.json
+  → 6/6장 저장, 매니페스트: out/photos/20261130_01_비교분석/photos.json
 
 총 6/6장 수집
   사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_20261129_02_숫자훅
-대본: out/scripts/20261129_02_숫자훅.json
-카드: out/cards_20261129_02_숫자훅 (7장)
+카드뉴스 7장 생성 → out/cards_20261130_01_비교분석
+대본: out/scripts/20261130_01_비교분석.json
+카드: out/cards_20261130_01_비교분석 (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 2.7초  상반기와 하반기 투자 전략을 바꿔야 합니다...
-  TTS [2/6] [EL·이슈남] 9.7초  증권가에서 내년 투자 시즌을 나눕니다. 상반기는 성...
-  TTS [3/6] [EL·이슈남] 7.8초  첫째, 상반기는 성장주입니다. 기업의 실적이 본격 ...
-  TTS [4/6] [EL·이슈남] 9.4초  둘째, 하반기는 배당주로 갈아탑니다. 주가 상승률이...
-  TTS [5/6] [EL·이슈남] 11.0초  이 패턴을 모르면 1년 내내 한 가지 전략만 고집합...
-  TTS [6/6] [EL·이슈남] 11.9초  당신의 현재 포트폴리오에 성장주와 배당주가 섞여 있...
+  TTS [1/6] [EL·이슈남] 2.2초  증안펀드가 적금보다 5배 뜬다고?...
+  TTS [2/6] [EL·이슈남] 6.7초  정부가 방금 증안펀드 납입을 본격 시작했지예. 같은...
+  TTS [3/6] [EL·이슈남] 11.8초  적금은 금리가 고정입니다. 현재 주요 은행 적금 금...
+  TTS [4/6] [EL·이슈남] 9.3초  다만 증안펀드는 가격이 오르내립니다. 기간 중간에 ...
+  TTS [5/6] [EL·이슈남] 12.5초  그럼 누구는 증안펀드를 해야 할까요. 첫째, 최소 ...
+  TTS [6/6] [EL·이슈남] 14.4초  적금이 맞는 경우는 반대이지예. 1년 안에 쓸 돈,...
 
 2) 영상 합성
-  세그먼트 [1/7] 3.2초
-  세그먼트 [2/7] 10.2초
-  세그먼트 [3/7] 8.3초
-  세그먼트 [4/7] 9.9초
-  세그먼트 [5/7] 11.5초
-  세그먼트 [6/7] 12.4초
+  세그먼트 [1/7] 2.7초
+  세그먼트 [2/7] 7.2초
+  세그먼트 [3/7] 12.3초
+  세그먼트 [4/7] 9.8초
+  세그먼트 [5/7] 13.0초
+  세그먼트 [6/7] 14.9초
   세그먼트 [7/7] 3.5초
-  ♪ BGM 믹싱 완료: soft_electronic_03.mp3
+  ♪ BGM 믹싱 완료: lofi_chill_01.mp3
 
-  ✓ 릴스 완성: out/reels/20261129_02_숫자훅.mp4
-    길이: 57.9초  /  크기: 12.5MB
+  ✓ 릴스 완성: out/reels/20261130_01_비교분석.mp4
+    길이: 62.3초  /  크기: 11.9MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261129_02_숫자훅.jpg
--rw-r--r-- 1 runner runner 13M Nov 29 17:16 out/reels/20261129_02_숫자훅.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261130_01_비교분석.jpg
+-rw-r--r-- 1 runner runner 12M Nov 30 03:51 out/reels/20261130_01_비교분석.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=57.899675
+duration=62.299675
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -83,9 +75,9 @@ duration=57.899675
 
 설정 완료
 
-업로드 1건 (태그 reels-2026-11-29):
-  20261129_02_숫자훅.mp4  12.5MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_02.mp4
-  20261129_02_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_02.jpg
+업로드 1건 (태그 reels-2026-11-30):
+  20261130_01_비교분석.mp4  11.9MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-30/20261130_01.mp4
+  20261130_01_비교분석.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-30/20261130_01.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -94,17 +86,17 @@ duration=57.899675
 매니페스트: /home/runner/work/issue-reels/issue-reels/out/uploaded.json
 
 완료: 성공 1건 / 실패 0건
-남은 발행 가능: 95건
+남은 발행 가능: 98건
 발행 대상: 1건
 
-── 1/1  20261129_02_숫자훅
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_02.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-29/20261129_02.jpg
-  캡션: 내년 상반기 성장주, 하반기 배당주로 갈아타야 하는 이유
-  컨테이너: 17981967947973700
+── 1/1  20261130_01_비교분석
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-30/20261130_01.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-30/20261130_01.jpg
+  캡션: 증안펀드 vs 적금, 지금 뭐 사야 할까
+  컨테이너: 17982052598973700
       0초  IN_PROGRESS
-     53초  FINISHED
-  발행 완료: 17904101805612853
+     42초  FINISHED
+  발행 완료: 17993032439871966
   ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
      → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
 
@@ -117,13 +109,13 @@ duration=57.899675
 페이스북 릴스 발행 접수 완료
 {
   "success": true,
-  "video_id": "3312603342282471",
-  "post_id": "122126734983484991",
+  "video_id": "2743781656081310",
+  "post_id": "122126823789484991",
   "page_id": "1277209758815845"
 }
 {
-  "video_id": "LjkKaFy7z2o",
-  "url": "https://youtu.be/LjkKaFy7z2o",
+  "video_id": "Kt8wJoxwoeQ",
+  "url": "https://youtu.be/Kt8wJoxwoeQ",
   "privacy": "public",
-  "title": "내년 상반기 성장주, 하반기 배당주로 갈아타야 하는 이유"
+  "title": "증안펀드 vs 적금, 지금 뭐 사야 할까"
 }

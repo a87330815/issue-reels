@@ -46,5 +46,53 @@
     "query": "portfolio review investment app analysis checking",
     "url": "https://images.unsplash.com/photo-1768055105681-7d2096c5165f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OXx8cG9ydGZvbGlvJTIwcmV2aWV3JTIwaW52ZXN0bWVudCUyMGFwcCUyMGFuYWx5c2lzJTIwY2hlY2tpbmd8ZW58MXwxfHx8MTc5NTk3MjQ3NXww&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/trader-analyzing-stock-market-charts-on-multiple-screens-j_hho1mE47s"
+  },
+  {
+    "time": "2026-11-30T03:49:08Z",
+    "stem": "20261130_01_비교분석",
+    "slot": "cover",
+    "query": "dramatic human reaction close up person holding investment certificate documents comparison",
+    "url": "https://images.unsplash.com/photo-1785140629216-05fd3249b101?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OHx8ZHJhbWF0aWMlMjBodW1hbiUyMHJlYWN0aW9uJTIwY2xvc2UlMjB1cCUyMHBlcnNvbiUyMGhvbGRpbmclMjBpbnZlc3RtZW50JTIwY2VydGlmaWNhdGUlMjBkb2N1bWVudHMlMjBjb21wYXJpc29ufGVufDF8MXx8fDE3OTYwMTA1NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hand-holding-invest-document-and-pencil-booEn-6qD84"
+  },
+  {
+    "time": "2026-11-30T03:49:10Z",
+    "stem": "20261130_01_비교분석",
+    "slot": "scene1",
+    "query": "korean government bonds fund application form",
+    "url": "https://images.unsplash.com/photo-1643134756961-e2f24abc2919?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8N3x8a29yZWFuJTIwZ292ZXJubWVudCUyMGJvbmRzJTIwZnVuZCUyMGFwcGxpY2F0aW9uJTIwZm9ybXxlbnwxfDF8fHwxNzk2MDEwNTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-picture-of-a-korean-currency-bill-TFIXbQAv6ag"
+  },
+  {
+    "time": "2026-11-30T03:49:11Z",
+    "stem": "20261130_01_비교분석",
+    "slot": "scene2",
+    "query": "interest rate comparison chart fixed deposit",
+    "url": "https://images.unsplash.com/photo-1617871772974-26b107fc4c88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8aW50ZXJlc3QlMjByYXRlJTIwY29tcGFyaXNvbiUyMGNoYXJ0JTIwZml4ZWQlMjBkZXBvc2l0fGVufDF8MXx8fDE3OTYwMTA1NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/white-printer-paper-with-green-line-pKHWFu0BqYU"
+  },
+  {
+    "time": "2026-11-30T03:49:12Z",
+    "stem": "20261130_01_비교분석",
+    "slot": "scene3",
+    "query": "fund value fluctuation graph rising falling",
+    "url": "https://images.unsplash.com/photo-1745270917331-787c80129680?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8ZnVuZCUyMHZhbHVlJTIwZmx1Y3R1YXRpb24lMjBncmFwaCUyMHJpc2luZyUyMGZhbGxpbmd8ZW58MXwxfHx8MTc5NjAxMDU1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/stock-market-graph-shows-fluctuating-trends-9rz5x8LGBb8"
+  },
+  {
+    "time": "2026-11-30T03:49:14Z",
+    "stem": "20261130_01_비교분석",
+    "slot": "scene4",
+    "query": "calendar timeline long term investment plan",
+    "url": "https://images.unsplash.com/photo-1649298173603-9c95aa950879?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8Y2FsZW5kYXIlMjB0aW1lbGluZSUyMGxvbmclMjB0ZXJtJTIwaW52ZXN0bWVudCUyMHBsYW58ZW58MXwxfHx8MTc5NjAxMDU1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-calendar-on-a-table-r1CDF8HXgJY"
+  },
+  {
+    "time": "2026-11-30T03:49:15Z",
+    "stem": "20261130_01_비교분석",
+    "slot": "scene5",
+    "query": "notebook checklist personal finance planning",
+    "url": "https://images.unsplash.com/photo-1763729625610-f356196f587a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8bm90ZWJvb2slMjBjaGVja2xpc3QlMjBwZXJzb25hbCUyMGZpbmFuY2UlMjBwbGFubmluZ3xlbnwxfDF8fHwxNzk2MDEwNTU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hands-writing-in-notebook-near-laptop-and-phone-C9HUHreoPc0"
   }
 ]
