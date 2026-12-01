@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T21:58:57+00:00",
-  "avg_views": 264,
-  "avg_engagement_rate": 1.16,
+  "generated_at": "2026-12-01T05:20:02+00:00",
+  "avg_views": 279,
+  "avg_engagement_rate": 1.1,
   "best_hours_kst": [
     21,
     15,
@@ -16,16 +16,16 @@
     "available": true,
     "username": "jjombwabwa",
     "start_followers": 1225,
-    "end_followers": 1225,
-    "net_followers": 0,
-    "growth_rate": 0.0,
-    "snapshot_count": 6
+    "end_followers": 1222,
+    "net_followers": -3,
+    "growth_rate": -0.24,
+    "snapshot_count": 7
   },
   "best_categories": [
     {
       "name": "연예",
       "count": 20,
-      "avg_views": 389,
+      "avg_views": 390,
       "save_rate": 0.0,
       "share_rate": 0.13
     },
@@ -39,7 +39,7 @@
     {
       "name": "재테크",
       "count": 23,
-      "avg_views": 292,
+      "avg_views": 294,
       "save_rate": 0.13,
       "share_rate": 0.02
     }
@@ -48,7 +48,7 @@
     {
       "name": "숫자훅",
       "count": 47,
-      "avg_views": 321,
+      "avg_views": 322,
       "save_rate": 0.06,
       "share_rate": 0.07
     },
@@ -60,9 +60,9 @@
       "share_rate": 0.0
     },
     {
-      "name": "생활해킹",
+      "name": "정치",
       "count": 1,
-      "avg_views": 154,
+      "avg_views": 163,
       "save_rate": 0.0,
       "share_rate": 0.0
     }
