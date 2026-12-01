@@ -142,5 +142,53 @@
     "query": "person at desk writing investment plan with financial",
     "url": "https://images.unsplash.com/photo-1763730512449-f1a505f432a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cGVyc29uJTIwYXQlMjBkZXNrJTIwd3JpdGluZyUyMGludmVzdG1lbnQlMjBwbGFuJTIwd2l0aCUyMGZpbmFuY2lhbHxlbnwxfDF8fHwxNzk2MTIzOTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/hand-writing-in-notebook-with-calculator-and-cash-leLj_06wjJQ"
+  },
+  {
+    "time": "2026-12-01T19:58:44Z",
+    "stem": "20261201_02_숫자훅",
+    "slot": "cover",
+    "query": "hands making difficult money decision person holding coins making investment decision",
+    "url": "https://images.unsplash.com/photo-1599461149326-2e9dd1113a02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8aGFuZHMlMjBtYWtpbmclMjBkaWZmaWN1bHQlMjBtb25leSUyMGRlY2lzaW9uJTIwcGVyc29uJTIwaG9sZGluZyUyMGNvaW5zJTIwbWFraW5nJTIwaW52ZXN0bWVudCUyMGRlY2lzaW9ufGVufDF8MXx8fDE3OTYxNTUxMjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/person-holding-silver-round-coins-r-HLeGnbY-8"
+  },
+  {
+    "time": "2026-12-01T19:58:45Z",
+    "stem": "20261201_02_숫자훅",
+    "slot": "scene1",
+    "query": "korean stock market chart red green candlestick",
+    "url": "https://images.unsplash.com/photo-1748439281934-2803c6a3ee36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTJ8fGtvcmVhbiUyMHN0b2NrJTIwbWFya2V0JTIwY2hhcnQlMjByZWQlMjBncmVlbiUyMGNhbmRsZXN0aWNrfGVufDF8MXx8fDE3OTYxNTUxMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/stock-market-charts-are-displayed-on-digital-devices-rUimC7J5j1k"
+  },
+  {
+    "time": "2026-12-01T19:58:48Z",
+    "stem": "20261201_02_숫자훅",
+    "slot": "scene2",
+    "query": "analysts discussing market forecast in office meeting",
+    "url": "https://images.unsplash.com/photo-1791472656310-138628415358?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8YW5hbHlzdHMlMjBkaXNjdXNzaW5nJTIwbWFya2V0JTIwZm9yZWNhc3QlMjBpbiUyMG9mZmljZSUyMG1lZXRpbmd8ZW58MXwxfHx8MTc5NjE1NTEyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/people-in-office-meeting-at-table-VOLl-MR6xiQ"
+  },
+  {
+    "time": "2026-12-01T19:58:50Z",
+    "stem": "20261201_02_숫자훅",
+    "slot": "scene3",
+    "query": "portfolio diversification strategy documents calculator",
+    "url": "https://images.unsplash.com/photo-1768055104929-cf2317674a80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8cG9ydGZvbGlvJTIwZGl2ZXJzaWZpY2F0aW9uJTIwc3RyYXRlZ3klMjBkb2N1bWVudHMlMjBjYWxjdWxhdG9yfGVufDF8MXx8fDE3OTYxNTUxMjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/trader-analyzing-stock-market-charts-on-tablet-and-monitor-tFecc1boKYc"
+  },
+  {
+    "time": "2026-12-01T19:58:51Z",
+    "stem": "20261201_02_숫자훅",
+    "slot": "scene4",
+    "query": "calendar marked with important dates financial planning",
+    "url": "https://images.unsplash.com/photo-1775363949863-35aa9974be29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTJ8fGNhbGVuZGFyJTIwbWFya2VkJTIwd2l0aCUyMGltcG9ydGFudCUyMGRhdGVzJTIwZmluYW5jaWFsJTIwcGxhbm5pbmd8ZW58MXwxfHx8MTc5NjE1NTEzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/calendar-marked-with-tax-day-and-circled-date-15th-circled-FNGTipWLeac"
+  },
+  {
+    "time": "2026-12-01T19:58:52Z",
+    "stem": "20261201_02_숫자훅",
+    "slot": "scene5",
+    "query": "hands organizing investment portfolio checklist spreadsheet",
+    "url": "https://images.unsplash.com/photo-1768055104929-cf2317674a80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8aGFuZHMlMjBvcmdhbml6aW5nJTIwaW52ZXN0bWVudCUyMHBvcnRmb2xpbyUyMGNoZWNrbGlzdCUyMHNwcmVhZHNoZWV0fGVufDF8MXx8fDE3OTYxNTUxMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/trader-analyzing-stock-market-charts-on-tablet-and-monitor-tFecc1boKYc"
   }
 ]
