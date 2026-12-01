@@ -25,11 +25,11 @@ jobs:
         run: mkdir -p out/scripts
       - name: 자료 수집
         env:
-          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
-          KMA_APIHUB_KEY: ${{ secrets.KMA_APIHUB_KEY }}
-          KOSIS_KEY: ${{ secrets.KOSIS_KEY }}
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
         run: |
-          python collect.py || true
+          # 아파트·생필품 자료는 사용하지 않는다.
+          python collect_issues.py --hours 24 --limit 9 || true
           python collect_trends.py || true
       - name: 생성 및 검증
         env:
