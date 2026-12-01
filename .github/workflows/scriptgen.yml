@@ -21,7 +21,8 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
-      - run: rm -f out/scripts/*.json
+      - name: 기존 발행 대기열 보존
+        run: mkdir -p out/scripts
       - name: 자료 수집
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
