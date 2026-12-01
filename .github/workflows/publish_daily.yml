@@ -177,7 +177,7 @@ jobs:
           command -v ffmpeg
           command -v ffprobe
 
-      - name: 부산말 1회 제한 적용 (하지예만 허용)
+      - name: 표준어 유지 · 하지예 최대 1회 최종 검수
         if: steps.gate.outputs.run == 'yes' && steps.pick.outputs.stem != ''
         env:
           STEM: ${{ steps.pick.outputs.stem }}
