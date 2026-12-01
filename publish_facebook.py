@@ -215,9 +215,7 @@ def main():
 
     if not TOKEN:
         fail("FB_ACCESS_TOKEN 또는 IG_ACCESS_TOKEN 시크릿이 없습니다.")
-    print("::add-mask::" + TOKEN)
     token = page_token()
-    print("::add-mask::" + token)
 
     item = load_target()
     if args.story_only:
