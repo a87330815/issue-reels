@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:12:47.305466+09:00",
+  "generated_at": "2026-12-01T14:56:54.997589+09:00",
   "analysis_priority": [
     "views",
     "saves",
@@ -14,8 +14,8 @@
       "name": "쫌봐봐",
       "repository": "a87330815/issue-reels",
       "status": "active",
-      "avg_views": 264,
-      "avg_engagement_rate": 1.16,
+      "avg_views": 279,
+      "avg_engagement_rate": 1.1,
       "followers_growth": 0,
       "best_hours_kst": [
         21,
@@ -26,7 +26,7 @@
         {
           "name": "연예",
           "count": 20,
-          "avg_views": 389,
+          "avg_views": 390,
           "save_rate": 0.0,
           "share_rate": 0.13
         },
@@ -40,7 +40,7 @@
         {
           "name": "재테크",
           "count": 23,
-          "avg_views": 292,
+          "avg_views": 294,
           "save_rate": 0.13,
           "share_rate": 0.02
         }
@@ -49,7 +49,7 @@
         {
           "name": "숫자훅",
           "count": 47,
-          "avg_views": 321,
+          "avg_views": 322,
           "save_rate": 0.06,
           "share_rate": 0.07
         },
@@ -61,9 +61,9 @@
           "share_rate": 0.0
         },
         {
-          "name": "생활해킹",
+          "name": "정치",
           "count": 1,
-          "avg_views": 154,
+          "avg_views": 163,
           "save_rate": 0.0,
           "share_rate": 0.0
         }
@@ -74,7 +74,7 @@
         "내년 금리 3.5%면 적금이 뜬다…근데 환율은?  · 금리 3.5% vs"
       ],
       "snapshot_available": false,
-      "generated_at": "2026-11-29T21:58:57+00:00"
+      "generated_at": "2026-12-01T05:20:02+00:00"
     },
     {
       "id": "richup",
