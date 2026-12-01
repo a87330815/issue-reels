@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """매일 게시물 성과를 읽고 다음 편성 개선안을 생성하는 최적화 엔진."""
 import json
+import csv
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -14,12 +15,33 @@ def load(path):
     except Exception:
         return {}
 
+def load_instagram_csv(path):
+    """Read the repository's real Instagram insights export."""
+    latest = {}
+    try:
+        with path.open(encoding="utf-8", newline="") as f:
+            for item in csv.DictReader(f):
+                media_id = item.get("media_id", "")
+                if not media_id:
+                    continue
+                latest[media_id] = {
+                    "title": item.get("caption_preview") or item.get("caption", ""),
+                    "views": int(item.get("views") or item.get("plays") or item.get("reach") or 0),
+                    "saves": int(item.get("saved") or item.get("saves") or 0),
+                    "shares": int(item.get("shares") or 0),
+                    "followers_gained": int(item.get("follows") or item.get("followers_gained") or 0),
+                }
+    except (OSError, ValueError):
+        return []
+    return list(latest.values())
+
 def main():
     ig = load(DATA / "instagram_insights.json")
     yt = load(DATA / "youtube_insights.json")
+    ig_items = ig.get("posts") or ig.get("videos") or load_instagram_csv(DATA / "insights.csv")
+    yt_items = yt.get("posts") or yt.get("videos") or yt.get("recent_videos") or []
     rows = []
-    for source, payload in [("instagram", ig), ("youtube", yt)]:
-        items = payload.get("posts") or payload.get("videos") or []
+    for source, items in [("instagram", ig_items), ("youtube", yt_items)]:
         for item in items:
             rows.append({
                 "source": source,
@@ -33,7 +55,7 @@ def main():
     top = rows[:5]
     report = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "data_sources": ["instagram_insights.json", "youtube_insights.json"],
+        "data_sources": ["insights.csv", "youtube_insights.json"],
         "post_count": len(rows),
         "top_posts": top,
         "agent_actions": {
