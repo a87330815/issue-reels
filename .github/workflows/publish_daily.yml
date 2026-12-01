@@ -97,6 +97,8 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
         run: |
           [ -n "$IN_STEM" ] && { echo "지정 대본 사용 — 보충 생략"; exit 0; }
           python -u queue_next.py >/dev/null 2>&1 && { echo "대기열 있음"; exit 0; }
