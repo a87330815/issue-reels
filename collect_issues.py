@@ -69,6 +69,54 @@ def read_feed(category, source, url, cutoff):
     return out
 
 
+def read_naver_news(cutoff):
+    """NAVER API HUB 뉴스 검색에서 최신 돈·경제 기사를 수집한다."""
+    client_id=os.environ.get("NAVER_CLIENT_ID","").strip()
+    client_secret=os.environ.get("NAVER_CLIENT_SECRET","").strip()
+    if not client_id or not client_secret:
+        print("[알림] 네이버 뉴스 API 키 없음 — 네이버 수집 생략")
+        return []
+    queries={
+        "재테크":"재테크 자산관리",
+        "저축·투자":"주식 ETF 적금 투자 금리",
+        "보험·연금":"보험 연금 실손보험 퇴직연금",
+        "세금·절약":"세금 연말정산 절약 환급",
+        "경제상식":"경제 금리 환율 물가 금융",
+    }
+    headers={
+        "X-NCP-APIGW-API-KEY-ID":client_id,
+        "X-NCP-APIGW-API-KEY":client_secret,
+    }
+    out=[]
+    for category,query in queries.items():
+        try:
+            r=requests.get(
+                "https://naverapihub.apigw.ntruss.com/search/v1/news",
+                headers=headers,
+                params={"query":query,"display":30,"start":1,"sort":"date","format":"json"},
+                timeout=20,
+            )
+            r.raise_for_status()
+            items=r.json().get("items",[])
+        except Exception as e:
+            print(f"[경고] 네이버 뉴스 {category}: {e}")
+            continue
+        kept=0
+        for item in items:
+            title=text(re.sub(r"<[^>]+>","",item.get("title","")))
+            desc=text(re.sub(r"<[^>]+>","",item.get("description","")))
+            link=text(item.get("originallink") or item.get("link"))
+            date=parse_date(item.get("pubDate"))
+            combined=f"{title} {desc}"
+            if not title or not link or not date or date < cutoff: continue
+            if EXCLUDE_RE.search(combined): continue
+            out.append({"title":title,"summary":desc[:1000],"url":link,
+                        "published_at":date.isoformat(),"category":category,
+                        "source":"네이버 뉴스","source_type":"naver_news_finance"})
+            kept+=1
+        print(f"네이버 뉴스 {category}: {kept}건")
+    return out
+
 def read_top_news(cutoff):
     """Google News Korea 경제·재테크 뉴스를 수집한다."""
     url = "https://news.google.com/rss/search?q=재테크+절약+세금+투자+연금&hl=ko&gl=KR&ceid=KR:ko"
@@ -104,6 +152,7 @@ def main():
     args=ap.parse_args()
     cutoff=datetime.now(timezone.utc)-timedelta(hours=args.hours)
     all_items=[]
+    all_items.extend(read_naver_news(cutoff))
     all_items.extend(read_top_news(cutoff))
     for cat, feeds in FEEDS.items():
         for source,url in feeds:
@@ -120,6 +169,6 @@ def main():
     with open("out/collected.json","w",encoding="utf-8") as f:
         json.dump({"collected_at":datetime.now(timezone.utc).isoformat(),
                    "window_hours":args.hours,"items":selected},f,ensure_ascii=False,indent=2)
-    print(f"최근 {args.hours}시간 RSS {len(all_items)}건 -> 중복 제거 {len(unique)}건 -> 선별 {len(selected)}건")
+    print(f"최근 {args.hours}시간 돈·경제 뉴스 {len(all_items)}건 -> 중복 제거 {len(unique)}건 -> 선별 {len(selected)}건")
     return 0 if selected else 1
 if __name__=="__main__": raise SystemExit(main())
