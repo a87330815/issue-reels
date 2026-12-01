@@ -374,6 +374,11 @@ jobs:
         if: always() && steps.gate.outputs.run == 'yes'
         run: |
           set -e
+          # tee로 저장된 프로그램 출력에 토큰 마스킹 명령 자체가 포함되면
+          # 공개 저장소 로그 파일로 비밀값이 커밋될 수 있다. 커밋 전 제거한다.
+          if [ -f out/reels/render.log ]; then
+            sed -E -i 's/(::add-mask::).*/\1[REDACTED]/' out/reels/render.log
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           for p in out/published.json out/published_cards.json out/published_facebook.json out/published_youtube.json out/published_tiktok.json out/uploaded.json out/photo_history.json out/reels/render.log; do
