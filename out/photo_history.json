@@ -94,5 +94,53 @@
     "query": "notebook checklist personal finance planning",
     "url": "https://images.unsplash.com/photo-1763729625610-f356196f587a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8bm90ZWJvb2slMjBjaGVja2xpc3QlMjBwZXJzb25hbCUyMGZpbmFuY2UlMjBwbGFubmluZ3xlbnwxfDF8fHwxNzk2MDEwNTU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/hands-writing-in-notebook-near-laptop-and-phone-C9HUHreoPc0"
+  },
+  {
+    "time": "2026-12-01T11:18:52Z",
+    "stem": "20261201_03_숫자훅",
+    "slot": "cover",
+    "query": "bank consultation Korean customer person looking at smartphone stock chart thoughtful expression",
+    "url": "https://images.unsplash.com/photo-1764231467860-aaa2a307ec56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8bW9uZXklMjBzYXZpbmdzJTIwaW52ZXN0bWVudCUyMHBsYW5uaW5nJTIwZGVza3xlbnwxfDF8fHwxNzk2MTIzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hands-counting-money-over-papers-and-around-papers-Ey692-7rHBM"
+  },
+  {
+    "time": "2026-12-01T11:18:53Z",
+    "stem": "20261201_03_숫자훅",
+    "slot": "scene1",
+    "query": "korean stock market indicator line chart recovery trend",
+    "url": "https://images.unsplash.com/photo-1767424196045-030bbde122a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8a29yZWFuJTIwc3RvY2slMjBtYXJrZXQlMjBpbmRpY2F0b3IlMjBsaW5lJTIwY2hhcnQlMjByZWNvdmVyeSUyMHRyZW5kfGVufDF8MXx8fDE3OTYxMjM5MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hand-holding-tablet-showing-stock-market-candlestick-chart-h_H1KtjNOAk"
+  },
+  {
+    "time": "2026-12-01T11:18:54Z",
+    "stem": "20261201_03_숫자훅",
+    "slot": "scene2",
+    "query": "federal reserve policy announcement financial markets",
+    "url": "https://images.unsplash.com/photo-1656049471454-ff3c59812741?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bW9uZXklMjBzYXZpbmdzJTIwaW52ZXN0bWVudCUyMHBsYW5uaW5nJTIwZGVza3xlbnwxfDF8fHwxNzk2MTIzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-piggy-bank-and-coins-Rel6bBC6AuA"
+  },
+  {
+    "time": "2026-12-01T11:18:55Z",
+    "stem": "20261201_03_숫자훅",
+    "slot": "scene3",
+    "query": "calendar january notebook planning financial strategy",
+    "url": "https://images.unsplash.com/photo-1543168256-4ae2229821f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8Y2FsZW5kYXIlMjBqYW51YXJ5JTIwbm90ZWJvb2slMjBwbGFubmluZyUyMGZpbmFuY2lhbCUyMHN0cmF0ZWd5fGVufDF8MXx8fDE3OTYxMjM5MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/january-calendar-waNAJOI7Jz8"
+  },
+  {
+    "time": "2026-12-01T11:18:57Z",
+    "stem": "20261201_03_숫자훅",
+    "slot": "scene4",
+    "query": "notebook checklist pen financial planning budget",
+    "url": "https://images.unsplash.com/photo-1600522551226-cbe97f2f23bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bm90ZWJvb2slMjBjaGVja2xpc3QlMjBwZW4lMjBmaW5hbmNpYWwlMjBwbGFubmluZyUyMGJ1ZGdldHxlbnwxfDF8fHwxNzk2MTIzOTM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/white-notebook-beside-black-pen-0FUPsJWQQhU"
+  },
+  {
+    "time": "2026-12-01T11:18:58Z",
+    "stem": "20261201_03_숫자훅",
+    "slot": "scene5",
+    "query": "person at desk writing investment plan with financial",
+    "url": "https://images.unsplash.com/photo-1763730512449-f1a505f432a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cGVyc29uJTIwYXQlMjBkZXNrJTIwd3JpdGluZyUyMGludmVzdG1lbnQlMjBwbGFuJTIwd2l0aCUyMGZpbmFuY2lhbHxlbnwxfDF8fHwxNzk2MTIzOTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hand-writing-in-notebook-with-calculator-and-cash-leLj_06wjJQ"
   }
 ]

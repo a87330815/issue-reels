@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T03:52:48.450426+00:00",
+  "updated_at": "2026-12-01T11:22:27.580919+00:00",
   "items": [
     {
       "name": "20261028_01_숫자훅",
@@ -862,6 +862,17 @@
       "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-11-30/20261130_01.mp4",
       "ig_id": "17841459210979722",
       "category": "저축·투자",
+      "insights": {
+        "error": "[100/-] (#100) For field 'insights': The parameter metric is required"
+      }
+    },
+    {
+      "name": "20261201_03_숫자훅",
+      "media_id": "18086154800409075",
+      "published_at": "2026-12-01T11:22:27.439201+00:00",
+      "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-01/20261201_03.mp4",
+      "ig_id": "17841459210979722",
+      "category": "재테크",
       "insights": {
         "error": "[100/-] (#100) For field 'insights': The parameter metric is required"
       }
