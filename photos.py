@@ -203,7 +203,7 @@ def search_naver(query_kr, n=10):
         "X-NCP-APIGW-API-KEY": NAVER_CLIENT_SECRET,
         "User-Agent": UA,
     }
-    params = {"query": query_kr, "display": n, "sort": "sim", "filter": "large"}
+    params = {"query": query_kr, "display": max(n, 30), "sort": "sim", "filter": "large"}
     r = requests.get(url, headers=headers, params=params, timeout=TIMEOUT)
     r.raise_for_status()
     out = []
@@ -404,7 +404,9 @@ def search_all(query, n=12, category="", query_kr=""):
         except Exception as e:
             print(f"    [{name}] 실패: {e}")
         # 충분히 모였고 선두 공급자면 더 찾지 않는다
-        if len(merged) >= n and name in ("naver", "unsplash"):
+        # 네이버 상위 결과만 반복 사용하지 않도록 다른 공급자도 끝까지 합친다.
+        # 충분한 후보가 쌓여도 Unsplash까지 확인한 뒤에만 중단한다.
+        if len(merged) >= n * 3 and name == "unsplash":
             break
     return merged
 
@@ -562,7 +564,9 @@ def fetch_for_script(script_path, out_dir):
     manifest = {"photos": {}, "credits": []}
     stem = os.path.splitext(os.path.basename(script_path))[0]
     photo_history = load_photo_history()
-    recent_urls = {r.get("url") for r in photo_history[-100:] if r.get("url")}
+    recent_rows = photo_history[-160:]
+    recent_urls = {r.get("url") for r in recent_rows if r.get("url")}
+    recent_pages = {r.get("page") for r in recent_rows if r.get("page")}
 
     # 커스텀 URL 매핑 로드 (뉴스 기사 실제 사진)
     custom_urls = load_custom_urls(script_path)
@@ -606,7 +610,7 @@ def fetch_for_script(script_path, out_dir):
         print(f"  → 승인 기준본 {len(manifest['photos'])}/{len(targets)}장 저장")
         return manifest
 
-    used = set()  # 같은 대본 안에서 사진 중복 방지
+    used = set(recent_urls)  # 최근 게시물과 같은 대본 안의 사진 중복 방지
     for slot, text, explicit, direct_image in targets:
         # 특정 인물·상품·장소는 대본에 검증된 image URL을 지정한다.
         # 지정 사진이 있는데 일반 검색 결과로 덮어쓰면 다른 인물이 나올 수 있다.
@@ -639,16 +643,19 @@ def fetch_for_script(script_path, out_dir):
         q = explicit or build_query(text, category)
         q = varied_query(q, stem, slot, category)
         # 네이버에는 한국어 원문(소제목)을 그대로 보내 인물/장소/상품 정확도를 높인다
-        kr = text.strip() if text else ""
+        title_kr = (sc.get("title") or "").strip()
+        kr = " ".join(x for x in (title_kr, text.strip() if text else "") if x)
         print(f"  [{slot}] '{text}' → \"{q}\"" + (f"  (네이버: \"{kr}\")" if kr else ""))
         cands = search_with_fallback(q, category=category, query_kr=kr)
-        fresh = [c for c in cands if c.get("url") not in recent_urls]
+        fresh = [x for x in cands
+                 if x.get("url") not in recent_urls
+                 and x.get("page") not in recent_pages]
         if fresh:
             cands = fresh
         elif cands:
-            print("    ⚠ 최근 사용 사진만 검색됨 — 후보 순서를 바꿔 재사용 최소화")
-            offset = int(hashlib.sha256(f"{stem}:{slot}".encode()).hexdigest()[:4], 16) % len(cands)
-            cands = cands[offset:] + cands[:offset]
+            # 최근 사용 사진뿐이면 같은 이미지를 재사용하지 않고 다른 검색어·공급자로 넘긴다.
+            print("    ⚠ 최근 사용 사진만 검색됨 — 재사용하지 않고 대체 검색")
+            cands = []
         if not cands:
             # 너무 구체적인 뉴스 검색어가 0건이면 허용 카테고리의 넓은
             # 사진 풀에서 다시 찾는다. 사진 없는 카드 생성은 금지하되,
@@ -656,7 +663,9 @@ def fetch_for_script(script_path, out_dir):
             fallback_q = CATEGORY_MAP.get(category, DEFAULT_QUERY)
             if fallback_q != q:
                 print(f"    ↻ 카테고리 대체 검색: \"{fallback_q}\"")
-                cands = search_with_fallback(fallback_q, category=category)
+                cands = [x for x in search_with_fallback(fallback_q, category=category)
+                         if x.get("url") not in recent_urls
+                         and x.get("page") not in recent_pages]
         if not cands:
             print(f"    ✗ {slot}: 대체 검색까지 후보 없음")
             continue
@@ -670,6 +679,8 @@ def fetch_for_script(script_path, out_dir):
             })
             print(f"    ✓ {slot} ← {meta['source']} ({meta['license']})")
             recent_urls.add(meta.get("url"))
+            if meta.get("page"):
+                recent_pages.add(meta.get("page"))
             photo_history.append({
                 "time": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
                 "stem": stem, "slot": slot, "query": q,
