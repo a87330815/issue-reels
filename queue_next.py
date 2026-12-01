@@ -6,7 +6,7 @@ SCRIPTS=os.path.join(ROOT,'out','scripts')
 PUBLISHED=os.path.join(ROOT,'out','published.json')
 ALLOWED_CATEGORIES={'재테크','저축·투자','보험·연금','세금·절약','돈습관','경제상식'}
 CATEGORY_ALIAS={'경제':'경제상식','경제·돈':'경제상식','물가':'경제상식','금융':'저축·투자','투자':'저축·투자','적금':'저축·투자','보험':'보험·연금','연금':'보험·연금','세금':'세금·절약','절약':'세금·절약','돈관리':'돈습관','월급':'돈습관','가계부':'돈습관'}
-BLOCKED_KEYWORDS={'연예','아이돌','정치','국회','대통령','스포츠','축구','야구','부동산','아파트','분양','청약','전세','월세','주택','집값'}
+BLOCKED_KEYWORDS={'연예','아이돌','정치','국회','대통령','스포츠','축구','야구','부동산','아파트','분양','청약','전세','월세','주택','집값','증안펀드'}
 TARGET_RATIO={c:20 for c in ALLOWED_CATEGORIES}
 
 def normalize_category(cat): return CATEGORY_ALIAS.get((cat or '').strip(),(cat or '').strip())
