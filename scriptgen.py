@@ -201,8 +201,48 @@ def analyze_price(items):
 
 
 def extract_angles(items):
-    """RSS 뉴스만 사용한다. 레거시 데이터 분석기는 호출하지 않는다."""
-    return []
+    """수집된 뉴스 아이템을 스토리 앵글로 변환한다."""
+    if not items:
+        return []
+
+    # 카테고리별 포맷 매핑
+    fmt_map = {
+        "재테크": "숫자훅",
+        "저축·투자": "비교분석",
+        "보험·연금": "체크리스트",
+        "세금·절약": "제도변경",
+        "돈습관": "오해정정",
+        "경제상식": "숫자훅",
+    }
+
+    angles = []
+    seen_titles = set()
+    for item in items:
+        title = item.get("title", "")
+        category = item.get("category", "경제상식")
+        if not title or title in seen_titles:
+            continue
+        seen_titles.add(title)
+
+        fmt = fmt_map.get(category, "숫자훅")
+        source = item.get("source", "rss")
+        summary = item.get("summary", "")
+
+        angles.append({
+            "type": fmt,
+            "hook": title,
+            "summary": summary or title,
+            "source": source,
+            "category": category,
+            "items": [item],
+            "data": {
+                "source": source,
+                "source_type": item.get("source_type", "rss"),
+                "category": category,
+                "url": item.get("url", ""),
+            },
+        })
+    return angles
 
 
 def load_trends(path=None):

@@ -21,10 +21,8 @@ jobs:
         env:
           INSTRUCTION: ${{ github.event.issue.title }}
           BODY: ${{ github.event.issue.body }}
-        run: |
-          python company/dispatch.py "${INSTRUCTION}
-
-${BODY}" --account company
+        run: >-
+          python company/dispatch.py "$INSTRUCTION — $BODY" --account company
       - name: 큐 저장
         run: |
           git config user.name "github-actions[bot]"
