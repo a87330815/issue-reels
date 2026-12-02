@@ -1,74 +1,81 @@
-run 46732015488 2026-12-01T19:58:43Z
+run 46791325368 2026-12-02T01:58:34Z
 
-=== 20261201_02_숫자훅 ===
-  [cover] '12월 증시 반등 신호, 지금 사야 할까?' → "hands making difficult money decision person holding coins making investment decision"  (네이버: "12월 증시 반등 신호, 지금 사야 할까?")
+=== 20261202_05_비교분석 ===
+  [cover] '코스피 5400 돌파, 당신의 적금은 손해 중' → "person looking at phone with disappointed expression indoor"  (네이버: "코스피 5400 돌파, 당신의 적금은 손해 중 코스피 5400 돌파, 당신의 적금은 손해 중")
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 12/12건
-    ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '증시 하락세에서 안정화 신호' → "korean stock market chart red green candlestick"  (네이버: "증시 하락세에서 안정화 신호")
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 5/12건
-    ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] 'FOMC 이후 본격 상승 가능성' → "analysts discussing market forecast in office meeting"  (네이버: "FOMC 이후 본격 상승 가능성")
-    [unsplash] 10건 후보 (부적합 2건 제외)
-    [openverse] 0건 후보
-    [wikimedia] 1건 후보
-    적합도 통과 0/1건 (Openverse/Wikimedia)
-    Unsplash 적합도 통과 8/10건
-    ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '바닥 지지 중인 지금이 진입 타이밍' → "portfolio diversification strategy documents calculator"  (네이버: "바닥 지지 중인 지금이 진입 타이밍")
-    [unsplash] 11건 후보 (부적합 1건 제외)
     [openverse] 0건 후보
     [wikimedia] 0건 후보
-    Unsplash 적합도 통과 5/11건
-    ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] '12월 증시의 변수들을 점검하기' → "calendar marked with important dates financial planning"  (네이버: "12월 증시의 변수들을 점검하기")
+    Unsplash 적합도 통과 10/12건
+    ✓ cover ← Unsplash (Unsplash License)
+  [scene1] '코스피 2% 상승 vs 적금 0% 상승' → "korean won bills stacked declining value"  (네이버: "코스피 5400 돌파, 당신의 적금은 손해 중 코스피 2% 상승 vs 적금 0% 상승")
     [unsplash] 12건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 5/12건
+    ✓ scene1 ← Unsplash (Unsplash License)
+  [scene2] '1500만원 × 3% = 월 3750원' → "piggy bank coins falling slow motion"  (네이버: "코스피 5400 돌파, 당신의 적금은 손해 중 1500만원 × 3% = 월 3750원")
+    [unsplash] 5건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 4/5건
+    ✓ scene2 ← Unsplash (Unsplash License)
+  [scene3] '반도체株 상승 = 포트폴리오 기회' → "notebook with investment plan handwritten checklist"  (네이버: "코스피 5400 돌파, 당신의 적금은 손해 중 반도체株 상승 = 포트폴리오 기회")
+    [unsplash] 12건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 6/12건
+    ✓ scene3 ← Unsplash (Unsplash License)
+  [scene4] '적금 3% vs 증시 기회' → "hands holding smartphone showing stock chart app"  (네이버: "코스피 5400 돌파, 당신의 적금은 손해 중 적금 3% vs 증시 기회")
+    [unsplash] 12건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
     Unsplash 적합도 통과 12/12건
     ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '포트폴리오 점검 후 재조정하기' → "hands organizing investment portfolio checklist spreadsheet"  (네이버: "포트폴리오 점검 후 재조정하기")
+  [scene5] '적금 + 투자 포트폴리오 필수' → "desk with laptop financial spreadsheet documents pen"  (네이버: "코스피 5400 돌파, 당신의 적금은 손해 중 적금 + 투자 포트폴리오 필수")
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 5/12건
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 9/12건
     ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/20261201_02_숫자훅/photos.json
+  → 6/6장 저장, 매니페스트: out/photos/20261202_05_비교분석/photos.json
 
 총 6/6장 수집
   사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_20261201_02_숫자훅
-대본: out/scripts/20261201_02_숫자훅.json
-카드: out/cards_20261201_02_숫자훅 (7장)
+카드뉴스 7장 생성 → out/cards_20261202_05_비교분석
+대본: out/scripts/20261202_05_비교분석.json
+카드: out/cards_20261202_05_비교분석 (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 3.0초  증시 바닥에서 반등 신호 12월이 기회다...
-  TTS [2/6] [EL·이슈남] 8.8초  지난달 증시가 급락했는데, 12월부터 반등의 신호가...
-  TTS [3/6] [EL·이슈남] 9.0초  미국 연방준비제도의 금리 결정이 나면 본격적인 반등...
-  TTS [4/6] [EL·이슈남] 9.3초  지금 타이밍이 중요한 이유는 하락장이 바닥인지 아닌...
-  TTS [5/6] [EL·이슈남] 7.2초  다만 12월은 변수가 많은 달입니다. 금리 결정, ...
-  TTS [6/6] [EL·이슈남] 10.7초  지금 당신의 포트폴리오는 어떤 상태입니까? 현금 비...
+  TTS [1/6] [EL·이슈남] 2.9초  코스피 2% 올랐는데 적금금리는 제자리...
+  TTS [2/6] [EL·이슈남] 7.2초  어제 코스피가 2% 올라 5400선을 넘었습니다. ...
+  TTS [3/6] [EL·이슈남] 7.2초  지금 은행 적금 금리는 연 3% 초반입니다. 월 1...
+  TTS [4/6] [EL·이슈남] 12.1초  반도체 지수가 오르면서 삼성전자, SK하이닉스가 함...
+  TTS [5/6] [EL·이슈남] 7.0초  지금이 적금 vs 투자를 고민할 시점입니다. 금리는...
+  TTS [6/6] [EL·이슈남] 11.0초  적금만으로는 인플레이션을 따라잡을 수 없습니다. 반...
 
 2) 영상 합성
-  세그먼트 [1/7] 3.5초
-  세그먼트 [2/7] 9.3초
-  세그먼트 [3/7] 9.5초
-  세그먼트 [4/7] 9.8초
-  세그먼트 [5/7] 7.7초
-  세그먼트 [6/7] 11.2초
+  세그먼트 [1/7] 3.4초
+  세그먼트 [2/7] 7.7초
+  세그먼트 [3/7] 7.7초
+  세그먼트 [4/7] 12.6초
+  세그먼트 [5/7] 7.5초
+  세그먼트 [6/7] 11.5초
   세그먼트 [7/7] 3.5초
-  ♪ BGM 믹싱 완료: lofi_chill_01.mp3
+  ♪ BGM 믹싱 완료: soft_electronic_03.mp3
 
-  ✓ 릴스 완성: out/reels/20261201_02_숫자훅.mp4
-    길이: 53.3초  /  크기: 10.7MB
+  ✓ 릴스 완성: out/reels/20261202_05_비교분석.mp4
+    길이: 52.8초  /  크기: 11.2MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261201_02_숫자훅.jpg
--rw-r--r-- 1 runner runner 11M Dec  1 20:00 out/reels/20261201_02_숫자훅.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261202_05_비교분석.jpg
+-rw-r--r-- 1 runner runner 12M Dec  2 02:00 out/reels/20261202_05_비교분석.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=53.299675
+duration=52.766341
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -76,9 +83,9 @@ duration=53.299675
 
 설정 완료
 
-업로드 1건 (태그 reels-2026-12-01):
-  20261201_02_숫자훅.mp4  10.7MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-01/20261201_02.mp4
-  20261201_02_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-01/20261201_02.jpg
+업로드 1건 (태그 reels-2026-12-02):
+  20261202_05_비교분석.mp4  11.2MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-02/20261202_05.mp4
+  20261202_05_비교분석.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-02/20261202_05.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -87,17 +94,17 @@ duration=53.299675
 매니페스트: /home/runner/work/issue-reels/issue-reels/out/uploaded.json
 
 완료: 성공 1건 / 실패 0건
-남은 발행 가능: 99건
+남은 발행 가능: 98건
 발행 대상: 1건
 
-── 1/1  20261201_02_숫자훅
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-01/20261201_02.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-01/20261201_02.jpg
-  캡션: 12월 증시 반등 신호, 지금 사야 할까?
-  컨테이너: 17982388580973700
+── 1/1  20261202_05_비교분석
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-02/20261202_05.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-02/20261202_05.jpg
+  캡션: 코스피 5400 돌파, 당신의 적금은 손해 중
+  컨테이너: 17982419024973700
       0초  IN_PROGRESS
-     93초  FINISHED
-  발행 완료: 17927016093443752
+     52초  FINISHED
+  발행 완료: 18171276736472508
   ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
      → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
 
@@ -108,8 +115,8 @@ duration=53.299675
 페이스북 릴스 발행 접수 완료
 {
   "success": true,
-  "video_id": "4618708321678642",
-  "post_id": "122127186243484991",
+  "video_id": "1103107286119463",
+  "post_id": "122127225285484991",
   "page_id": "1277209758815845"
 }
 [오류] ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})

@@ -190,5 +190,53 @@
     "query": "hands organizing investment portfolio checklist spreadsheet",
     "url": "https://images.unsplash.com/photo-1768055104929-cf2317674a80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8aGFuZHMlMjBvcmdhbml6aW5nJTIwaW52ZXN0bWVudCUyMHBvcnRmb2xpbyUyMGNoZWNrbGlzdCUyMHNwcmVhZHNoZWV0fGVufDF8MXx8fDE3OTYxNTUxMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/trader-analyzing-stock-market-charts-on-tablet-and-monitor-tFecc1boKYc"
+  },
+  {
+    "time": "2026-12-02T01:58:36Z",
+    "stem": "20261202_05_비교분석",
+    "slot": "cover",
+    "query": "person looking at phone with disappointed expression indoor",
+    "url": "https://images.unsplash.com/photo-1730734639846-adb906b4550b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cGVyc29uJTIwbG9va2luZyUyMGF0JTIwcGhvbmUlMjB3aXRoJTIwZGlzYXBwb2ludGVkJTIwZXhwcmVzc2lvbiUyMGluZG9vcnxlbnwxfDF8fHwxNzk2MTc2NzE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-man-in-a-tank-top-looking-at-his-cell-phone-VymcpJJbV6Q"
+  },
+  {
+    "time": "2026-12-02T01:58:38Z",
+    "stem": "20261202_05_비교분석",
+    "slot": "scene1",
+    "query": "korean won bills stacked declining value",
+    "url": "https://images.unsplash.com/photo-1593672715438-d88a70629abe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTJ8fGtvcmVhbiUyMHdvbiUyMGJpbGxzJTIwc3RhY2tlZCUyMGRlY2xpbmluZyUyMHZhbHVlfGVufDF8MXx8fDE3OTYxNzY3MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/close-up-of-stacked-hundred-dollar-bills-WyxqQpyFNk8"
+  },
+  {
+    "time": "2026-12-02T01:58:41Z",
+    "stem": "20261202_05_비교분석",
+    "slot": "scene2",
+    "query": "piggy bank coins falling slow motion",
+    "url": "https://images.unsplash.com/photo-1561837581-abd854e0ee22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8cGlnZ3klMjBiYW5rJTIwY29pbnMlMjBmYWxsaW5nJTIwc2xvdyUyMG1vdGlvbnxlbnwxfDF8fHwxNzk2MTc2NzE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/coin-bank-5f1RsK-pyZQ"
+  },
+  {
+    "time": "2026-12-02T01:58:44Z",
+    "stem": "20261202_05_비교분석",
+    "slot": "scene3",
+    "query": "notebook with investment plan handwritten checklist",
+    "url": "https://images.unsplash.com/photo-1541140911322-98afe66ea6da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTF8fG5vdGVib29rJTIwd2l0aCUyMGludmVzdG1lbnQlMjBwbGFuJTIwaGFuZHdyaXR0ZW4lMjBjaGVja2xpc3R8ZW58MXwxfHx8MTc5NjE3NjcyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/white-and-black-yearly-planner-notebook-mexeVPlTB6k"
+  },
+  {
+    "time": "2026-12-02T01:58:46Z",
+    "stem": "20261202_05_비교분석",
+    "slot": "scene4",
+    "query": "hands holding smartphone showing stock chart app",
+    "url": "https://images.unsplash.com/photo-1620207284057-e6c6b3d1b4c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTB8fGhhbmRzJTIwaG9sZGluZyUyMHNtYXJ0cGhvbmUlMjBzaG93aW5nJTIwc3RvY2slMjBjaGFydCUyMGFwcHxlbnwxfDF8fHwxNzk2MTc2NzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/person-holding-silver-samsung-android-smartphone-QM5nEjJBIME"
+  },
+  {
+    "time": "2026-12-02T01:58:48Z",
+    "stem": "20261202_05_비교분석",
+    "slot": "scene5",
+    "query": "desk with laptop financial spreadsheet documents pen",
+    "url": "https://images.unsplash.com/photo-1629481317071-5d4868def949?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8ZGVzayUyMHdpdGglMjBsYXB0b3AlMjBmaW5hbmNpYWwlMjBzcHJlYWRzaGVldCUyMGRvY3VtZW50cyUyMHBlbnxlbnwxfDF8fHwxNzk2MTc2NzI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/black-and-silver-laptop-computer-beside-black-pen-1aczhAYtUA0"
   }
 ]
