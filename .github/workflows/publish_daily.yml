@@ -334,6 +334,7 @@ jobs:
       # 인스타 발행 성공 후 같은 공개 영상 URL을 Facebook 페이지에도 올린다.
       # 실패해도 이미 완료된 인스타 발행에는 영향을 주지 않는다.
       - name: 6) 페이스북 릴스 동시 발행
+        id: facebook_publish
         if: steps.gate.outputs.run == 'yes' && steps.pick.outputs.stem != '' && steps.gate.outputs.publish == 'true'
         continue-on-error: true
         env:
@@ -350,6 +351,7 @@ jobs:
       # 인스타에 게시한 같은 세로 영상을 YouTube Shorts에 공개 게시한다.
       # 유튜브 실패가 인스타·페이스북 발행 결과를 되돌리지는 않는다.
       - name: 7) 유튜브 쇼츠 동시 발행
+        id: youtube_publish
         if: steps.gate.outputs.run == 'yes' && steps.pick.outputs.stem != '' && steps.gate.outputs.publish == 'true'
         continue-on-error: true
         env:
@@ -395,6 +397,19 @@ jobs:
             sleep 5
           done
           echo "::error::발행 기록 푸시 실패"; exit 1
+
+      # 개별 채널 실패는 앞선 채널의 성공을 되돌리지 않되, 전체 실행을
+      # 성공으로 오인하지 않도록 최종 상태를 실패로 명확히 표시한다.
+      - name: 채널별 게시 결과 최종 판정
+        if: always() && steps.gate.outputs.run == 'yes' && steps.gate.outputs.publish == 'true'
+        env:
+          FB_OUTCOME: ${{ steps.facebook_publish.outcome }}
+          YT_OUTCOME: ${{ steps.youtube_publish.outcome }}
+        run: |
+          echo "Facebook 결과: $FB_OUTCOME"
+          echo "YouTube 결과: $YT_OUTCOME"
+          [ "$FB_OUTCOME" = "success" ] || { echo "::error::Facebook 게시 실패"; exit 1; }
+          [ "$YT_OUTCOME" = "success" ] || { echo "::error::YouTube 게시 실패"; exit 1; }
 
       - uses: actions/upload-artifact@v4
         if: always() && steps.pick.outputs.stem != ''
