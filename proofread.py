@@ -70,12 +70,26 @@ def main():
     if banned_endings.search(joined): errors.append("허용되지 않은 사투리 감지")
     if "증안펀드" in joined:
         errors.append("소비자가 가입하는 상품처럼 오인시키는 증안펀드 콘텐츠 금지")
+    # 수치·수익률·환율·지수 주장은 원문 URL까지 추적돼야 공개할 수 있다.
+    # 매체명만 적힌 대본은 실제 기사와 숫자를 대조할 수 없으므로 발행을 막는다.
+    meta = data.get("meta") or {}
+    if re.search(r"\d", joined) and not meta.get("source_url"):
+        errors.append("수치 주장 원문 URL 없음")
+    # 실제 발행물에서 발견된 산술·과장형 문구는 자동 교정하지 않고 차단한다.
+    if "1500만원" in joined and "3750원" in joined:
+        errors.append("적금 이자 계산 오류")
+    risky_claims = (
+        "다음 72% 수익은 당신 것", "당신의 20년 뒤 자산이 달라집니다",
+        "포트폴리오 필수", "적금만으로는 인플레이션을 따라잡을 수 없습니다",
+    )
+    if any(x in joined for x in risky_claims):
+        errors.append("수익 보장·단정형 금융 표현")
     if re.search(r"[A-Za-z]{8,}", joined): errors.append("영문 혼입 문장 감지")
     if len(data.get("scenes", [])) != 5: errors.append("장면 수 5개 아님")
     if errors:
         print("검수 실패:", "; ".join(errors), file=sys.stderr); return 1
     data.setdefault("meta", {})["copy_proofread"] = True
-    data["meta"]["proofread_notes"] = "오탈자·금칙 표현·사투리 어미·장면 수 자동 검수"
+    data["meta"]["proofread_notes"] = "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     print("검수 통과:", path)
     return 0
