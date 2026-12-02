@@ -1,0 +1,60 @@
+{
+  "title": "버핏이 60년간 번 돈, 당신은 왜 못 버나",
+  "cover": {
+    "image": null,
+    "lines": [
+      "60년에 6만배",
+      "<r>버핏</r>의 투자법",
+      "5가지 원칙"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "elderly man studying financial documents desk reading"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난 2026년 11월, 투자의 전설 워런 버핏이 별세했습니다. 그가 1965년부터 60년간 만들어낸 성과는 놀랍습니다. 버크셔 해서웨이 주가는 6만배 올랐습니다.",
+      "subtitle": "1965년 대비 2025년 말 주가",
+      "photo_query": "newspaper headline financial news announcement"
+    },
+    {
+      "image": null,
+      "narration": "이 엄청난 성과 뒤에는 단순한 5가지 투자 원칙이 있었습니다. 첫째, 자신이 이해하는 사업에만 투자했습니다.",
+      "subtitle": "원칙 1: 이해하는 사업만 선택",
+      "photo_query": "businessman analyzing company reports thoughtfully"
+    },
+    {
+      "image": null,
+      "narration": "둘째, 장기 보유를 원칙으로 삼았습니다. 단기 수익을 노리지 않았습니다. 셋째, 충분히 저평가된 기업을 찾았습니다. 넷째, 경영진의 능력을 철저히 검증했습니다. 다섯째, 절대 욕심내지 않았습니다.",
+      "subtitle": "장기 보유 · 저평가 발굴 · 경영진",
+      "photo_query": "investor reviewing portfolio long term strategy chart"
+    },
+    {
+      "image": null,
+      "narration": "이 다섯 가지를 평생 지켰기에 6만배가 가능했습니다. 버핏이 했던 말을 기억하세요. 투자는 급할 수록 망하지예. 이 원칙 저장해두고 나중에 꼭 되돌아보세요.",
+      "subtitle": "투자는 급할 수록 망한다",
+      "photo_query": "notebook pen writing financial notes personal planning"
+    },
+    {
+      "image": null,
+      "narration": "당신의 포트폴리오는 어떻게 구성되어 있습니까. 충동적으로 사들인 종목은 없습니까. 지금부터 버핏 원칙 중 몇 개라도 따라해보세요. 주변에 이 영상 꼭 공유해주세요.",
+      "subtitle": "당신의 투자 습관을 점검하세요",
+      "photo_query": "person checking smartphone investment portfolio app"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "chart": null,
+    "generated_at": "2026-12-02T01:55:20.488786+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_hajiye_once",
+    "dialect_count": 1,
+    "dialect_scene_count": 1,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수 자동 검수"
+  }
+}

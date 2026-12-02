@@ -1,0 +1,61 @@
+{
+  "title": "엔화 19년 최저가, 당신의 해외송금 비용",
+  "cover": {
+    "image": null,
+    "lines": [
+      "100엔에",
+      "<r>820원</r>",
+      "환율로 돈",
+      "날리고 있나"
+    ],
+    "summary": "",
+    "badge": "2026.12.02",
+    "photo_query": "person looking at mobile phone worried concerned expression"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난 19년 중 엔화가 가장 약해졌습니다. 100엔당 820원이 현실입니다. 일본 출장비, 송금, 환전할 때 환율이 계속 나빠지고 있다는 뜻입니다.",
+      "subtitle": "19년 만의 최저치\n100엔 = 820원",
+      "photo_query": "currency exchange board won yen rate display"
+    },
+    {
+      "image": null,
+      "narration": "엔화 약세의 원인은 미국과 일본의 금리 격차입니다. 미국은 금리를 높이고, 일본은 계속 낮게 유지하고 있습니다.",
+      "subtitle": "미국 고금리\n일본 저금리의 차이",
+      "photo_query": "comparison chart two arrows diverging directions"
+    },
+    {
+      "image": null,
+      "narration": "이 상황이 계속되면 엔화는 더 약해질 수 있습니다. 일본으로 돈을 보내거나 여행·출장 계획이 있다면 지금 체크해야 할 항목이 있습니다.",
+      "subtitle": "앞으로 환율이\n더 나빠질 수 있음",
+      "photo_query": "calendar and passport with travel documents planning"
+    },
+    {
+      "image": null,
+      "narration": "첫째, 일본 송금이나 환전 계획이 있다면 미루지 말고 지금 하세요. 둘째, 일본 펀드나 ETF에 투자했다면 환율 손실을 고려해 포지션을 점검하세요. 환율이 계속 나빠지면 수익이 깎일 수 있습니다.",
+      "subtitle": "지금 체크할 것 ① 송금·환전 서두르기",
+      "photo_query": "notebook with checklist items pen circling"
+    },
+    {
+      "image": null,
+      "narration": "엔화 약세는 앞으로 더 계속될 가능성이 높습니다. 미국 금리가 내려가거나 일본이 금리를 올리기 전까지는요. 본인이 일본 자산을 갖고 있다면 지금 이 대본을 저장해두고 나중에 꼭 확인하세요.",
+      "subtitle": "환율 악화 대비\n지금이 체크 시점",
+      "photo_query": "asian businessman at desk reviewing financial documents"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "chart": null,
+    "generated_at": "2026-12-02T01:54:55.292245+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_hajiye_once",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수 자동 검수"
+  }
+}
