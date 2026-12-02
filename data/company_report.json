@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:15:35.023964+09:00",
+  "generated_at": "2026-12-02T22:10:10.266469+09:00",
   "analysis_priority": [
     "views",
     "saves",
@@ -14,8 +14,8 @@
       "name": "쫌봐봐",
       "repository": "a87330815/issue-reels",
       "status": "active",
-      "avg_views": 279,
-      "avg_engagement_rate": 1.1,
+      "avg_views": 285,
+      "avg_engagement_rate": 1.08,
       "followers_growth": 0,
       "best_hours_kst": [
         21,
@@ -31,32 +31,32 @@
           "share_rate": 0.13
         },
         {
+          "name": "재테크",
+          "count": 26,
+          "avg_views": 306,
+          "save_rate": 0.11,
+          "share_rate": 0.01
+        },
+        {
           "name": "경제상식",
           "count": 1,
           "avg_views": 301,
           "save_rate": 0.0,
           "share_rate": 0.0
-        },
-        {
-          "name": "재테크",
-          "count": 23,
-          "avg_views": 294,
-          "save_rate": 0.13,
-          "share_rate": 0.02
         }
       ],
       "best_formats": [
         {
           "name": "숫자훅",
-          "count": 47,
-          "avg_views": 322,
-          "save_rate": 0.06,
+          "count": 49,
+          "avg_views": 331,
+          "save_rate": 0.05,
           "share_rate": 0.07
         },
         {
           "name": "체크리스트",
           "count": 2,
-          "avg_views": 185,
+          "avg_views": 186,
           "save_rate": 0.6,
           "share_rate": 0.0
         },
@@ -74,7 +74,7 @@
         "내년 금리 3.5%면 적금이 뜬다…근데 환율은?  · 금리 3.5% vs"
       ],
       "snapshot_available": false,
-      "generated_at": "2026-12-01T05:20:02+00:00"
+      "generated_at": "2026-12-02T12:48:00+00:00"
     },
     {
       "id": "richup",
