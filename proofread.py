@@ -72,6 +72,14 @@ def main():
         r"드릴게예|되지예|있지예|없지예|이지예)"
     )
     if banned_endings.search(joined): errors.append("허용되지 않은 사투리 감지")
+    # 부산 말끝 콘셉트는 마지막 한마디가 아니라 대본 전체에 보여야 한다.
+    scene_markers = 0
+    for scene in data.get("scenes", []):
+        narration = scene.get("narration", "")
+        if any(x in narration for x in allowed_endings):
+            scene_markers += 1
+    if (data.get("meta") or {}).get("dialect_applied") and scene_markers < min(4, len(data.get("scenes", []))):
+        errors.append(f"부산 말끝 분산 부족: {scene_markers}개 장면")
     if "증안펀드" in joined:
         errors.append("소비자가 가입하는 상품처럼 오인시키는 증안펀드 콘텐츠 금지")
     # 수치·수익률·환율·지수 주장은 원문 URL까지 추적돼야 공개할 수 있다.
