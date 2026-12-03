@@ -162,9 +162,28 @@ def main():
         t=re.sub(r"[^0-9a-z가-힣]","",x["title"].lower())
         if x["url"] in seen_url or t in seen_title: continue
         seen_url.add(x["url"]); seen_title.add(t); x["key"]=key(x["title"],x["url"]); unique.append(x)
+    # 네이버 뉴스 API와 Google News를 한쪽에 치우치지 않게 함께 선별한다.
+    # 각 공급자가 정상 응답했다면 카테고리마다 최소 1건씩 포함하고,
+    # 남는 자리는 최신순으로 채운다. 한쪽 장애 시에는 다른 쪽만으로 계속 진행한다.
     selected=[]
     for cat in FEEDS:
-        selected.extend([x for x in unique if x["category"]==cat][:args.limit])
+        pool=[x for x in unique if x["category"]==cat]
+        naver=[x for x in pool if x.get("source_type")=="naver_news_finance"]
+        google=[x for x in pool if x.get("source_type")=="google_news_finance"]
+        other=[x for x in pool if x.get("source_type") not in {
+            "naver_news_finance","google_news_finance"}]
+        picked=[]
+        if naver: picked.append(naver[0])
+        if google and len(picked)<args.limit: picked.append(google[0])
+        picked_keys={x["key"] for x in picked}
+        for x in pool:
+            if len(picked)>=args.limit: break
+            if x["key"] not in picked_keys:
+                picked.append(x); picked_keys.add(x["key"])
+        selected.extend(picked)
+        print(f"{cat}: 네이버 {sum(x.get('source_type')=='naver_news_finance' for x in picked)}건, "
+              f"구글 {sum(x.get('source_type')=='google_news_finance' for x in picked)}건, "
+              f"기타 RSS {sum(x.get('source_type') not in {'naver_news_finance','google_news_finance'} for x in picked)}건")
     os.makedirs("out",exist_ok=True)
     with open("out/collected.json","w",encoding="utf-8") as f:
         json.dump({"collected_at":datetime.now(timezone.utc).isoformat(),
