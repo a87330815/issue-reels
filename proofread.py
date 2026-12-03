@@ -60,12 +60,16 @@ def main():
     for token in SUSPICIOUS:
         if token in joined: errors.append(f"suspicious token: {token}")
     if BAD_ENDINGS.search(joined): errors.append("북부/경북식 사투리 어미 감지")
-    # 공개 대본은 표준어가 기본이며 검증된 '하지예'만 최대 한 번 허용한다.
+    # 부산 말끝은 검증된 다섯 가지를 장면별로 자연스럽게 허용한다.
+    # 없는 말을 만들거나 같은 어미를 과도하게 반복하면 게시를 차단한다.
     if "카이" in joined: errors.append("금지 사투리 '~카이' 감지")
-    if joined.count("하지예") > 1: errors.append("'하지예' 1회 초과")
+    allowed_endings = ("하지예", "아닙니데이", "아입니까", "할게예", "겁니데이")
+    for ending in allowed_endings:
+        if joined.count(ending) > 2:
+            errors.append(f"'{ending}' 반복 과다")
     banned_endings = re.compile(
         r"(카더라|카마|기라|재이|래이|라예|이라예|는교|아이가|아이라|는갑다|인갑다|"
-        r"아닙니데이|아입니까|할게예|드릴게예|겁니데이|되지예|있지예|없지예|이지예)"
+        r"드릴게예|되지예|있지예|없지예|이지예)"
     )
     if banned_endings.search(joined): errors.append("허용되지 않은 사투리 감지")
     if "증안펀드" in joined:
