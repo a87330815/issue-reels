@@ -1420,6 +1420,8 @@ def llm_generate(angle, api_key, provider="anthropic"):
     is_fun = bool(angle.get("fun_topic"))
     is_tips = bool(angle.get("tip_topic"))
 
+    first_item = angle.get("items", [{}])[0] if angle.get("items") else {}
+    source_url = first_item.get("url", "") if isinstance(first_item, dict) else ""
     if is_fun:
         prompt = _build_fun_prompt(angle)
     elif is_tips:
@@ -1501,7 +1503,6 @@ def llm_generate(angle, api_key, provider="anthropic"):
         category = angle.get("category", "경제상식")
         attribution = "Google Trends"
     else:
-        first_item = angle.get("items", [{}])[0] if angle.get("items") else {}
         source_id = first_item.get("source", "") if isinstance(first_item, dict) else ""
         category = first_item.get("category", "") if isinstance(first_item, dict) else ""
         attribution = first_item.get("attribution", "") if isinstance(first_item, dict) else ""
@@ -1538,6 +1539,9 @@ def llm_generate(angle, api_key, provider="anthropic"):
             "source": source_id,
             "category": category,
             "attribution": attribution,
+            # 수치가 있는 대본은 proofread.py가 원문 URL을 요구한다.
+            # 수집 단계의 기사 URL을 누락 없이 승계해 반복 실패를 막는다.
+            "source_url": source_url,
             "chart": angle.get("chart"),
             "generated_at": datetime.now(timezone.utc).isoformat(),
         },
