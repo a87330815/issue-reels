@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-02T13:15:50.428633+00:00",
+  "generated_at": "2026-12-03T17:30:01.885439+00:00",
   "data_sources": [
     "insights.csv",
     "youtube_insights.json"
   ],
-  "post_count": 95,
+  "post_count": 96,
   "top_posts": [
     {
       "source": "instagram",
       "title": "원현주 남편 불륜설 26일 만에 SNS 복귀  · 26일 만에 SNS 복귀 · 불륜설 직후 계정 비공개 · ",
-      "views": 4667,
+      "views": 4672,
       "saves": 0,
       "shares": 6,
+      "followers": 0
+    },
+    {
+      "source": "instagram",
+      "title": "버핏의 60년 투자 기록, 핵심은 무엇일까  · 1965~2024 연평균 19.9% · 원칙 1: 이해하는 ",
+      "views": 370,
+      "saves": 3,
+      "shares": 2,
       "followers": 0
     },
     {
@@ -25,7 +33,7 @@
     {
       "source": "instagram",
       "title": "내년 금리 3.5%면 적금이 뜬다…근데 환율은?  · 금리 3.5% vs 환율 1280원 · 적금금리 2% ",
-      "views": 1145,
+      "views": 1146,
       "saves": 1,
       "shares": 1,
       "followers": 0
@@ -33,17 +41,9 @@
     {
       "source": "instagram",
       "title": "내새연3 임혁필 딸 임혜인, 연예계 2세 인형 비주얼 화제  · 내새연3에서 화제의 2세 등장 · 임혁필 딸",
-      "views": 448,
+      "views": 552,
       "saves": 0,
       "shares": 1,
-      "followers": 0
-    },
-    {
-      "source": "instagram",
-      "title": "실손보험금 받으면 의료비 공제 날린다  · 이거 모르면 세금을 더 낸다아이가 · 1. 보험금 받은 의료비는 ",
-      "views": 241,
-      "saves": 2,
-      "shares": 0,
       "followers": 0
     }
   ],
