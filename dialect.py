@@ -1245,61 +1245,25 @@ def _safe_dialect(original, generated):
 
 
 def convert(script, api_key=None):
-    """승인된 부산 말끝을 5개 장면 전체에 자연스럽게 분산한다."""
+    """표준어를 유지하고 '하지예'만 대본 전체에 최대 한 번 적용한다."""
     meta = script.setdefault("meta", {})
     if meta.get("dialect_applied"):
         return script
 
     scenes = [s for s in script.get("scenes", []) if s.get("narration", "").strip()]
-    used = {x: 0 for x in ("하지예", "아닙니데이", "아입니까", "할게예", "겁니데이")}
-    ending_rules = (
-        ("아닙니다.", "아닙니데이.", "아닙니데이"),
-        ("것입니다.", "겁니데이.", "겁니데이"),
-        ("겁니다.", "겁니데이.", "겁니데이"),
-        ("알려드릴게요.", "알려드릴게예.", "할게예"),
-        ("드릴게요.", "드릴게예.", "할게예"),
-        ("할게요.", "할게예.", "할게예"),
-        ("됩니다.", "되는 겁니데이.", "겁니데이"),
-        ("있습니다.", "있는 겁니데이.", "겁니데이"),
-        ("없습니다.", "없는 겁니데이.", "겁니데이"),
-        ("합니다.", "하지예.", "하지예"),
-    )
-
     changed = set()
     for idx, sc in enumerate(scenes):
         narration = sc["narration"]
-        for standard, busan, marker in ending_rules:
-            if standard in narration and used[marker] < 2:
-                sc["narration"] = narration.replace(standard, busan, 1)
-                used[marker] += 1
-                changed.add(idx)
-                break
-
-    supplements = (
-        ("쉽게 정리해드릴게예.", "할게예"),
-        ("그냥 넘길 내용은 아닙니데이.", "아닙니데이"),
-        ("이 부분은 꼭 확인해야 하지예.", "하지예"),
-        ("중요한 대목 아입니까.", "아입니까"),
-        ("기억해둘 기준이 될 겁니데이.", "겁니데이"),
-    )
-    target = min(4, len(scenes))
-    for idx, sc in enumerate(scenes):
-        if len(changed) >= target:
+        if "합니다." in narration:
+            sc["narration"] = narration.replace("합니다.", "하지예.", 1)
+            changed.add(idx)
             break
-        if idx in changed:
-            continue
-        sentence, marker = supplements[idx % len(supplements)]
-        if used[marker] >= 2:
-            continue
-        sc["narration"] = sc["narration"].rstrip() + " " + sentence
-        used[marker] += 1
-        changed.add(idx)
 
     meta["dialect_applied"] = True
-    meta["dialect_policy"] = "approved_busan_endings_min_4_scenes"
-    meta["dialect_count"] = sum(used.values())
+    meta["dialect_policy"] = "standard_korean_hajiye_max_once"
+    meta["dialect_count"] = len(changed)
     meta["dialect_scene_count"] = len(changed)
-    print(f"  ✓ 부산 말끝 적용: {len(changed)}개 장면 / {sum(used.values())}회")
+    print(f"  ✓ '하지예' 적용: {len(changed)}회")
     return script
 
 def main():
