@@ -238,5 +238,53 @@
     "query": "desk with laptop financial spreadsheet documents pen",
     "url": "https://images.unsplash.com/photo-1629481317071-5d4868def949?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8ZGVzayUyMHdpdGglMjBsYXB0b3AlMjBmaW5hbmNpYWwlMjBzcHJlYWRzaGVldCUyMGRvY3VtZW50cyUyMHBlbnxlbnwxfDF8fHwxNzk2MTc2NzI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/black-and-silver-laptop-computer-beside-black-pen-1aczhAYtUA0"
+  },
+  {
+    "time": "2026-12-03T07:23:40Z",
+    "stem": "20261202_04_숫자훅",
+    "slot": "cover",
+    "query": "elderly investor studying financial documents desk",
+    "url": "https://images.unsplash.com/photo-1792488954259-3f886ed03cab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTJ8fGVsZGVybHklMjBpbnZlc3RvciUyMHN0dWR5aW5nJTIwZmluYW5jaWFsJTIwZG9jdW1lbnRzJTIwZGVza3xlbnwxfDF8fHwxNzk2MjgyNjIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/man-signing-document-at-desk-EBN6Ac-3LUc"
+  },
+  {
+    "time": "2026-12-03T07:23:43Z",
+    "stem": "20261202_04_숫자훅",
+    "slot": "scene1",
+    "query": "long term investment annual report financial chart",
+    "url": "https://images.unsplash.com/photo-1737442528819-5526652236e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8bG9uZyUyMHRlcm0lMjBpbnZlc3RtZW50JTIwYW5udWFsJTIwcmVwb3J0JTIwZmluYW5jaWFsJTIwY2hhcnR8ZW58MXwxfHx8MTc5NjI4MjYyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-person-pointing-at-a-chart-on-a-laptop-dLZbAuSA_EI"
+  },
+  {
+    "time": "2026-12-03T07:23:47Z",
+    "stem": "20261202_04_숫자훅",
+    "slot": "scene2",
+    "query": "businessperson analyzing company annual report",
+    "url": "https://images.unsplash.com/photo-1570323085210-cc920ab3f50f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8bW9uZXklMjBzYXZpbmdzJTIwaW52ZXN0bWVudCUyMHBsYW5uaW5nJTIwZGVza3xlbnwxfDF8fHwxNzk2MjgyNTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/assorted-color-pens-on-top-of-table-uJjUP1WgWRw"
+  },
+  {
+    "time": "2026-12-03T07:23:49Z",
+    "stem": "20261202_04_숫자훅",
+    "slot": "scene3",
+    "query": "investor reviewing long term portfolio strategy",
+    "url": "https://images.unsplash.com/photo-1570323085312-ecfa0d75926c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8bW9uZXklMjBzYXZpbmdzJTIwaW52ZXN0bWVudCUyMHBsYW5uaW5nJTIwZGVza3xlbnwxfDF8fHwxNzk2MjgyNTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/yellow-frame-sunglasses-CXOMYKUE3_Y"
+  },
+  {
+    "time": "2026-12-03T07:23:51Z",
+    "stem": "20261202_04_숫자훅",
+    "slot": "scene4",
+    "query": "calm investor checking market during volatility",
+    "url": "https://images.unsplash.com/photo-1767424412548-1a1ac7f4b9bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8Y2FsbSUyMGludmVzdG9yJTIwY2hlY2tpbmclMjBtYXJrZXQlMjBkdXJpbmclMjB2b2xhdGlsaXR5fGVufDF8MXx8fDE3OTYyODI2MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/trading-charts-displayed-on-multiple-screens-and-tablet-vKNRKjSNbTo"
+  },
+  {
+    "time": "2026-12-03T07:23:53Z",
+    "stem": "20261202_04_숫자훅",
+    "slot": "scene5",
+    "query": "person writing investment checklist notebook",
+    "url": "https://images.unsplash.com/photo-1748609422318-7301636fb625?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cGVyc29uJTIwd3JpdGluZyUyMGludmVzdG1lbnQlMjBjaGVja2xpc3QlMjBub3RlYm9va3xlbnwxfDF8fHwxNzk2MjgyNjMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/someone-is-writing-in-a-notebook-with-checkboxes-50comlI_39U"
   }
 ]
