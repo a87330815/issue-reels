@@ -60,26 +60,19 @@ def main():
     for token in SUSPICIOUS:
         if token in joined: errors.append(f"suspicious token: {token}")
     if BAD_ENDINGS.search(joined): errors.append("북부/경북식 사투리 어미 감지")
-    # 부산 말끝은 검증된 다섯 가지를 장면별로 자연스럽게 허용한다.
-    # 없는 말을 만들거나 같은 어미를 과도하게 반복하면 게시를 차단한다.
+    # 운영 기준: 표준어가 기본이며 검증된 '하지예' 계열만 대본 전체에서
+    # 최대 한 번 허용한다. 다른 부산 어미나 분산 적용은 승인 대상이 아니다.
     if "카이" in joined: errors.append("금지 사투리 '~카이' 감지")
-    allowed_endings = ("하지예", "아닙니데이", "아입니까", "할게예", "겁니데이")
-    for ending in allowed_endings:
-        if joined.count(ending) > 2:
-            errors.append(f"'{ending}' 반복 과다")
+    if joined.count("하지예") > 1:
+        errors.append("'하지예' 1회 초과")
+    for ending in ("아닙니데이", "아입니까", "할게예", "겁니데이"):
+        if ending in joined:
+            errors.append(f"미승인 사투리: {ending}")
     banned_endings = re.compile(
         r"(카더라|카마|기라|재이|래이|라예|이라예|는교|아이가|아이라|는갑다|인갑다|"
         r"드릴게예|되지예|있지예|없지예|이지예)"
     )
     if banned_endings.search(joined): errors.append("허용되지 않은 사투리 감지")
-    # 부산 말끝 콘셉트는 마지막 한마디가 아니라 대본 전체에 보여야 한다.
-    scene_markers = 0
-    for scene in data.get("scenes", []):
-        narration = scene.get("narration", "")
-        if any(x in narration for x in allowed_endings):
-            scene_markers += 1
-    if (data.get("meta") or {}).get("dialect_applied") and scene_markers < min(4, len(data.get("scenes", []))):
-        errors.append(f"부산 말끝 분산 부족: {scene_markers}개 장면")
     if "증안펀드" in joined:
         errors.append("소비자가 가입하는 상품처럼 오인시키는 증안펀드 콘텐츠 금지")
     # 수치·수익률·환율·지수 주장은 원문 URL까지 추적돼야 공개할 수 있다.
