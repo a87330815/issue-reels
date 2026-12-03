@@ -63,7 +63,7 @@ jobs:
           print('검증 통과:',len(kept),'건')
           if not kept: raise SystemExit('허용 분야·5장 본문·출처 조건을 충족한 대본이 없습니다')
           PY
-      - name: 부산 사투리 말끝 분산 적용
+      - name: 표준어 기본·하지예 최대 1회 적용
         run: |
           for f in out/scripts/*.json; do
             [ -f "$f" ] || continue
