@@ -29,8 +29,8 @@ CARD_W, CARD_H = 1080, 1350
 
 # ── 네이버 이미지 검색 — NAVER API HUB (최우선 소스) ──────────
 # https://naverapihub.apigw.ntruss.com  (2026-07 이후 신규 발급처)
-NAVER_CLIENT_ID = os.environ.get("NAVER_CLIENT_ID", "").strip()
-NAVER_CLIENT_SECRET = os.environ.get("NAVER_CLIENT_SECRET", "").strip()
+NAVER_SEARCH_CLIENT_ID = os.environ.get("NAVER_SEARCH_CLIENT_ID", "").strip()
+NAVER_SEARCH_CLIENT_SECRET = os.environ.get("NAVER_SEARCH_CLIENT_SECRET", "").strip()
 
 # ── 한국어 → 영문 검색어 매핑 ─────────────────
 # 소제목/제목에 아래 키가 포함되면 해당 영문 쿼리를 사용한다. 긴 키부터 매칭.
@@ -195,12 +195,12 @@ def build_query(text, category=""):
 # ── 공급자별 검색 ────────────────────────────
 def search_naver(query_kr, n=10):
     """네이버 이미지 검색 — 한국어 그대로 검색, 인물·장소·상품 정확도 높음."""
-    if not NAVER_CLIENT_ID or not NAVER_CLIENT_SECRET:
+    if not NAVER_SEARCH_CLIENT_ID or not NAVER_SEARCH_CLIENT_SECRET:
         return []
     url = "https://naverapihub.apigw.ntruss.com/search/v1/image"
     headers = {
-        "X-NCP-APIGW-API-KEY-ID": NAVER_CLIENT_ID,
-        "X-NCP-APIGW-API-KEY": NAVER_CLIENT_SECRET,
+        "X-NCP-APIGW-API-KEY-ID": NAVER_SEARCH_CLIENT_ID,
+        "X-NCP-APIGW-API-KEY": NAVER_SEARCH_CLIENT_SECRET,
         "User-Agent": UA,
     }
     params = {"query": query_kr, "display": max(n, 30), "sort": "sim", "filter": "large"}
@@ -384,7 +384,7 @@ def search_all(query, n=12, category="", query_kr=""):
             providers.append(("unsplash", lambda: search_unsplash(query, key, n), True))
     else:
         # 네이버: 한국어 원문으로 검색 → 인물/장소/상품 정확도 높음
-        if query_kr and NAVER_CLIENT_ID:
+        if query_kr and NAVER_SEARCH_CLIENT_ID:
             providers.append(("naver", lambda: search_naver(query_kr, n), True))
         if key:
             providers.append(("unsplash", lambda: search_unsplash(query, key, n), True))
