@@ -178,7 +178,7 @@ jobs:
           command -v ffmpeg
           command -v ffprobe
 
-      - name: 부산 사투리 말끝 분산 적용 (최종 검수)
+      - name: 표준어 기본·하지예 최대 1회 (최종 검수)
         if: steps.gate.outputs.run == 'yes' && steps.pick.outputs.stem != ''
         env:
           STEM: ${{ steps.pick.outputs.stem }}
@@ -304,6 +304,7 @@ jobs:
           PY
 
       - name: 5) 인스타 릴스 발행
+        id: instagram_publish
         if: steps.gate.outputs.run == 'yes' && steps.pick.outputs.stem != '' && steps.gate.outputs.publish == 'true'
         env:
           STEM: ${{ steps.pick.outputs.stem }}
@@ -401,11 +402,13 @@ jobs:
       # 개별 채널 실패는 앞선 채널의 성공을 되돌리지 않되, 전체 실행을
       # 성공으로 오인하지 않도록 최종 상태를 실패로 명확히 표시한다.
       - name: 채널별 게시 결과 최종 판정
-        if: always() && steps.gate.outputs.run == 'yes' && steps.gate.outputs.publish == 'true'
+        if: always() && steps.gate.outputs.run == 'yes' && steps.gate.outputs.publish == 'true' && steps.instagram_publish.outcome == 'success'
         env:
+          IG_OUTCOME: ${{ steps.instagram_publish.outcome }}
           FB_OUTCOME: ${{ steps.facebook_publish.outcome }}
           YT_OUTCOME: ${{ steps.youtube_publish.outcome }}
         run: |
+          echo "Instagram 결과: $IG_OUTCOME"
           echo "Facebook 결과: $FB_OUTCOME"
           echo "YouTube 결과: $YT_OUTCOME"
           [ "$FB_OUTCOME" = "success" ] || { echo "::error::Facebook 게시 실패"; exit 1; }
