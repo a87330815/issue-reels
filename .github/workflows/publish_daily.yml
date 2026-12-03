@@ -178,7 +178,7 @@ jobs:
           command -v ffmpeg
           command -v ffprobe
 
-      - name: 표준어 유지 · 하지예 최대 1회 최종 검수
+      - name: 부산 사투리 말끝 분산 적용 (최종 검수)
         if: steps.gate.outputs.run == 'yes' && steps.pick.outputs.stem != ''
         env:
           STEM: ${{ steps.pick.outputs.stem }}
