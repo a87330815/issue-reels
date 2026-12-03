@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import argparse, glob, json, os, sys
+import argparse, glob, json, os, subprocess, sys, tempfile
 from collections import Counter
 ROOT=os.path.dirname(os.path.abspath(__file__))
 SCRIPTS=os.path.join(ROOT,'out','scripts')
@@ -19,6 +19,15 @@ def blocked(stem):
     d=load_script(stem)
     text=json.dumps(d,ensure_ascii=False)
     return any(k in text for k in BLOCKED_KEYWORDS)
+def proofread_ok(stem):
+    """실제 검수를 통과할 대본만 대기열에 남긴다."""
+    source=os.path.join(SCRIPTS,stem+'.json')
+    with tempfile.TemporaryDirectory() as td:
+        candidate=os.path.join(td,stem+'.json')
+        with open(source,'rb') as src, open(candidate,'wb') as dst: dst.write(src.read())
+        result=subprocess.run([sys.executable,os.path.join(ROOT,'proofread.py'),candidate],
+                              stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+        return result.returncode == 0
 def records():
     try:
         with open(PUBLISHED,encoding='utf-8') as f: return json.load(f).get('items',[]) or []
@@ -34,7 +43,7 @@ def queue():
     for p in sorted(glob.glob(os.path.join(SCRIPTS,'*.json')),reverse=True):
         s=os.path.splitext(os.path.basename(p))[0]
         if s in d or s.startswith(('test_','sample_')): continue
-        if meta(s) in ALLOWED_CATEGORIES and not blocked(s): out.append(s)
+        if meta(s) in ALLOWED_CATEGORIES and not blocked(s) and proofread_ok(s): out.append(s)
     return out
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument('--list',action='store_true'); a=ap.parse_args(); q=queue()
