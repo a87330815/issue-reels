@@ -247,19 +247,18 @@ def _synth_elevenlabs(text, path):
         from elevenlabs.client import ElevenLabs
         client = ElevenLabs(api_key=api_key)
         model = os.environ.get("ELEVENLABS_MODEL", "eleven_v3")
-        from elevenlabs import VoiceSettings
         audio_iter = client.text_to_speech.convert(
             text=text,
             voice_id=voice_id,
             model_id=model,
             output_format="mp3_44100_128",
-            language_code="ko",          # 한국어 강제 → 음성 원래 억양(경상) 보존
-            voice_settings=VoiceSettings(
-                stability=0.3,           # 낮을수록 억양·감정 변화 큼 (사투리 살림)
-                similarity_boost=0.9,    # 높을수록 원본 음성 특성(경상 억양) 보존
-                style=0.6,               # 스타일 강도
-                use_speaker_boost=True,
-            ),
+            language_code="ko",          # 한국어 강제
+            # 2026-12-04: voice_settings를 보내지 않는다.
+            # 보내면 ElevenLabs가 보이스에 저장된 설정을 덮어쓴다. 이 보이스
+            # (accent: gyeongsang)의 저장값은 stability 0.78 / style 0.0인데,
+            # 기존 코드가 stability 0.3 / style 0.6으로 덮어써서 모델이 억양을
+            # 새로 지어내 경상 억양이 날아갔다. 리치업 영상은 저장값 그대로
+            # 나가서 억양이 살아 있었다. 되돌리지 말 것.
         )
         with open(path, "wb") as f:
             for chunk in audio_iter:
