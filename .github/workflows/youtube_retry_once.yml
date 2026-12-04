@@ -1,0 +1,57 @@
+name: YouTube 실패 영상 수동 재게시
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  youtube-retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      STEM: 20261204_02_숫자훅
+      VIDEO_URL: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_02.mp4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 준비
+        run: |
+          pip install -q google-api-python-client google-auth google-auth-oauthlib
+          mkdir -p out/reels out/scripts
+          curl -fL --retry 3 "$VIDEO_URL" -o "out/reels/$STEM.mp4"
+          python - <<'PY'
+          import json, os
+          stem = os.environ["STEM"]
+          data = {
+            "title": "실손보험 세대별 의료비 차이",
+            "scenes": [
+              {"subtitle": "실손보험은 세대마다 보장 구조가 다릅니다"},
+              {"subtitle": "병원비 부담도 가입 시기에 따라 달라집니다"},
+              {"subtitle": "내 실손이 몇 세대인지 먼저 확인하세요"}
+            ],
+            "meta": {"category": "보험정보"}
+          }
+          with open(f"out/scripts/{stem}.json", "w", encoding="utf-8") as f:
+              json.dump(data, f, ensure_ascii=False, indent=2)
+          PY
+      - name: 유튜브 쇼츠 공개 게시
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          python -u publish_youtube.py             --video "out/reels/$STEM.mp4"             --script "out/scripts/$STEM.json"             --privacy public
+      - name: 발행 기록 저장
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f out/published_youtube.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "YouTube 실패 영상 수동 재게시 기록"
+          git pull --rebase --autostash origin main
+          git push origin main
