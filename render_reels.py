@@ -246,13 +246,16 @@ def _synth_elevenlabs(text, path):
     try:
         from elevenlabs.client import ElevenLabs
         client = ElevenLabs(api_key=api_key)
-        model = os.environ.get("ELEVENLABS_MODEL", "eleven_v3")
+        # 2026-12-04: eleven_v3 → eleven_multilingual_v2.
+        # 이 보이스(Borungza Hwang, accent=gyeongsang)는 multilingual_v2로
+        # 학습된 전문 클론이라 v3로 부르면 억양이 사라진다. 리치업지점
+        # 저장소(contentagent/voice.py)가 쓰는 값과 같게 맞췄다. 되돌리지 말 것.
+        model = os.environ.get("ELEVENLABS_MODEL", "eleven_multilingual_v2")
         audio_iter = client.text_to_speech.convert(
             text=text,
             voice_id=voice_id,
             model_id=model,
             output_format="mp3_44100_128",
-            language_code="ko",          # 한국어 강제
             # 2026-12-04: voice_settings를 보내지 않는다.
             # 보내면 ElevenLabs가 보이스에 저장된 설정을 덮어쓴다. 이 보이스
             # (accent: gyeongsang)의 저장값은 stability 0.78 / style 0.0인데,

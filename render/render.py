@@ -40,7 +40,7 @@ ELEVENLABS_API_KEY = os.environ.get("ELEVENLABS_API_KEY", "")
 # 한국어 남성 음성 — ElevenLabs Voice Library에서 선택
 # 환경변수 ELEVENLABS_VOICE_ID로 교체 가능
 ELEVENLABS_VOICE_ID = os.environ.get("ELEVENLABS_VOICE_ID", "")
-ELEVENLABS_MODEL = os.environ.get("ELEVENLABS_MODEL", "eleven_v3")
+ELEVENLABS_MODEL = os.environ.get("ELEVENLABS_MODEL", "eleven_multilingual_v2")
 
 # edge-tts 폴백 설정 (ElevenLabs 실패 시)
 EDGE_VOICE = os.environ.get("TTS_VOICE", "ko-KR-HyunsuNeural")
@@ -89,7 +89,6 @@ def _synth_elevenlabs(text, path):
             voice_id=ELEVENLABS_VOICE_ID,
             model_id=ELEVENLABS_MODEL,
             output_format="mp3_44100_128",
-            language_code="ko",          # 한국어 강제 (voice_settings는 보내지 않는다 — render_reels.py 주석 참조)
         )
         with open(path, "wb") as f:
             for chunk in audio_iter:
