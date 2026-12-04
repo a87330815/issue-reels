@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:59:54.193946+00:00",
+  "updated_at": "2026-12-04T03:41:47.855318+00:00",
   "items": [
     {
       "name": "20261028_01_숫자훅",
@@ -917,6 +917,17 @@
       "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-03/20261203_04.mp4",
       "ig_id": "17841459210979722",
       "category": "재테크",
+      "insights": {
+        "error": "[100/-] (#100) For field 'insights': The parameter metric is required"
+      }
+    },
+    {
+      "name": "20261204_02_숫자훅",
+      "media_id": "18122856820777094",
+      "published_at": "2026-12-04T03:41:47.435008+00:00",
+      "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_02.mp4",
+      "ig_id": "17841459210979722",
+      "category": "보험·연금",
       "insights": {
         "error": "[100/-] (#100) For field 'insights': The parameter metric is required"
       }
