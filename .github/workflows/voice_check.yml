@@ -34,7 +34,8 @@ jobs:
               print("라벨:", d.get("labels"))
               print("설명:", (d.get("description") or "")[:300])
               print("저장된 설정:", d.get("settings"))
-              print("지원 모델:", [m.get("model_id") for m in d.get("high_quality_base_model_ids", [])] or d.get("high_quality_base_model_ids"))
+              mids = d.get("high_quality_base_model_ids") or []
+              print("지원 모델:", [m.get("model_id") if isinstance(m, dict) else m for m in mids])
           else:
               print(r.text[:500])
           PY
