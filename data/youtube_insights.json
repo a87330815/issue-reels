@@ -1,19 +1,55 @@
 {
-  "generated_at": "2026-11-29T22:12:20.205847+00:00",
+  "generated_at": "2026-12-04T22:38:02.543606+00:00",
   "channel": {
     "channel_id": "UCLtQFtfFE1KE7Ed5pVCbscQ",
     "title": "쫌봐봐",
     "subscribers": 5,
-    "videos": 15,
-    "views": 6952
+    "videos": 19,
+    "views": 9391
   },
   "recent_videos": [
+    {
+      "video_id": "RuxF74Df4LQ",
+      "title": "골프용품 대기업도 팔리는 세상…당신의 주식은?",
+      "published_at": "2026-12-04T11:43:54Z",
+      "privacy": "public",
+      "views": 232,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "wKv4gYAyu_0",
+      "title": "증권사 실적 60% 급락이 당신의 수익률을 망친다",
+      "published_at": "2026-12-04T11:35:11Z",
+      "privacy": "public",
+      "views": 92,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "rqx-0q0BwOI",
+      "title": "실손보험 세대별 의료비 차이",
+      "published_at": "2026-12-04T06:17:10Z",
+      "privacy": "public",
+      "views": 26,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "Kt8wJoxwoeQ",
+      "title": "증안펀드 vs 적금, 지금 뭐 사야 할까",
+      "published_at": "2026-11-30T03:53:21Z",
+      "privacy": "public",
+      "views": 16,
+      "likes": 0,
+      "comments": 0
+    },
     {
       "video_id": "LjkKaFy7z2o",
       "title": "내년 상반기 성장주, 하반기 배당주로 갈아타야 하는 이유",
       "published_at": "2026-11-29T17:18:49Z",
       "privacy": "public",
-      "views": 787,
+      "views": 1066,
       "likes": 2,
       "comments": 0
     },
@@ -22,7 +58,7 @@
       "title": "증시 급락 때 전문가도 흔들렸다…내 포트폴리오는 안전할까",
       "published_at": "2026-11-29T11:05:43Z",
       "privacy": "public",
-      "views": 1026,
+      "views": 1025,
       "likes": 2,
       "comments": 0
     },
@@ -31,7 +67,7 @@
       "title": "증시 급락 때 전문가도 눈물…당신의 포트폴리오는 안전한가",
       "published_at": "2026-11-29T03:29:55Z",
       "privacy": "public",
-      "views": 490,
+      "views": 540,
       "likes": 1,
       "comments": 0
     },
@@ -40,7 +76,7 @@
       "title": "증시 급락 때 전문가도 버텼다…당신의 포트폴리오는?",
       "published_at": "2026-11-28T17:20:04Z",
       "privacy": "public",
-      "views": 1053,
+      "views": 1055,
       "likes": 3,
       "comments": 0
     },
@@ -58,7 +94,7 @@
       "title": "주가 60% 떨어졌는데 대기업은 왜 자사주를 샀을까",
       "published_at": "2026-11-28T04:28:54Z",
       "privacy": "public",
-      "views": 1128,
+      "views": 1138,
       "likes": 6,
       "comments": 0
     },
@@ -67,7 +103,7 @@
       "title": "1년에 48% 수익난 ETF, 지금이 담을 때",
       "published_at": "2026-11-27T18:36:15Z",
       "privacy": "public",
-      "views": 1160,
+      "views": 1161,
       "likes": 3,
       "comments": 0
     },
@@ -76,7 +112,7 @@
       "title": "1년 만에 48% 오른 ETF, 지금이 사실 매수 타이밍",
       "published_at": "2026-11-27T11:34:01Z",
       "privacy": "public",
-      "views": 891,
+      "views": 892,
       "likes": 1,
       "comments": 0
     },
@@ -85,7 +121,7 @@
       "title": "K패션 주가 올라도 내 지갑은?",
       "published_at": "2026-11-27T04:45:10Z",
       "privacy": "public",
-      "views": 109,
+      "views": 111,
       "likes": 1,
       "comments": 0
     },
@@ -103,7 +139,7 @@
       "title": "주식 사는 사람 필독",
       "published_at": "2026-11-26T11:41:46Z",
       "privacy": "public",
-      "views": 207,
+      "views": 209,
       "likes": 0,
       "comments": 0
     },
@@ -130,7 +166,7 @@
       "title": "AI에 일자리 빼앗기는 직업",
       "published_at": "2026-11-25T04:25:46Z",
       "privacy": "public",
-      "views": 16,
+      "views": 17,
       "likes": 0,
       "comments": 0
     },
@@ -139,7 +175,7 @@
       "title": "당신의 랩어카운트, 손실 만회하려고 위험 종목에 몰아주고 있진 않습니까",
       "published_at": "2026-11-24T19:52:44Z",
       "privacy": "public",
-      "views": 270,
+      "views": 281,
       "likes": 1,
       "comments": 0
     },
