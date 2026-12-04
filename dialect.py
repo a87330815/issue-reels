@@ -1245,9 +1245,21 @@ def _safe_dialect(original, generated):
 
 
 def convert(script, api_key=None):
-    """표준어를 유지하고 '하지예'만 대본 전체에 최대 한 번 적용한다."""
+    """표준어를 유지하고 '하지예'만 대본 전체에 최대 한 번 적용한다.
+
+    2026-12-04부터 기본 비활성. 억양은 ElevenLabs 보이스가 내므로 대본·자막은
+    표준어로 둔다. 되살리려면 환경변수 DIALECT_ENABLED=1.
+    """
     meta = script.setdefault("meta", {})
     if meta.get("dialect_applied"):
+        return script
+
+    if os.environ.get("DIALECT_ENABLED", "0").strip() not in ("1", "true", "True"):
+        meta["dialect_applied"] = True
+        meta["dialect_policy"] = "standard_korean_only"
+        meta["dialect_count"] = 0
+        meta["dialect_scene_count"] = 0
+        print("  ✓ 사투리 변환 비활성 (표준어 유지) — 억양은 TTS 보이스가 담당")
         return script
 
     scenes = [s for s in script.get("scenes", []) if s.get("narration", "").strip()]

@@ -178,7 +178,7 @@ jobs:
           command -v ffmpeg
           command -v ffprobe
 
-      - name: 표준어 기본·하지예 최대 1회 (최종 검수)
+      - name: 표준어 유지 확인 (최종 검수)
         if: steps.gate.outputs.run == 'yes' && steps.pick.outputs.stem != ''
         env:
           STEM: ${{ steps.pick.outputs.stem }}
