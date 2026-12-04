@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T17:30:01.885439+00:00",
+  "generated_at": "2026-12-04T22:43:25.939162+00:00",
   "data_sources": [
     "insights.csv",
     "youtube_insights.json"
   ],
-  "post_count": 96,
+  "post_count": 104,
   "top_posts": [
     {
       "source": "instagram",
@@ -17,8 +17,8 @@
     {
       "source": "instagram",
       "title": "버핏의 60년 투자 기록, 핵심은 무엇일까  · 1965~2024 연평균 19.9% · 원칙 1: 이해하는 ",
-      "views": 370,
-      "saves": 3,
+      "views": 808,
+      "saves": 10,
       "shares": 2,
       "followers": 0
     },
