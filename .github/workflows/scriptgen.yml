@@ -72,11 +72,18 @@ jobs:
           done
       - name: 최종 표준어·사실오류 검수 (proofread.py)
         run: |
-          set -e
+          passed=0
           for f in out/scripts/*.json; do
             [ -f "$f" ] || continue
-            python proofread.py "$f"
+            if python proofread.py "$f"; then
+              passed=$((passed + 1))
+            else
+              echo "::warning::검수 실패 대본 격리: $(basename "$f")"
+              rm -f "$f"
+            fi
           done
+          echo "최종 검수 통과: ${passed}건"
+          [ "$passed" -gt 0 ] || { echo "::error::게시 가능한 대본이 없습니다"; exit 1; }
 
       - name: 대본 커밋
         run: |
