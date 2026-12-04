@@ -86,9 +86,17 @@ def main():
     risky_claims = (
         "다음 72% 수익은 당신 것", "당신의 20년 뒤 자산이 달라집니다",
         "포트폴리오 필수", "적금만으로는 인플레이션을 따라잡을 수 없습니다",
+        # 2026-12-04 공개물에서 발견: 의료비 이용량 차이를 상품 우열이나
+        # 가입 권유로 바꿔 말하면 보장 범위·자기부담 차이를 숨기게 된다.
+        "보장 기술이 진화", "가입 시기가 늦을수록 더 좋",
+        "4세대 상품을 선택할 기회", "4세대 상품을 선택하는 게",
     )
     if any(x in joined for x in risky_claims):
         errors.append("수익 보장·단정형 금융 표현")
+    if "의료비" in joined and "보험료" in joined and "차이" in joined:
+        errors.append("의료비와 보험료를 같은 의미로 비교")
+    if any(x in joined for x in ("엄청남", "진화했음")):
+        errors.append("공개 자막에 부적절한 구어체·인과 단정")
     if re.search(r"[A-Za-z]{8,}", joined): errors.append("영문 혼입 문장 감지")
     if len(data.get("scenes", [])) != 5: errors.append("장면 수 5개 아님")
     if errors:
