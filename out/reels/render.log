@@ -1,75 +1,75 @@
-run 47324159952 2026-12-04T11:20:24Z
+run 47325730964 2026-12-04T11:30:53Z
 
-=== 20261204_07_숫자훅 ===
-  [cover] '당신의 주식, 내년 1월에 결정된다' → "businessman anxious waiting clock tension"  (네이버: "당신의 주식, 내년 1월에 결정된다 당신의 주식, 내년 1월에 결정된다")
+=== 20261204_06_숫자훅 ===
+  [cover] '증권사 실적 60% 급락이 당신의 수익률을 망친다' → "worried investor checking phone portfolio loss"  (네이버: "증권사 실적 60% 급락이 당신의 수익률을 망친다 증권사 실적 60% 급락이 당신의 수익률을 망친다")
     [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 4/42건
+    [unsplash] 11건 후보 (부적합 1건 제외)
+    Unsplash 적합도 통과 11/41건
     ✓ cover ← Unsplash (Unsplash License)
-  [scene1] 'JTBC 인수전이 아직 끝나지 않았다' → "korean news broadcast studio empty tension"  (네이버: "당신의 주식, 내년 1월에 결정된다 JTBC 인수전이 아직 끝나지 않았다")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 29/42건
-    ✓ scene1 ← Naver (editorial)
-  [scene2] '미디어 대기업 인수 = 주가 변동' → "stock market trading screen real-time prices"  (네이버: "당신의 주식, 내년 1월에 결정된다 미디어 대기업 인수 = 주가 변동")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 8/42건
-    ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '주인이 바뀌면 주가도 바뀐다' → "portfolio smartphone investment tracking app"  (네이버: "당신의 주식, 내년 1월에 결정된다 주인이 바뀌면 주가도 바뀐다")
+  [scene1] '증권사 순익 60% 급락, 3조원 증발' → "downward trending red chart decline"  (네이버: "증권사 실적 60% 급락이 당신의 수익률을 망친다 증권사 순익 60% 급락, 3조원 증발")
     [naver] 30건 후보
     [unsplash] 12건 후보
     Unsplash 적합도 통과 4/42건
-    ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] '미디어·방송주 보유자는 필독' → "document contract signature business agreement"  (네이버: "당신의 주식, 내년 1월에 결정된다 미디어·방송주 보유자는 필독")
+    ✓ scene1 ← Unsplash (Unsplash License)
+  [scene2] '원인 1: 주식 거래 위축' → "smartphone trading screen decreasing volume"  (네이버: "증권사 실적 60% 급락이 당신의 수익률을 망친다 원인 1: 주식 거래 위축")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 8/42건
-    ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '대기업 뉴스 = 나의 자산 변동' → "investor reviewing financial documents papers desk"  (네이버: "당신의 주식, 내년 1월에 결정된다 대기업 뉴스 = 나의 자산 변동")
+    Unsplash 적합도 통과 5/42건
+    ✓ scene2 ← Unsplash (Unsplash License)
+  [scene3] '원인 2: 수수료 수익 감소' → "investor stressed selling stocks losses"  (네이버: "증권사 실적 60% 급락이 당신의 수익률을 망친다 원인 2: 수수료 수익 감소")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 4/42건
+    ✓ scene3 ← Naver (editorial)
+  [scene4] '증시 약세 → 증권사 혼란 → 투자 환경' → "busy stock trading floor multiple screens chaos"  (네이버: "증권사 실적 60% 급락이 당신의 수익률을 망친다 증시 약세 → 증권사 혼란 → 투자 환경")
     [naver] 30건 후보
     [unsplash] 12건 후보
     Unsplash 적합도 통과 10/42건
+    ✓ scene4 ← Naver (editorial)
+  [scene5] '증시 신호 : 포트폴리오 점검 시점' → "notebook pen analyzing investment portfolio spreadsheet"  (네이버: "증권사 실적 60% 급락이 당신의 수익률을 망친다 증시 신호 : 포트폴리오 점검 시점")
+    [naver] 30건 후보
+    [unsplash] 10건 후보 (부적합 2건 제외)
+    Unsplash 적합도 통과 8/40건
     ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/20261204_07_숫자훅/photos.json
+  → 6/6장 저장, 매니페스트: out/photos/20261204_06_숫자훅/photos.json
 
 총 6/6장 수집
   사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_20261204_07_숫자훅
-대본: out/scripts/20261204_07_숫자훅.json
-카드: out/cards_20261204_07_숫자훅 (7장)
+카드뉴스 7장 생성 → out/cards_20261204_06_숫자훅
+대본: out/scripts/20261204_06_숫자훅.json
+카드: out/cards_20261204_06_숫자훅 (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 2.8초  내년 1월 대기업 인수전 주가 급변동...
-  TTS [2/6] [EL·이슈남] 8.7초  지금 이 순간, 한국 미디어 그룹의 주인이 결정되지...
-  TTS [3/6] [EL·이슈남] 6.1초  중요한 건 이겁니다. 대형 미디어 기업의 소유권 변...
-  TTS [4/6] [EL·이슈남] 13.1초  지금까지 여러 금융사가 인수 의사를 제출했습니다. ...
-  TTS [5/6] [EL·이슈남] 7.5초  특히 미디어·방송 관련주를 보유 중이라면 더욱 주의...
-  TTS [6/6] [EL·이슈남] 11.9초  대기업 인수전 같은 뉴스는 작아 보이지만, 당신의 ...
+  TTS [1/6] [EL·이슈남] 3.3초  한 분기에 순익 3조원 증발 증시 약세가 본격화...
+  TTS [2/6] [EL·이슈남] 9.0초  증권사 순이익이 한 분기 만에 60% 급락했습니다....
+  TTS [3/6] [EL·이슈남] 5.6초  증권사 실적이 떨어진다는 건 뭘 의미할까요. 첫째,...
+  TTS [4/6] [EL·이슈남] 8.6초  둘째, 주가 하락으로 투자자들이 손절을 늘렸다는 뜻...
+  TTS [5/6] [EL·이슈남] 10.4초  지금 증시 약세가 계속되면 연쇄 영향이 옵니다. 증...
+  TTS [6/6] [EL·이슈남] 11.5초  결론은 이겁니다. 증권사 실적 악화는 당신의 포트폴...
 
 2) 영상 합성
-  세그먼트 [1/7] 3.3초
-  세그먼트 [2/7] 9.2초
-  세그먼트 [3/7] 6.6초
-  세그먼트 [4/7] 13.6초
-  세그먼트 [5/7] 8.0초
-  세그먼트 [6/7] 12.4초
+  세그먼트 [1/7] 3.8초
+  세그먼트 [2/7] 9.5초
+  세그먼트 [3/7] 6.1초
+  세그먼트 [4/7] 9.1초
+  세그먼트 [5/7] 10.9초
+  세그먼트 [6/7] 12.0초
   세그먼트 [7/7] 3.5초
-  ♪ BGM 믹싱 완료: soft_electronic_03.mp3
+  ♪ BGM 믹싱 완료: lofi_chill_01.mp3
 
-  ✓ 릴스 완성: out/reels/20261204_07_숫자훅.mp4
-    길이: 55.5초  /  크기: 11.0MB
+  ✓ 릴스 완성: out/reels/20261204_06_숫자훅.mp4
+    길이: 53.6초  /  크기: 10.7MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261204_07_숫자훅.jpg
--rw-r--r-- 1 runner runner 11M Dec  4 11:22 out/reels/20261204_07_숫자훅.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261204_06_숫자훅.jpg
+-rw-r--r-- 1 runner runner 11M Dec  4 11:33 out/reels/20261204_06_숫자훅.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=55.456009
+duration=53.599675
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -78,8 +78,8 @@ duration=55.456009
 설정 완료
 
 업로드 1건 (태그 reels-2026-12-04):
-  20261204_07_숫자훅.mp4  11.0MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_07.mp4
-  20261204_07_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_07.jpg
+  20261204_06_숫자훅.mp4  10.7MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_06.mp4
+  20261204_06_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_06.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -88,17 +88,17 @@ duration=55.456009
 매니페스트: /home/runner/work/issue-reels/issue-reels/out/uploaded.json
 
 완료: 성공 1건 / 실패 0건
-남은 발행 가능: 98건
+남은 발행 가능: 97건
 발행 대상: 1건
 
-── 1/1  20261204_07_숫자훅
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_07.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_07.jpg
-  캡션: 당신의 주식, 내년 1월에 결정된다
-  컨테이너: 17982870812973700
+── 1/1  20261204_06_숫자훅
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_06.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_06.jpg
+  캡션: 증권사 실적 60% 급락이 당신의 수익률을 망친다
+  컨테이너: 17982872186973700
       0초  IN_PROGRESS
-     42초  FINISHED
-  발행 완료: 18121943222089606
+     52초  FINISHED
+  발행 완료: 18134664208693144
   ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
      → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
 
@@ -109,13 +109,13 @@ duration=55.456009
 페이스북 릴스 발행 접수 완료
 {
   "success": true,
-  "video_id": "2387367282095462",
-  "post_id": "122127781269484991",
+  "video_id": "1206206212162555",
+  "post_id": "122127785001484991",
   "page_id": "1277209758815845"
 }
 {
-  "video_id": "l5wTk4iIHcM",
-  "url": "https://youtu.be/l5wTk4iIHcM",
+  "video_id": "wKv4gYAyu_0",
+  "url": "https://youtu.be/wKv4gYAyu_0",
   "privacy": "public",
-  "title": "당신의 주식, 내년 1월에 결정된다"
+  "title": "증권사 실적 60% 급락이 당신의 수익률을 망친다"
 }
