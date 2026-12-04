@@ -478,5 +478,53 @@
     "query": "notebook pen analyzing investment portfolio spreadsheet",
     "url": "https://images.unsplash.com/photo-1679119790850-161688b0417e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bm90ZWJvb2slMjBwZW4lMjBhbmFseXppbmclMjBpbnZlc3RtZW50JTIwcG9ydGZvbGlvJTIwc3ByZWFkc2hlZXR8ZW58MXwxfHx8MTc5NjM4Mzg2OXww&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/a-pen-sitting-on-top-of-a-notebook-on-a-desk-viEzuL1ouDs"
+  },
+  {
+    "time": "2026-12-04T11:39:37Z",
+    "stem": "20261204_05_숫자훅",
+    "slot": "cover",
+    "query": "businessman handshake deal contract signing",
+    "url": "https://images.unsplash.com/photo-1792488954302-2d491b4f57c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OHx8YnVzaW5lc3NtYW4lMjBoYW5kc2hha2UlMjBkZWFsJTIwY29udHJhY3QlMjBzaWduaW5nfGVufDF8MXx8fDE3OTYzODQzNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/person-signing-legal-document-on-clipboard-NFzWqzEQW5k"
+  },
+  {
+    "time": "2026-12-04T11:39:41Z",
+    "stem": "20261204_05_숫자훅",
+    "slot": "scene1",
+    "query": "korean investor analyzing stock chart on tablet",
+    "url": "https://images.unsplash.com/photo-1570323085453-bbc8c2253dc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OXx8bW9uZXklMjBzYXZpbmdzJTIwaW52ZXN0bWVudCUyMHBsYW5uaW5nJTIwZGVza3xlbnwxfDF8fHwxNzk2Mzg0MzgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/red-leather-wallet-PelGqwNR0HU"
+  },
+  {
+    "time": "2026-12-04T11:39:43Z",
+    "stem": "20261204_05_숫자훅",
+    "slot": "scene2",
+    "query": "portfolio diversification pie chart financial planning",
+    "url": "https://images.unsplash.com/photo-1740375771895-740591ff08fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8N3x8cG9ydGZvbGlvJTIwZGl2ZXJzaWZpY2F0aW9uJTIwcGllJTIwY2hhcnQlMjBmaW5hbmNpYWwlMjBwbGFubmluZ3xlbnwxfDF8fHwxNzk2Mzg0MzgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-man-sitting-on-a-bench-holding-a-piece-of-paper-S1LI6c1_qQo"
+  },
+  {
+    "time": "2026-12-04T11:39:45Z",
+    "stem": "20261204_05_숫자훅",
+    "slot": "scene3",
+    "query": "notebook pen financial planning checklist writing",
+    "url": "https://images.unsplash.com/photo-1780535393591-32c6b13bb044?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTB8fG5vdGVib29rJTIwcGVuJTIwZmluYW5jaWFsJTIwcGxhbm5pbmclMjBjaGVja2xpc3QlMjB3cml0aW5nfGVufDF8MXx8fDE3OTYzODQzODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/white-spiral-notebook-and-gold-pen-on-purple-background-LD8a-D316qE"
+  },
+  {
+    "time": "2026-12-04T11:39:47Z",
+    "stem": "20261204_05_숫자훅",
+    "slot": "scene4",
+    "query": "diverse investment portfolio different companies sectors",
+    "url": "https://images.unsplash.com/photo-1570323085428-57f05bcaee7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTF8fG1vbmV5JTIwc2F2aW5ncyUyMGludmVzdG1lbnQlMjBwbGFubmluZyUyMGRlc2t8ZW58MXwxfHx8MTc5NjM4NDM4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/assorted-color-pens-near-dollar-bills-and-zip-wallet-9h6zjagce7A"
+  },
+  {
+    "time": "2026-12-04T11:39:49Z",
+    "stem": "20261204_05_숫자훅",
+    "slot": "scene5",
+    "query": "mobile phone financial app alarm notification alert",
+    "url": "https://images.unsplash.com/photo-1621761119692-595bf443cbc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8bW9iaWxlJTIwcGhvbmUlMjBmaW5hbmNpYWwlMjBhcHAlMjBhbGFybSUyMG5vdGlmaWNhdGlvbiUyMGFsZXJ0fGVufDF8MXx8fDE3OTYzODQzODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/black-android-smartphone-on-brown-wooden-table-lmCajireIn8"
   }
 ]
