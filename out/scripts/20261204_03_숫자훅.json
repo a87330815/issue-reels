@@ -1,0 +1,61 @@
+{
+  "title": "AI 버블 꺼지자 코스피 3% 급락…당신의 포트폴리오는 안녕합니까",
+  "cover": {
+    "image": null,
+    "lines": [
+      "하루만에",
+      "<r>3%</r> 떨어진",
+      "당신 자산"
+    ],
+    "summary": "",
+    "badge": "2026.12.04",
+    "photo_query": "worried investor checking phone portfolio loss"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "오픈AI 매출 목표 미달 뉴스 하나가 증시를 뒤흔들었습니다. 6일 연속 올라가던 코스피가 단 하루 만에 3% 급락했습니다. 이는 1000만원 자산이 30만원 순식간에 사라진다는 뜻입니다.",
+      "subtitle": "목표 미달 → 3% 급락",
+      "photo_query": "downward stock chart red negative numbers"
+    },
+    {
+      "image": null,
+      "narration": "문제는 반도체입니다. AI 수익성이 불안해지자 반도체 주가가 집중 매도를 맞았습니다. 삼성전자, SK하이닉스 같은 대형주까지 한 번에 내려갔습니다.",
+      "subtitle": "AI 약세 → 반도체 동반 하락",
+      "photo_query": "semiconductor chip manufacturing factory equipment"
+    },
+    {
+      "image": null,
+      "narration": "지금 당신의 포트폴리오를 점검해야 할 시점입니다. 첫째, 반도체 비중이 30% 이상인지 확인하세요. 둘째, 최근 3개월 수익률이 15% 이상 올랐다면 차익실현을 고려하세요.",
+      "subtitle": "1. 반도체 비중 확인 2. 차익실현",
+      "photo_query": "notebook pen checklist portfolio analysis desk"
+    },
+    {
+      "image": null,
+      "narration": "AI 산업 버블이 꺼질 가능성이 커지면서 개별 기업의 실적 미달이 더 이상 개별 사건이 아닙니다. 연쇄적 하락으로 번질 수 있다는 뜻입니다. 이 패턴을 저장해두세요.",
+      "subtitle": "AI 약세 신호 저장하기",
+      "photo_query": "smartphone screen save bookmark financial alert"
+    },
+    {
+      "image": null,
+      "narration": "결론은 간단합니다. 고수익 종목일수록 고위험이라는 원칙이 증명된 것입니다. 반도체 비중을 줄이고 채권이나 고배당 주식으로 분산하는 것을 추천합니다. 나머지는 현금으로 유지해 급락할 때 담을 준비를 하세요.",
+      "subtitle": "고수익 집중 → 분산 전환",
+      "photo_query": "diverse investment portfolio bonds stocks cash allocation"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12226408",
+    "chart": null,
+    "generated_at": "2026-12-04T11:04:29.233638+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

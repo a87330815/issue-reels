@@ -1,0 +1,61 @@
+{
+  "title": "골프용품 대기업도 팔리는 세상…당신의 주식은?",
+  "cover": {
+    "image": null,
+    "lines": [
+      "3조8000억원",
+      "기업도 주인이",
+      "<r>바뀐다</r>"
+    ],
+    "summary": "",
+    "badge": "2026.12.04",
+    "photo_query": "businessman handshake deal contract signing"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "세계 3대 골프용품 브랜드 테일러메이드가 3조8000억원에 팔렸습니다. 이게 당신의 돈과 무슨 상관일까요. 바로 이런 대형 인수·합병이 늘어날수록 중소주식·개별주 투자자가 손해본다는 겁니다.",
+      "subtitle": "대기업도 팔리는 시대 당신의",
+      "photo_query": "korean investor analyzing stock chart on tablet"
+    },
+    {
+      "image": null,
+      "narration": "지금 경제가 흔들릴 때 기업들이 자기 사업을 정리하고 팔아치웁니다. 개별주에만 묶여 있던 투자자들은 그 사이에 손실을 봅니다.",
+      "subtitle": "약세장에서\n개별주 투자가 위험한 이유",
+      "photo_query": "portfolio diversification pie chart financial planning"
+    },
+    {
+      "image": null,
+      "narration": "첫째, 개별주는 한 기업의 운명에 좌우됩니다. 둘째, 대형 인수·합병 때 주가가 급락할 수 있습니다. 셋째, 여러 섹터에 분산하면 이런 리스크를 줄일 수 있습니다. 이 체크리스트 저장해두세요.",
+      "subtitle": "1. 한 기업에만 올인했나 2. 최근",
+      "photo_query": "notebook pen financial planning checklist writing"
+    },
+    {
+      "image": null,
+      "narration": "지금 같은 시기에는 개별주보다 ETF나 펀드처럼 여러 기업에 한 번에 투자하는 상품이 더 안전합니다. 한 기업이 망해도 나머지가 버팀목이 되기 때문입니다.",
+      "subtitle": "ETF·펀드 vs 개별주 분산이 생존",
+      "photo_query": "diverse investment portfolio different companies sectors"
+    },
+    {
+      "image": null,
+      "narration": "결론입니다. 당신의 계좌에 개별주만 있다면 지금이 점검할 시간입니다. 나머지는 안정적인 상품으로 옮겨 리스크를 줄이세요. 본인 상황에 맞는 분산 방법이 궁금하면 '포트폴리오' 댓글을 남겨주세요.",
+      "subtitle": "지금이 포트폴리오\n재점검할 시간입니다",
+      "photo_query": "mobile phone financial app alarm notification alert"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12226401",
+    "chart": null,
+    "generated_at": "2026-12-04T11:04:49.780821+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

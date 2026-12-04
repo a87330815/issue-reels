@@ -1,0 +1,61 @@
+{
+  "title": "재테크 강의 200원짜리가 1억원? 한국인도 같은 함정 빠진다",
+  "cover": {
+    "image": null,
+    "lines": [
+      "200원짜리 강의가",
+      "<r>1억원</r>으로",
+      "둔갑하는 방법"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "person looking at phone skeptical confused expression"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 모르면 당신도 같은 피해를 볼 수 있습니다. 중국에서 적발된 사건인데, 한국의 재테크 강의도 거의 똑같은 구조로 돈을 걷어가고 있습니다.",
+      "subtitle": "중국 인플루언서 사건의 구조",
+      "photo_query": "lecture hall seminar business presentation crowd"
+    },
+    {
+      "image": null,
+      "narration": "이들의 수법은 간단합니다. 첫째, 저가 광고로 사람을 모읍니다. '부자 되는 비결 강의 200원'처럼요.",
+      "subtitle": "1단계: 저가 광고로 유입",
+      "photo_query": "mobile phone advertising banner social media"
+    },
+    {
+      "image": null,
+      "narration": "둘째, 강의 도중에 고액 상품으로 유도합니다. '이 비법은 프리미엄 과정에만 있습니다. 1억원 투자로 100배 수익'이라며요. 이 단계에서 꼭 저장해두세요.",
+      "subtitle": "2단계: 고액 상품 판매로 전환",
+      "photo_query": "credit card payment korean won transaction"
+    },
+    {
+      "image": null,
+      "narration": "한국도 마찬가지입니다. 유명 유튜버·인플루언서의 '부자 되는 법' 강의, 투자 커뮤니티 가입비, 시크릿 과정 수강료 등 거의 모두 이 구조입니다.",
+      "subtitle": "한국 재테크 강의도 동일 구조",
+      "photo_query": "korean won bills cash payment hands"
+    },
+    {
+      "image": null,
+      "narration": "진짜 돈을 버는 사람들은 절대 돈을 받고 그 비법을 가르치지 않습니다. 왜냐면 본인이 그 돈으로 더 큰 수익을 얻기 때문입니다. 당신이 비법을 배우는 순간, 그 강사는 당신의 돈을 버는 것이지, 당신이 버는 게 아닙니다.",
+      "subtitle": "부자는 절대 비법을 팔지 않습니다",
+      "photo_query": "notebook pen financial planning desk writing"
+    }
+  ],
+  "meta": {
+    "format": "오해정정",
+    "source": "네이버 뉴스",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147964",
+    "chart": null,
+    "generated_at": "2026-12-04T11:04:09.326015+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

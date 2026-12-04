@@ -1,0 +1,61 @@
+{
+  "title": "증권사 실적 60% 급락이 당신의 수익률을 망친다",
+  "cover": {
+    "image": null,
+    "lines": [
+      "한 분기에",
+      "순익 <r>3조원</r> 증발",
+      "증시 약세가 본격화"
+    ],
+    "summary": "",
+    "badge": "2026년 3분기",
+    "photo_query": "worried investor checking phone portfolio loss"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "증권사 순이익이 한 분기 만에 60% 급락했습니다. 3조원 넘게 사라졌다는 뜻입니다. 증시가 약해지니 증권사가 먼저 흔들리고 있습니다.",
+      "subtitle": "증권사 순익 60% 급락, 3조원 증발",
+      "photo_query": "downward trending red chart decline"
+    },
+    {
+      "image": null,
+      "narration": "증권사 실적이 떨어진다는 건 뭘 의미할까요. 첫째, 주식 거래량이 줄어들었다는 겁니다.",
+      "subtitle": "원인 1: 주식 거래 위축",
+      "photo_query": "smartphone trading screen decreasing volume"
+    },
+    {
+      "image": null,
+      "narration": "둘째, 주가 하락으로 투자자들이 손절을 늘렸다는 뜻입니다. 증권사는 거래 수수료로 버는데, 거래가 줄면 수수료도 줄어듭니다.",
+      "subtitle": "원인 2: 수수료 수익 감소",
+      "photo_query": "investor stressed selling stocks losses"
+    },
+    {
+      "image": null,
+      "narration": "지금 증시 약세가 계속되면 연쇄 영향이 옵니다. 증권사가 혼란스러워지면 투자 상담, MTS 시스템, 정보 서비스 품질까지 떨어질 수 있습니다. 이 조건 체크해두세요.",
+      "subtitle": "증시 약세 → 증권사 혼란 → 투자 환경",
+      "photo_query": "busy stock trading floor multiple screens chaos"
+    },
+    {
+      "image": null,
+      "narration": "결론은 이겁니다. 증권사 실적 악화는 당신의 포트폴리오가 약세장에 노출됐다는 신호입니다. 지금이 현금 비중을 높이고 손해 보는 종목을 정리할 타이밍인지 확인해야 합니다.",
+      "subtitle": "증시 신호 : 포트폴리오 점검 시점",
+      "photo_query": "notebook pen analyzing investment portfolio spreadsheet"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12226399",
+    "chart": null,
+    "generated_at": "2026-12-04T11:04:58.999402+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

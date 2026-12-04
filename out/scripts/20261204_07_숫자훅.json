@@ -1,0 +1,61 @@
+{
+  "title": "당신의 주식, 내년 1월에 결정된다",
+  "cover": {
+    "image": null,
+    "lines": [
+      "내년 1월",
+      "대기업 인수전",
+      "<r>주가</r> 급변동"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "businessman anxious waiting clock tension"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 이 순간, 한국 미디어 그룹의 주인이 결정되지 않은 상태입니다. JTBC 회생절차 진행 중이고, 내년 1월까지 입찰이 계속됩니다.",
+      "subtitle": "JTBC 인수전이 아직 끝나지 않았다",
+      "photo_query": "korean news broadcast studio empty tension"
+    },
+    {
+      "image": null,
+      "narration": "중요한 건 이겁니다. 대형 미디어 기업의 소유권 변화는 주식 시장에 직접 영향을 줍니다.",
+      "subtitle": "미디어 대기업 인수 = 주가 변동",
+      "photo_query": "stock market trading screen real-time prices"
+    },
+    {
+      "image": null,
+      "narration": "지금까지 여러 금융사가 인수 의사를 제출했습니다. 최종 주인이 누가 되느냐에 따라 계열사 주식들이 오르거나 내릴 수 있습니다. 이 결과를 모르고 사놓으면 손해 볼 수 있다는 뜻입니다. 지금 이 뉴스 저장해두세요.",
+      "subtitle": "주인이 바뀌면 주가도 바뀐다",
+      "photo_query": "portfolio smartphone investment tracking app"
+    },
+    {
+      "image": null,
+      "narration": "특히 미디어·방송 관련주를 보유 중이라면 더욱 주의해야 합니다. 최종 발표는 내년 1월. 그때까지 뉴스를 놓치지 마세요.",
+      "subtitle": "미디어·방송주 보유자는 필독",
+      "photo_query": "document contract signature business agreement"
+    },
+    {
+      "image": null,
+      "narration": "대기업 인수전 같은 뉴스는 작아 보이지만, 당신의 포트폴리오에 직결됩니다. 주식을 사고 있다면 이런 변수들을 항상 체크해야 합니다. 모르고 넘어가면 나중에 후회하게 된다는 거죠.",
+      "subtitle": "대기업 뉴스 = 나의 자산 변동",
+      "photo_query": "investor reviewing financial documents papers desk"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12226393",
+    "chart": null,
+    "generated_at": "2026-12-04T11:05:08.594411+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

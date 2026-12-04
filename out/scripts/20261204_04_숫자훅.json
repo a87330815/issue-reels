@@ -1,0 +1,61 @@
+{
+  "title": "주식 거래량 연중 최저…당신의 자산은 안전합니까",
+  "cover": {
+    "image": null,
+    "lines": [
+      "거래량이",
+      "연중 최저인데",
+      "지금이 사기일까"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "worried investor checking phone portfolio loss"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난 4월 수준까지 떨어진 코스피. 하지만 더 심각한 신호가 있습니다. 거래량이 연중 최저를 기록했습니다. 이것이 당신 자산에 무엇을 의미하는지 알아야 합니다.",
+      "subtitle": "코스피 5000선 하락 + 거래량 연중",
+      "photo_query": "downward stock chart red decline desktop"
+    },
+    {
+      "image": null,
+      "narration": "거래량이 적다는 것은 사고팔려는 사람이 적다는 뜻입니다. 가격이 얼어붙는 거죠.",
+      "subtitle": "거래량 ↓ = 가격 움직임 ↑",
+      "photo_query": "frozen trading screen candlestick chart stagnant"
+    },
+    {
+      "image": null,
+      "narration": "특히 반도체 같은 대형주를 뺀 중소형주는 더 심합니다. 나머지 종목들은 사실상 사고팔 수도 없는 상태입니다. 이 조건을 꼭 확인해두세요.",
+      "subtitle": "반도체만 버티고 중소형주는 거래 불가",
+      "photo_query": "portfolio diversification small cap stocks falling"
+    },
+    {
+      "image": null,
+      "narration": "지금 주식을 보유 중이라면 세 가지를 점검하세요. 첫째, 반도체 대형주 한두 개만 들고 있지는 않은지. 둘째, 중소형주는 몇 퍼센트나 편중되어 있는지. 셋째, 지금 필요한 돈이면 아예 꺼내야 하는 건 아닌지.",
+      "subtitle": "지금 확인할 3가지 체크리스트",
+      "photo_query": "notebook pen financial planning checklist writing"
+    },
+    {
+      "image": null,
+      "narration": "거래량이 돌아올 때까지 기다리는 것도 방법이지만, 현금이 필요하면 무리해서 팔아야 합니다. 당신의 자산이 얼마나 묶여 있는지, 지금 바로 확인해두세요.",
+      "subtitle": "현금 필요 여부에 따라 행동이 달라집니다",
+      "photo_query": "cash money korean won bills hand holding"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12226402",
+    "chart": null,
+    "generated_at": "2026-12-04T11:04:38.745461+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
