@@ -382,5 +382,53 @@
     "query": "document checklist insurance policy renewal form",
     "url": "https://images.unsplash.com/photo-1778113048525-387745cbbc6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8ZG9jdW1lbnQlMjBjaGVja2xpc3QlMjBpbnN1cmFuY2UlMjBwb2xpY3klMjByZW5ld2FsJTIwZm9ybXxlbnwxfDF8fHwxNzk2MzU1NTU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/a-blank-form-with-a-pencil-on-a-notebook-UhQCX3gAHCI"
+  },
+  {
+    "time": "2026-12-04T11:20:27Z",
+    "stem": "20261204_07_숫자훅",
+    "slot": "cover",
+    "query": "businessman anxious waiting clock tension",
+    "url": "https://images.unsplash.com/photo-1567564675259-6c6268b64236?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8YnVzaW5lc3NtYW4lMjBhbnhpb3VzJTIwd2FpdGluZyUyMGNsb2NrJTIwdGVuc2lvbnxlbnwxfDF8fHwxNzk2MzgzMjI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/round-black-and-white-analog-wall-clock-in-front-of-man-URkqBy5EuPg"
+  },
+  {
+    "time": "2026-12-04T11:20:31Z",
+    "stem": "20261204_07_숫자훅",
+    "slot": "scene1",
+    "query": "korean news broadcast studio empty tension",
+    "url": "http://imgnews.naver.net/image/5552/2022/12/21/0000008173_002_20221221070202503.png",
+    "page": "http://imgnews.naver.net/image/5552/2022/12/21/0000008173_002_20221221070202503.png"
+  },
+  {
+    "time": "2026-12-04T11:20:33Z",
+    "stem": "20261204_07_숫자훅",
+    "slot": "scene2",
+    "query": "stock market trading screen real-time prices",
+    "url": "https://images.unsplash.com/photo-1742076553114-cfd4f27de46f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8N3x8c3RvY2slMjBtYXJrZXQlMjB0cmFkaW5nJTIwc2NyZWVuJTIwcmVhbC10aW1lJTIwcHJpY2VzfGVufDF8MXx8fDE3OTYzODMyMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/laptop-displays-a-stock-market-trading-chart-jW7C-KidYi0"
+  },
+  {
+    "time": "2026-12-04T11:20:35Z",
+    "stem": "20261204_07_숫자훅",
+    "slot": "scene3",
+    "query": "portfolio smartphone investment tracking app",
+    "url": "https://images.unsplash.com/photo-1613442301287-4fa478efd9ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8cG9ydGZvbGlvJTIwc21hcnRwaG9uZSUyMGludmVzdG1lbnQlMjB0cmFja2luZyUyMGFwcHxlbnwxfDF8fHwxNzk2MzgzMjM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/black-samsung-android-smartphone-on-brown-wooden-table-3E0vZsFPdCk"
+  },
+  {
+    "time": "2026-12-04T11:20:37Z",
+    "stem": "20261204_07_숫자훅",
+    "slot": "scene4",
+    "query": "document contract signature business agreement",
+    "url": "https://images.unsplash.com/photo-1764231467848-dc20e066cde2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8N3x8ZG9jdW1lbnQlMjBjb250cmFjdCUyMHNpZ25hdHVyZSUyMGJ1c2luZXNzJTIwYWdyZWVtZW50fGVufDF8MXx8fDE3OTYzODMyMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hand-writing-on-paper-with-euro-banknotes-and-dollar-bills-VBFvthpCovw"
+  },
+  {
+    "time": "2026-12-04T11:20:39Z",
+    "stem": "20261204_07_숫자훅",
+    "slot": "scene5",
+    "query": "investor reviewing financial documents papers desk",
+    "url": "https://images.unsplash.com/photo-1764231467852-b609a742e082?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8aW52ZXN0b3IlMjByZXZpZXdpbmclMjBmaW5hbmNpYWwlMjBkb2N1bWVudHMlMjBwYXBlcnMlMjBkZXNrfGVufDF8MXx8fDE3OTYzODMyMzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hands-signing-a-document-on-a-desk-WTgGFO_gGW8"
   }
 ]
