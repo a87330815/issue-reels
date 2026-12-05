@@ -2,6 +2,7 @@
 """Final Korean copy gate for generated short-form scripts."""
 import json, re, sys
 from pathlib import Path
+from urllib.parse import urlparse
 
 REPLACEMENTS = {
     "안자가 사인": "안전 자산",
@@ -78,8 +79,18 @@ def main():
     # 수치·수익률·환율·지수 주장은 원문 URL까지 추적돼야 공개할 수 있다.
     # 매체명만 적힌 대본은 실제 기사와 숫자를 대조할 수 없으므로 발행을 막는다.
     meta = data.get("meta") or {}
+    source_url = meta.get("source_url", "")
     if re.search(r"\d", joined) and not meta.get("source_url"):
         errors.append("수치 주장 원문 URL 없음")
+    # 포인트데일리의 운세 페이지가 금융 기사로 오인돼 실제 릴스로 발행된
+    # 재발 사례가 있었다. 금융 대본은 운세·점술 출처를 근거로 사용할 수 없다.
+    source_host = urlparse(source_url).netloc.lower()
+    finance_categories = {"재테크", "경제·돈", "보험·연금", "저축·투자"}
+    if (meta.get("category") in finance_categories
+            and source_host.endswith("pointdaily.co.kr")):
+        errors.append("금융 대본에 검증 불가 운세 출처 사용")
+    if any(x in joined for x in ("월급의 10%를 먼저 떼어 같은 상품에 계속 넣기",)):
+        errors.append("개인 상황을 무시한 단정형 금융 실행 지시")
     # 실제 발행물에서 발견된 산술·과장형 문구는 자동 교정하지 않고 차단한다.
     if "1500만원" in joined and "3750원" in joined:
         errors.append("적금 이자 계산 오류")
