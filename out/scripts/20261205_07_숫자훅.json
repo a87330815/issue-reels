@@ -1,0 +1,61 @@
+{
+  "title": "금 30%, 은 60% 폭락했는데 왜 아무도 말 안 해요?",
+  "cover": {
+    "image": null,
+    "lines": [
+      "금·은·구리 60%까지",
+      "<r>폭락</r>했는데",
+      "당신 자산은?"
+    ],
+    "summary": "",
+    "badge": "2026.12.05",
+    "photo_query": "worried investor checking phone portfolio loss"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "올해 초 하늘 높이 올랐던 금과 은이 급락했습니다. 금은 고점 대비 30% 떨어졌고, 은은 무려 60% 추락했습니다. 원자재 ETF에 투자한 사람들의 손실이 심각한 상황입니다.",
+      "subtitle": "금 30% ↓ 은 60% ↓ 원자재 급락",
+      "photo_query": "downward chart red graph loss indicator"
+    },
+    {
+      "image": null,
+      "narration": "1단계: 본인이 가진 원자재 ETF를 확인하세요. 금 관련, 은 관련, 구리 관련 상품이 있는지 살펴봅시다.",
+      "subtitle": "1단계 | 보유 중인 원자재ETF 체크",
+      "photo_query": "smartphone trading app screen portfolio holdings"
+    },
+    {
+      "image": null,
+      "narration": "2단계: 각 상품별 손실률을 계산하세요. 고점에 매수했다면 손실이 50% 이상일 가능성이 높습니다. 이 조건 까먹기 전에 저장해두세요.",
+      "subtitle": "2단계 | 고점 대비 손실률 계산",
+      "photo_query": "calculator notebook financial planning workspace"
+    },
+    {
+      "image": null,
+      "narration": "3단계가 가장 중요합니다. 반등 시기가 상품마다 다릅니다. 금은 천천히 회복하는 추세지만, 은과 구리는 변동성이 큽니다. 무작정 기다리지 말고 시장 신호를 읽어야 합니다.",
+      "subtitle": "3단계 | 반등 시기는 상품마다 다름",
+      "photo_query": "economic calendar market data newspaper analysis"
+    },
+    {
+      "image": null,
+      "narration": "지금 선택은 두 가지입니다. 첫째, 손절매하고 다른 자산으로 재배치하기. 둘째, 평균단가를 낮춰 추가 매수하기. 본인 자산 규모와 위험 선호도에 따라 결정하세요. 이 판단을 저장해두고 나중에 꼭 실행하세요.",
+      "subtitle": "손절매 vs 추가 매수 선택의 순간",
+      "photo_query": "hands writing investment decision plan paper"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12226462",
+    "chart": null,
+    "generated_at": "2026-12-05T13:17:39.271348+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

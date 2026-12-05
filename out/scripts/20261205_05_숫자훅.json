@@ -1,46 +1,47 @@
 {
-  "title": "증권사 직원도 충격…3개월 만에 순익 60% 사라진 이유",
+  "title": "비트코인 반토막 났을 때 사람들이 한 실수",
   "cover": {
     "image": null,
     "lines": [
-      "3개월 만에",
-      "순익 <r>60%</r> 날렸다",
-      "증권사는 왜?"
+      "비트코인",
+      "<r>반토막</r>",
+      "그 돈은",
+      "어디로 갔나요?"
     ],
     "summary": "",
     "badge": "재테크",
-    "photo_query": "worried investor checking phone portfolio loss"
+    "photo_query": "person looking at phone screen worried concerned face"
   },
   "scenes": [
     {
       "image": null,
-      "narration": "지난 2분기 증권사들의 순이익은 5.2조원이었습니다. 그런데 3분기에는 2.1조원으로 떨어졌습니다. 불과 석 달 만에 60% 줄어든 겁니다.",
-      "subtitle": "2분기 5.2조 → 3분기 2.1조",
-      "photo_query": "downward chart arrow financial decline graph"
+      "narration": "비트코인이 반토막 났을 때 가장 많은 사람이 한 실수가 있습니다. 바로 급등할 때만 사고 급락할 때 패닉 매도하는 겁니다.",
+      "subtitle": "급등할 때 사고 급락할 때 판다",
+      "photo_query": "bitcoin price chart volatility fluctuation red green"
     },
     {
       "image": null,
-      "narration": "원인은 간단합니다. 코스피가 20% 하락하면서 주식 거래대금이 40%나 줄었기 때문입니다.",
-      "subtitle": "코스피 20% ↓, 거래대금 40% ↓",
-      "photo_query": "stock market numbers declining red candles"
+      "narration": "투자 초보자들이 모르는 사실이 있습니다. 큰 손실은 가격 하락이 아니라 나쁜 타이밍에 파는 것에서 나옵니다.",
+      "subtitle": "손실은 가격 하락이 아니라 판매 타이밍",
+      "photo_query": "investor hand selling trading on phone app"
     },
     {
       "image": null,
-      "narration": "증권사는 고객이 주식을 살 때마다 수수료를 받습니다. 거래가 줄면 그 수수료도 40% 급감합니다. 이게 증권사 수익을 직격탄으로 맞힌 겁니다.",
-      "subtitle": "수탁수수료 40% 감소 직격탄",
-      "photo_query": "hand trading stocks mobile investment application"
+      "narration": "비트코인 같은 고변동성 자산에 투자했다면 이것을 꼭 확인해두세요. 한 번에 잃을 수 있는 금액이 얼마인지, 그리고 그 손실을 견딜 수 있는지 말입니다.",
+      "subtitle": "최대 손실액을 미리 정해두세요",
+      "photo_query": "notebook pen financial planning calculation budget"
     },
     {
       "image": null,
-      "narration": "문제는 4분기에 들어서도 위축세가 계속되고 있다는 겁니다. 국고채 담합 과징금까지 나오면서 증권사 실적은 앞으로도 쉽지 않을 것 같습니다.",
-      "subtitle": "4분기도 위축세 지속 중",
-      "photo_query": "korean won bills financial documents stacked papers"
+      "narration": "많은 투자자들이 '언젠가 올라갈 것 같아'라는 막연한 기대로 버티다가, 급락 소식을 보고 순간적으로 판매합니다. 이게 가장 큰 손해를 만드는 습관입니다.",
+      "subtitle": "소식에 흔들리지 않는 계획이 필요합니다",
+      "photo_query": "news notification alert on smartphone screen"
     },
     {
       "image": null,
-      "narration": "결국 주식 시장이 움직이지 않으면 증권사도 수익을 못 만듭니다. 당신이 투자하는 돈은 어디로 흘러가고 있는지, 지금이 사실 묻을 시기가 아니라는 뜻입니다.",
-      "subtitle": "시장 위축 = 금융사 수익 감소",
-      "photo_query": "person thinking at desk with investment documents"
+      "narration": "지금 당신의 투자 포트폴리오가 반토막 났다면, 먼저 물어보세요. '이 금액을 잃을 각오로 샀나', '애초에 계획된 손실인가'. 그 다음이 판단할 때입니다. 이 원칙을 저장해두고 나중에 패닉 올 때 꺼내보세요.",
+      "subtitle": "계획 없는 투자는 도박입니다",
+      "photo_query": "wallet empty hands financial loss concern"
     }
   ],
   "meta": {
@@ -48,9 +49,9 @@
     "source": "매경 재테크",
     "category": "재테크",
     "attribution": "",
-    "source_url": "https://www.mk.co.kr/news/stock/12226639",
+    "source_url": "https://www.mk.co.kr/news/stock/12226212",
     "chart": null,
-    "generated_at": "2026-12-05T03:40:36.339096+00:00",
+    "generated_at": "2026-12-05T13:17:19.983734+00:00",
     "dialect_applied": true,
     "dialect_policy": "standard_korean_only",
     "dialect_count": 0,

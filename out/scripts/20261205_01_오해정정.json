@@ -1,0 +1,62 @@
+{
+  "title": "57세인데 퇴직연금 포기했다면 손해",
+  "cover": {
+    "image": null,
+    "lines": [
+      "퇴직연금",
+      "<r>세제 혜택</r>",
+      "모르고 넘어가면",
+      "수백만원 손해"
+    ],
+    "summary": "",
+    "badge": "11월 발간",
+    "photo_query": "worried middle aged man korean office desk documents"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "57세 직장인들이 가장 많이 하는 실수는 퇴직연금을 세금 대책으로 생각하지 않는 것입니다. 금감원이 2026 퇴직연금 가이드북을 발간한 이유도 여기 있습니다.",
+      "subtitle": "퇴직연금이 단순 저축이 아닙니다",
+      "photo_query": "korean government pension document guidebook 2026"
+    },
+    {
+      "image": null,
+      "narration": "퇴직연금은 세 가지 세제 혜택이 있습니다. 첫째, 적립금에 붙은 이자·배당금이 세금 없이 불어납니다.",
+      "subtitle": "1. 운용 이익 100% 비과세",
+      "photo_query": "investment growth chart arrows upward increasing"
+    },
+    {
+      "image": null,
+      "narration": "둘째, 퇴직금을 연금으로 나눠 받으면 세율이 절반 이상 내려갑니다. 일시금 최고 40%인데, 연금은 10~20%만 세금을 냅니다.",
+      "subtitle": "2. 연금 수령 시 세율 50% 이상",
+      "photo_query": "tax calculation percentage money korean won bills"
+    },
+    {
+      "image": null,
+      "narration": "셋째, 연금 계좌에 적립할 때도 소득공제를 받습니다. 월 300만원 월급이라면 추가 세금 감면까지 가능합니다. 이 조건을 까먹기 전에 저장해두세요.",
+      "subtitle": "3. 적립 단계 소득공제 혜택",
+      "photo_query": "korean bank account passbook pension statement"
+    },
+    {
+      "image": null,
+      "narration": "퇴직금을 그냥 받으면 세금만 더 내고, 연금 계좌로 옮기면 운용·수령·적립 단계에서 계속 절세합니다. 본인이 받을 퇴직금이 얼마인지, 세제 혜택으로 얼마나 아낄 수 있는지 아직 확인 안 했다면 지금이 적기입니다.",
+      "subtitle": "세 단계 절세가 모여 수백만원 절약",
+      "photo_query": "korean man calculator notebook planning financial future"
+    }
+  ],
+  "meta": {
+    "format": "오해정정",
+    "source": "네이버 뉴스",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.fnnews.com/news/202612041419576781",
+    "chart": null,
+    "generated_at": "2026-12-05T13:16:31.316225+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

@@ -1,46 +1,46 @@
 {
-  "title": "금 30% 떨어졌는데 왜 안 사나요",
+  "title": "AI 보안주 일주일 134% 폭등…당신의 포트폴리오는 뒤처졌나",
   "cover": {
     "image": null,
     "lines": [
-      "금 30% 폭락했는데",
-      "지금 사면",
-      "<r>손해</r>일까요"
+      "일주일 새",
+      "<r>134%</r> 폭등한",
+      "보안주를 놓쳤다면"
     ],
     "summary": "",
-    "badge": "재테크",
-    "photo_query": "worried investor checking phone portfolio loss"
+    "badge": "2026.12.05",
+    "photo_query": "person shocked surprised looking at phone screen worried"
   },
   "scenes": [
     {
       "image": null,
-      "narration": "올해 초 금값이 급등했다가 지금은 고점 대비 30% 떨어졌습니다. 은은 60% 폭락했습니다. 원자재 ETF에 투자한 사람들이 큰 손실을 입고 있습니다.",
-      "subtitle": "금 30% 은 60% 폭락",
-      "photo_query": "precious metals gold silver bars stacked"
+      "narration": "지난주 미국 정부가 차세대 암호체계 전환을 권고하면서, 네트워크 보안업체 엑스게이트가 단 7일 만에 134% 폭등했습니다. 같은 기간 코스피는 겨우 1% 올랐습니다.",
+      "subtitle": "보안주 134% vs 코스피 1% 상승",
+      "photo_query": "stock market chart green candlesticks rapid uptrend"
     },
     {
       "image": null,
-      "narration": "문제는 여기입니다. 같은 원자재인데 금과 은의 반등 시기가 다릅니다.",
-      "subtitle": "같은 원자재, 반등 타이밍이 다르다",
-      "photo_query": "comparison chart two lines diverging trends"
+      "narration": "AI 해킹 피해가 급증하면서 보안이 투자의 핵심 키워드가 됐습니다. 미국이 양자 컴퓨팅 시대 대비를 선언한 것이 신호탄입니다.",
+      "subtitle": "AI 위협 → 보안 수요 급증",
+      "photo_query": "cybersecurity lock shield digital protection network"
     },
     {
       "image": null,
-      "narration": "금은 긴 호흡으로 천천히 올라오는 추세입니다. 반면 은은 단기 변동성이 커서 반등이 빠를 수 있습니다. 구리는 또 다른 패턴을 보입니다.",
-      "subtitle": "금: 느린 상승 / 은: 급변동 /",
-      "photo_query": "trader analyzing multiple commodity price charts simultaneously"
+      "narration": "문제는 여기입니다. 보안주들은 현재 아직 적자 상태지만, 주가만 선반영돼 버렸습니다. 실적 개선 전에 주가가 이미 많이 올랐다는 뜻입니다. 나중에 사면 수익률이 훨씬 낮을 수 있습니다.",
+      "subtitle": "주가는 올랐는데 실적은 아직 적자",
+      "photo_query": "financial report red numbers loss negative earnings"
     },
     {
       "image": null,
-      "narration": "지금 사는 것이 저가 매수일지, 아직 더 떨어질지는 아무도 모릅니다. 중요한 것은 당신이 어느 원자재에 베팅했느냐입니다. 이 조건을 무시하고 사면 또 손해 봅니다.",
-      "subtitle": "원자재마다 반등 사이클이 다르다",
-      "photo_query": "person holding wallet uncertain empty pockets"
+      "narration": "지금 보안 테마에 관심이 생겼다면, 세 가지를 먼저 체크해야 합니다. 첫째, 이미 오른 종목인지 확인하세요. 둘째, 적자 종목은 위험도가 높습니다. 셋째, 미국 정부 정책이 언제까지 이어질지 불확실합니다.",
+      "subtitle": "투자 전 확인할 세 가지",
+      "photo_query": "checklist notepad pen business planning desk"
     },
     {
       "image": null,
-      "narration": "원자재 ETF는 단순한 가격 하락이 아니라, 각 상품마다 다른 복구 속도를 가지고 있습니다. 현물 금리, 수급, 경제 지표가 모두 다르게 작동하기 때문입니다. 당신의 포트폴리오에 원자재가 얼마나 들어가 있으며, 그것이 금인지 은인지 구리인지 정확히 아십니까. 지금이 사기 좋은 타이밍인지, 아직 기다려야 할 타이밍인지 판단하려면 먼저 무엇을 샀는지부터 확인해야 합니다.",
-      "subtitle": "당신의 원자재 ETF는 무엇입니까",
-      "photo_query": "person at desk reviewing investment statements documents"
+      "narration": "한 가지 현실입니다. 대부분의 개인투자자는 뉴스 나올 때 이미 늦습니다. 큰 수익을 노리기보다 내 포트폴리오가 얼마나 분산돼 있는지, 보안·AI·금리 중 어디에 쏠려 있는지 점검하는 게 먼저입니다.",
+      "subtitle": "뉴스 나올 땐 이미 늦다",
+      "photo_query": "portfolio diversification multiple investment categories pie chart"
     }
   ],
   "meta": {
@@ -48,9 +48,9 @@
     "source": "매경 재테크",
     "category": "재테크",
     "attribution": "",
-    "source_url": "https://www.mk.co.kr/news/stock/12226462",
+    "source_url": "https://www.mk.co.kr/news/stock/12226879",
     "chart": null,
-    "generated_at": "2026-12-05T03:40:05.464065+00:00",
+    "generated_at": "2026-12-05T13:17:01.227809+00:00",
     "dialect_applied": true,
     "dialect_policy": "standard_korean_only",
     "dialect_count": 0,

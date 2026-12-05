@@ -1,0 +1,61 @@
+{
+  "title": "美증시 23시간 거래…한국 투자자의 기회와 함정",
+  "cover": {
+    "image": null,
+    "lines": [
+      "美증시가",
+      "23시간 거래 된다",
+      "<r>낮 11시부터</r>"
+    ],
+    "summary": "",
+    "badge": "12월 6일 시행",
+    "photo_query": "person checking phone early morning bedroom window sunrise"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 안 하면 10년 뒤에 후회한다. 미국 증권거래소들이 12월 6일부터 야간거래를 시작합니다. 거래 시간이 하루 23시간으로 늘어나는 것입니다.",
+      "subtitle": "미국 증시 야간거래 도입 12월 6일부터",
+      "photo_query": "calendar desk December date 6th circled"
+    },
+    {
+      "image": null,
+      "narration": "지금까지는 미국 거래 시간이 한국 밤 11시 반부터 새벽 6시 반이었습니다. 그런데 이제 한국 낮 11시부터 거래할 수 있습니다.",
+      "subtitle": "기존: 밤 11시 반~새벽 6시 반",
+      "photo_query": "korean clock wall showing 11am daytime window bright"
+    },
+    {
+      "image": null,
+      "narration": "일하다가 점심시간에 미국 주식을 사고팔 수 있다는 뜻입니다. 직장 다니면서 미국 투자를 훨씬 쉽게 할 수 있게 되는 거죠. 이 조건 까먹기 전에 저장해두세요.",
+      "subtitle": "직장 다니면서 실시간 거래 가능 일과",
+      "photo_query": "office worker at desk lunch break holding smartphone"
+    },
+    {
+      "image": null,
+      "narration": "다만 주의할 점이 있습니다. 야간거래는 거래량이 적어서 호가 스프레드가 넓습니다. 사고팔 때 손실이 더 클 수 있다는 뜻입니다.",
+      "subtitle": "야간거래 주의사항 거래량 적음 = 손실",
+      "photo_query": "stock chart graph spread wide bid ask prices"
+    },
+    {
+      "image": null,
+      "narration": "결론은 이겁니다. 낮 거래 시간에 사고 밤에 파는 식으로 거래 기회는 늘어났지만, 그만큼 조심해야 한다는 뜻입니다. 나는 미국 주식에 얼마나 투자하고 있고, 야간거래로 얻을 수 있는 게 정말 있을지 점검해보세요.",
+      "subtitle": "기회 증가 = 위험도 증가 신중한 거래",
+      "photo_query": "investor thinking decision making notepad analysis"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12226831",
+    "chart": null,
+    "generated_at": "2026-12-05T13:17:11.774543+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
