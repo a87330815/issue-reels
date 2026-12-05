@@ -1,19 +1,37 @@
 {
-  "generated_at": "2026-12-04T22:38:02.543606+00:00",
+  "generated_at": "2026-12-05T22:23:56.332750+00:00",
   "channel": {
     "channel_id": "UCLtQFtfFE1KE7Ed5pVCbscQ",
     "title": "쫌봐봐",
     "subscribers": 5,
-    "videos": 19,
-    "views": 9391
+    "videos": 21,
+    "views": 9804
   },
   "recent_videos": [
+    {
+      "video_id": "SSmILDxhb7A",
+      "title": "200조 자산가가 맥도날드에서 3달러 아침식사한 이유",
+      "published_at": "2026-12-05T11:18:19Z",
+      "privacy": "public",
+      "views": 423,
+      "likes": 3,
+      "comments": 0
+    },
+    {
+      "video_id": "CMCqwCFTGyA",
+      "title": "재테크 관심 많은데 왜 자산은 안 늘까",
+      "published_at": "2026-12-05T03:58:36Z",
+      "privacy": "public",
+      "views": 138,
+      "likes": 0,
+      "comments": 0
+    },
     {
       "video_id": "RuxF74Df4LQ",
       "title": "골프용품 대기업도 팔리는 세상…당신의 주식은?",
       "published_at": "2026-12-04T11:43:54Z",
       "privacy": "public",
-      "views": 232,
+      "views": 246,
       "likes": 0,
       "comments": 0
     },
@@ -22,7 +40,7 @@
       "title": "증권사 실적 60% 급락이 당신의 수익률을 망친다",
       "published_at": "2026-12-04T11:35:11Z",
       "privacy": "public",
-      "views": 92,
+      "views": 132,
       "likes": 0,
       "comments": 0
     },
@@ -31,7 +49,7 @@
       "title": "실손보험 세대별 의료비 차이",
       "published_at": "2026-12-04T06:17:10Z",
       "privacy": "public",
-      "views": 26,
+      "views": 29,
       "likes": 0,
       "comments": 0
     },
@@ -40,7 +58,7 @@
       "title": "증안펀드 vs 적금, 지금 뭐 사야 할까",
       "published_at": "2026-11-30T03:53:21Z",
       "privacy": "public",
-      "views": 16,
+      "views": 18,
       "likes": 0,
       "comments": 0
     },
@@ -175,7 +193,7 @@
       "title": "당신의 랩어카운트, 손실 만회하려고 위험 종목에 몰아주고 있진 않습니까",
       "published_at": "2026-11-24T19:52:44Z",
       "privacy": "public",
-      "views": 281,
+      "views": 283,
       "likes": 1,
       "comments": 0
     },
