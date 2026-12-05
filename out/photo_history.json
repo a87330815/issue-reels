@@ -574,5 +574,53 @@
     "query": "korean won bills arranged in envelope monthly savings",
     "url": "https://images.unsplash.com/photo-1766503634881-6a01d341b1dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTJ8fG1vbmV5JTIwc2F2aW5ncyUyMGludmVzdG1lbnQlMjBwbGFubmluZyUyMGRlc2t8ZW58MXwxfHx8MTc5NjQ0MjkxOXww&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/polish-currency-on-a-notebook-with-pen-and-calculator-pmezPkvaCRY"
+  },
+  {
+    "time": "2026-12-05T11:14:15Z",
+    "stem": "20261205_04_오해정정",
+    "slot": "cover",
+    "query": "elderly man breakfast coffee simple meal morning routine",
+    "url": "https://images.unsplash.com/photo-1790470743855-e7eba908d5c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8ZWxkZXJseSUyMG1hbiUyMGJyZWFrZmFzdCUyMGNvZmZlZSUyMHNpbXBsZSUyMG1lYWwlMjBtb3JuaW5nJTIwcm91dGluZXxlbnwxfDF8fHwxNzk2NDY5MjU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/elderly-woman-eating-breakfast-meal-I4vFdZggrvE"
+  },
+  {
+    "time": "2026-12-05T11:14:17Z",
+    "stem": "20261205_04_오해정정",
+    "slot": "scene1",
+    "query": "warren buffett black and white portrait businessman",
+    "url": "https://images.unsplash.com/photo-1649162993691-70e7bd24bd5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8d2FycmVuJTIwYnVmZmV0dCUyMGJsYWNrJTIwYW5kJTIwd2hpdGUlMjBwb3J0cmFpdCUyMGJ1c2luZXNzbWFufGVufDF8MXx8fDE3OTY0NjkyNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-man-with-glasses-jUB39uWYDcY"
+  },
+  {
+    "time": "2026-12-05T11:14:20Z",
+    "stem": "20261205_04_오해정정",
+    "slot": "scene2",
+    "query": "stock market graph decline chart red numbers",
+    "url": "https://images.unsplash.com/photo-1643962578896-ee17ec070d12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8c3RvY2slMjBtYXJrZXQlMjBncmFwaCUyMGRlY2xpbmUlMjBjaGFydCUyMHJlZCUyMG51bWJlcnN8ZW58MXwxfHx8MTc5NjQ2OTI1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-a-stock-chart-on-it-YtGQjZsOLY0"
+  },
+  {
+    "time": "2026-12-05T11:14:23Z",
+    "stem": "20261205_04_오해정정",
+    "slot": "scene3",
+    "query": "piggy bank coins savings jar stacking money",
+    "url": "https://images.unsplash.com/photo-1599585183326-87b1fff61c33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cGlnZ3klMjBiYW5rJTIwY29pbnMlMjBzYXZpbmdzJTIwamFyJTIwc3RhY2tpbmclMjBtb25leXxlbnwxfDF8fHwxNzk2NDY5MjYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/white-ceramic-teapot-beside-white-ceramic-teapot-8Eiq70dFgU0"
+  },
+  {
+    "time": "2026-12-05T11:14:25Z",
+    "stem": "20261205_04_오해정정",
+    "slot": "scene4",
+    "query": "small modest house exterior simple architecture",
+    "url": "https://images.unsplash.com/photo-1693359052825-e5e1c4f852d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8c21hbGwlMjBtb2Rlc3QlMjBob3VzZSUyMGV4dGVyaW9yJTIwc2ltcGxlJTIwYXJjaGl0ZWN0dXJlfGVufDF8MXx8fDE3OTY0NjkyNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-couple-of-houses-that-are-next-to-each-other-_dJ649F1tUY"
+  },
+  {
+    "time": "2026-12-05T11:14:28Z",
+    "stem": "20261205_04_오해정정",
+    "slot": "scene5",
+    "query": "notebook pen financial planning calculation desk",
+    "url": "https://images.unsplash.com/photo-1620275765334-4ed948bb4502?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bm90ZWJvb2slMjBwZW4lMjBmaW5hbmNpYWwlMjBwbGFubmluZyUyMGNhbGN1bGF0aW9uJTIwZGVza3xlbnwxfDF8fHwxNzk2NDY5MjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/black-pen-on-white-notebook-Hx-4TbpsoIw"
   }
 ]

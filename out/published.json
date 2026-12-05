@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:58:02.698770+00:00",
+  "updated_at": "2026-12-05T11:17:37.480028+00:00",
   "items": [
     {
       "name": "20261028_01_숫자훅",
@@ -970,6 +970,17 @@
       "media_id": "18112184306308661",
       "published_at": "2026-12-05T03:58:02.244631+00:00",
       "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-05/20261205_06.mp4",
+      "ig_id": "17841459210979722",
+      "category": "재테크",
+      "insights": {
+        "error": "[100/-] (#100) For field 'insights': The parameter metric is required"
+      }
+    },
+    {
+      "name": "20261205_04_오해정정",
+      "media_id": "18125379976953958",
+      "published_at": "2026-12-05T11:17:37.339732+00:00",
+      "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-05/20261205_04.mp4",
       "ig_id": "17841459210979722",
       "category": "재테크",
       "insights": {
