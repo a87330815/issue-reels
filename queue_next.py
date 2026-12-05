@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import argparse, glob, json, os, subprocess, sys, tempfile
+import argparse, glob, json, os, re, subprocess, sys, tempfile
 from collections import Counter
 ROOT=os.path.dirname(os.path.abspath(__file__))
 SCRIPTS=os.path.join(ROOT,'out','scripts')
@@ -38,12 +38,26 @@ def done():
         n=x.get('name') or x.get('script') or ''
         out.add(os.path.splitext(os.path.basename(str(n)))[0])
     return out
+def duplicate_topic(stem):
+    """같은 핵심 대상과 수치를 다시 포장한 대본은 재게시하지 않는다."""
+    title=load_script(stem).get('title','')
+    nums=set(re.findall(r'\d+(?:\.\d+)?',title))
+    words=set(re.findall(r'[가-힣]{3,}',title))-{'당신의','이유','지금이','사람들'}
+    if not nums or not words: return False
+    for row in records()[-30:]:
+        old=os.path.splitext(os.path.basename(str(row.get('name') or row.get('script') or '')))[0]
+        old_title=load_script(old).get('title','')
+        if (nums & set(re.findall(r'\d+(?:\.\d+)?',old_title))
+                and words & (set(re.findall(r'[가-힣]{3,}',old_title))-{'당신의','이유','지금이','사람들'})):
+            return True
+    return False
 def queue():
     d=done(); out=[]
     for p in sorted(glob.glob(os.path.join(SCRIPTS,'*.json')),reverse=True):
         s=os.path.splitext(os.path.basename(p))[0]
         if s in d or s.startswith(('test_','sample_')): continue
-        if meta(s) in ALLOWED_CATEGORIES and not blocked(s) and proofread_ok(s): out.append(s)
+        if (meta(s) in ALLOWED_CATEGORIES and not blocked(s)
+                and not duplicate_topic(s) and proofread_ok(s)): out.append(s)
     return out
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument('--list',action='store_true'); a=ap.parse_args(); q=queue()
