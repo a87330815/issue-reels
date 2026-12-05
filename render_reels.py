@@ -449,7 +449,9 @@ def build_video(card_files, tts_results, output_path, tmp_dir, bgm=True):
             dur = max(tts_results[i]["duration"] + 0.5, MIN_COVER_SEC)
             audio = tts_results[i]["path"]
         else:
-            dur = DEFAULT_DURATION
+            # 음성 없는 엔드카드는 장시간 무음으로 남지 않게 2초로 제한한다.
+            # 본문 무음 장면은 기존 기본 길이를 유지한다.
+            dur = 2.0 if i == len(card_files) - 1 else DEFAULT_DURATION
             audio = None
 
         seg_path = os.path.join(tmp_dir, f"seg_{i:02d}.mp4")
