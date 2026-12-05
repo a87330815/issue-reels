@@ -1,0 +1,61 @@
+{
+  "title": "200조 자산가가 맥도날드에서 3달러 아침식사한 이유",
+  "cover": {
+    "image": null,
+    "lines": [
+      "돈 많을수록",
+      "<r>더 절약</r>한다",
+      "버핏의 비결"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "elderly man breakfast coffee simple meal morning routine"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난달 세상을 떠난 워런 버핏. 200조원대 자산을 모은 세계 최고의 투자자입니다. 그런데 96세까지 매일 3달러짜리 맥도날드 아침을 즐겼습니다. 왜 돈이 많을수록 더 절약했을까요.",
+      "subtitle": "200조 자산가의 일상 습관",
+      "photo_query": "warren buffett black and white portrait businessman"
+    },
+    {
+      "image": null,
+      "narration": "버핏의 투자 철학은 단순했습니다. '공포 속에서 사고, 탐욕 속에서 판다.' 이는 감정에 흔들리지 않는 것을 의미합니다.",
+      "subtitle": "공포 속에서 원칙을 지키다",
+      "photo_query": "stock market graph decline chart red numbers"
+    },
+    {
+      "image": null,
+      "narration": "절약은 그 원칙의 연장입니다. 불필요한 지출을 줄수록 더 많은 돈을 투자에 돌릴 수 있습니다. 월급 500만원이면 50만원을 절약하고, 그 50만원을 매달 투자하는 것만으로도 10년 뒤 큰 차이가 납니다.",
+      "subtitle": "절약한 돈이 곧 투자금",
+      "photo_query": "piggy bank coins savings jar stacking money"
+    },
+    {
+      "image": null,
+      "narration": "버핏은 60년 이상 같은 집에서 살았고, 비행기도 직접 샀습니다. 화려함에 돈을 쓰지 않는다는 뜻입니다. 그 대신 사업과 주식에만 집중했습니다. 이 습관만으로도 연 수억대 절약이 쌓입니다.",
+      "subtitle": "생활비 절약 vs 투자 집중",
+      "photo_query": "small modest house exterior simple architecture"
+    },
+    {
+      "image": null,
+      "narration": "버핏의 성공은 높은 수익률 때문이 아닙니다. 연 20% 미만의 꾸준한 수익에 60년을 더했을 뿐입니다. 절약 + 장기투자 + 감정 조절. 이 세 가지가 복리의 힘을 만들었습니다. 당신도 오늘부터 불필요한 지출 하나를 줄여보세요. 그 돈이 20년 뒤 얼마나 불어날지 모릅니다.",
+      "subtitle": "60년의 습관이 200조를 만들었다",
+      "photo_query": "notebook pen financial planning calculation desk"
+    }
+  ],
+  "meta": {
+    "format": "오해정정",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12226336",
+    "chart": null,
+    "generated_at": "2026-12-05T03:40:16.816957+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
