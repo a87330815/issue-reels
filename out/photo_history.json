@@ -526,5 +526,53 @@
     "query": "mobile phone financial app alarm notification alert",
     "url": "https://images.unsplash.com/photo-1621761119692-595bf443cbc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8bW9iaWxlJTIwcGhvbmUlMjBmaW5hbmNpYWwlMjBhcHAlMjBhbGFybSUyMG5vdGlmaWNhdGlvbiUyMGFsZXJ0fGVufDF8MXx8fDE3OTYzODQzODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/black-android-smartphone-on-brown-wooden-table-lmCajireIn8"
+  },
+  {
+    "time": "2026-12-05T03:55:07Z",
+    "stem": "20261205_06_돈습관",
+    "slot": "cover",
+    "query": "bank consultation Korean customer person thinking confused about money decision notebook",
+    "url": "https://images.unsplash.com/photo-1724789241287-9de541f87abe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8YmFuayUyMGNvbnN1bHRhdGlvbiUyMEtvcmVhbiUyMGN1c3RvbWVyJTIwcGVyc29uJTIwdGhpbmtpbmclMjBjb25mdXNlZCUyMGFib3V0JTIwbW9uZXklMjBkZWNpc2lvbiUyMG5vdGVib29rfGVufDF8MXx8fDE3OTY0NDI5MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-person-holding-a-pen-and-a-sticky-note-fHlNShWvfvk"
+  },
+  {
+    "time": "2026-12-05T03:55:09Z",
+    "stem": "20261205_06_돈습관",
+    "slot": "scene1",
+    "query": "person reading financial book studying economics",
+    "url": "https://images.unsplash.com/photo-1633632969713-ddd63af75adf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8cGVyc29uJTIwcmVhZGluZyUyMGZpbmFuY2lhbCUyMGJvb2slMjBzdHVkeWluZyUyMGVjb25vbWljc3xlbnwxfDF8fHwxNzk2NDQyOTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-person-sitting-on-a-bed-reading-a-book-QENWRBCeQh8"
+  },
+  {
+    "time": "2026-12-05T03:55:11Z",
+    "stem": "20261205_06_돈습관",
+    "slot": "scene2",
+    "query": "smartphone screen financial news app multiple notifications",
+    "url": "https://images.unsplash.com/photo-1643845892686-30c241c3938c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8c21hcnRwaG9uZSUyMHNjcmVlbiUyMGZpbmFuY2lhbCUyMG5ld3MlMjBhcHAlMjBtdWx0aXBsZSUyMG5vdGlmaWNhdGlvbnN8ZW58MXwxfHx8MTc5NjQ0MjkxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-various-app-icons-X8ejw0g0C_g"
+  },
+  {
+    "time": "2026-12-05T03:55:14Z",
+    "stem": "20261205_06_돈습관",
+    "slot": "scene3",
+    "query": "calendar with different investment types written scattered notes",
+    "url": "https://kin-phinf.pstatic.net/20200623_237/15928929209605ff0E_JPEG/231685483.jpg?type=w750",
+    "page": "https://kin-phinf.pstatic.net/20200623_237/15928929209605ff0E_JPEG/231685483.jpg?type=w750"
+  },
+  {
+    "time": "2026-12-05T03:55:16Z",
+    "stem": "20261205_06_돈습관",
+    "slot": "scene4",
+    "query": "calendar deadline circled with pen action taking",
+    "url": "https://images.unsplash.com/photo-1783099779526-447af3eb79c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8Y2FsZW5kYXIlMjBkZWFkbGluZSUyMGNpcmNsZWQlMjB3aXRoJTIwcGVuJTIwYWN0aW9uJTIwdGFraW5nfGVufDF8MXx8fDE3OTY0NDI5MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-black-pen-rests-on-an-open-september-calendar-H37BNeqwAYc"
+  },
+  {
+    "time": "2026-12-05T03:55:20Z",
+    "stem": "20261205_06_돈습관",
+    "slot": "scene5",
+    "query": "korean won bills arranged in envelope monthly savings",
+    "url": "https://images.unsplash.com/photo-1766503634881-6a01d341b1dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTJ8fG1vbmV5JTIwc2F2aW5ncyUyMGludmVzdG1lbnQlMjBwbGFubmluZyUyMGRlc2t8ZW58MXwxfHx8MTc5NjQ0MjkxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/polish-currency-on-a-notebook-with-pen-and-calculator-pmezPkvaCRY"
   }
 ]

@@ -1,12 +1,32 @@
-run 47327045488 2026-12-04T11:39:34Z
+run 47475734461 2026-12-05T03:55:04Z
 
-=== 20261204_05_숫자훅 ===
-  [cover] '골프용품 대기업도 팔리는 세상…당신의 주식은?' → "businessman handshake deal contract signing"  (네이버: "골프용품 대기업도 팔리는 세상…당신의 주식은? 골프용품 대기업도 팔리는 세상…당신의 주식은?")
+=== 20261205_06_돈습관 ===
+  [cover] '재테크 관심 많은데 왜 자산은 안 늘까' → "bank consultation Korean customer person thinking confused about money decision notebook"  (네이버: "재테크 관심 많은데 왜 자산은 안 늘까 재테크 관심 많은데 왜 자산은 안 늘까")
+    [naver] 30건 후보
+    [unsplash] 11건 후보 (부적합 1건 제외)
+    Unsplash 적합도 통과 2/41건
+    ✓ cover ← Unsplash (Unsplash License)
+  [scene1] '관심 많음 ≠ 자산 증가' → "person reading financial book studying economics"  (네이버: "재테크 관심 많은데 왜 자산은 안 늘까 관심 많음 ≠ 자산 증가")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 3/42건
-    ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '대기업도 팔리는 시대 당신의' → "korean investor analyzing stock chart on tablet"  (네이버: "골프용품 대기업도 팔리는 세상…당신의 주식은? 대기업도 팔리는 시대 당신의")
+    Unsplash 적합도 통과 12/42건
+    ✓ scene1 ← Unsplash (Unsplash License)
+  [scene2] '정보 수집만 반복' → "smartphone screen financial news app multiple notifications"  (네이버: "재테크 관심 많은데 왜 자산은 안 늘까 정보 수집만 반복")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 20/42건
+    ✓ scene2 ← Unsplash (Unsplash License)
+  [scene3] '계획 없는 투자 = 손실' → "calendar with different investment types written scattered notes"  (네이버: "재테크 관심 많은데 왜 자산은 안 늘까 계획 없는 투자 = 손실")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 22/42건
+    ✓ scene3 ← Naver (editorial)
+  [scene4] '미루기 = 기회 상실' → "calendar deadline circled with pen action taking"  (네이버: "재테크 관심 많은데 왜 자산은 안 늘까 미루기 = 기회 상실")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 10/42건
+    ✓ scene4 ← Unsplash (Unsplash License)
+  [scene5] '습관 > 정보' → "korean won bills arranged in envelope monthly savings"  (네이버: "재테크 관심 많은데 왜 자산은 안 늘까 습관 > 정보")
     [naver] 30건 후보
     [unsplash] 0건 후보
     [openverse] 0건 후보
@@ -18,76 +38,46 @@ run 47327045488 2026-12-04T11:39:34Z
     [openverse] 0건 후보
     [wikimedia] 0건 후보
     Unsplash 적합도 통과 8/12건
-    ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '약세장에서
-개별주 투자가 위험한 이유' → "portfolio diversification pie chart financial planning"  (네이버: "골프용품 대기업도 팔리는 세상…당신의 주식은? 약세장에서
-개별주 투자가 위험한 이유")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 5/42건
-    ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '1. 한 기업에만 올인했나 2. 최근' → "notebook pen financial planning checklist writing"  (네이버: "골프용품 대기업도 팔리는 세상…당신의 주식은? 1. 한 기업에만 올인했나 2. 최근")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 11/42건
-    ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] 'ETF·펀드 vs 개별주 분산이 생존' → "diverse investment portfolio different companies sectors"  (네이버: "골프용품 대기업도 팔리는 세상…당신의 주식은? ETF·펀드 vs 개별주 분산이 생존")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 4/42건
-    ⚠ 최근 사용 사진만 검색됨 — 재사용하지 않고 대체 검색
-    ↻ 카테고리 대체 검색: "money savings investment planning desk"
-    [unsplash] 12건 후보
-    [openverse] 0건 후보
-    [wikimedia] 0건 후보
-    Unsplash 적합도 통과 8/12건
-    ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '지금이 포트폴리오
-재점검할 시간입니다' → "mobile phone financial app alarm notification alert"  (네이버: "골프용품 대기업도 팔리는 세상…당신의 주식은? 지금이 포트폴리오
-재점검할 시간입니다")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 12/42건
     ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/20261204_05_숫자훅/photos.json
+  → 6/6장 저장, 매니페스트: out/photos/20261205_06_돈습관/photos.json
 
 총 6/6장 수집
   사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_20261204_05_숫자훅
-대본: out/scripts/20261204_05_숫자훅.json
-카드: out/cards_20261204_05_숫자훅 (7장)
+카드뉴스 7장 생성 → out/cards_20261205_06_돈습관
+대본: out/scripts/20261205_06_돈습관.json
+카드: out/cards_20261205_06_돈습관 (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 2.2초  3조8000억원 기업도 주인이 바뀐다...
-  TTS [2/6] [EL·이슈남] 14.1초  세계 세 대 골프용품 브랜드 테일러메이드가 3조80...
-  TTS [3/6] [EL·이슈남] 7.9초  지금 경제가 흔들릴 때 기업들이 자기 사업을 정리하...
-  TTS [4/6] [EL·이슈남] 14.2초  첫째, 개별주는 한 기업의 운명에 좌우됩니다. 둘째...
-  TTS [5/6] [EL·이슈남] 9.8초  지금 같은 시기에는 개별주보다 ETF나 펀드처럼 여...
-  TTS [6/6] [EL·이슈남] 14.0초  결론입니다. 당신의 계좌에 개별주만 있다면 지금이 ...
+  TTS [1/6] [EL·이슈남] 2.9초  재테크 공부는 많은데 자산은 안 는 이유 세 가지...
+  TTS [2/6] [EL·이슈남] 4.6초  재테크에 관심 많은 사람들이 놓치는 게 있습니다. ...
+  TTS [3/6] [EL·이슈남] 6.8초  첫째, 습관 없이 정보만 모읍니다. 금리 뉴스 보고...
+  TTS [4/6] [EL·이슈남] 8.2초  둘째, 안정적인 자산 관리 계획을 세우지 않습니다....
+  TTS [5/6] [EL·이슈남] 9.3초  셋째, 신중한 결정을 미룹니다. 차분히 검토하고 실...
+  TTS [6/6] [EL·이슈남] 8.5초  오늘부터 시작할 것은 간단합니다. 월급의 10%를 ...
 
 2) 영상 합성
-  세그먼트 [1/7] 2.7초
-  세그먼트 [2/7] 14.6초
-  세그먼트 [3/7] 8.4초
-  세그먼트 [4/7] 14.7초
-  세그먼트 [5/7] 10.3초
-  세그먼트 [6/7] 14.5초
+  세그먼트 [1/7] 3.4초
+  세그먼트 [2/7] 5.1초
+  세그먼트 [3/7] 7.3초
+  세그먼트 [4/7] 8.7초
+  세그먼트 [5/7] 9.8초
+  세그먼트 [6/7] 9.0초
   세그먼트 [7/7] 3.5초
-  ♪ BGM 믹싱 완료: ambient_news_02.mp3
+  ♪ BGM 믹싱 완료: soft_electronic_03.mp3
 
-  ✓ 릴스 완성: out/reels/20261204_05_숫자훅.mp4
-    길이: 67.5초  /  크기: 13.2MB
+  ✓ 릴스 완성: out/reels/20261205_06_돈습관.mp4
+    길이: 45.8초  /  크기: 9.7MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261204_05_숫자훅.jpg
--rw-r--r-- 1 runner runner 14M Dec  4 11:41 out/reels/20261204_05_숫자훅.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261205_06_돈습관.jpg
+-rw-r--r-- 1 runner runner 9.8M Dec  5 03:56 out/reels/20261205_06_돈습관.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=67.527007
+duration=45.766341
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -95,9 +85,9 @@ duration=67.527007
 
 설정 완료
 
-업로드 1건 (태그 reels-2026-12-04):
-  20261204_05_숫자훅.mp4  13.2MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_05.mp4
-  20261204_05_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_05.jpg
+업로드 1건 (태그 reels-2026-12-05):
+  20261205_06_돈습관.mp4  9.7MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-05/20261205_06.mp4
+  20261205_06_돈습관.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-05/20261205_06.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -106,17 +96,17 @@ duration=67.527007
 매니페스트: /home/runner/work/issue-reels/issue-reels/out/uploaded.json
 
 완료: 성공 1건 / 실패 0건
-남은 발행 가능: 96건
+남은 발행 가능: 97건
 발행 대상: 1건
 
-── 1/1  20261204_05_숫자훅
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_05.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_05.jpg
-  캡션: 골프용품 대기업도 팔리는 세상…당신의 주식은?
-  컨테이너: 17982873269973700
+── 1/1  20261205_06_돈습관
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-05/20261205_06.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-05/20261205_06.jpg
+  캡션: 재테크 관심 많은데 왜 자산은 안 늘까
+  컨테이너: 17983004144973700
       0초  IN_PROGRESS
-     51초  FINISHED
-  발행 완료: 17911960056601396
+     31초  FINISHED
+  발행 완료: 18112184306308661
   ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
      → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
 
@@ -127,13 +117,13 @@ duration=67.527007
 페이스북 릴스 발행 접수 완료
 {
   "success": true,
-  "video_id": "1408577164520647",
-  "post_id": "122127788739484991",
+  "video_id": "2351155785681832",
+  "post_id": "122127927105484991",
   "page_id": "1277209758815845"
 }
 {
-  "video_id": "RuxF74Df4LQ",
-  "url": "https://youtu.be/RuxF74Df4LQ",
+  "video_id": "CMCqwCFTGyA",
+  "url": "https://youtu.be/CMCqwCFTGyA",
   "privacy": "public",
-  "title": "골프용품 대기업도 팔리는 세상…당신의 주식은?"
+  "title": "재테크 관심 많은데 왜 자산은 안 늘까"
 }
