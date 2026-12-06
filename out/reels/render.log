@@ -1,79 +1,77 @@
-run 47513345114 2026-12-05T11:14:12Z
+run 47603908333 2026-12-06T03:34:58Z
 
-=== 20261205_04_오해정정 ===
-  [cover] '200조 자산가가 맥도날드에서 3달러 아침식사한 이유' → "elderly man breakfast coffee simple meal morning routine"  (네이버: "200조 자산가가 맥도날드에서 3달러 아침식사한 이유 200조 자산가가 맥도날드에서 3달러 아침식사한 이유")
+=== 20261206_07_숫자훅 ===
+  [cover] 'AI 보안 주가 134% 폭등, 당신의 포트폴리오는 안전한가' → "businessman worried face laptop screen security alert"  (네이버: "AI 보안 주가 134% 폭등, 당신의 포트폴리오는 안전한가 AI 보안 주가 134% 폭등, 당신의 포트폴리오는 안전한가")
     [naver] 30건 후보
-    [unsplash] 11건 후보 (부적합 1건 제외)
-    Unsplash 적합도 통과 11/41건
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 7/42건
     ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '200조 자산가의 일상 습관' → "warren buffett black and white portrait businessman"  (네이버: "200조 자산가가 맥도날드에서 3달러 아침식사한 이유 200조 자산가의 일상 습관")
+  [scene1] 'AI 해킹 피해 급증으로 보안주 폭등' → "hacker typing code dark room cybersecurity threat"  (네이버: "AI 보안 주가 134% 폭등, 당신의 포트폴리오는 안전한가 AI 해킹 피해 급증으로 보안주 폭등")
     [naver] 30건 후보
-    [unsplash] 10건 후보 (부적합 2건 제외)
-    Unsplash 적합도 통과 6/40건
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 5/42건
     ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '공포 속에서 원칙을 지키다' → "stock market graph decline chart red numbers"  (네이버: "200조 자산가가 맥도날드에서 3달러 아침식사한 이유 공포 속에서 원칙을 지키다")
-    [naver] 6건 후보
-    [unsplash] 12건 후보
-    [openverse] 0건 후보
-    [wikimedia] 0건 후보
-    Unsplash 적합도 통과 7/18건
-    ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '절약한 돈이 곧 투자금' → "piggy bank coins savings jar stacking money"  (네이버: "200조 자산가가 맥도날드에서 3달러 아침식사한 이유 절약한 돈이 곧 투자금")
+  [scene2] '주가 134% 폭등해도 실적은 적자' → "red downward arrow graph loss financial report"  (네이버: "AI 보안 주가 134% 폭등, 당신의 포트폴리오는 안전한가 주가 134% 폭등해도 실적은 적자")
+    [naver] 30건 후보
+    [unsplash] 8건 후보
+    Unsplash 적합도 통과 15/38건
+    ✓ scene2 ← Naver (editorial)
+  [scene3] '버블인지 실제 성장인지 구분 필요' → "inflatable bubble floating unstable precarious balance"  (네이버: "AI 보안 주가 134% 폭등, 당신의 포트폴리오는 안전한가 버블인지 실제 성장인지 구분 필요")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 12/42건
+    Unsplash 적합도 통과 3/42건
     ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] '생활비 절약 vs 투자 집중' → "small modest house exterior simple architecture"  (네이버: "200조 자산가가 맥도날드에서 3달러 아침식사한 이유 생활비 절약 vs 투자 집중")
-    [naver] 30건 후보
+  [scene4] '현물자산과 버블주의 비중 점검' → "portfolio diversification coins metals stocks spread"  (네이버: "AI 보안 주가 134% 폭등, 당신의 포트폴리오는 안전한가 현물자산과 버블주의 비중 점검")
+    [naver] 0건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 11/42건
-    ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '60년의 습관이 200조를 만들었다' → "notebook pen financial planning calculation desk"  (네이버: "200조 자산가가 맥도날드에서 3달러 아침식사한 이유 60년의 습관이 200조를 만들었다")
-    [naver] 3건 후보
-    [unsplash] 11건 후보 (부적합 1건 제외)
     [openverse] 0건 후보
     [wikimedia] 0건 후보
-    Unsplash 적합도 통과 8/14건
+    Unsplash 적합도 통과 8/12건
+    ✓ scene4 ← Unsplash (Unsplash License)
+  [scene5] '급등뉴스에 현혹되지 않는 법' → "calm investor thinking carefully notebook planning strategy"  (네이버: "AI 보안 주가 134% 폭등, 당신의 포트폴리오는 안전한가 급등뉴스에 현혹되지 않는 법")
+    [naver] 30건 후보
+    [unsplash] 9건 후보 (부적합 3건 제외)
+    Unsplash 적합도 통과 2/39건
     ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/20261205_04_오해정정/photos.json
+  → 6/6장 저장, 매니페스트: out/photos/20261206_07_숫자훅/photos.json
 
 총 6/6장 수집
   사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_20261205_04_오해정정
-대본: out/scripts/20261205_04_오해정정.json
-카드: out/cards_20261205_04_오해정정 (7장)
+카드뉴스 7장 생성 → out/cards_20261206_07_숫자훅
+대본: out/scripts/20261206_07_숫자훅.json
+카드: out/cards_20261206_07_숫자훅 (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 2.9초  돈 많을수록 더 절약한다 버핏의 비결...
-  TTS [2/6] [EL·이슈남] 12.7초  지난달 세상을 떠난 워런 버핏. 200조원대 자산을...
-  TTS [3/6] [EL·이슈남] 8.7초  버핏의 투자 철학은 단순했습니다. '공포 속에서 사...
-  TTS [4/6] [EL·이슈남] 13.9초  절약은 그 원칙의 연장입니다. 불필요한 지출을 줄수...
-  TTS [5/6] [EL·이슈남] 13.7초  버핏은 60년 이상 같은 집에서 살았고, 비행기도 ...
-  TTS [6/6] [EL·이슈남] 20.3초  버핏의 성공은 높은 수익률 때문이 아닙니다. 연 2...
+  TTS [1/6] [EL·이슈남] 3.4초  일주일 새 134% 폭등한 보안 주식의 함정...
+  TTS [2/6] [EL·이슈남] 13.9초  지금 이 순간에도 AI 해킹 피해가 늘어나고 있습니...
+  TTS [3/6] [EL·이슈남] 9.0초  문제는 여기입니다. 주가가 오르는 것만 봤다면 내 ...
+  TTS [4/6] [EL·이슈남] 11.7초  주가가 오르면 사람들은 '이제 이 회사가 뜬다'고 ...
+  TTS [5/6] [EL·이슈남] 14.9초  지난번 AI 버블이 꺼졌을 때를 기억하십니까. 구리...
+  TTS [6/6] [EL·이슈남] 13.5초  주가가 급등한다는 소식만 듣고 뛰어드는 건 가장 위...
 
 2) 영상 합성
-  세그먼트 [1/7] 3.4초
-  세그먼트 [2/7] 13.2초
-  세그먼트 [3/7] 9.2초
-  세그먼트 [4/7] 14.4초
-  세그먼트 [5/7] 14.2초
-  세그먼트 [6/7] 20.8초
+  세그먼트 [1/7] 3.9초
+  세그먼트 [2/7] 14.4초
+  세그먼트 [3/7] 9.5초
+  세그먼트 [4/7] 12.2초
+  세그먼트 [5/7] 15.4초
+  세그먼트 [6/7] 14.0초
   세그먼트 [7/7] 2.0초
   ♪ BGM 믹싱 완료: ambient_news_02.mp3
 
-  ✓ 릴스 완성: out/reels/20261205_04_오해정정.mp4
-    길이: 76.0초  /  크기: 15.9MB
+  ✓ 릴스 완성: out/reels/20261206_07_숫자훅.mp4
+    길이: 70.2초  /  크기: 18.0MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261205_04_오해정정.jpg
--rw-r--r-- 1 runner runner 16M Dec  5 11:16 out/reels/20261205_04_오해정정.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261206_07_숫자훅.jpg
+-rw-r--r-- 1 runner runner 19M Dec  6 03:37 out/reels/20261206_07_숫자훅.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=76.033008
+duration=70.233008
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -81,9 +79,9 @@ duration=76.033008
 
 설정 완료
 
-업로드 1건 (태그 reels-2026-12-05):
-  20261205_04_오해정정.mp4  15.9MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-05/20261205_04.mp4
-  20261205_04_오해정정.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-05/20261205_04.jpg
+업로드 1건 (태그 reels-2026-12-06):
+  20261206_07_숫자훅.mp4  18.0MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-06/20261206_07.mp4
+  20261206_07_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-06/20261206_07.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -92,17 +90,17 @@ duration=76.033008
 매니페스트: /home/runner/work/issue-reels/issue-reels/out/uploaded.json
 
 완료: 성공 1건 / 실패 0건
-남은 발행 가능: 96건
+남은 발행 가능: 98건
 발행 대상: 1건
 
-── 1/1  20261205_04_오해정정
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-05/20261205_04.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-05/20261205_04.jpg
-  캡션: 200조 자산가가 맥도날드에서 3달러 아침식사한 이유
-  컨테이너: 17983049366973700
+── 1/1  20261206_07_숫자훅
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-06/20261206_07.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-06/20261206_07.jpg
+  캡션: AI 보안 주가 134% 폭등, 당신의 포트폴리오는 안전한가
+  컨테이너: 17983190510973700
       0초  IN_PROGRESS
-     51초  FINISHED
-  발행 완료: 18125379976953958
+     42초  FINISHED
+  발행 완료: 18110493983217105
   ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
      → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
 
@@ -113,13 +111,13 @@ duration=76.033008
 페이스북 릴스 발행 접수 완료
 {
   "success": true,
-  "video_id": "1724039826027108",
-  "post_id": "122128033245484991",
+  "video_id": "1665841231897646",
+  "post_id": "122128158573484991",
   "page_id": "1277209758815845"
 }
 {
-  "video_id": "SSmILDxhb7A",
-  "url": "https://youtu.be/SSmILDxhb7A",
+  "video_id": "nGvz_yRWDX4",
+  "url": "https://youtu.be/nGvz_yRWDX4",
   "privacy": "public",
-  "title": "200조 자산가가 맥도날드에서 3달러 아침식사한 이유"
+  "title": "AI 보안 주가 134% 폭등, 당신의 포트폴리오는 안전한가"
 }
