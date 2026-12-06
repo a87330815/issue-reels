@@ -1,46 +1,46 @@
 {
-  "title": "대형 M&A가 연기되면 당신의 주식은?",
+  "title": "200조 자산가가 맥도날드에서 3달러 아침밥…버핏이 남긴 돈의 법칙",
   "cover": {
     "image": null,
     "lines": [
-      "올해 대형 딜들이",
-      "<r>내년으로</r>",
-      "밀렸습니다"
+      "200조 자산가는",
+      "<r>3달러</r>짜리",
+      "아침밥을 먹었다"
     ],
     "summary": "",
-    "badge": "12월 5일",
-    "photo_query": "businessman worried spreadsheet documents desk"
+    "badge": "재테크",
+    "photo_query": "elderly man breakfast coffee simple meal hand"
   },
   "scenes": [
     {
       "image": null,
-      "narration": "올해 말 마무리되기로 예정됐던 맘스터치, 버거킹, 노랑통닭 등 대형 M&A가 연기되고 있습니다. 이게 당신의 포트폴리오에 미치는 영향을 알아야 합니다.",
-      "subtitle": "대형 딜 연기의 영향",
-      "photo_query": "calendar deadline missed schedule change"
+      "narration": "지난달 세상을 떠난 워런 버핏. 그가 남긴 자산은 약 200조원입니다. 그런데 평생 가장 비싼 집을 사지 않았고, 가장 싼 아침밥을 먹었습니다.",
+      "subtitle": "200조 자산가의 일상",
+      "photo_query": "simple living minimalist lifestyle morning routine"
     },
     {
       "image": null,
-      "narration": "첫째, M&A 대상 기업 주식을 보유 중이라면 변동성이 커질 수 있습니다. 딜 불확실성이 커지면 주가는 쉽게 흔들립니다.",
-      "subtitle": "1. 대상 기업 주식 변동성 증가",
-      "photo_query": "stock chart volatility fluctuation red green"
+      "narration": "버핏의 투자 철학은 단순했습니다. 첫째, 자신이 이해하는 사업만 투자합니다. 둘째, 장기 보유로 복리를 극대화합니다.",
+      "subtitle": "1단계: 이해하는 것만 고르기",
+      "photo_query": "businessman reading annual report analyzing documents"
     },
     {
       "image": null,
-      "narration": "둘째, 인수자로 발표된 대형 사모펀드나 투자사 주가에도 영향을 미칩니다. 큰 자금이 묶이면 다른 투자 계획도 지연될 수 있습니다. 이 조건들 까먹기 전에 저장해두세요.",
-      "subtitle": "2. 인수자 측 자금 흐름 변화",
-      "photo_query": "private equity fund investment portfolio tracking"
+      "narration": "셋째, 절약한 돈을 다시 투자에 돌립니다. 그는 \"자산은 번 돈이 아니라 쓰지 않은 돈이 만든다\"고 말했습니다. 이 원칙 저장해두세요.",
+      "subtitle": "2단계: 절약→재투자의 반복",
+      "photo_query": "piggy bank coins stacking growth upward trend"
     },
     {
       "image": null,
-      "narration": "셋째, F&B 업종 전체의 실적 개선 타이밍이 뒤로 밀립니다. 올해 말 기대했던 시너지나 구조조정 효과가 내년으로 가면서, 해당 업종의 성장성 평가도 함께 연기됩니다.",
-      "subtitle": "3. F&B 업종 성장성 평가 연기",
-      "photo_query": "restaurant chain franchise kitchen operations"
+      "narration": "버핏은 90년 이상 주식을 보유했지만, 절대 단기 매매를 하지 않았습니다. 10년 이상 묵혀 있는 종목이 대부분입니다. \"시장의 소음을 무시하는 것이 부자가 되는 비결\"이라고 했습니다.",
+      "subtitle": "3단계: 20년 이상 묵혀둔 주식들",
+      "photo_query": "calendar decades years long term holding chart"
     },
     {
       "image": null,
-      "narration": "지금 바로 체크해야 할 것은 본인 포트폴리오에 이 관련 기업 또는 사모펀드가 있는지, 그리고 보유 중이라면 딜 진행 상황을 주기적으로 확인하는 것입니다. 대형 M&A는 주가에 큰 변수입니다.",
-      "subtitle": "지금 체크할 항목",
-      "photo_query": "investor reviewing portfolio holdings analysis"
+      "narration": "결국 버핏의 성공은 큰 수익률이 아니었습니다. 평균 연 20% 수익률로 70년을 버틴 것입니다. 당신은 지금 어떤 투자를 하고 있습니까. 이것을 저장해두고 나중에 점검해보세요.",
+      "subtitle": "연 20% × 70년 = 200조",
+      "photo_query": "calendar years decades persistence compound growth visualization"
     }
   ],
   "meta": {
@@ -48,9 +48,9 @@
     "source": "매경 재테크",
     "category": "재테크",
     "attribution": "",
-    "source_url": "https://www.mk.co.kr/news/stock/12226943",
+    "source_url": "https://www.mk.co.kr/news/stock/12227210",
     "chart": null,
-    "generated_at": "2026-12-06T03:16:54.101579+00:00",
+    "generated_at": "2026-12-06T13:24:43.820830+00:00",
     "dialect_applied": true,
     "dialect_policy": "standard_korean_only",
     "dialect_count": 0,

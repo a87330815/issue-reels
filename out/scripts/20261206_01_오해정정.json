@@ -1,47 +1,47 @@
 {
-  "title": "근력도 자산입니다",
+  "title": "50대 임금 삭감 후 주가 폭락, 노후 자산관리 전략",
   "cover": {
     "image": null,
     "lines": [
-      "근력 관리를",
-      "<r>미루면</r>",
-      "복리처럼",
-      "손실이 쌓인다"
+      "월급 줄고",
+      "주식도 떨어지면",
+      "<r>노후가</r>",
+      "위험하다"
     ],
     "summary": "",
-    "badge": "재테크",
-    "photo_query": "person flexing arm muscles mirror reflection health"
+    "badge": "12월 6일",
+    "photo_query": "worried middle aged man checking bank account smartphone"
   },
   "scenes": [
     {
       "image": null,
-      "narration": "근력을 평생 써야 할 자산으로 생각해본 적 있습니까. 지금 1년을 미루면 돌아오는 데 3년이 걸립니다.",
-      "subtitle": "근력 감소는 복리 손실처럼 가속화된다",
-      "photo_query": "calendar days passing time management schedule"
+      "narration": "지금 50대 직장인들이 가장 불안해하는 상황입니다. 임금이 줄어드는데 보유 주식까지 하락하면서 남은 15년을 어떻게 버틸지 막막해하고 있습니다.",
+      "subtitle": "임금 감소 + 주가 하락 = 이중 타격",
+      "photo_query": "downward arrow graph declining portfolio chart"
     },
     {
       "image": null,
-      "narration": "첫째, 20대에 근력 100을 만들어야 합니다. 둘째, 30대부터는 매년 1%씩 자동 감소합니다.",
-      "subtitle": "20대 투자 = 평생 배당금",
-      "photo_query": "young adult gym training weights dumbbells"
+      "narration": "많은 분들이 착각하는 게 있습니다. '주식만 버티면 된다'고 생각하는 겁니다. 하지만 50대부터는 공격적 투자와 안정자산의 균형이 반드시 필요합니다.",
+      "subtitle": "50대는 주식 100%가 아닙니다",
+      "photo_query": "portfolio allocation pie chart balanced diversified"
     },
     {
       "image": null,
-      "narration": "지금 근력 관리를 미루면, 나중에 같은 결과를 얻으려고 2배 이상의 운동이 필요합니다. 이 조건 까먹기 전에 저장해두세요.",
-      "subtitle": "미루면 미룰수록 비용이 늘어난다",
-      "photo_query": "older person struggling with exercise rehabilitation"
+      "narration": "첫째, 현재 자산 상태를 정확히 파악하세요. 적금, 주식, 채권, 보험까지 모두 합쳐서 얼마인지. 둘째, 노후까지 필요한 금액을 계산하세요. 연간 생활비 × 25년 정도면 기초입니다.",
+      "subtitle": "1단계: 자산 전수조사 2단계: 필요액",
+      "photo_query": "notebook pen calculator financial planning checklist"
     },
     {
       "image": null,
-      "narration": "재테크는 이자가 붓고, 근력 관리는 꾸준함이 붓습니다. 둘 다 '지금 작은 투자'가 평생 수익을 만듭니다.",
-      "subtitle": "투자와 건강의 공통점",
-      "photo_query": "notebook financial planning health tracking charts"
+      "narration": "이 조건을 체크해 두세요. 임금이 줄었다면 불필요한 보험료부터 정리하고, 주식 비중을 천천히 낮춰 안정자산으로 옮기세요. 급하게 손절하지 마세요.",
+      "subtitle": "보험료 정리 → 주식 비중 조정",
+      "photo_query": "korean won bills and financial documents organized on"
     },
     {
       "image": null,
-      "narration": "당신의 근력 자산은 지금 얼마입니까. 평생 자산에 투자하는 것부터 시작하세요. 본인의 목표를 댓글로 남겨주시면 맞춤 정보를 드리겠습니다.",
-      "subtitle": "지금이 가장 싼 '저점매수' 시점이다",
-      "photo_query": "person writing fitness goals notebook checklist"
+      "narration": "금융감독원이 운영하는 '파인' 포털이나 금감원콜센터 1332번(금융자문서비스)으로 무료 맞춤형 상담을 받을 수 있습니다. 본인의 나이와 자산 규모에 맞는 전략이 있습니다.",
+      "subtitle": "무료 금융상담 활용하기",
+      "photo_query": "senior couple consulting with financial advisor in office"
     }
   ],
   "meta": {
@@ -49,9 +49,9 @@
     "source": "네이버 뉴스",
     "category": "재테크",
     "attribution": "",
-    "source_url": "https://www.newsis.com/view/NISX20261204_0003896429",
+    "source_url": "https://www.fnnews.com/news/202612061809571735",
     "chart": null,
-    "generated_at": "2026-12-06T03:15:56.817712+00:00",
+    "generated_at": "2026-12-06T13:23:37.389376+00:00",
     "dialect_applied": true,
     "dialect_policy": "standard_korean_only",
     "dialect_count": 0,

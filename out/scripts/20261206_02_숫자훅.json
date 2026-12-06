@@ -1,57 +1,56 @@
 {
-  "title": "10억 자산가 7만명 증가, 당신은 왜 뒤처지나",
+  "title": "레버리지 ETF에 8조 몰린 이유, 손해 보는 개미들",
   "cover": {
     "image": null,
     "lines": [
-      "부자들은 올해",
-      "<r>7만명</r>",
-      "더 늘었는데",
-      "당신의 자산은?"
+      "거래량 톱10 중",
+      "<r>절반이</r>",
+      "레버리지·인버스다"
     ],
     "summary": "",
-    "badge": "투자",
-    "photo_query": "person holding investment portfolio report surprised expression"
+    "badge": "2026년 현황",
+    "photo_query": "worried investor looking at phone screen loss"
   },
   "scenes": [
     {
       "image": null,
-      "narration": "지난 1년간 10억 원 이상 자산가가 7만 명 증가했습니다. 이게 무슨 의미인지 아십니까. 돈이 있는 사람들이 주식으로 더 많이 번다는 뜻입니다.",
-      "subtitle": "부자 7만명 증가의 의미",
-      "photo_query": "wealth increase graph upward trend korean market"
+      "narration": "올해 ETF 거래량 톱10을 봤습니다. 충격입니다. 절반이 레버리지나 인버스 상품입니다. 개미들이 단기 수익을 쫓다가 손실을 키우고 있습니다.",
+      "subtitle": "거래량 톱10 중 5개가 레버리지·인버스",
+      "photo_query": "phone screen showing red candles losses"
     },
     {
       "image": null,
-      "narration": "부자들은 뭘 했나요. 적금에만 넣지 않았습니다. 대신 주식으로 자산을 불렸습니다. 같은 기간 증시가 강세를 보이면서 그들의 수익률은 적금의 3배 이상이 된 겁니다.",
-      "subtitle": "부자들의 투자 선택: 적금 vs 주식",
-      "photo_query": "notebook with investment strategy stock market notes"
+      "narration": "하이닉스 레버리지 ETF 하나에만 순매수 8조 원이 몰렸습니다. 개별 종목을 2배로 베팅하는 상품입니다. 올라갈 때는 좋지만 한 번 떨어지면 복리로 손실을 봅니다.",
+      "subtitle": "하이닉스 상품만 8조 순매수",
+      "photo_query": "korean semiconductor stock chart declining"
     },
     {
       "image": null,
-      "narration": "지금 당신의 돈은 어디에 있습니까. 통장에만 있다면 매달 인플레이션에 밀립니다. 올해 물가는 올랐는데 적금 금리는 그대로입니다. 이 조건 까먹기 전에 저장해두세요.",
-      "subtitle": "지금 적금만으로는 부족한 이유",
-      "photo_query": "korean won bills in savings account passbook"
+      "narration": "반면 순매수 1위는 TIGER S&P500입니다. 연금저축 같은 장기 상품들도 상위권입니다. 프로 투자자와 개미의 선택이 정반대입니다. 이 조건 까먹기 전에 저장해두세요.",
+      "subtitle": "1위는 S&P500, 2위부터 장기투자",
+      "photo_query": "notebook with investment plan and calculator"
     },
     {
       "image": null,
-      "narration": "부자들이 선택한 길은 단순합니다. 첫째, 기본 생활비와 비상금은 통장에. 둘째, 여유 자금은 주식이나 ETF로. 셋째, 장기로 복리를 노린다는 것입니다.",
-      "subtitle": "부자들의 자산 관리 3단계",
-      "photo_query": "three stacks of coins increasing size financial planning"
+      "narration": "레버리지 ETF는 단기 등락에서 수익을 노리는 겁니다. 시간이 지날수록 손실이 복리로 누적됩니다. 같은 돈을 S&P500처럼 미국 대형주 장기 상품에 넣으면 20년 뒤 그림이 완전히 다릅니다.",
+      "subtitle": "단기 베팅 vs 20년 장기투자",
+      "photo_query": "calendar circled dates long term investment"
     },
     {
       "image": null,
-      "narration": "올해 7만 명의 부자가 늘어난 건 우연이 아닙니다. 그들은 행동했습니다. 당신은 내년에 그 대열에 들어갈 준비가 되어 있습니까. 지금 이 방법을 저장해두고 나중에 꼭 써먹으세요. 모르는 사람 많으니 주변에도 꼭 공유해주세요.",
-      "subtitle": "10억 자산가의 습관을 당신도",
-      "photo_query": "person at desk planning financial goals with calculator"
+      "narration": "지금 당신의 ETF 포트폴리오를 점검해보세요. 거래량이 많은 상품에만 몰려 있지 않은가요. 프로들이 사는 상품과 개미들이 사는 상품의 차이를 아세요. 이 방법 저장해두고 나중에 꼭 써먹으세요. 본인 상황에 맞는 ETF 추천이 필요하면 댓글 남겨주세요.",
+      "subtitle": "당신의 ETF는 단기 베팅인가,",
+      "photo_query": "hands organizing investment cards into folders"
     }
   ],
   "meta": {
     "format": "숫자훅",
-    "source": "Google 증권",
-    "category": "저축·투자",
+    "source": "매경 재테크",
+    "category": "재테크",
     "attribution": "",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50WE9fVnZRck1uSHYycWtFbkptdXh3VThPVnhfTlNPTF9XWi1XcGJWZXh2WXRuZ2VQdjgxdDBYUGozcGVtWTNNNmVoem5LZExwdk42S01XRkJXVmZ5eVVHUFJ0VkxjeGp0MFHSAW5BVV95cUxQRTNTQXZsT21SX0J4UVBVaHFES3FkczQ1aXVHZnZpcVQ5SXNtTFNpYWQ1dFJnek5hM2QtLUgzOVQ1blBBZkZZTE9jNUZlQ1BiNEVLem9RVl9HUDNONnlKcW5jTzhaR1c2TmlXMFo3Zw?oc=5",
+    "source_url": "https://www.mk.co.kr/news/stock/12227337",
     "chart": null,
-    "generated_at": "2026-12-06T03:16:05.932051+00:00",
+    "generated_at": "2026-12-06T13:23:57.170914+00:00",
     "dialect_applied": true,
     "dialect_policy": "standard_korean_only",
     "dialect_count": 0,
