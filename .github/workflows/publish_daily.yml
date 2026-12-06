@@ -244,6 +244,14 @@ jobs:
             -show_entries format=duration -show_entries stream=codec_name,width,height \
             -of default=noprint_wrappers=1 "out/reels/${STEM}.mp4" \
             | tee -a out/reels/render.log
+          DURATION=$(ffprobe -v error -show_entries format=duration \
+            -of default=nw=1:nk=1 "out/reels/${STEM}.mp4")
+          python - "$DURATION" <<'PY'
+          import sys
+          duration = float(sys.argv[1])
+          if duration > 60.0:
+              raise SystemExit(f"영상 길이 {duration:.1f}초 — 60초 초과 자동 게시 차단")
+          PY
 
       # 인스타는 공개 URL에서 영상을 가져간다. 저장소 릴리스에 올려 URL을 만든다.
       - name: 4) 스토리지 업로드
