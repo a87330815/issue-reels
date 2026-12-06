@@ -670,5 +670,53 @@
     "query": "calm investor thinking carefully notebook planning strategy",
     "url": "https://images.unsplash.com/photo-1783873231941-f00cede9e9f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8Y2FsbSUyMGludmVzdG9yJTIwdGhpbmtpbmclMjBjYXJlZnVsbHklMjBub3RlYm9vayUyMHBsYW5uaW5nJTIwc3RyYXRlZ3l8ZW58MXwxfHx8MTc5NjUyODExM3ww&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/young-man-in-glasses-holding-pen-thinking-indoors-JjVC3WUPocM"
+  },
+  {
+    "time": "2026-12-06T10:56:26Z",
+    "stem": "20261205_05_숫자훅",
+    "slot": "cover",
+    "query": "person looking at phone screen worried concerned face",
+    "url": "https://images.unsplash.com/photo-1644895985299-245dddecef9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cGVyc29uJTIwbG9va2luZyUyMGF0JTIwcGhvbmUlMjBzY3JlZW4lMjB3b3JyaWVkJTIwY29uY2VybmVkJTIwZmFjZXxlbnwxfDF8fHwxNzk2NTU0NTg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-man-sitting-at-a-table-looking-at-his-cell-phone-K0qkydn1okw"
+  },
+  {
+    "time": "2026-12-06T10:56:28Z",
+    "stem": "20261205_05_숫자훅",
+    "slot": "scene1",
+    "query": "bitcoin price chart volatility fluctuation red green",
+    "url": "https://images.unsplash.com/photo-1639754391037-98dd3cb74e09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8Yml0Y29pbiUyMHByaWNlJTIwY2hhcnQlMjB2b2xhdGlsaXR5JTIwZmx1Y3R1YXRpb24lMjByZWQlMjBncmVlbnxlbnwxfDF8fHwxNzk2NTU0NTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-computer-screen-with-a-bitcoin-chart-on-it-H1jdfM5jUxM"
+  },
+  {
+    "time": "2026-12-06T10:56:30Z",
+    "stem": "20261205_05_숫자훅",
+    "slot": "scene2",
+    "query": "investor hand selling trading on phone app",
+    "url": "https://images.unsplash.com/photo-1710743548659-1cccd94d3ef2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8aW52ZXN0b3IlMjBoYW5kJTIwc2VsbGluZyUyMHRyYWRpbmclMjBvbiUyMHBob25lJTIwYXBwfGVufDF8MXx8fDE3OTY1NTQ1OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-person-holding-a-cell-phone-in-their-hand-5gRuIq0RU48"
+  },
+  {
+    "time": "2026-12-06T10:56:32Z",
+    "stem": "20261205_05_숫자훅",
+    "slot": "scene3",
+    "query": "notebook pen financial planning calculation budget",
+    "url": "https://images.unsplash.com/photo-1761546571631-a4d61b55cd2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8bm90ZWJvb2slMjBwZW4lMjBmaW5hbmNpYWwlMjBwbGFubmluZyUyMGNhbGN1bGF0aW9uJTIwYnVkZ2V0fGVufDF8MXx8fDE3OTY1NTQ1OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/desk-with-calculator-pens-and-study-papers-xY83U6AHXP4"
+  },
+  {
+    "time": "2026-12-06T10:56:34Z",
+    "stem": "20261205_05_숫자훅",
+    "slot": "scene4",
+    "query": "news notification alert on smartphone screen",
+    "url": "https://images.unsplash.com/photo-1781606424465-d4009fe9d469?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8bmV3cyUyMG5vdGlmaWNhdGlvbiUyMGFsZXJ0JTIwb24lMjBzbWFydHBob25lJTIwc2NyZWVufGVufDF8MXx8fDE3OTY1NTQ1OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/womans-hands-holding-a-smartphone-displaying-a-tech-article-GGMUJ2n-0yU"
+  },
+  {
+    "time": "2026-12-06T10:56:36Z",
+    "stem": "20261205_05_숫자훅",
+    "slot": "scene5",
+    "query": "wallet empty hands financial loss concern",
+    "url": "https://images.unsplash.com/photo-1764408124461-6655df296f10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OXx8d2FsbGV0JTIwZW1wdHklMjBoYW5kcyUyMGZpbmFuY2lhbCUyMGxvc3MlMjBjb25jZXJufGVufDF8MXx8fDE3OTY1NTQ1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hands-counting-money-from-a-wallet-over-papers-Xw8E0u5TP6I"
   }
 ]
