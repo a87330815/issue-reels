@@ -1,0 +1,61 @@
+{
+  "title": "대형 M&A가 연기되면 당신의 주식은?",
+  "cover": {
+    "image": null,
+    "lines": [
+      "올해 대형 딜들이",
+      "<r>내년으로</r>",
+      "밀렸습니다"
+    ],
+    "summary": "",
+    "badge": "12월 5일",
+    "photo_query": "businessman worried spreadsheet documents desk"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "올해 말 마무리되기로 예정됐던 맘스터치, 버거킹, 노랑통닭 등 대형 M&A가 연기되고 있습니다. 이게 당신의 포트폴리오에 미치는 영향을 알아야 합니다.",
+      "subtitle": "대형 딜 연기의 영향",
+      "photo_query": "calendar deadline missed schedule change"
+    },
+    {
+      "image": null,
+      "narration": "첫째, M&A 대상 기업 주식을 보유 중이라면 변동성이 커질 수 있습니다. 딜 불확실성이 커지면 주가는 쉽게 흔들립니다.",
+      "subtitle": "1. 대상 기업 주식 변동성 증가",
+      "photo_query": "stock chart volatility fluctuation red green"
+    },
+    {
+      "image": null,
+      "narration": "둘째, 인수자로 발표된 대형 사모펀드나 투자사 주가에도 영향을 미칩니다. 큰 자금이 묶이면 다른 투자 계획도 지연될 수 있습니다. 이 조건들 까먹기 전에 저장해두세요.",
+      "subtitle": "2. 인수자 측 자금 흐름 변화",
+      "photo_query": "private equity fund investment portfolio tracking"
+    },
+    {
+      "image": null,
+      "narration": "셋째, F&B 업종 전체의 실적 개선 타이밍이 뒤로 밀립니다. 올해 말 기대했던 시너지나 구조조정 효과가 내년으로 가면서, 해당 업종의 성장성 평가도 함께 연기됩니다.",
+      "subtitle": "3. F&B 업종 성장성 평가 연기",
+      "photo_query": "restaurant chain franchise kitchen operations"
+    },
+    {
+      "image": null,
+      "narration": "지금 바로 체크해야 할 것은 본인 포트폴리오에 이 관련 기업 또는 사모펀드가 있는지, 그리고 보유 중이라면 딜 진행 상황을 주기적으로 확인하는 것입니다. 대형 M&A는 주가에 큰 변수입니다.",
+      "subtitle": "지금 체크할 항목",
+      "photo_query": "investor reviewing portfolio holdings analysis"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12226943",
+    "chart": null,
+    "generated_at": "2026-12-06T03:16:54.101579+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "title": "미국은 하루 23시간 거래, 한국은 아직 9시간",
+  "cover": {
+    "image": null,
+    "lines": [
+      "미국 나스닥",
+      "하루 <r>23시간</r>",
+      "거래 중입니다"
+    ],
+    "summary": "",
+    "badge": "2026년 12월",
+    "photo_query": "night trading terminal screen global stock market"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "미국의 주요 거래소 5곳이 올해부터 야간 거래를 시작했습니다. 나스닥은 이제 거의 하루 종일 거래가 가능합니다. 하지만 한국은 오전 11시부터 오후 3시 30분까지 절대 9시간만 거래됩니다.",
+      "subtitle": "미국: 거의 24시간 거래 가능 /",
+      "photo_query": "trader working late night office international markets"
+    },
+    {
+      "image": null,
+      "narration": "미국 거래소들이 야간 거래를 도입한 이유는 하나입니다. 해외 투자자를 빼앗기지 않으려고입니다. 아시아 시간대 투자자들이 미국 주식을 쉽게 사고팔 수 있게 한 겁니다.",
+      "subtitle": "목적: 해외 투자금 유치",
+      "photo_query": "asian businessman trading stocks timezone clock difference"
+    },
+    {
+      "image": null,
+      "narration": "한국 거래소도 마찬가지입니다. 국내 투자자와 기관들이 야간 거래 도입을 요청하고 있습니다. 하지만 유동성 부족을 우려해 아직 신중한 상태입니다. 이 조건 까먹기 전에 저장해두세요.",
+      "subtitle": "한국: 도입 검토 중 / 이유: 유동성",
+      "photo_query": "korean stock exchange building seoul financial district"
+    },
+    {
+      "image": null,
+      "narration": "이게 당신 돈과 무슨 상관일까요. 미국 주식 투자자라면 큰 영향이 아닙니다. 하지만 국내 거래소가 야간 거래를 시작하면 한국 주식 시장의 변동성은 커질 겁니다.",
+      "subtitle": "미국: 투자자 편의 ↑ / 한국: 변동성",
+      "photo_query": "portfolio risk volatility alert notification on phone"
+    },
+    {
+      "image": null,
+      "narration": "지금 한국 주식만 사고팔고 있다면, 거래 시간 확대에 대비해야 합니다. 미국 주식 비중을 조금씩 늘리거나, 변동성에 강한 포트폴리오로 재구성하는 것을 생각해보세요. 본인 투자 계획이 현재 거래 시간에만 맞춰져 있지는 않은지 점검해주세요.",
+      "subtitle": "지금 당신의 포트폴리오는 준비되어",
+      "photo_query": "investor reviewing portfolio spreadsheet multiple screens"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/world/12227030",
+    "chart": null,
+    "generated_at": "2026-12-06T03:16:15.551358+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

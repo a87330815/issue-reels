@@ -1,0 +1,61 @@
+{
+  "title": "배당주 7곳 중 6곳 매수 마감 지나감",
+  "cover": {
+    "image": null,
+    "lines": [
+      "배당주 사려다",
+      "6곳 중 6곳",
+      "<r>이미 늦었</r>다"
+    ],
+    "summary": "",
+    "badge": "12월 6일",
+    "photo_query": "frustrated person checking phone calendar missed deadline"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "12월인데 배당주를 샀다고 해도, 이미 배당을 받을 기한이 지났을 수 있습니다. 은행·증권 주요 금융사 7곳 중 6곳이 올해 배당기준일을 이미 넘겼기 때문입니다.",
+      "subtitle": "배당기준일 = 배당 받을 자격이 생기는",
+      "photo_query": "calendar circled dates financial documents"
+    },
+    {
+      "image": null,
+      "narration": "배당기준일이란 배당을 받으려면 반드시 그 날짜 이전에 주식을 사들고 있어야 한다는 뜻입니다.",
+      "subtitle": "12월에 샀다고 모두 받는 게 아닙니다",
+      "photo_query": "bank statement calendar dividend payment schedule"
+    },
+    {
+      "image": null,
+      "narration": "문제는 금융사마다 배당기준일이 다르다는 것입니다. 삼성증권은 올해 정기주총 이후로 미뤘지만, 대부분 이미 11월 안에 기한이 끝났습니다. 이 조건 까먹기 전에 저장해두세요.",
+      "subtitle": "금융사별로 배당기준일 완전히 다릅니다",
+      "photo_query": "spreadsheet comparison multiple dates highlighted"
+    },
+    {
+      "image": null,
+      "narration": "지금이라도 배당주를 살 계획이라면, 먼저 그 종목의 배당기준일을 확인하세요. 기한을 지났으면 배당은 못 받고 주가만 오를 때까지 기다려야 합니다.",
+      "subtitle": "주식 사기 전에 필수 확인 사항",
+      "photo_query": "investor researching on computer notebook checklist"
+    },
+    {
+      "image": null,
+      "narration": "\"12월이면 배당주 시즌\"이라는 격언은 맞지만, 개별 종목마다 기한이 다릅니다. 이 정보 저장해두고 나중에 써먹으세요. 모르는 사람 많으니 주변에 꼭 공유해주세요.",
+      "subtitle": "배당기준일 확인이 배당 받는 첫",
+      "photo_query": "hands passing phone sharing information message"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12226993",
+    "chart": null,
+    "generated_at": "2026-12-06T03:16:44.596663+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

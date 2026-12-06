@@ -1,0 +1,62 @@
+{
+  "title": "근력도 자산입니다",
+  "cover": {
+    "image": null,
+    "lines": [
+      "근력 관리를",
+      "<r>미루면</r>",
+      "복리처럼",
+      "손실이 쌓인다"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "person flexing arm muscles mirror reflection health"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "근력을 평생 써야 할 자산으로 생각해본 적 있습니까. 지금 1년을 미루면 돌아오는 데 3년이 걸립니다.",
+      "subtitle": "근력 감소는 복리 손실처럼 가속화된다",
+      "photo_query": "calendar days passing time management schedule"
+    },
+    {
+      "image": null,
+      "narration": "첫째, 20대에 근력 100을 만들어야 합니다. 둘째, 30대부터는 매년 1%씩 자동 감소합니다.",
+      "subtitle": "20대 투자 = 평생 배당금",
+      "photo_query": "young adult gym training weights dumbbells"
+    },
+    {
+      "image": null,
+      "narration": "지금 근력 관리를 미루면, 나중에 같은 결과를 얻으려고 2배 이상의 운동이 필요합니다. 이 조건 까먹기 전에 저장해두세요.",
+      "subtitle": "미루면 미룰수록 비용이 늘어난다",
+      "photo_query": "older person struggling with exercise rehabilitation"
+    },
+    {
+      "image": null,
+      "narration": "재테크는 이자가 붓고, 근력 관리는 꾸준함이 붓습니다. 둘 다 '지금 작은 투자'가 평생 수익을 만듭니다.",
+      "subtitle": "투자와 건강의 공통점",
+      "photo_query": "notebook financial planning health tracking charts"
+    },
+    {
+      "image": null,
+      "narration": "당신의 근력 자산은 지금 얼마입니까. 평생 자산에 투자하는 것부터 시작하세요. 본인의 목표를 댓글로 남겨주시면 맞춤 정보를 드리겠습니다.",
+      "subtitle": "지금이 가장 싼 '저점매수' 시점이다",
+      "photo_query": "person writing fitness goals notebook checklist"
+    }
+  ],
+  "meta": {
+    "format": "오해정정",
+    "source": "네이버 뉴스",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.newsis.com/view/NISX20261204_0003896429",
+    "chart": null,
+    "generated_at": "2026-12-06T03:15:56.817712+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
