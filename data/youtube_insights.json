@@ -1,19 +1,37 @@
 {
-  "generated_at": "2026-12-05T22:23:56.332750+00:00",
+  "generated_at": "2026-12-06T22:25:00.296799+00:00",
   "channel": {
     "channel_id": "UCLtQFtfFE1KE7Ed5pVCbscQ",
     "title": "쫌봐봐",
     "subscribers": 5,
-    "videos": 21,
-    "views": 9804
+    "videos": 23,
+    "views": 10896
   },
   "recent_videos": [
+    {
+      "video_id": "tmNT2f_zqK8",
+      "title": "비트코인 반토막 났을 때 사람들이 한 실수",
+      "published_at": "2026-12-06T11:00:01Z",
+      "privacy": "public",
+      "views": 28,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "nGvz_yRWDX4",
+      "title": "AI 보안 주가 134% 폭등, 당신의 포트폴리오는 안전한가",
+      "published_at": "2026-12-06T03:39:04Z",
+      "privacy": "public",
+      "views": 550,
+      "likes": 3,
+      "comments": 0
+    },
     {
       "video_id": "SSmILDxhb7A",
       "title": "200조 자산가가 맥도날드에서 3달러 아침식사한 이유",
       "published_at": "2026-12-05T11:18:19Z",
       "privacy": "public",
-      "views": 423,
+      "views": 468,
       "likes": 3,
       "comments": 0
     },
@@ -22,7 +40,7 @@
       "title": "재테크 관심 많은데 왜 자산은 안 늘까",
       "published_at": "2026-12-05T03:58:36Z",
       "privacy": "public",
-      "views": 138,
+      "views": 139,
       "likes": 0,
       "comments": 0
     },
@@ -31,7 +49,7 @@
       "title": "골프용품 대기업도 팔리는 세상…당신의 주식은?",
       "published_at": "2026-12-04T11:43:54Z",
       "privacy": "public",
-      "views": 246,
+      "views": 247,
       "likes": 0,
       "comments": 0
     },
@@ -40,7 +58,7 @@
       "title": "증권사 실적 60% 급락이 당신의 수익률을 망친다",
       "published_at": "2026-12-04T11:35:11Z",
       "privacy": "public",
-      "views": 132,
+      "views": 137,
       "likes": 0,
       "comments": 0
     },
@@ -121,7 +139,7 @@
       "title": "1년에 48% 수익난 ETF, 지금이 담을 때",
       "published_at": "2026-11-27T18:36:15Z",
       "privacy": "public",
-      "views": 1161,
+      "views": 1162,
       "likes": 3,
       "comments": 0
     },
@@ -203,24 +221,6 @@
       "published_at": "2026-11-24T05:43:25Z",
       "privacy": "private",
       "views": 5,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video_id": "ieh4UmuiYEs",
-      "title": "성욱 최의 생방송",
-      "published_at": "2016-09-13T00:13:01Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video_id": "MNIkKbjus7c",
-      "title": "성욱 최의 생방송",
-      "published_at": "2016-08-11T14:44:05Z",
-      "privacy": "private",
-      "views": 0,
       "likes": 0,
       "comments": 0
     }
