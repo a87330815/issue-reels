@@ -766,5 +766,53 @@
     "query": "person at desk reviewing financial documents",
     "url": "https://images.unsplash.com/photo-1639300505533-9921527d6a50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8cGVyc29uJTIwYXQlMjBkZXNrJTIwcmV2aWV3aW5nJTIwZmluYW5jaWFsJTIwZG9jdW1lbnRzfGVufDF8MXx8fDE3OTY2MTU0ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/a-person-sitting-at-a-desk-in-front-of-a-lamp-WBU233kGI6g"
+  },
+  {
+    "time": "2026-12-07T12:12:17Z",
+    "stem": "20261206_05_숫자훅",
+    "slot": "cover",
+    "query": "worried person looking at mobile phone banking app",
+    "url": "https://images.unsplash.com/photo-1647346797616-c2e7cb58c8c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OHx8d29ycmllZCUyMHBlcnNvbiUyMGxvb2tpbmclMjBhdCUyMG1vYmlsZSUyMHBob25lJTIwYmFua2luZyUyMGFwcHxlbnwxfDF8fHwxNzk2NjQ1NTM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-man-is-looking-at-his-cell-phone-26ZZFiY2M1Q"
+  },
+  {
+    "time": "2026-12-07T12:12:19Z",
+    "stem": "20261206_05_숫자훅",
+    "slot": "scene1",
+    "query": "calendar july august months on desk",
+    "url": "https://images.unsplash.com/photo-1559881230-b51801dc80e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8Y2FsZW5kYXIlMjBqdWx5JTIwYXVndXN0JTIwbW9udGhzJTIwb24lMjBkZXNrfGVufDF8MXx8fDE3OTY2NDU1Mzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/aug-calendar-on-wall-dMiA8hyMNaU"
+  },
+  {
+    "time": "2026-12-07T12:12:21Z",
+    "stem": "20261206_05_숫자훅",
+    "slot": "scene2",
+    "query": "tangled rope knot close up",
+    "url": "https://images.unsplash.com/photo-1608784420784-bd6b9d90eebc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8dGFuZ2xlZCUyMHJvcGUlMjBrbm90JTIwY2xvc2UlMjB1cHxlbnwxfDF8fHwxNzk2NjQ1NTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/brown-rope-in-close-up-photography-LlYxugZRVf8"
+  },
+  {
+    "time": "2026-12-07T12:12:23Z",
+    "stem": "20261206_05_숫자훅",
+    "slot": "scene3",
+    "query": "empty wallet with no money inside",
+    "url": "https://images.unsplash.com/photo-1733897898092-de56f2aad91f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8ZW1wdHklMjB3YWxsZXQlMjB3aXRoJTIwbm8lMjBtb25leSUyMGluc2lkZXxlbnwxfDF8fHwxNzk2NjQ1NTQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-person-is-holding-a-wallet-with-money-in-it-w6tt6bFpKMA"
+  },
+  {
+    "time": "2026-12-07T12:12:25Z",
+    "stem": "20261206_05_숫자훅",
+    "slot": "scene4",
+    "query": "calendar with question mark uncertainty",
+    "url": "https://images.unsplash.com/photo-1578625155481-7bc40a6481b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8Y2FsZW5kYXIlMjB3aXRoJTIwcXVlc3Rpb24lMjBtYXJrJTIwdW5jZXJ0YWludHl8ZW58MXwxfHx8MTc5NjY0NTU0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/white-calendar-tG4waP7YiAg"
+  },
+  {
+    "time": "2026-12-07T12:12:28Z",
+    "stem": "20261206_05_숫자훅",
+    "slot": "scene5",
+    "query": "person at desk reviewing financial documents",
+    "url": "https://www.shutterstock.com/shutterstock/photos/2567630027/display_1500/stock-photo-businessman-analyzing-forex-trading-graph-financial-data-stock-market-investments-funds-and-2567630027.jpg",
+    "page": "https://www.shutterstock.com/shutterstock/photos/2567630027/display_1500/stock-photo-businessman-analyzing-forex-trading-graph-financial-data-stock-market-investments-funds-and-2567630027.jpg"
   }
 ]
