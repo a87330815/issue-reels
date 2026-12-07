@@ -295,17 +295,47 @@ def share_to_story(video_url):
 
 
 def insights(media_id):
-    """발행된 릴스의 지표를 가져온다. 발행 직후에는 대부분 0이다."""
-    metrics = "reach,likes,comments,saved,shares,views"
+    """정기 수집기와 동일한 metric을 사용한다. 미수집 값을 0으로 단정하지 않는다."""
+    metrics = "reach,saved,shares,views,total_interactions"
     try:
-        res = api("GET", f"{media_id}/insights", metrics=metrics)
+        res = api("GET", f"{media_id}/insights", metric=metrics)
         out = {}
         for m in res.get("data", []):
-            vals = m.get("values") or [{}]
-            out[m["name"]] = vals[0].get("value", 0)
+            vals = m.get("values") or []
+            value = vals[0].get("value") if vals else None
+            if value is not None and m.get("name"):
+                out[m["name"]] = value
+        if not out:
+            return {"status": "pending"}
         return out
     except Exception as e:
-        return {"error": str(e)}
+        print(f"  [경고] 발행 직후 인사이트 미수집: {scrub(str(e))}")
+        return {"error": scrub(str(e))}
+
+
+def verify_media(media_id):
+    """발행 ID의 API 조회 가능 여부와 링크를 별도로 기록한다.
+    API 조회 성공은 비로그인 공개 화면 확인과 동일하지 않다.
+    """
+    checked_at = datetime.now(timezone.utc).isoformat()
+    try:
+        media = api("GET", media_id, fields="id,permalink,media_type,timestamp")
+        matched = str(media.get("id", "")) == str(media_id)
+        permalink = media.get("permalink")
+        return {
+            "status": "api_verified" if matched and permalink else "unverified",
+            "checked_at": checked_at,
+            "permalink": permalink if matched else None,
+            "public_visibility": "unverified",
+        }
+    except Exception as e:
+        print(f"  [경고] 발행 ID 조회 미확인: {scrub(str(e))}")
+        return {
+            "status": "unverified",
+            "checked_at": checked_at,
+            "public_visibility": "unverified",
+            "error": scrub(str(e)),
+        }
 
 
 def build_caption(script):
@@ -491,6 +521,7 @@ def main():
                     "ig_id": IG_ID or "",
                     "category": job.get("category", ""),
                     "insights": insights(media_id),
+                    "verification": verify_media(media_id),
                 })
         except Exception as e:
             print(f"  [실패] {e}")
