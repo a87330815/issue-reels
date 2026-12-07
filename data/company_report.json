@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:25:31.068564+09:00",
+  "generated_at": "2026-12-07T14:22:24.651420+09:00",
   "analysis_priority": [
     "views",
     "saves",
@@ -14,8 +14,8 @@
       "name": "쫌봐봐",
       "repository": "a87330815/issue-reels",
       "status": "active",
-      "avg_views": 316,
-      "avg_engagement_rate": 0.7,
+      "avg_views": 330,
+      "avg_engagement_rate": 0.66,
       "followers_growth": 0,
       "best_hours_kst": [
         21,
@@ -25,16 +25,16 @@
       "best_categories": [
         {
           "name": "연예",
-          "count": 17,
-          "avg_views": 443,
+          "count": 16,
+          "avg_views": 461,
           "save_rate": 0.0,
           "share_rate": 0.13
         },
         {
           "name": "재테크",
-          "count": 32,
-          "avg_views": 303,
-          "save_rate": 0.21,
+          "count": 34,
+          "avg_views": 325,
+          "save_rate": 0.22,
           "share_rate": 0.03
         },
         {
@@ -48,16 +48,16 @@
       "best_formats": [
         {
           "name": "숫자훅",
-          "count": 50,
-          "avg_views": 350,
-          "save_rate": 0.12,
-          "share_rate": 0.08
+          "count": 51,
+          "avg_views": 363,
+          "save_rate": 0.13,
+          "share_rate": 0.07
         },
         {
           "name": "오해정정",
           "count": 1,
-          "avg_views": 217,
-          "save_rate": 0.51,
+          "avg_views": 359,
+          "save_rate": 0.61,
           "share_rate": 0.0
         },
         {
@@ -74,7 +74,7 @@
         "내년 금리 3.5%면 적금이 뜬다…근데 환율은?  · 금리 3.5% vs"
       ],
       "snapshot_available": false,
-      "generated_at": "2026-12-05T22:06:14+00:00"
+      "generated_at": "2026-12-06T22:11:22+00:00"
     },
     {
       "id": "richup",
