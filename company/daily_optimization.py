@@ -29,7 +29,8 @@ def load_instagram_csv(path):
                     "views": int(item.get("views") or item.get("plays") or item.get("reach") or 0),
                     "saves": int(item.get("saved") or item.get("saves") or 0),
                     "shares": int(item.get("shares") or 0),
-                    "followers_gained": int(item.get("follows") or item.get("followers_gained") or 0),
+                    "followers_gained": (int(item.get("follows") or item.get("followers_gained"))
+                                         if (item.get("follows") or item.get("followers_gained")) not in (None, "") else None),
                 }
     except (OSError, ValueError):
         return []
@@ -49,7 +50,8 @@ def main():
                 "views": item.get("views", item.get("reach", 0)),
                 "saves": item.get("saves", 0),
                 "shares": item.get("shares", 0),
-                "followers": item.get("followers_gained", 0),
+                "followers": item.get("followers_gained"),
+                "followers_status": "observed" if item.get("followers_gained") is not None else "not_collected",
             })
     rows.sort(key=lambda x: (x["shares"], x["saves"], x["views"]), reverse=True)
     top = rows[:5]
@@ -58,6 +60,15 @@ def main():
         "data_sources": ["insights.csv", "youtube_insights.json"],
         "post_count": len(rows),
         "top_posts": top,
+        "top_posts_note": "Legacy cross-platform ranking; use top_posts_by_platform for decisions.",
+        "top_posts_by_platform": {
+            source: sorted([r for r in rows if r["source"] == source],
+                           key=lambda r: (r["shares"], r["saves"], r["views"]) if source == "instagram" else (r["views"],),
+                           reverse=True)[:5]
+            for source in ("instagram", "youtube")
+        },
+        "facebook_status": "not_collected",
+        "comparison_warning": "Lifetime totals with unequal observation windows; not evidence of causal uplift.",
         "agent_actions": {
             "리서치에이전트": "상위 게시물 주제와 출처를 재조사",
             "기획에이전트": "상위 형식을 다음 편성표에 우선 반영",
