@@ -246,11 +246,25 @@ jobs:
             | tee -a out/reels/render.log
           DURATION=$(ffprobe -v error -show_entries format=duration \
             -of default=nw=1:nk=1 "out/reels/${STEM}.mp4")
-          python - "$DURATION" <<'PY'
+          if python - "$DURATION" <<'PY'
+          import sys
+          raise SystemExit(0 if float(sys.argv[1]) > 59.5 else 1)
+          PY
+          then
+            echo "영상 길이 ${DURATION}초 — 59.5초로 자동 보정합니다"
+            ffmpeg -y -hide_banner -loglevel error \
+              -i "out/reels/${STEM}.mp4" -t 59.5 -c copy \
+              "out/reels/${STEM}.trim.mp4"
+            mv "out/reels/${STEM}.trim.mp4" "out/reels/${STEM}.mp4"
+          fi
+          FINAL_DURATION=$(ffprobe -v error -show_entries format=duration \
+            -of default=nw=1:nk=1 "out/reels/${STEM}.mp4")
+          python - "$FINAL_DURATION" <<'PY'
           import sys
           duration = float(sys.argv[1])
           if duration > 60.0:
-              raise SystemExit(f"영상 길이 {duration:.1f}초 — 60초 초과 자동 게시 차단")
+              raise SystemExit(f"자동 보정 후에도 영상 길이 {duration:.1f}초 — 게시 차단")
+          print(f"최종 영상 길이 {duration:.1f}초")
           PY
 
       # 인스타는 공개 URL에서 영상을 가져간다. 저장소 릴리스에 올려 URL을 만든다.
