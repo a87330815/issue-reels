@@ -1,4 +1,4 @@
-run 48014800835 2026-12-08T07:56:32Z
+run 48026010850 2026-12-08T09:07:48Z
 
 === 20261206_05_숫자훅 ===
   [cover] '공제회 자금이 반토막 난 이유' → "worried person looking at mobile phone banking app"  (네이버: "공제회 자금이 반토막 난 이유 공제회 자금이 반토막 난 이유")
@@ -42,31 +42,80 @@ run 48014800835 2026-12-08T07:56:32Z
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 3.2초  공제회 돈줄 반토막… 당신의 연금이 위험하다...
-  TTS [2/6] [EL·이슈남] 10.9초  지금 당신이 든 공제회, 혹은 직장 공제 자금이 묶...
-  TTS [3/6] [EL·이슈남] 7.4초  공제회는 회원들의 자금을 사모투자펀드에 내 두는데,...
+  TTS [1/6] [EL·이슈남] 3.1초  공제회 돈줄 반토막… 당신의 연금이 위험하다...
+  TTS [2/6] [EL·이슈남] 10.6초  지금 당신이 든 공제회, 혹은 직장 공제 자금이 묶...
+  TTS [3/6] [EL·이슈남] 7.1초  공제회는 회원들의 자금을 사모투자펀드에 내 두는데,...
   TTS [4/6] [EL·이슈남] 9.9초  문제는 여기부터입니다. 회원 자금이 주식에 묶이면 ...
-  TTS [5/6] [EL·이슈남] 9.8초  당신이 공제회 대출을 받거나, 공제금을 인출하려고 ...
-  TTS [6/6] [EL·이슈남] 16.9초  지금 바로 확인하세요. 본인이 든 공제회 자금이 얼...
+  TTS [5/6] [EL·이슈남] 9.6초  당신이 공제회 대출을 받거나, 공제금을 인출하려고 ...
+  TTS [6/6] [EL·이슈남] 17.5초  지금 바로 확인하세요. 본인이 든 공제회 자금이 얼...
 
 2) 영상 합성
-  세그먼트 [1/7] 3.7초
-  세그먼트 [2/7] 11.4초
-  세그먼트 [3/7] 7.9초
+  세그먼트 [1/7] 3.6초
+  세그먼트 [2/7] 11.1초
+  세그먼트 [3/7] 7.6초
   세그먼트 [4/7] 10.4초
-  세그먼트 [5/7] 10.3초
-  세그먼트 [6/7] 17.4초
+  세그먼트 [5/7] 10.1초
+  세그먼트 [6/7] 18.0초
   세그먼트 [7/7] 2.0초
-  ♪ BGM 믹싱 완료: ambient_news_02.mp3
+  ♪ BGM 믹싱 완료: soft_electronic_03.mp3
 
   ✓ 릴스 완성: out/reels/20261206_05_숫자훅.mp4
-    길이: 61.9초  /  크기: 11.3MB
+    길이: 61.6초  /  크기: 12.2MB
 
 3) 커버 썸네일 생성
   ✓ 첫 장면 사진 커버: out/reels/20261206_05_숫자훅.jpg
--rw-r--r-- 1 runner runner 12M Dec  8 07:58 out/reels/20261206_05_숫자훅.mp4
+-rw-r--r-- 1 runner runner 13M Dec  8 09:09 out/reels/20261206_05_숫자훅.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=61.899675
+duration=61.566341
+저장소 백엔드: GitHub Release
+  미디어 저장소  a87330815/issue-reels
+  토큰           설정됨
+  저장소 확인    a87330815/issue-reels (공개)
+
+설정 완료
+
+업로드 1건 (태그 reels-2026-12-08):
+  20261206_05_숫자훅.mp4  11.7MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-08/20261206_05.mp4
+  20261206_05_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-08/20261206_05.jpg
+
+공개 접근 확인:
+  OK  video_url: 200 application/octet-stream
+  OK  cover_url: 200 application/octet-stream
+
+매니페스트: /home/runner/work/issue-reels/issue-reels/out/uploaded.json
+
+완료: 성공 1건 / 실패 0건
+남은 발행 가능: 100건
+발행 대상: 1건
+
+── 1/1  20261206_05_숫자훅
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-08/20261206_05.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-08/20261206_05.jpg
+  캡션: 공제회 자금이 반토막 난 이유
+  컨테이너: 17983613339973700
+      0초  IN_PROGRESS
+     42초  FINISHED
+  발행 완료: 18109935821458023
+  ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
+     → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
+
+
+발행 기록: /home/runner/work/issue-reels/issue-reels/out/published.json
+완료: 발행 1건 / 실패 0건
+페이지 토큰 확인: 쫌봐봐
+페이스북 릴스 발행 접수 완료
+{
+  "success": true,
+  "video_id": "4084446345197260",
+  "post_id": "122128754919484991",
+  "page_id": "1277209758815845"
+}
+{
+  "video_id": "PVxtRl2lCHU",
+  "url": "https://youtu.be/PVxtRl2lCHU",
+  "privacy": "public",
+  "title": "공제회 자금이 반토막 난 이유"
+}
