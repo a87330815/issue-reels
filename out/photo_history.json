@@ -910,5 +910,53 @@
     "query": "person at desk reviewing financial documents",
     "url": "https://images.unsplash.com/photo-1623177623389-0b003998c5d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8cGVyc29uJTIwYXQlMjBkZXNrJTIwcmV2aWV3aW5nJTIwZmluYW5jaWFsJTIwZG9jdW1lbnRzfGVufDF8MXx8fDE3OTY3MjA4Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/a-woman-sitting-at-a-desk-with-a-keyboard-and-papers-_-zXC_X67dU"
+  },
+  {
+    "time": "2026-12-08T13:44:07Z",
+    "stem": "20261206_04_숫자훅",
+    "slot": "cover",
+    "query": "businessman confused empty hands frustrated office",
+    "url": "https://images.unsplash.com/photo-1753955671120-736d3a2eded2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8YnVzaW5lc3NtYW4lMjBjb25mdXNlZCUyMGVtcHR5JTIwaGFuZHMlMjBmcnVzdHJhdGVkJTIwb2ZmaWNlfGVufDF8MXx8fDE3OTY3Mzc0NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/man-is-bored-and-holding-a-coffee-cup-8EfXAd3sDQo"
+  },
+  {
+    "time": "2026-12-08T13:44:09Z",
+    "stem": "20261206_04_숫자훅",
+    "slot": "scene1",
+    "query": "korean won stacks money bills heap",
+    "url": "https://images.unsplash.com/photo-1650706857071-088f47a370e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8a29yZWFuJTIwd29uJTIwc3RhY2tzJTIwbW9uZXklMjBiaWxscyUyMGhlYXB8ZW58MXwxfHx8MTc5NjczNzQ0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-stack-of-paper-money-hFQHZKqnIyU"
+  },
+  {
+    "time": "2026-12-08T13:44:12Z",
+    "stem": "20261206_04_숫자훅",
+    "slot": "scene2",
+    "query": "document contract pen signing business deal",
+    "url": "https://images.unsplash.com/photo-1763729868283-2fa2d8ffe33b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8N3x8ZG9jdW1lbnQlMjBjb250cmFjdCUyMHBlbiUyMHNpZ25pbmclMjBidXNpbmVzcyUyMGRlYWx8ZW58MXwxfHx8MTc5NjczNzQ1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hand-reaching-for-a-stack-of-euro-banknotes-84-_-HLxzpc"
+  },
+  {
+    "time": "2026-12-08T13:44:13Z",
+    "stem": "20261206_04_숫자훅",
+    "slot": "scene3",
+    "query": "national pension document korea retirement plan",
+    "url": "https://images.unsplash.com/photo-1773407925656-360288c80f12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8bmF0aW9uYWwlMjBwZW5zaW9uJTIwZG9jdW1lbnQlMjBrb3JlYSUyMHJldGlyZW1lbnQlMjBwbGFufGVufDF8MXx8fDE3OTY3Mzc0NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/traditional-korean-building-with-green-doors-and-red-pillars-WokqIiJXI3c"
+  },
+  {
+    "time": "2026-12-08T13:44:16Z",
+    "stem": "20261206_04_숫자훅",
+    "slot": "scene4",
+    "query": "downward arrow chart graph decline negative",
+    "url": "https://images.unsplash.com/photo-1567538482802-b29e69d2b0b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8ZG93bndhcmQlMjBhcnJvdyUyMGNoYXJ0JTIwZ3JhcGglMjBkZWNsaW5lJTIwbmVnYXRpdmV8ZW58MXwxfHx8MTc5NjczNzQ1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/beige-arrow-ppyD0Pqyslg"
+  },
+  {
+    "time": "2026-12-08T13:44:18Z",
+    "stem": "20261206_04_숫자훅",
+    "slot": "scene5",
+    "query": "smartphone checking account investment portfolio balance",
+    "url": "https://images.unsplash.com/photo-1619025786885-4598310de802?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTJ8fHNtYXJ0cGhvbmUlMjBjaGVja2luZyUyMGFjY291bnQlMjBpbnZlc3RtZW50JTIwcG9ydGZvbGlvJTIwYmFsYW5jZXxlbnwxfDF8fHwxNzk2NzM3NDU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/black-smartphone-on-white-table-8FnfTaMgI0E"
   }
 ]
