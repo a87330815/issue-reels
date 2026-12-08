@@ -814,5 +814,53 @@
     "query": "person at desk reviewing financial documents",
     "url": "https://www.shutterstock.com/shutterstock/photos/2567630027/display_1500/stock-photo-businessman-analyzing-forex-trading-graph-financial-data-stock-market-investments-funds-and-2567630027.jpg",
     "page": "https://www.shutterstock.com/shutterstock/photos/2567630027/display_1500/stock-photo-businessman-analyzing-forex-trading-graph-financial-data-stock-market-investments-funds-and-2567630027.jpg"
+  },
+  {
+    "time": "2026-12-08T07:56:35Z",
+    "stem": "20261206_05_숫자훅",
+    "slot": "cover",
+    "query": "worried person looking at mobile phone banking app",
+    "url": "https://images.unsplash.com/photo-1732685934563-76bb858517bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTB8fHdvcnJpZWQlMjBwZXJzb24lMjBsb29raW5nJTIwYXQlMjBtb2JpbGUlMjBwaG9uZSUyMGJhbmtpbmclMjBhcHB8ZW58MXwxfHx8MTc5NjcxNjU5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-man-sitting-on-the-floor-looking-at-his-cell-phone-A0etmXdXyXw"
+  },
+  {
+    "time": "2026-12-08T07:56:37Z",
+    "stem": "20261206_05_숫자훅",
+    "slot": "scene1",
+    "query": "calendar july august months on desk",
+    "url": "https://images.unsplash.com/photo-1691050985285-caaf3d2df0f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OHx8Y2FsZW5kYXIlMjBqdWx5JTIwYXVndXN0JTIwbW9udGhzJTIwb24lMjBkZXNrfGVufDF8MXx8fDE3OTY3MTY1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-calendar-with-the-word-august-on-it-vHVVbRHe3QE"
+  },
+  {
+    "time": "2026-12-08T07:56:39Z",
+    "stem": "20261206_05_숫자훅",
+    "slot": "scene2",
+    "query": "tangled rope knot close up",
+    "url": "https://images.unsplash.com/photo-1639081655801-2b1b54a84256?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8dGFuZ2xlZCUyMHJvcGUlMjBrbm90JTIwY2xvc2UlMjB1cHxlbnwxfDF8fHwxNzk2NzE2NTk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-rope-on-a-pole-XCK1xzLuj28"
+  },
+  {
+    "time": "2026-12-08T07:56:41Z",
+    "stem": "20261206_05_숫자훅",
+    "slot": "scene3",
+    "query": "empty wallet with no money inside",
+    "url": "https://images.unsplash.com/photo-1744178173167-5bf201681dd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8N3x8ZW1wdHklMjB3YWxsZXQlMjB3aXRoJTIwbm8lMjBtb25leSUyMGluc2lkZXxlbnwxfDF8fHwxNzk2NzE2NjAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/wallet-containing-euro-banknotes-YHViEJ24LA8"
+  },
+  {
+    "time": "2026-12-08T07:56:43Z",
+    "stem": "20261206_05_숫자훅",
+    "slot": "scene4",
+    "query": "calendar with question mark uncertainty",
+    "url": "https://images.unsplash.com/photo-1642618598178-52eb00dc544d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8Y2FsZW5kYXIlMjB3aXRoJTIwcXVlc3Rpb24lMjBtYXJrJTIwdW5jZXJ0YWludHl8ZW58MXwxfHx8MTc5NjcxNjYwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-calendar-with-the-word-jan-on-it-XWTrHfOoMqw"
+  },
+  {
+    "time": "2026-12-08T07:56:45Z",
+    "stem": "20261206_05_숫자훅",
+    "slot": "scene5",
+    "query": "person at desk reviewing financial documents",
+    "url": "https://images.unsplash.com/photo-1598368195835-91e67f80c9d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8cGVyc29uJTIwYXQlMjBkZXNrJTIwcmV2aWV3aW5nJTIwZmluYW5jaWFsJTIwZG9jdW1lbnRzfGVufDF8MXx8fDE3OTY3MTY2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/person-writing-on-white-paper-nGsVMkRatgM"
   }
 ]
