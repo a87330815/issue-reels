@@ -682,6 +682,7 @@ function applyTopic(t,newsTitle){
   cards=t.cards.map(c=>({h:c.h,b:c.b}));
   cDraw();
   autoFill={script:t.script,tags:t.tags,from:newsTitle||t.name||""};
+  $("#cScript").value=t.script||"";
   $("#cStatus").textContent=newsTitle
     ? `「${newsTitle.slice(0,18)}…」에 맞는 초안을 채웠습니다. 읽어 보시고 고치실 데만 고치세요.`
     : "초안을 채웠습니다. 읽어 보시고 고치실 데만 고치세요.";
@@ -845,6 +846,7 @@ $("#topicList").addEventListener("click",e=>{
   $("#cTitle").value=f.title;$("#cSub").value=f.sub;
   cards=f.cards.map(c=>({h:c.h,b:c.b}));cDraw();
   autoFill={script:f.script,tags:f.tags,from:news};
+  $("#cScript").value=f.script||"";
   $("#topicHint").classList.remove("hide");
   $("#cStatus").textContent="딱 맞는 초안이 없어 빈 틀을 넣었습니다. 각 카드의 안내대로 내용을 채워 주세요.";
 });
