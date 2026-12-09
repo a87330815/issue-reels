@@ -6,7 +6,7 @@
 <title>설계사 하루 릴스 만들기</title>
 <meta name="description" content="하루 일과 사진·영상을 올리면 촬영 시각 순서로 정리하고 시간·활동 자막과 배경음악을 넣어 세로 릴스를 만들어 주는 도구. 사진은 휴대폰 밖으로 나가지 않는다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700;900&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
 <style>
 /*
 VOICE  차분하고 믿음직한 업무 도구. 설명은 짧게, 버튼은 크게.
@@ -194,8 +194,8 @@ section.locked .pick,section.locked .btn{pointer-events:none}
 {
 const $=s=>document.querySelector(s);
 const W=1080,H=1920,FPS=30,PHOTO=2.8,VMAX=4,VMIN=1.5,SAFE_TOP=320,SAFE_BOT=520;
-const LABELS=["교육","고객상담","이동중","사무실 업무","회의","점심","출근","퇴근","자기계발"];
-const KEYS=[["고객상담",["상담","고객","미팅","consult","meeting"]],["교육",["교육","강의","세미나","조회","edu"]],["이동중",["이동","운전","지하철","drive"]],["점심",["점심","lunch"]],["회의",["회의"]],["사무실 업무",["사무실","업무","office"]],["출근",["출근"]],["퇴근",["퇴근"]],["자기계발",["공부","독서","운동"]]];
+const LABELS=["교육중","고객과의 상담","이동 하는중","사무실 업무중","회의중","점심 먹는중","출근하는중","퇴근하는중","공부하는중"];
+const KEYS=[["고객과의 상담",["상담","고객","미팅","consult","meeting"]],["교육중",["교육","강의","세미나","조회","edu"]],["이동 하는중",["이동","운전","지하철","drive"]],["점심 먹는중",["점심","lunch"]],["회의중",["회의"]],["사무실 업무중",["사무실","업무","office"]],["출근하는중",["출근"]],["퇴근하는중",["퇴근"]],["공부하는중",["공부","독서","운동"]]];
 const CHECKS=["고객 얼굴이 알아볼 수 있게 나오지 않는다 (나온다면 본인 동의를 받았다)","청약서·증권·화면 속 고객 이름·연락처·주민번호가 보이지 않는다","특정 보험상품명, 보험료, 환급률, 수익률 같은 수치가 나오지 않는다","회사·지점 내부 자료나 화면이 노출되지 않는다"];
 let items=[];
 const DAYS=["일","월","화","수","목","금","토"];
@@ -336,7 +336,7 @@ $("#list").addEventListener("change",e=>{
 function srcSize(el){return[el.videoWidth||el.naturalWidth||el.width,el.videoHeight||el.naturalHeight||el.height]}
 function cover(g,el,w,h,z){const[sw,sh]=srcSize(el);const s=Math.max(w/sw,h/sh)*z;const dw=sw*s,dh=sh*s;g.drawImage(el,(w-dw)/2,(h-dh)/2,dw,dh)}
 function contain(g,el,w,h,z){const[sw,sh]=srcSize(el);const s=Math.min(w/sw,h/sh)*z;const dw=sw*s,dh=sh*s;g.drawImage(el,(w-dw)/2,(h-dh)/2,dw,dh)}
-function capText(it){return it.time?pad(it.time.getHours())+"시":""}
+function capText(it){return it.time?pad(it.time.getHours())+":"+pad(it.time.getMinutes()):""}
 function scene(g,it,idx,t,opt){
   const[sw,sh]=srcSize(it.el);const p=Math.min(1,t/it.dur);
   const z=it.kind==="photo"?(idx%2?1.10-0.10*p:1+0.10*p):1;
@@ -346,17 +346,24 @@ function scene(g,it,idx,t,opt){
   }
   // 하단 그라데이션
   const gr=g.createLinearGradient(0,H-900,0,H);gr.addColorStop(0,"rgba(0,0,0,0)");gr.addColorStop(1,"rgba(0,0,0,.6)");g.fillStyle=gr;g.fillRect(0,H-900,W,900);
-  const yb=H-SAFE_BOT-40;g.textBaseline="alphabetic";
+  const yb=H-SAFE_BOT+120;g.textBaseline="alphabetic";
   const tt=capText(it);
-  // 자막은 살짝 올라오며 나타난다
+  // 자막은 살짝 올라오며 나타난다. 손글씨처럼 테두리 없이 쓴다.
   const a=Math.min(1,t/0.35),dy=(1-a)*30;g.globalAlpha=a;
+  g.save();
+  g.shadowColor="rgba(0,0,0,.55)";g.shadowBlur=24;g.shadowOffsetY=4;
+  let lh=0;
   if(it.label){
-    const fs=it.label.length>9?54:it.label.length>6?64:72;
-    g.font=`900 ${fs}px 'Noto Sans KR'`;const tw=g.measureText(it.label).width;const ph=110,pw=tw+70,y=yb-ph+dy;
-    g.fillStyle="rgba(201,162,39,.95)";g.beginPath();g.roundRect(90,y,pw,ph,ph/2);g.fill();
-    g.fillStyle="#0f1b33";g.fillText(it.label,125,y+ph/2+fs*0.36);
+    const fs=it.label.length>9?130:it.label.length>6?146:162;
+    g.font=`${fs}px 'Nanum Pen Script','Noto Sans KR'`;
+    g.fillStyle="#ffd34d";g.fillText(it.label,90,yb+dy);
+    lh=fs;
   }
-  if(tt){g.font="900 170px 'Noto Sans KR'";g.fillStyle="rgba(0,0,0,.45)";g.fillText(tt,95,yb-150+dy+5);g.fillStyle="#fff";g.fillText(tt,90,yb-150+dy)}
+  if(tt){
+    g.font="200px 'Nanum Pen Script','Noto Sans KR'";
+    g.fillStyle="#fff";g.fillText(tt,90,yb-(lh?lh*0.92:0)+dy);
+  }
+  g.restore();
   g.globalAlpha=1;
   // 진행 점
   for(let k=0;k<opt.total;k++){const cx=W/2+(k-(opt.total-1)/2)*34,r=k===idx?9:6;g.fillStyle=k===idx?"rgba(255,255,255,.95)":"rgba(255,255,255,.45)";g.beginPath();g.arc(cx,SAFE_TOP-60,r,0,7);g.fill()}
@@ -393,7 +400,9 @@ $("#make").addEventListener("click",async()=>{
   $("#make").disabled=true;$("#s3").classList.remove("hide");$("#s4").classList.add("hide");$("#out").classList.add("hide");$("#cv").classList.remove("hide");
   $("#s3").scrollIntoView({behavior:"smooth"});
   try{localStorage.setItem("vlog.sign",$("#sign").value)}catch(e){}
-  await document.fonts.load("900 64px 'Noto Sans KR'").catch(()=>{});
+  await Promise.all([document.fonts.load("900 64px 'Noto Sans KR'"),
+  document.fonts.load("200px 'Nanum Pen Script'"),
+  document.fonts.load("162px 'Nanum Pen Script'")]).catch(()=>{});
   const cv=$("#cv"),g=cv.getContext("2d");const opt={total:items.length,title:$("#title").value.trim(),sign:$("#sign").value.trim()};
   const total=items.reduce((s,i)=>s+i.dur,0);
   const type=pickType();if(!type){$("#status").textContent="이 브라우저는 영상 저장을 지원하지 않습니다. 크롬이나 사파리 최신 버전에서 열어 주세요.";$("#make").disabled=false;return}
@@ -434,9 +443,26 @@ function buildChecks(){
   $("#share").disabled=true;
 }
 $("#checks").addEventListener("change",()=>{$("#share").disabled=[...document.querySelectorAll("#checks input")].some(c=>!c.checked)});
+const OPENERS=["오늘 하루는 이렇게 흘러갔습니다.","별일 없는 하루 같지만, 이렇게 채워 봤습니다.","오늘도 한 바퀴 돌고 왔습니다.","오늘 하루를 그대로 담아 봤습니다.","평범해 보여도 쌓이면 달라지더라고요."];
+const CLOSERS=["하루가 길어 보여도 지나고 나면 참 빠릅니다. 오늘 만난 분들께 조금이라도 도움이 되었으면 좋겠습니다.",
+"매일이 특별하진 않지만, 매일 나와서 하는 일이 결국 신뢰가 된다고 믿습니다.",
+"오늘 들은 이야기들을 잘 정리해서 다음에 더 나은 답을 드리겠습니다.",
+"하루에 한 분씩이라도 제대로 도와드리자는 마음으로 다닙니다.",
+"내일도 같은 자리에서, 같은 마음으로 나오겠습니다."];
+const PITCH="보험은 상품이 아니라 분석이라고 배웠습니다.\n가입부터 권하지 않습니다. 지금 가지고 계신 것부터 같이 짚어 봅니다.\n궁금한 점은 편하게 댓글이나 메시지 주세요.";
+const TAGS=["#보험설계사","#설계사브이로그","#설계사일상","#직장인브이로그","#하루기록","#보험설계사일상","#굿리치","#리치업지점","#보험상담","#재무설계","#직장인일상","#오늘하루"];
 function buildCaption(){
-  const lines=items.filter(i=>i.time||i.label).map(i=>`${capText(i)} ${i.label||""}`.trim());
-  $("#cap").value=`${$("#title").value}\n\n${lines.join("\n")}\n\n오늘도 고객님 곁에서 한 걸음 더.\n\n#보험설계사 #설계사브이로그 #설계사일상 #직장인브이로그 #하루기록 #보험설계사일상`;
+  const d=items.find(i=>i.time)?.time||new Date();
+  const k=d.getDate();
+  const lines=items.filter(i=>i.time||i.label).map(i=>`${capText(i)}  ${i.label||""}`.trim());
+  $("#cap").value=[
+    $("#title").value,
+    OPENERS[k%OPENERS.length],
+    lines.join("\n"),
+    CLOSERS[k%CLOSERS.length],
+    PITCH,
+    TAGS.join(" ")
+  ].join("\n\n");
 }
 $("#share").addEventListener("click",async()=>{
   if(!outBlob)return;const d=items.find(i=>i.time)?.time||new Date();
