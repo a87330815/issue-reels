@@ -1,75 +1,77 @@
-run 48250325072 2026-12-09T07:15:48Z
+run 48337633634 2026-12-09T15:41:10Z
 
-=== 20261206_03_숫자훅 ===
-  [cover] '미국 증시 23시간 열린다…한국 투자자가 놓치는 것' → "person checking phone at night late evening trading"  (네이버: "미국 증시 23시간 열린다…한국 투자자가 놓치는 것 미국 증시 23시간 열린다…한국 투자자가 놓치는 것")
+=== 20261206_02_숫자훅 ===
+  [cover] '레버리지 ETF에 8조 몰린 이유, 손해 보는 개미들' → "worried investor looking at phone screen loss"  (네이버: "레버리지 ETF에 8조 몰린 이유, 손해 보는 개미들 레버리지 ETF에 8조 몰린 이유, 손해 보는 개미들")
     [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 10/42건
+    [unsplash] 11건 후보 (부적합 1건 제외)
+    Unsplash 적합도 통과 14/41건
     ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '23시간 거래 시대 도래' → "nasdaq stock exchange building exterior"  (네이버: "미국 증시 23시간 열린다…한국 투자자가 놓치는 것 23시간 거래 시대 도래")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 12/42건
-    ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '개인도 야간 거래 진입 가능' → "computer screen multiple charts graphs trading platform"  (네이버: "미국 증시 23시간 열린다…한국 투자자가 놓치는 것 개인도 야간 거래 진입 가능")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 12/42건
-    ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '한국 증시 마감 후 바로 거래 가능' → "calendar clock schedule planning desk workspace"  (네이버: "미국 증시 23시간 열린다…한국 투자자가 놓치는 것 한국 증시 마감 후 바로 거래 가능")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 11/42건
-    ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] '야간 거래의 함정: 저유동성·큰 변동성' → "notebook pen financial notes risk management written"  (네이버: "미국 증시 23시간 열린다…한국 투자자가 놓치는 것 야간 거래의 함정: 저유동성·큰 변동성")
+  [scene1] '거래량 톱10 중 5개가 레버리지·인버스' → "phone screen showing red candles losses"  (네이버: "레버리지 ETF에 8조 몰린 이유, 손해 보는 개미들 거래량 톱10 중 5개가 레버리지·인버스")
     [naver] 30건 후보
     [unsplash] 11건 후보 (부적합 1건 제외)
     Unsplash 적합도 통과 10/41건
-    ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '시차를 활용한 새로운 거래 기회' → "asian investor analyzing stock charts late night"  (네이버: "미국 증시 23시간 열린다…한국 투자자가 놓치는 것 시차를 활용한 새로운 거래 기회")
+    ✓ scene1 ← Unsplash (Unsplash License)
+  [scene2] '하이닉스 상품만 8조 순매수' → "korean semiconductor stock chart declining"  (네이버: "레버리지 ETF에 8조 몰린 이유, 손해 보는 개미들 하이닉스 상품만 8조 순매수")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 9/42건
+    Unsplash 적합도 통과 2/42건
+    ✗ scene2: 다운로드 전부 실패
+  [scene3] '1위는 S&P500, 2위부터 장기투자' → "notebook with investment plan and calculator"  (네이버: "레버리지 ETF에 8조 몰린 이유, 손해 보는 개미들 1위는 S&P500, 2위부터 장기투자")
+    [naver] 30건 후보
+    [unsplash] 11건 후보 (부적합 1건 제외)
+    Unsplash 적합도 통과 6/41건
+    ✓ scene3 ← Unsplash (Unsplash License)
+  [scene4] '단기 베팅 vs 20년 장기투자' → "calendar circled dates long term investment"  (네이버: "레버리지 ETF에 8조 몰린 이유, 손해 보는 개미들 단기 베팅 vs 20년 장기투자")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 12/42건
+    ✓ scene4 ← Unsplash (Unsplash License)
+  [scene5] '당신의 ETF는 단기 베팅인가,' → "hands organizing investment cards into folders"  (네이버: "레버리지 ETF에 8조 몰린 이유, 손해 보는 개미들 당신의 ETF는 단기 베팅인가,")
+    [naver] 30건 후보
+    [unsplash] 2건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 1/32건
     ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/20261206_03_숫자훅/photos.json
+  → 5/6장 저장, 매니페스트: out/photos/20261206_02_숫자훅/photos.json
 
-총 6/6장 수집
-  사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_20261206_03_숫자훅
-대본: out/scripts/20261206_03_숫자훅.json
-카드: out/cards_20261206_03_숫자훅 (7장)
+총 5/6장 수집
+  사진 5장 적용: cover, scene1, scene3, scene4, scene5
+카드뉴스 7장 생성 → out/cards_20261206_02_숫자훅
+대본: out/scripts/20261206_02_숫자훅.json
+카드: out/cards_20261206_02_숫자훅 (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 2.9초  미국 증시가 23시간 문을 열면 당신의 수익은?...
-  TTS [2/6] [EL·이슈남] 12.9초  지금까지 한국 투자자들은 미국 증시의 정규 거래시간...
-  TTS [3/6] [EL·이슈남] 12.4초  지금까지 야간 거래는 소수 기관투자자들만 하는 AT...
-  TTS [4/6] [EL·이슈남] 10.5초  한국 시간으로 밤 11시부터 미국 나스닥이 열립니다...
-  TTS [5/6] [EL·이슈남] 12.7초  다만 주의할 점이 있습니다. 야간 거래는 거래량이 ...
-  TTS [6/6] [EL·이슈남] 12.7초  23시간 거래 시대가 오면 한국 투자자의 무기는 '...
+  TTS [1/6] [EL·이슈남] 2.9초  거래량 톱10 중 절반이 레버리지·인버스다...
+  TTS [2/6] [EL·이슈남] 10.1초  올해 ETF 거래량 톱10을 봤습니다. 충격입니다....
+  TTS [3/6] [EL·이슈남] 11.5초  하이닉스 레버리지 ETF 하나에만 순매수 8조 원이...
+  TTS [4/6] [EL·이슈남] 12.2초  반면 순매수 1위는 TIGER S&P500입니다. ...
+  TTS [5/6] [EL·이슈남] 13.1초  레버리지 ETF는 단기 등락에서 수익을 노리는 겁니...
+  TTS [6/6] [EL·이슈남] 17.7초  지금 당신의 ETF 포트폴리오를 점검해보세요. 거래...
 
 2) 영상 합성
   세그먼트 [1/7] 3.4초
-  세그먼트 [2/7] 13.4초
-  세그먼트 [3/7] 12.9초
-  세그먼트 [4/7] 11.0초
-  세그먼트 [5/7] 13.2초
-  세그먼트 [6/7] 13.2초
+  세그먼트 [2/7] 10.6초
+  세그먼트 [3/7] 12.0초
+  세그먼트 [4/7] 12.7초
+  세그먼트 [5/7] 13.6초
+  세그먼트 [6/7] 18.2초
   세그먼트 [7/7] 2.0초
   ♪ BGM 믹싱 완료: soft_electronic_03.mp3
 
-  ✓ 릴스 완성: out/reels/20261206_03_숫자훅.mp4
-    길이: 68.0초  /  크기: 14.1MB
+  ✓ 릴스 완성: out/reels/20261206_02_숫자훅.mp4
+    길이: 71.3초  /  크기: 13.1MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261206_03_숫자훅.jpg
--rw-r--r-- 1 runner runner 15M Dec  9 07:18 out/reels/20261206_03_숫자훅.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261206_02_숫자훅.jpg
+-rw-r--r-- 1 runner runner 14M Dec  9 15:43 out/reels/20261206_02_숫자훅.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=68.033008
+duration=71.333008
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -78,8 +80,8 @@ duration=68.033008
 설정 완료
 
 업로드 1건 (태그 reels-2026-12-09):
-  20261206_03_숫자훅.mp4  12.5MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-09/20261206_03.mp4
-  20261206_03_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-09/20261206_03.jpg
+  20261206_02_숫자훅.mp4  10.9MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-09/20261206_02.mp4
+  20261206_02_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-09/20261206_02.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -88,17 +90,17 @@ duration=68.033008
 매니페스트: /home/runner/work/issue-reels/issue-reels/out/uploaded.json
 
 완료: 성공 1건 / 실패 0건
-남은 발행 가능: 98건
+남은 발행 가능: 99건
 발행 대상: 1건
 
-── 1/1  20261206_03_숫자훅
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-09/20261206_03.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-09/20261206_03.jpg
-  캡션: 미국 증시 23시간 열린다…한국 투자자가 놓치는 것
-  컨테이너: 17983795259973700
+── 1/1  20261206_02_숫자훅
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-09/20261206_02.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-09/20261206_02.jpg
+  캡션: 레버리지 ETF에 8조 몰린 이유, 손해 보는 개미들
+  컨테이너: 17983871174973700
       0초  IN_PROGRESS
-     51초  FINISHED
-  발행 완료: 18491455240112463
+    101초  FINISHED
+  발행 완료: 18135532297796022
   ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
      → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
 
@@ -109,13 +111,13 @@ duration=68.033008
 페이스북 릴스 발행 접수 완료
 {
   "success": true,
-  "video_id": "1817199616229585",
-  "post_id": "122128964535484991",
+  "video_id": "1144225964894273",
+  "post_id": "122129056455484991",
   "page_id": "1277209758815845"
 }
 {
-  "video_id": "eEe5nIysp1A",
-  "url": "https://youtu.be/eEe5nIysp1A",
+  "video_id": "rztS9Uyolqc",
+  "url": "https://youtu.be/rztS9Uyolqc",
   "privacy": "public",
-  "title": "미국 증시 23시간 열린다…한국 투자자가 놓치는 것"
+  "title": "레버리지 ETF에 8조 몰린 이유, 손해 보는 개미들"
 }

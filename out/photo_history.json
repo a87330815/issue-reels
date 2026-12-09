@@ -1006,5 +1006,45 @@
     "query": "asian investor analyzing stock charts late night",
     "url": "https://images.unsplash.com/photo-1748609700323-483a007ed311?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTB8fGFzaWFuJTIwaW52ZXN0b3IlMjBhbmFseXppbmclMjBzdG9jayUyMGNoYXJ0cyUyMGxhdGUlMjBuaWdodHxlbnwxfDF8fHwxNzk2ODAwNTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/analyzing-stock-charts-with-a-stylus-kSuDK74izRk"
+  },
+  {
+    "time": "2026-12-09T15:41:13Z",
+    "stem": "20261206_02_숫자훅",
+    "slot": "cover",
+    "query": "worried investor looking at phone screen loss",
+    "url": "https://images.unsplash.com/photo-1573633525347-963f98290d1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTJ8fHdvcnJpZWQlMjBpbnZlc3RvciUyMGxvb2tpbmclMjBhdCUyMHBob25lJTIwc2NyZWVuJTIwbG9zc3xlbnwxfDF8fHwxNzk2ODMwODczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-man-in-a-suit-looking-at-his-cell-phone-O_r41W5RVb4"
+  },
+  {
+    "time": "2026-12-09T15:41:16Z",
+    "stem": "20261206_02_숫자훅",
+    "slot": "scene1",
+    "query": "phone screen showing red candles losses",
+    "url": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8N3x8cGhvbmUlMjBzY3JlZW4lMjBzaG93aW5nJTIwcmVkJTIwY2FuZGxlcyUyMGxvc3Nlc3xlbnwxfDF8fHwxNzk2ODMwODc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/smartphone-screen-with-dark-dandelion-wallpaper-83ypHTv6J2M"
+  },
+  {
+    "time": "2026-12-09T15:41:22Z",
+    "stem": "20261206_02_숫자훅",
+    "slot": "scene3",
+    "query": "notebook with investment plan and calculator",
+    "url": "https://images.unsplash.com/photo-1642043175009-5997b3a078d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bm90ZWJvb2slMjB3aXRoJTIwaW52ZXN0bWVudCUyMHBsYW4lMjBhbmQlMjBjYWxjdWxhdG9yfGVufDF8MXx8fDE3OTY4MzA4ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-calculator-sitting-on-top-of-a-pile-of-papers-741iShluYhk"
+  },
+  {
+    "time": "2026-12-09T15:41:24Z",
+    "stem": "20261206_02_숫자훅",
+    "slot": "scene4",
+    "query": "calendar circled dates long term investment",
+    "url": "https://images.unsplash.com/photo-1642618717985-a681a41d04bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8Y2FsZW5kYXIlMjBjaXJjbGVkJTIwZGF0ZXMlMjBsb25nJTIwdGVybSUyMGludmVzdG1lbnR8ZW58MXwxfHx8MTc5NjgzMDg4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-calendar-with-the-word-jan-on-it-tGGTatQB4N8"
+  },
+  {
+    "time": "2026-12-09T15:41:27Z",
+    "stem": "20261206_02_숫자훅",
+    "slot": "scene5",
+    "query": "hands organizing investment cards into folders",
+    "url": "https://images.unsplash.com/photo-1793097332856-0ba2b3be9495?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8aGFuZHMlMjBvcmdhbml6aW5nJTIwaW52ZXN0bWVudCUyMGNhcmRzJTIwaW50byUyMGZvbGRlcnN8ZW58MXwxfHx8MTc5NjgzMDg4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/translucent-blue-folder-with-stacked-papers-R4CilU0uunM"
   }
 ]
