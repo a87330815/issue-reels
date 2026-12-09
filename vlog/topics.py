@@ -56,8 +56,16 @@ def search(kind, query, cid, csec, display=10):
         "X-Naver-Client-Id": cid,
         "X-Naver-Client-Secret": csec,
     })
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.load(r).get("items", [])
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.load(r).get("items", [])
+    except urllib.error.HTTPError as e:
+        body = ""
+        try:
+            body = e.read().decode("utf-8", "replace")[:200]
+        except Exception:
+            pass
+        raise RuntimeError(f"HTTP {e.code} {body}") from None
 
 
 def main():
