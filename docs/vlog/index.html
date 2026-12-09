@@ -286,6 +286,8 @@ body.locked-out{overflow:hidden}
 
     <section>
       <h2><i>4</i>만들기</h2>
+      <label class="f">카드 색</label>
+      <div class="chips" id="cTheme" style="margin-bottom:12px"></div>
       <button class="btn" id="cMake">카드뉴스 만들기</button>
       <div id="cOut" class="cards"></div>
       <p class="note" id="cStatus"></p>
@@ -804,6 +806,19 @@ function wrapWords(g,text,max){
   });
   return out;
 }
+/* 카드 색 4가지 — 메뉴에서 바로 바꾼다. pt=배지·훅 띠, acc=밑줄·강조 글씨, bg=사진 없을 때 바탕 */
+const CTHEMES={
+  teal:{name:"청록",pt:"#0e8a7d",acc:"#5fe3cf",bg1:"#13544d",bg2:"#071a1c"},
+  blue:{name:"블루",pt:"#2160d8",acc:"#8ab6ff",bg1:"#173f86",bg2:"#070f22"},
+  purple:{name:"퍼플",pt:"#7340d6",acc:"#c7aaff",bg1:"#3f2378",bg2:"#0f0820"},
+  rose:{name:"로즈",pt:"#c42e63",acc:"#ff9cbf",bg1:"#6e1a3b",bg2:"#1a0610"}
+};
+let cardTheme="teal";
+try{const v=localStorage.getItem("vlog.cardTheme");if(CTHEMES[v])cardTheme=v}catch(e){}
+function themeDraw(){
+  $("#cTheme").innerHTML=Object.entries(CTHEMES).map(([k,t])=>
+    `<button class="chip" data-th="${k}" aria-pressed="${k===cardTheme}"><span style="display:inline-block;width:14px;height:14px;border-radius:50%;background:${t.pt};vertical-align:-2px;margin-right:6px"></span>${t.name}</button>`).join("");
+}
 function cardCanvas(kind,data,n,total){
   /* 디자인 기준 (2026-12-09 지점장님 피드백 반영)
      - 배경은 사진: 사진을 화면 가득 깔고, 아래쪽만 어둡게 눌러 글씨를 얹는다.
@@ -812,7 +827,8 @@ function cardCanvas(kind,data,n,total){
      - 첫 장은 강력한 훅: 맨 위에 청록 띠로 훅 문구를 가장 먼저 보이게 한다.
      색과 글씨체는 지점 계정(주황 + 고딕)과 다르게 청록(#0e8a7d) + Black Han Sans / Gothic A1. */
   const INK="#ffffff",SUB="rgba(255,255,255,.84)",DIM="rgba(255,255,255,.62)";
-  const PT="#0e8a7d",ACC="#5fe3cf";
+  const TH=CTHEMES[cardTheme]||CTHEMES.teal;
+  const PT=TH.pt,ACC=TH.acc;
   const TITLE="'Black Han Sans','Noto Sans KR'",TEXT="'Gothic A1','Noto Sans KR'";
   const M=88,MAXW=CW-M*2;
   const cv=document.createElement("canvas");cv.width=CW;cv.height=CH;
@@ -828,9 +844,9 @@ function cardCanvas(kind,data,n,total){
     g.fillStyle="rgba(0,0,0,.12)";g.fillRect(0,0,CW,CH);
   }else{
     const bg=g.createLinearGradient(0,0,CW,CH);
-    bg.addColorStop(0,"#13544d");bg.addColorStop(1,"#071a1c");
+    bg.addColorStop(0,TH.bg1);bg.addColorStop(1,TH.bg2);
     g.fillStyle=bg;g.fillRect(0,0,CW,CH);
-    g.fillStyle="rgba(95,227,207,.08)";
+    g.fillStyle=TH.acc+"14";
     g.beginPath();g.arc(CW*0.86,CH*0.16,380,0,Math.PI*2);g.fill();
   }
   /* 위쪽 배지가 보이게 살짝, 글씨가 앉는 아래쪽은 짙게 */
@@ -911,7 +927,7 @@ function cardCanvas(kind,data,n,total){
     const H=fit(data.h,f=>f+"px "+TITLE,96,72,4,3);
     block(H.ls,H.fs+"px "+TITLE,INK,Math.round(H.fs*1.14));
     /* 큰 장 번호 — 제목 위에 흐리게 */
-    g.font="150px "+TITLE;g.fillStyle="rgba(95,227,207,.55)";
+    g.font="150px "+TITLE;g.fillStyle=TH.acc+"8c";
     g.fillText(String(n+1).padStart(2,"0"),M-6,y-8);
     shadow(false);
     foot(n+2,total,data.sign);
@@ -1099,6 +1115,13 @@ $("#cSave").addEventListener("click",async()=>{
 $("#cScriptCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cScript").value);$("#cScriptCopy").textContent="복사했습니다"}catch(e){$("#cScript").select()}});
 $("#cCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cCap").value);$("#cCopy").textContent="복사했습니다"}catch(e){$("#cCap").select()}});
 cards=[cardDefault(),cardDefault(),cardDefault()];cDraw();
+themeDraw();
+$("#cTheme").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  cardTheme=b.dataset.th;themeDraw();
+  try{localStorage.setItem("vlog.cardTheme",cardTheme)}catch(err){}
+  if(cardImgs.length)$("#cMake").click();      /* 이미 만든 카드가 있으면 새 색으로 다시 만든다 */
+});
 
 /* ── 소재 후보 (네이버 검색 결과를 매일 모아 둔 파일) ── */
 let topics=null,topicG=0;
