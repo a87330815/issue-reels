@@ -51,6 +51,15 @@ python vlog/build_vlog.py <사진폴더> --out out/vlog/2026-12-09 \
 - `meta.json`의 `status`는 항상 `승인 대기`로 나온다. 게시는 사람이 승인한 뒤에 한다.
 - 한글 폰트가 필요하다: `fonts-noto-cjk` 또는 `VLOG_FONT` 환경변수.
 
+## 초대코드
+
+`docs/vlog/codes.json`에 이름·역할·코드의 SHA-256 해시만 둔다. 코드 자체는 저장하지 않는다.
+- 코드를 막으려면 그 줄의 `active`를 `false`로 바꾼다.
+- 새 사람에게 주려면 코드를 정해 해시를 넣는다: `python3 -c "import hashlib;print(hashlib.sha256('RICHUP-1234-5678'.encode()).hexdigest())"`
+- 통과하면 그 사람 이름이 영상 하단에 자동으로 박히고 바꿀 수 없다(돌려쓰기 억제).
+- **한계**: 정적 페이지라 소스를 뜯으면 우회할 수 있다. 진짜 차단은 서버와 계정이 필요하다.
+  지점장님께 이 한계를 설명드렸다.
+
 ## 규칙
 
 - 자막은 손글씨체(Nanum Pen Script)로 테두리·배지 없이 쓴다. 시각은 시:분까지 전부 적는다.

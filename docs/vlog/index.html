@@ -96,13 +96,39 @@ textarea{width:100%;min-height:150px;font:inherit;font-size:15px;padding:12px;bo
 section.locked{opacity:.45}
 section.locked .pick,section.locked .btn{pointer-events:none}
 .step-note{font-size:14px;color:var(--mut);margin:0 0 12px}
+.gate{position:fixed;inset:0;z-index:50;background:var(--navy);color:#fff;display:grid;place-items:center;padding:24px}
+.gatebox{width:min(420px,100%)}
+.gatebox h1{font-size:clamp(24px,6vw,32px);font-weight:900;margin:6px 0 10px}
+.gatebox p{color:#c8d0e0}
+.gatebox .mark{font-size:13px;letter-spacing:.14em;color:var(--gold);font-weight:700;margin:0}
+.gatebox input{margin:16px 0 0;font-size:18px;text-align:center;letter-spacing:.06em;border-color:#33415f;color:#fff}
+.gatebox input::placeholder{color:#6b7a99}
+.gate .note{color:#9aa6bd}
+body.locked-out{overflow:hidden}
+.who{font-size:13px;color:#c8d0e0;margin:10px 0 0}
+.who b{color:var(--gold)}
+.who button{background:none;border:0;color:#9aa6bd;text-decoration:underline;font:inherit;font-size:13px;cursor:pointer;padding:0 0 0 8px}
 @media(prefers-reduced-motion:reduce){.bar b{transition:none}}
 </style>
 </head>
 <body>
+<div id="gate" class="gate">
+  <div class="gatebox">
+    <p class="mark">GOODRICH · RICHUP</p>
+    <h1>리치업 콘텐츠 도구</h1>
+    <p>지점에서 받으신 초대코드를 넣어 주세요.</p>
+    <form id="gateForm">
+      <input class="t" id="code" placeholder="RICHUP-0000-0000" autocomplete="off" autocapitalize="characters" inputmode="text" aria-label="초대코드">
+      <button class="btn gold" type="submit">들어가기</button>
+    </form>
+    <p class="note warn hide" id="gateErr">코드가 맞지 않습니다. 지점에 문의해 주세요.</p>
+    <p class="note">코드는 한 분에게 하나씩 드립니다. 만든 영상과 카드뉴스에는 코드 주인 이름이 표시됩니다.</p>
+  </div>
+</div>
 <header>
   <h1>사진만 올리면, 오늘 하루가 릴스로</h1>
   <p>일과 사진·짧은 영상 <b>4~6개</b>를 고르면 촬영 시각 순서로 정리하고 <b>“09시 교육”</b> 같은 자막과 배경음악을 넣어 드립니다. 사진은 이 휴대폰 안에서만 처리되고 어디에도 올라가지 않습니다.</p>
+  <p class="who hide" id="who"></p>
 </header>
 <main>
   <div class="work">
@@ -128,8 +154,9 @@ section.locked .pick,section.locked .btn{pointer-events:none}
     <div id="list"></div>
     <label class="f" for="title">첫 화면 제목</label>
     <input class="t" id="title">
-    <label class="f" for="sign">하단 이름 표시 (선택)</label>
-    <input class="t" id="sign" placeholder="예: 리치업 홍길동 팀장" autocomplete="off">
+    <label class="f" for="sign">하단에 표시되는 이름</label>
+    <input class="t" id="sign" autocomplete="off">
+    <p class="note">코드 주인 이름이 자동으로 들어갑니다. 바꿀 수 없습니다.</p>
     <label class="f" for="mood">배경음악</label>
     <select id="mood">
       <option value="calm">잔잔한 (기본)</option>
@@ -199,6 +226,43 @@ section.locked .pick,section.locked .btn{pointer-events:none}
 <script>
 {
 const $=s=>document.querySelector(s);
+/* ── 초대코드 ── */
+let holder=null;
+const KEY="vlog.holder";
+async function sha(t){
+  const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));
+  return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");
+}
+async function codeList(){
+  const r=await fetch("codes.json",{cache:"no-store"});
+  return (await r.json()).codes||[];
+}
+function enter(c){
+  holder=c;
+  try{localStorage.setItem(KEY,JSON.stringify(c))}catch(e){}
+  document.body.classList.remove("locked-out");
+  $("#gate").classList.add("hide");
+  $("#who").classList.remove("hide");
+  $("#who").innerHTML=`<b>${esc(c.name)} ${esc(c.role)}</b>님 전용 · <button type="button" id="out">코드 바꾸기</button>`;
+  $("#out").addEventListener("click",()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()});
+  const sg=$("#sign");if(sg){sg.value=`리치업 ${c.name} ${c.role}`;sg.readOnly=true}
+}
+(async()=>{
+  document.body.classList.add("locked-out");
+  let saved=null;try{saved=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}
+  try{
+    const list=await codeList();
+    if(saved){const m=list.find(c=>c.h===saved.h&&c.active!==false);if(m)return enter(m)}
+  }catch(e){}
+  $("#gateForm").addEventListener("submit",async ev=>{
+    ev.preventDefault();
+    const v=$("#code").value.trim().toUpperCase().replace(/\s+/g,"");
+    const h=await sha(v);
+    let list=[];try{list=await codeList()}catch(e){}
+    const m=list.find(c=>c.h===h&&c.active!==false);
+    if(m)enter(m);else{$("#gateErr").classList.remove("hide");$("#code").select()}
+  });
+})();
 const W=1080,H=1920,FPS=30,PHOTO=2.8,VMAX=4,VMIN=1.5,SAFE_TOP=320,SAFE_BOT=520;
 const LABELS=["교육중","고객과의 상담","이동 하는중","사무실 업무중","회의중","점심 먹는중","출근하는중","퇴근하는중","공부하는중"];
 const KEYS=[["고객과의 상담",["상담","고객","미팅","consult","meeting"]],["교육중",["교육","강의","세미나","조회","edu"]],["이동 하는중",["이동","운전","지하철","drive"]],["점심 먹는중",["점심","lunch"]],["회의중",["회의"]],["사무실 업무중",["사무실","업무","office"]],["출근하는중",["출근"]],["퇴근하는중",["퇴근"]],["공부하는중",["공부","독서","운동"]]];
@@ -297,7 +361,6 @@ $("#files").addEventListener("change",async e=>{
   items.sort((a,b)=>(a.time&&b.time)?a.time-b.time:a.order-b.order);
   const d=items.find(i=>i.time)?.time||new Date();
   $("#title").value=`${ROUTINE[d.getDay()].v?ROUTINE[d.getDay()].t:"설계사의 하루"} · ${d.getMonth()+1}월 ${d.getDate()}일`;
-  try{$("#sign").value=localStorage.getItem("vlog.sign")||""}catch(e){}
   draw();$("#s2").scrollIntoView({behavior:"smooth"});
 });
 
@@ -422,7 +485,6 @@ $("#make").addEventListener("click",async()=>{
   if(!items.length)return;
   $("#make").disabled=true;$("#s3").classList.remove("hide");$("#s4").classList.add("hide");$("#out").classList.add("hide");$("#cv").classList.remove("hide");
   $("#s3").scrollIntoView({behavior:"smooth"});
-  try{localStorage.setItem("vlog.sign",$("#sign").value)}catch(e){}
   await Promise.all([document.fonts.load("900 64px 'Noto Sans KR'"),
   document.fonts.load("200px 'Nanum Pen Script'"),
   document.fonts.load("162px 'Nanum Pen Script'")]).catch(()=>{});
