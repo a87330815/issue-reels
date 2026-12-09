@@ -61,6 +61,21 @@ button:focus-visible,input:focus-visible,select:focus-visible,.pick:focus-within
 textarea{width:100%;min-height:150px;font:inherit;font-size:15px;padding:12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit}
 .hide{display:none!important}
 .empty{color:var(--mut);text-align:center;padding:12px 0}
+.today{background:var(--navy);color:#fff;border:0}
+.today h2{color:#fff}.today h2 i{background:var(--gold)}
+.today .big{font-size:clamp(22px,5.5vw,30px);font-weight:900;margin:4px 0 2px;word-break:keep-all}
+.today .sub{color:#c8d0e0;margin:0 0 14px}
+.days{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:14px}
+.days button{flex:none;width:46px;height:46px;border-radius:50%;border:1px solid #33415f;background:transparent;color:#c8d0e0;font:inherit;font-weight:700;cursor:pointer}
+.days button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.shots{list-style:none;padding:0;margin:0 0 4px}
+.shots li{display:flex;gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid #26324d}
+.shots li:first-child{border-top:0}
+.shots b{color:var(--gold);font-variant-numeric:tabular-nums;flex:none;width:3.4em}
+.rest{color:#c8d0e0}
+section.locked{opacity:.45}
+section.locked .pick,section.locked .btn{pointer-events:none}
+.step-note{font-size:14px;color:var(--mut);margin:0 0 12px}
 @media(prefers-reduced-motion:reduce){.bar b{transition:none}}
 </style>
 </head>
@@ -70,8 +85,18 @@ textarea{width:100%;min-height:150px;font:inherit;font-size:15px;padding:12px;bo
   <p>일과 사진·짧은 영상 <b>4~6개</b>를 고르면 촬영 시각 순서로 정리하고 <b>“09시 교육”</b> 같은 자막과 배경음악을 넣어 드립니다. 사진은 이 휴대폰 안에서만 처리되고 어디에도 올라가지 않습니다.</p>
 </header>
 <main>
-  <section>
+  <section class="today" id="s0">
+    <h2><i>★</i><span id="dayName">오늘</span>에 할 일</h2>
+    <div class="days" id="days" role="group" aria-label="요일 고르기"></div>
+    <p class="big" id="routineTitle"></p>
+    <p class="sub" id="routineWhy"></p>
+    <ul class="shots" id="shots"></ul>
+    <p class="sub" id="restNote"></p>
+  </section>
+
+  <section id="s1">
     <h2><i>1</i>사진·영상 고르기</h2>
+    <p class="step-note">위에 적힌 장면들을 찍으셨으면, 그 사진·영상을 한 번에 고르세요. 순서는 신경 쓰지 않으셔도 됩니다.</p>
     <label class="pick"><input id="files" type="file" accept="image/*,video/*" multiple>
       <span>여기를 눌러 오늘 찍은 사진·영상 선택<small>여러 개를 한 번에 고르세요. 영상은 앞 4초만 씁니다.</small></span></label>
   </section>
@@ -93,7 +118,7 @@ textarea{width:100%;min-height:150px;font:inherit;font-size:15px;padding:12px;bo
     </select>
     <p class="note">배경음악은 이 도구가 직접 만들어 내는 자작곡이라 저작권 걱정이 없습니다. 유행 음원을 쓰고 싶으면 ‘음악 없음’으로 만든 뒤 인스타그램 게시 화면에서 음악을 추가하세요.</p>
     <button class="btn" id="make">릴스 만들기</button>
-    <p class="note">만드는 동안(약 20초) 화면을 켜 두세요.</p>
+    <p class="note">만드는 동안(약 20초) 화면을 켜 두세요. 다 되면 아래에 영상이 나옵니다.</p>
   </section>
 
   <section id="s3" class="hide">
@@ -101,11 +126,12 @@ textarea{width:100%;min-height:150px;font:inherit;font-size:15px;padding:12px;bo
     <div class="stage"><canvas id="cv" width="1080" height="1920"></canvas><video id="out" class="hide" controls playsinline></video></div>
     <div class="bar"><b id="prog"></b></div>
     <p class="note" id="status"></p>
+    <p class="step-note">마음에 안 들면 위에서 순서나 자막을 고치고 다시 만들면 됩니다.</p>
   </section>
 
   <section id="s4" class="hide">
     <h2><i>4</i>게시 전 확인</h2>
-    <p class="note">보험 영업 영상은 아래를 꼭 확인한 뒤 올려 주세요.</p>
+    <p class="note">보험 영업 영상이라 네 가지만 확인하면 됩니다. 모두 체크해야 저장 버튼이 열립니다.</p>
     <div id="checks"></div>
     <p id="fmt" class="note"></p>
     <button class="btn gold" id="share" disabled>저장 / 인스타로 보내기</button>
@@ -126,6 +152,28 @@ const LABELS=["교육","고객상담","이동중","사무실 업무","회의","�
 const KEYS=[["고객상담",["상담","고객","미팅","consult","meeting"]],["교육",["교육","강의","세미나","조회","edu"]],["이동중",["이동","운전","지하철","drive"]],["점심",["점심","lunch"]],["회의",["회의"]],["사무실 업무",["사무실","업무","office"]],["출근",["출근"]],["퇴근",["퇴근"]],["자기계발",["공부","독서","운동"]]];
 const CHECKS=["고객 얼굴이 알아볼 수 있게 나오지 않는다 (나온다면 본인 동의를 받았다)","청약서·증권·화면 속 고객 이름·연락처·주민번호가 보이지 않는다","특정 보험상품명, 보험료, 환급률, 수익률 같은 수치가 나오지 않는다","회사·지점 내부 자료나 화면이 노출되지 않는다"];
 let items=[];
+const DAYS=["일","월","화","수","목","금","토"];
+const ROUTINE=[
+ {t:"쉬는 날 — 올리지 않아도 됩니다",w:"주 5회면 충분합니다. 쉬는 날은 쉬세요.",rest:1,shots:[]},
+ {t:"한 주 시작하는 하루",w:"월요일은 성실한 모습이 가장 잘 먹힙니다.",shots:[["아침","출근길 또는 사무실 도착"],["오전","조회·교육 받는 모습"],["점심","동료들과 식사"],["오후","고객 만나러 이동"],["저녁","하루 정리하는 책상"]]},
+ {t:"고객을 만난 하루",w:"사람을 만나는 직업이라는 게 보이면 신뢰가 생깁니다.",shots:[["오전","상담 준비하는 자료·노트"],["오전","사무실에서 나서는 길"],["낮","카페 또는 고객 사무실 (얼굴은 피해서)"],["오후","이동하는 차 안·지하철"],["저녁","상담 내용 정리하는 모습"]]},
+ {t:"하루 일과 브이로그",w:"가장 기본이 되는 날입니다. 아침부터 저녁까지 쭉 담아 보세요.",shots:[["아침","출근"],["오전","교육 또는 업무"],["점심","식사"],["오후","고객 상담 또는 이동"],["저녁","퇴근"]]},
+ {t:"공부하는 하루",w:"계속 배우는 설계사라는 인상이 남습니다.",shots:[["오전","교육장·강의 자료"],["낮","필기한 노트"],["오후","업무에 적용해 보는 모습"],["저녁","읽는 책 또는 자격증 공부"]]},
+ {t:"한 주 마무리",w:"금요일은 가볍고 사람 냄새 나는 내용이 좋습니다.",shots:[["오전","한 주 일정표 정리"],["낮","동료들과 한 컷"],["오후","마지막 고객 만남"],["저녁","퇴근길 한 컷"]]},
+ {t:"쉬는 날 — 올리고 싶으면 가볍게",w:"일상 한두 장면이면 충분합니다. 영업 이야기는 빼세요.",rest:1,shots:[["낮","취미·운동"],["오후","가족·반려동물"],["저녁","다음 주 준비"]]}
+];
+let day=new Date().getDay();
+function routine(){
+  const r=ROUTINE[day];
+  $("#dayName").textContent=DAYS[day]+"요일";
+  $("#routineTitle").textContent=r.t;
+  $("#routineWhy").textContent=r.w;
+  $("#shots").innerHTML=r.shots.map(([a,b])=>`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join("");
+  $("#restNote").textContent=r.shots.length?`이 중 4~6장면만 찍으면 됩니다.`:"";
+  $("#days").innerHTML=DAYS.map((d,i)=>`<button data-d="${i}" aria-pressed="${i===day}">${d}</button>`).join("");
+}
+$("#days").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;day=+b.dataset.d;routine()});
+
 
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pad=n=>String(n).padStart(2,"0");
@@ -194,7 +242,7 @@ $("#files").addEventListener("change",async e=>{
   }
   items.sort((a,b)=>(a.time&&b.time)?a.time-b.time:a.order-b.order);
   const d=items.find(i=>i.time)?.time||new Date();
-  $("#title").value=`설계사의 하루 · ${d.getMonth()+1}월 ${d.getDate()}일`;
+  $("#title").value=`${ROUTINE[d.getDay()].rest?"설계사의 하루":ROUTINE[d.getDay()].t} · ${d.getMonth()+1}월 ${d.getDate()}일`;
   try{$("#sign").value=localStorage.getItem("vlog.sign")||""}catch(e){}
   draw();$("#s2").scrollIntoView({behavior:"smooth"});
 });
@@ -337,6 +385,7 @@ $("#share").addEventListener("click",async()=>{
   $("#status").textContent="저장했습니다. 갤러리(사진첩)에서 인스타그램 릴스로 올려 주세요. 게시 문구는 복사되어 있습니다.";
 });
 $("#copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cap").value);$("#copy").textContent="복사했습니다"}catch(e){$("#cap").select()}});
+routine();
 $("#again").addEventListener("click",()=>{items=[];outBlob=null;$("#files").value="";["#s2","#s3","#s4"].forEach(s=>$(s).classList.add("hide"));scrollTo({top:0,behavior:"smooth"})});
 }
 </script>
