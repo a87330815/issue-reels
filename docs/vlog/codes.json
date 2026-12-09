@@ -1,0 +1,35 @@
+{
+  "note": "코드 자체는 저장하지 않는다. 해시만 둔다. 코드를 막으려면 active를 false로.",
+  "codes": [
+    {
+      "name": "최성욱",
+      "role": "지점장",
+      "h": "a797969ad5bb568e79efd69945cd75b2fa29bb50bb4ef09c8672166a43f2638f",
+      "active": true
+    },
+    {
+      "name": "이가윤",
+      "role": "부지점장",
+      "h": "04e560ff537c1c2d5b13cf1a15defc0d76d5da049a69373e0385750dc4054442",
+      "active": true
+    },
+    {
+      "name": "우예경",
+      "role": "팀장",
+      "h": "fc868af631b963cb4ba5709662325d8c1c7dffd5fbeb457c1185e054cdc138a9",
+      "active": true
+    },
+    {
+      "name": "유나경",
+      "role": "팀장",
+      "h": "a751501b1d0b9b38051e5911511258dd55c5eec3bdd6a58f728ad3c572125204",
+      "active": true
+    },
+    {
+      "name": "이진희",
+      "role": "팀장",
+      "h": "587099e6fe1d19c443ee4ad176603d9bda877e78323f291db3a26768415cd413",
+      "active": true
+    }
+  ]
+}
