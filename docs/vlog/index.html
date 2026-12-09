@@ -112,12 +112,18 @@ body.locked-out{overflow:hidden}
 .tabs button{border:1px solid #33415f;background:transparent;color:#c8d0e0;border-radius:99px;padding:10px 18px;font:inherit;font-weight:700;min-height:44px;cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
 .cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin-top:14px}
-.cards img{width:100%;border-radius:10px;display:block;background:#000}
+.cards img{width:100%;border-radius:10px;display:block;background:#fff;border:1px solid var(--line)}
 .cardrow{border-top:1px solid var(--line);padding:14px 0}
 .cardrow:first-child{border-top:0}
 .cardrow .hd{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
 .cardrow .hd b{font-size:15px}
 .cardrow textarea{min-height:86px}
+.topics{list-style:none;padding:0;margin:14px 0 0}
+.topics li{border-top:1px solid var(--line)}
+.topics li:first-child{border-top:0}
+.topics button{width:100%;text-align:left;background:none;border:0;color:inherit;font:inherit;padding:12px 0;cursor:pointer;min-height:44px}
+.topics .d{display:block;font-size:13px;color:var(--mut);margin-top:3px}
+.topics a{font-size:13px;color:var(--mut)}
 @media(prefers-reduced-motion:reduce){.bar b{transition:none}}
 </style>
 </head>
@@ -217,11 +223,21 @@ body.locked-out{overflow:hidden}
       <h2><i>1</i>무엇을 알려 줄까요</h2>
       <p class="step-note">고객이 자주 묻는 것 하나를 골라 쉽게 풀어 주는 게 가장 잘 읽힙니다.</p>
       <label class="f" for="cTitle">표지 제목</label>
-      <input class="t" id="cTitle" maxlength="24" placeholder="예: 실손보험 청구, 이것만 알면 됩니다">
+      <input class="t" id="cTitle" maxlength="36" placeholder="예: 실손보험 청구, 이것만 알면 됩니다">
       <label class="f" for="cSub">표지 한 줄 설명</label>
       <input class="t" id="cSub" maxlength="34" placeholder="예: 3분이면 끝나는 절차">
       <p class="note">예시를 눌러 보시면 어떤 식인지 바로 보입니다.</p>
       <div class="chips" id="cPresets"></div>
+    </section>
+
+    <section id="topicSec" class="hide">
+      <h2><i>＋</i>요즘 이런 이야기가 많습니다</h2>
+      <p class="step-note">소재를 고르는 용도입니다. 제목을 누르면 표지 제목 칸에 들어갑니다.
+        <b>기사 문장을 그대로 옮기지 마시고</b> 고객에게 설명하듯 새로 써 주세요.</p>
+      <div class="chips" id="topicTabs"></div>
+      <ul class="topics" id="topicList"></ul>
+      <p class="note warn hide" id="topicHint">가져온 제목을 그대로 쓰지 마시고, 고객에게 설명하듯 내 말로 바꿔 주세요. 표지 제목 칸에서 고치시면 됩니다.</p>
+      <p class="note" id="topicWhen"></p>
     </section>
 
     <section>
@@ -676,46 +692,53 @@ function wrap(g,text,max){
   if(line)out.push(line);return out;
 }
 function cardCanvas(kind,data,n,total){
+  const BG="#ffffff",INK="#1b1b1e",SUB="#55555e",OR="#f0572d";
   const cv=document.createElement("canvas");cv.width=CW;cv.height=CH;
   const g=cv.getContext("2d");
-  g.fillStyle="#0f1b33";g.fillRect(0,0,CW,CH);
-  // 얇은 골드 테두리
-  g.strokeStyle="rgba(201,162,39,.5)";g.lineWidth=3;g.strokeRect(34,34,CW-68,CH-68);
+  g.fillStyle=BG;g.fillRect(0,0,CW,CH);
   g.textBaseline="alphabetic";
   if(kind==="cover"){
-    g.font="700 26px 'Noto Sans KR'";g.letterSpacing="4px";g.fillStyle="#c9a227";
-    g.fillText("GOODRICH · RICHUP",90,140);g.letterSpacing="0px";
-    g.font="900 78px 'Noto Sans KR'";g.fillStyle="#fff";
+    // 위쪽에 굵은 오렌지 띠 하나
+    g.fillStyle=OR;g.fillRect(0,0,CW,22);
+    g.font="700 26px 'Noto Sans KR'";g.letterSpacing="4px";g.fillStyle=OR;
+    g.fillText("GOODRICH · RICHUP",90,150);g.letterSpacing="0px";
+    g.font="900 78px 'Noto Sans KR'";g.fillStyle=INK;
     const ls=wrap(g,data.t,CW-180);
     let y=CH/2-ls.length*52+40;
     ls.forEach(l=>{g.fillText(l,90,y);y+=104});
-    if(data.s){g.font="400 40px 'Noto Sans KR'";g.fillStyle="#c8d0e0";
+    if(data.s){g.font="400 40px 'Noto Sans KR'";g.fillStyle=SUB;
       wrap(g,data.s,CW-180).forEach((l,i)=>g.fillText(l,90,y+20+i*58))}
-    g.font="400 30px 'Noto Sans KR'";g.fillStyle="#c9a227";
-    g.fillText("넘겨서 보기 →",90,CH-110);
+    g.fillStyle=OR;g.fillRect(90,CH-170,96,8);
+    g.font="700 30px 'Noto Sans KR'";g.fillStyle=OR;
+    g.fillText("넘겨서 보기 →",90,CH-100);
   }else if(kind==="body"){
-    g.font="900 44px 'Noto Sans KR'";g.fillStyle="#c9a227";
-    g.fillText(String(n+1).padStart(2,"0"),90,160);
+    g.fillStyle=OR;g.fillRect(0,0,CW,22);
+    g.font="900 44px 'Noto Sans KR'";g.fillStyle=OR;
+    g.fillText(String(n+1).padStart(2,"0"),90,170);
     g.font="900 62px 'Noto Sans KR'";const hl=wrap(g,data.h,CW-180);
     g.font="400 42px 'Noto Sans KR'";const bl=wrap(g,data.b,CW-180);
     const blockH=hl.length*84+(bl.length?36+bl.length*66:0);
-    let y=Math.max(300,(CH-blockH)/2+60);
-    g.font="900 62px 'Noto Sans KR'";g.fillStyle="#fff";
+    let y=Math.max(320,(CH-blockH)/2+60);
+    g.fillStyle=OR;g.fillRect(90,y-78,70,7);
+    g.font="900 62px 'Noto Sans KR'";g.fillStyle=INK;
     hl.forEach(l=>{g.fillText(l,90,y);y+=84});
-    y+=36;g.font="400 42px 'Noto Sans KR'";g.fillStyle="#c8d0e0";
+    y+=36;g.font="400 42px 'Noto Sans KR'";g.fillStyle=SUB;
     bl.forEach(l=>{g.fillText(l,90,y);y+=66});
-    for(let k=0;k<total;k++){const cx=90+k*30;g.fillStyle=k===n?"#c9a227":"rgba(255,255,255,.3)";
+    for(let k=0;k<total;k++){const cx=90+k*30;g.fillStyle=k===n?OR:"#dcdce2";
       g.beginPath();g.arc(cx,CH-110,k===n?9:6,0,7);g.fill()}
   }else{
-    g.font="700 26px 'Noto Sans KR'";g.letterSpacing="4px";g.fillStyle="#c9a227";
+    g.fillStyle=OR;g.fillRect(0,0,CW,22);
+    g.font="700 26px 'Noto Sans KR'";g.letterSpacing="4px";g.fillStyle=OR;
     g.fillText("GOODRICH · RICHUP",90,150);g.letterSpacing="0px";
-    g.font="900 64px 'Noto Sans KR'";g.fillStyle="#fff";
-    g.fillText("보험은 상품이 아니라",90,CH/2-120);g.fillText("분석입니다",90,CH/2-40);
-    g.font="400 38px 'Noto Sans KR'";g.fillStyle="#c8d0e0";
+    g.font="900 64px 'Noto Sans KR'";g.fillStyle=INK;
+    g.fillText("보험은 상품이 아니라",90,CH/2-120);
+    g.fillStyle=OR;g.fillText("분석입니다",90,CH/2-40);
+    g.font="400 38px 'Noto Sans KR'";g.fillStyle=SUB;
     ["가입부터 권하지 않습니다.","지금 가지고 계신 것부터 같이 봅니다.","궁금한 점은 편하게 남겨 주세요."]
       .forEach((l,i)=>g.fillText(l,90,CH/2+60+i*58));
-    g.font="400 34px 'Noto Sans KR'";g.fillStyle="#c9a227";
-    g.fillText(data.sign,90,CH-110);
+    g.fillStyle=OR;g.fillRect(90,CH-170,96,8);
+    g.font="700 34px 'Noto Sans KR'";g.fillStyle=INK;
+    g.fillText(data.sign,90,CH-100);
   }
   return cv;
 }
@@ -774,6 +797,30 @@ $("#cSave").addEventListener("click",async()=>{
 });
 $("#cCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cCap").value);$("#cCopy").textContent="복사했습니다"}catch(e){$("#cCap").select()}});
 cards=[cardDefault(),cardDefault(),cardDefault()];cDraw();
+
+/* ── 소재 후보 (네이버 검색 결과를 매일 모아 둔 파일) ── */
+let topics=null,topicG=0;
+function drawTopics(){
+  const g=topics.groups[topicG]||{items:[]};
+  $("#topicTabs").innerHTML=topics.groups.map((x,i)=>
+    `<button class="chip" data-g="${i}" aria-pressed="${i===topicG}">${esc(x.label)}</button>`).join("");
+  $("#topicList").innerHTML=g.items.length?g.items.map(it=>
+    `<li><button type="button" data-t="${esc(it.title)}">${esc(it.title)}
+      <span class="d">${esc(it.date||"")} · ${esc(it.query||"")}</span></button></li>`).join("")
+    :'<li><p class="empty">모아 둔 소재가 없습니다.</p></li>';
+  $("#topicWhen").textContent=`${topics.updated} 기준 · 제목만 모읍니다. 기사 본문과 사진은 가져오지 않습니다.`;
+}
+$("#topicTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;topicG=+b.dataset.g;drawTopics()});
+$("#topicList").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  $("#cTitle").value=b.dataset.t.slice(0,36);
+  $("#topicHint").classList.remove("hide");
+  $("#cTitle").focus();
+});
+fetch("topics.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
+  if(!d||!d.groups||!d.groups.some(g=>g.items.length))return;
+  topics=d;$("#topicSec").classList.remove("hide");drawTopics();
+}).catch(()=>{});
 
 /* ══ 탭 ══ */
 function tab(name){

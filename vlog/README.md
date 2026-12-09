@@ -42,6 +42,21 @@ GitHub Pages 주소: `https://a87330815.github.io/issue-reels/vlog/`
   경고는 막지 않고 알려만 준다. 대신 확인 4항목을 모두 체크해야 저장 버튼이 열린다.
 - 저장은 `navigator.share`로 여러 장 한 번에, 안 되면 순서대로 내려받는다.
 
+### 소재 후보 (네이버 검색)
+
+`vlog/topics.py` + `.github/workflows/vlog_topics.yml`이 매일 한국시간 07:00에
+네이버 검색 API로 보험·생활경제 쪽 **제목만** 모아 `docs/vlog/topics.json`에 커밋한다.
+카드뉴스 탭에 "요즘 이런 이야기가 많습니다"로 뜨고, 누르면 표지 제목 칸에 들어간다.
+
+- **본문과 사진은 가져오지 않는다.** 표현은 저작권 대상이라 소재만 보고 문장은 새로 쓴다.
+  화면에도 그렇게 적어 두었고, 제목을 누르면 내 말로 바꾸라는 경고가 뜬다.
+- 자극적·광고성 제목은 `DROP` 정규식으로 거른다. 2주 지난 것도 거른다.
+- 필요한 것: developers.naver.com에서 앱을 만들고 **검색 API**를 추가한 뒤
+  저장소 Secrets에 `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`.
+- 네이버 검색 API는 브라우저에서 직접 못 부른다(CORS, 키 노출). 그래서 Actions가
+  대신 받아 파일로 떨어뜨리고 도구는 그 파일만 읽는다. 키는 저장소 안에만 있다.
+- `topics.json`이 없으면 그 영역은 그냥 숨는다.
+
 ## 2) 서버 제작기 (자동화용)
 
 `vlog/build_vlog.py` — 폴더 하나를 받아 같은 규칙으로 릴스를 만든다.

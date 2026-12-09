@@ -1,0 +1,58 @@
+name: 카드뉴스 소재 수집 (네이버)
+
+# 네이버 검색 API로 보험·생활경제 쪽 요즘 이야기를 제목만 모아
+# docs/vlog/topics.json 에 저장한다. 팀장용 도구의 카드뉴스 탭에서 읽는다.
+# 기사 본문과 사진은 가져오지 않는다.
+
+on:
+  schedule:
+    # 매일 22:00 UTC = 한국시간 07:00
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vlog-topics
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 키 확인
+        env:
+          CID: ${{ secrets.NAVER_CLIENT_ID }}
+        run: |
+          if [ -z "$CID" ]; then
+            echo "::error::NAVER_CLIENT_ID 가 없습니다. 저장소 Settings > Secrets and variables > Actions 에 NAVER_CLIENT_ID 와 NAVER_CLIENT_SECRET 을 넣어 주세요."
+            exit 1
+          fi
+
+      - name: 소재 수집
+        env:
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: python -u vlog/topics.py
+
+      - name: 저장
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/vlog/topics.json
+          git diff --cached --quiet && { echo "바뀐 것 없음"; exit 0; }
+          git commit -m "카드뉴스 소재 갱신 $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push origin main && exit 0
+            sleep 5
+          done
+          echo "::error::소재 파일 푸시 실패"
+          exit 1
