@@ -6,7 +6,7 @@
 <title>설계사 하루 릴스 만들기</title>
 <meta name="description" content="하루 일과 사진·영상을 올리면 촬영 시각 순서로 정리하고 시간·활동 자막과 배경음악을 넣어 세로 릴스를 만들어 주는 도구. 사진은 휴대폰 밖으로 나가지 않는다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700;900&family=Nanum+Pen+Script&family=Black+Han+Sans&family=Gothic+A1:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700;900&family=Nanum+Pen+Script&family=Black+Han+Sans&family=Jua&family=Gowun+Dodum&family=Gothic+A1:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
 /*
 VOICE  차분하고 믿음직한 업무 도구. 설명은 짧게, 버튼은 크게.
@@ -57,6 +57,12 @@ h2 i{font-style:normal;background:var(--gold);color:var(--navy);width:28px;heigh
 .src.bad{color:var(--warn)}
 .th{width:72px;height:96px;border-radius:10px;object-fit:cover;background:#000}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
+.qrow{display:flex;gap:8px;align-items:stretch}.qrow .t{flex:1;margin:0}.qrow .btn{width:auto;margin:0;padding:0 18px}
+#qResult{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:12px}
+#qResult h4{margin:0 0 8px;font-size:14px}
+#qResult a.nv{display:inline-block;margin-top:8px;font-weight:700;color:#03c75a}
+details.cover{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:14px}
+details.cover summary{cursor:pointer;font-weight:700;min-height:32px;display:flex;align-items:center}
 .chip{border:1px solid var(--line);background:transparent;color:inherit;border-radius:99px;padding:8px 12px;font:inherit;font-size:14px;min-height:40px;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:700}
 input.lab{margin-top:8px;font-size:16px;padding:10px 12px}
@@ -233,14 +239,14 @@ body.locked-out{overflow:hidden}
 
   <div id="tab-card" class="hide">
     <section>
-      <h2><i>1</i>무엇을 알려 줄까요</h2>
-      <p class="step-note">고객이 자주 묻는 것 하나를 골라 쉽게 풀어 주는 게 가장 잘 읽힙니다.</p>
-      <label class="f" for="cHook">첫 장 훅 문구 <small>(표지 맨 위에 가장 눈에 띄게 들어갑니다)</small></label>
-      <input class="t" id="cHook" maxlength="20" placeholder="예: 영수증만 받아 오셨나요?">
-      <label class="f" for="cTitle">표지 제목</label>
-      <input class="t" id="cTitle" maxlength="36" placeholder="예: 실손보험 청구, 이것만 알면 됩니다">
-      <label class="f" for="cSub">표지 한 줄 설명</label>
-      <input class="t" id="cSub" maxlength="34" placeholder="예: 3분이면 끝나는 절차">
+      <h2><i>1</i>주제로 바로 만들기</h2>
+      <p class="step-note">검색어를 넣거나 아래 주제를 누르면 <b>표지·내용 카드·대본·게시 문구·해시태그가 한 번에 채워집니다.</b></p>
+      <form id="qForm" class="qrow" autocomplete="off">
+        <input class="t" id="qInput" type="search" maxlength="30" placeholder="예: 실손 청구, 연말정산, 자동차 사고">
+        <button class="btn" id="qGo" type="submit">검색</button>
+      </form>
+      <div id="qResult" class="hide"></div>
+      <div class="chips" id="libList" style="margin-top:12px"></div>
     </section>
 
     <section id="topicSec" class="hide">
@@ -252,26 +258,31 @@ body.locked-out{overflow:hidden}
       <p class="note" id="topicWhen"></p>
     </section>
 
-    <section>
-      <h2><i>＊</i>주제로 바로 만들기</h2>
-      <p class="step-note">뉴스가 아니어도 됩니다. 자주 묻는 주제를 누르면 똑같이 전부 채워집니다.</p>
-      <div class="chips" id="libList"></div>
-    </section>
 
     <section>
-      <h2><i>2</i>내용 카드</h2>
-      <p class="step-note">카드 한 장에 한 가지만 담으세요. 2장에서 6장까지 됩니다.</p>
+      <h2><i>2</i>표지와 내용 카드</h2>
+      <p class="step-note">주제를 고르면 자동으로 채워집니다. 고칠 데만 고치세요. 카드 한 장에 한 가지만, 2장에서 6장까지 됩니다.</p>
+      <details class="cover"><summary>표지 문구 보기·고치기</summary>
+      <label class="f" for="cHook">첫 장 훅 문구 <small>(표지 맨 위에 가장 눈에 띄게 들어갑니다)</small></label>
+      <input class="t" id="cHook" maxlength="20" placeholder="예: 영수증만 받아 오셨나요?">
+      <label class="f" for="cTitle">표지 제목</label>
+      <input class="t" id="cTitle" maxlength="36" placeholder="예: 실손보험 청구, 이것만 알면 됩니다">
+      <label class="f" for="cSub">표지 한 줄 설명</label>
+      <input class="t" id="cSub" maxlength="34" placeholder="예: 3분이면 끝나는 절차">
+      </details>
       <div id="cList"></div>
       <button class="btn ghost" id="cAdd">카드 한 장 더</button>
     </section>
 
     <section>
-      <h2><i>＃</i>배경 사진 (꼭 넣어 주세요)</h2>
-      <p class="step-note">카드 전체에 사진이 깔리고, 글씨는 아래쪽 어두운 부분에 앉습니다. 직접 찍으신 사진만 올려 주세요. 여러 장을 고르시면 장마다 돌아가며 깔립니다. 안 올리시면 청록색 바탕으로 만들어집니다.</p>
+      <h2><i>＃</i>배경 사진</h2>
+      <p class="step-note">주제를 고르면 <b>네이버 이미지에서 찾아 둔 사진이 자동으로</b> 장마다 깔립니다. 직접 찍은 사진을 올리시면 그 사진을 먼저 씁니다.</p>
+      <label class="chk"><input type="checkbox" id="cAutoOn" checked><span>주제에 맞는 사진 자동으로 깔기</span></label>
+      <div id="cAutoBg" class="note"></div>
       <label class="pick" style="min-height:84px"><input id="cPhoto" type="file" accept="image/*" multiple>
         <span id="cPhotoName">여기를 눌러 사진 선택<small>1장~7장. 위쪽에 사람·사물이 오는 사진이 잘 어울립니다.</small></span></label>
       <button class="btn ghost hide" id="cPhotoClear">사진 빼기</button>
-      <p class="note warn">인터넷에서 받은 사진은 쓰지 마세요. 저작권 문제가 생길 수 있습니다.</p>
+      <p class="note warn">자동 사진은 네이버 이미지 검색 결과라 남이 찍은 사진일 수 있습니다. 저작권 신고를 받으면 게시물이 내려갈 수 있으니 출처를 한 번 확인하시고, 걱정되면 직접 찍은 사진을 올려 주세요.</p>
     </section>
 
     <section>
@@ -280,7 +291,7 @@ body.locked-out{overflow:hidden}
       <label class="f" for="cPromo">내 소개 문구 (세 줄까지)</label>
       <textarea id="cPromo" maxlength="120" placeholder="예: 보험은 숫자보다 사람을 먼저 봅니다.&#10;가입 전에 가지고 계신 것부터 같이 짚어 드립니다."></textarea>
       <label class="f" for="cContact">연락 방법 (선택)</label>
-      <input class="t" id="cContact" maxlength="40" placeholder="예: 인스타 메시지 주세요 / 프로필 링크 참고">
+      <input class="t" id="cContact" maxlength="40" placeholder="비워 두시면 '궁금한 점은 인스타 DM 주세요'가 들어갑니다">
       <p class="note">보험료·환급률 같은 수치나 가입을 권하는 표현은 넣지 마세요. 넣으시면 다음 단계에서 경고가 뜹니다.</p>
     </section>
 
@@ -288,11 +299,36 @@ body.locked-out{overflow:hidden}
       <h2><i>4</i>만들기</h2>
       <label class="f">카드 색</label>
       <div class="chips" id="cTheme" style="margin-bottom:12px"></div>
+      <label class="f">글씨체</label>
+      <div class="chips" id="cFont" style="margin-bottom:12px"></div>
       <button class="btn" id="cMake">카드뉴스 만들기</button>
       <div id="cOut" class="cards"></div>
       <p class="note" id="cStatus"></p>
       <button class="btn ghost hide" id="cPreview">크게 넘겨 보기</button>
       <p class="step-note hide" id="cPreviewNote">올리기 전에 한 장씩 크게 보시고, 고칠 데가 있으면 위에서 고쳐 다시 만들면 됩니다.</p>
+    </section>
+
+    <section id="cVidSec" class="hide">
+      <h2><i>＋</i>릴스 영상으로도 만들기</h2>
+      <p class="step-note">만든 카드를 한 장씩 넘기는 세로 영상(릴스)으로 바꿉니다. 배경음악을 골라 주세요.</p>
+      <label class="f" for="cMood">배경음악</label>
+      <select id="cMood">
+        <option value="calm">차분한 (기본)</option>
+        <option value="jazz">재즈</option>
+        <option value="upbeat">신나는</option>
+        <option value="cute">귀여운</option>
+        <option value="none">음악 없음 — 인스타에서 직접 고르기</option>
+      </select>
+      <audio id="cBgmPlay" controls preload="none" style="width:100%;margin-top:10px"></audio>
+      <label class="f" for="cSec">한 장에 머무는 시간</label>
+      <select id="cSec"><option value="3">3초</option><option value="4" selected>4초 (기본)</option><option value="5">5초</option></select>
+      <button class="btn" id="cVidMake" style="margin-top:12px">릴스 영상 만들기</button>
+      <div class="bar hide" id="cVidProgBox"><b id="cVidProg"></b></div>
+      <canvas id="cVidCv" width="1080" height="1920" class="hide" style="width:100%;max-width:320px;border-radius:12px;margin-top:10px"></canvas>
+      <video id="cVidOut" class="hide" playsinline controls style="width:100%;max-width:320px;border-radius:12px;margin-top:10px"></video>
+      <p class="note" id="cVidStatus"></p>
+      <button class="btn gold hide" id="cVidSave">영상 저장하기</button>
+      <p class="note">게시 전 확인 항목은 카드뉴스와 같습니다. 아래 확인을 마친 뒤 올려 주세요.</p>
     </section>
 
     <section id="cCheckSec" class="hide">
@@ -753,7 +789,8 @@ $("#cList").addEventListener("click",e=>{
 });
 /* ── 주제 라이브러리: 고르면 전부 채워진다 ── */
 let LIB=null;
-function applyTopic(t,newsTitle){
+function applyTopic(t,newsTitle,stay){
+  setAutoBg(t.id||"fallback");
   $("#cHook").value=t.hook||"";
   $("#cTitle").value=t.title;
   $("#cSub").value=t.sub;
@@ -765,7 +802,7 @@ function applyTopic(t,newsTitle){
     ? `「${newsTitle.slice(0,18)}…」에 맞는 초안을 채웠습니다. 읽어 보시고 고치실 데만 고치세요.`
     : "초안을 채웠습니다. 읽어 보시고 고치실 데만 고치세요.";
   $("#topicHint")&&$("#topicHint").classList.add("hide");
-  $("#cMake").scrollIntoView({behavior:"smooth",block:"center"});
+  if(!stay)$("#cMake").scrollIntoView({behavior:"smooth",block:"center"});
 }
 function pickTopic(newsTitle){
   if(!LIB)return null;
@@ -808,16 +845,43 @@ function wrapWords(g,text,max){
 }
 /* 카드 색 4가지 — 메뉴에서 바로 바꾼다. pt=배지·훅 띠, acc=밑줄·강조 글씨, bg=사진 없을 때 바탕 */
 const CTHEMES={
-  teal:{name:"청록",pt:"#0e8a7d",acc:"#5fe3cf",bg1:"#13544d",bg2:"#071a1c"},
-  blue:{name:"블루",pt:"#2160d8",acc:"#8ab6ff",bg1:"#173f86",bg2:"#070f22"},
-  purple:{name:"퍼플",pt:"#7340d6",acc:"#c7aaff",bg1:"#3f2378",bg2:"#0f0820"},
-  rose:{name:"로즈",pt:"#c42e63",acc:"#ff9cbf",bg1:"#6e1a3b",bg2:"#1a0610"}
+  /* 어두운 바탕 — 흰 글씨 */
+  teal:{name:"다크·민트",pt:"#0e8a7d",acc:"#5fe3cf",bg1:"#13544d",bg2:"#071a1c"},
+  blue:{name:"네이비·스카이",pt:"#2160d8",acc:"#8ab6ff",bg1:"#173f86",bg2:"#070f22"},
+  purple:{name:"딥퍼플·라벤더",pt:"#7340d6",acc:"#c7aaff",bg1:"#3f2378",bg2:"#0f0820"},
+  rose:{name:"와인·핑크",pt:"#c42e63",acc:"#ff9cbf",bg1:"#6e1a3b",bg2:"#1a0610"},
+  /* 밝은 바탕 — 검은 글씨 */
+  wOrange:{name:"화이트·오렌지",light:true,pt:"#ff6a13",acc:"#e85a00",bg1:"#ffffff",bg2:"#fff4ea"},
+  iOrange:{name:"아이보리·오렌지",light:true,pt:"#e8641c",acc:"#cf5410",bg1:"#fbf6ea",bg2:"#f3e9d2"},
+  wBlue:{name:"화이트·블루",light:true,pt:"#2f6bea",acc:"#1f56cc",bg1:"#ffffff",bg2:"#eef3ff"},
+  iGreen:{name:"아이보리·그린",light:true,pt:"#2e8b57",acc:"#23724a",bg1:"#fbf6ea",bg2:"#ecf1e2"}
 };
 let cardTheme="teal";
+/* 글씨체 4가지 — 기본은 둥글고 너무 굵지 않은 주아체 (2026-12-09 "딱딱하다" 피드백).
+   f/w=제목, b/bw=본문 */
+const CFONTS={
+  jua:{name:"둥근 글씨",f:"'Jua','Noto Sans KR'",w:"400",b:"'Gowun Dodum','Noto Sans KR'",bw:"400"},
+  gowun:{name:"가는 둥근 글씨",f:"'Gowun Dodum','Noto Sans KR'",w:"400",b:"'Gowun Dodum','Noto Sans KR'",bw:"400"},
+  gothic:{name:"깔끔한 고딕",f:"'Noto Sans KR'",w:"700",b:"'Noto Sans KR'",bw:"500"},
+  bhs:{name:"굵은 제목체",f:"'Black Han Sans','Noto Sans KR'",w:"400",b:"'Gothic A1','Noto Sans KR'",bw:"500"}
+};
+let cardFont="gowun";
+try{const v=localStorage.getItem("vlog.cardFont");if(CFONTS[v])cardFont=v}catch(e){}
+function fontDraw(){
+  $("#cFont").innerHTML=Object.entries(CFONTS).map(([k,t])=>
+    `<button class="chip" data-fn="${k}" aria-pressed="${k===cardFont}" style="font-family:${t.f.replace(/"/g,"")};font-weight:${t.w}">${t.name}</button>`).join("");
+}
+/* 줄 길이를 고르게: 줄 수는 그대로 두고 폭을 줄여 마지막 줄에 한두 글자만 남는 일을 막는다 */
+function wrapBal(g,text,max){
+  const base=wrapWords(g,text,max);if(base.length<2)return base;
+  let best=base;
+  for(let w=max-20;w>max*0.45;w-=20){const l=wrapWords(g,text,w);if(l.length>base.length)break;best=l}
+  return best;
+}
 try{const v=localStorage.getItem("vlog.cardTheme");if(CTHEMES[v])cardTheme=v}catch(e){}
 function themeDraw(){
   $("#cTheme").innerHTML=Object.entries(CTHEMES).map(([k,t])=>
-    `<button class="chip" data-th="${k}" aria-pressed="${k===cardTheme}"><span style="display:inline-block;width:14px;height:14px;border-radius:50%;background:${t.pt};vertical-align:-2px;margin-right:6px"></span>${t.name}</button>`).join("");
+    `<button class="chip" data-th="${k}" aria-pressed="${k===cardTheme}"><span style="display:inline-block;width:22px;height:14px;border-radius:7px;background:linear-gradient(90deg,${t.light?t.bg1:t.bg2} 50%,${t.pt} 50%);border:1px solid #9994;vertical-align:-2px;margin-right:6px"></span>${t.name}</button>`).join("");
 }
 function cardCanvas(kind,data,n,total){
   /* 디자인 기준 (2026-12-09 지점장님 피드백 반영)
@@ -826,10 +890,11 @@ function cardCanvas(kind,data,n,total){
      - 제목과 내용의 글자 크기를 뚜렷이 구분: 제목은 내용의 두 배가 넘는다.
      - 첫 장은 강력한 훅: 맨 위에 청록 띠로 훅 문구를 가장 먼저 보이게 한다.
      색과 글씨체는 지점 계정(주황 + 고딕)과 다르게 청록(#0e8a7d) + Black Han Sans / Gothic A1. */
-  const INK="#ffffff",SUB="rgba(255,255,255,.84)",DIM="rgba(255,255,255,.62)";
-  const TH=CTHEMES[cardTheme]||CTHEMES.teal;
+  const TH=CTHEMES[cardTheme]||CTHEMES.teal,LT=!!TH.light;
+  const INK=LT?"#17181c":"#ffffff",SUB=LT?"#454850":"rgba(255,255,255,.84)",DIM=LT?"#8a8d95":"rgba(255,255,255,.62)";
   const PT=TH.pt,ACC=TH.acc;
-  const TITLE="'Black Han Sans','Noto Sans KR'",TEXT="'Gothic A1','Noto Sans KR'";
+  const FT=CFONTS[cardFont]||CFONTS.jua;
+  const TF=fs=>`${FT.w} ${fs}px ${FT.f}`,TEXT=FT.b;
   const M=88,MAXW=CW-M*2;
   const cv=document.createElement("canvas");cv.width=CW;cv.height=CH;
   const g=cv.getContext("2d");
@@ -841,23 +906,31 @@ function cardCanvas(kind,data,n,total){
     const r=Math.max(CW/ph.width,CH/ph.height);
     const w=ph.width*r,h=ph.height*r;
     g.drawImage(ph,(CW-w)/2,(CH-h)/2,w,h);
-    g.fillStyle="rgba(0,0,0,.12)";g.fillRect(0,0,CW,CH);
+    /* 밝은 색: 지점 계정 릴스처럼 사진 전체를 바탕색으로 뿌옇게 덮어 은은하게 */
+    if(!LT){g.fillStyle="rgba(0,0,0,.12)";g.fillRect(0,0,CW,CH)}
+    else{g.fillStyle=TH.bg1+"70";g.fillRect(0,0,CW,CH)}
   }else{
     const bg=g.createLinearGradient(0,0,CW,CH);
     bg.addColorStop(0,TH.bg1);bg.addColorStop(1,TH.bg2);
     g.fillStyle=bg;g.fillRect(0,0,CW,CH);
-    g.fillStyle=TH.acc+"14";
+    g.fillStyle=TH.pt+(LT?"12":"14");
     g.beginPath();g.arc(CW*0.86,CH*0.16,380,0,Math.PI*2);g.fill();
   }
   /* 위쪽 배지가 보이게 살짝, 글씨가 앉는 아래쪽은 짙게 */
-  let gr=g.createLinearGradient(0,0,0,260);
-  gr.addColorStop(0,"rgba(0,0,0,.35)");gr.addColorStop(1,"rgba(0,0,0,0)");
-  g.fillStyle=gr;g.fillRect(0,0,CW,260);
+  let gr;
+  if(!LT){
+    gr=g.createLinearGradient(0,0,0,260);
+    gr.addColorStop(0,"rgba(0,0,0,.35)");gr.addColorStop(1,"rgba(0,0,0,0)");
+    g.fillStyle=gr;g.fillRect(0,0,CW,260);
+  }
+  /* 글씨가 앉는 아래쪽: 어두운 색은 짙게 누르고, 밝은 색은 바탕색으로 덮는다 */
+  const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)).join(",");
+  const base=LT?hex(TH.bg1):"4,16,18";
   gr=g.createLinearGradient(0,CH*0.28,0,CH);
-  gr.addColorStop(0,"rgba(4,16,18,0)");gr.addColorStop(0.38,"rgba(4,16,18,.72)");gr.addColorStop(1,"rgba(4,16,18,.94)");
+  gr.addColorStop(0,`rgba(${base},0)`);gr.addColorStop(0.38,`rgba(${base},${LT?.86:.72})`);gr.addColorStop(1,`rgba(${base},${LT?.97:.94})`);
   g.fillStyle=gr;g.fillRect(0,CH*0.28,CW,CH*0.72);
 
-  function shadow(on){g.shadowColor=on?"rgba(0,0,0,.45)":"transparent";g.shadowBlur=on?18:0;g.shadowOffsetY=on?3:0}
+  function shadow(on){on=on&&!LT;g.shadowColor=on?"rgba(0,0,0,.45)":"transparent";g.shadowBlur=on?18:0;g.shadowOffsetY=on?3:0}
   function pill(text,x,y,font,h,bg,fg){
     g.font=font;const w=g.measureText(text).width+h*0.85;
     g.fillStyle=bg;
@@ -876,7 +949,7 @@ function cardCanvas(kind,data,n,total){
   /* 줄이 max 를 넘지 않을 때까지 글자를 줄인다 */
   function fit(text,font,from,to,step,max){
     let fs=from,ls=[];
-    for(;fs>=to;fs-=step){g.font=font(fs);ls=wrapWords(g,text,MAXW);if(ls.length<=max)break}
+    for(;fs>=to;fs-=step){g.font=font(fs);ls=wrapBal(g,text,MAXW);if(ls.length<=max)break}
     return{fs:Math.max(fs,to),ls:ls.slice(0,max+1)};
   }
   /* 아래에서 위로 쌓아 올리는 기준선 */
@@ -891,22 +964,22 @@ function cardCanvas(kind,data,n,total){
     badge(data.badge||"보험 정보");
     shadow(true);
     if(data.s){
-      g.font="500 40px "+TEXT;
-      block(wrapWords(g,data.s,MAXW).slice(0,2),"500 40px "+TEXT,SUB,56);
+      g.font=FT.bw+" 40px "+TEXT;
+      block(wrapWords(g,data.s,MAXW).slice(0,2),FT.bw+" 40px "+TEXT,SUB,56);
       y-=28;
     }
     shadow(false);g.fillStyle=ACC;g.fillRect(M,y-4,110,10);y-=48;   /* 제목 밑줄 */
     shadow(true);
-    const T=fit(data.t,f=>f+"px "+TITLE,128,84,6,3);
-    block(T.ls,T.fs+"px "+TITLE,INK,Math.round(T.fs*1.14));
+    const T=fit(data.t,TF,124,80,6,3);
+    block(T.ls,TF(T.fs),INK,Math.round(T.fs*1.16));
     y-=Math.round(T.fs*0.2);
     shadow(false);
     if(data.hook){
       /* 첫 장 훅: 청록 띠 위에 흰 글씨 — 표지에서 가장 먼저 눈에 들어오는 자리 */
-      const H=fit(data.hook,f=>f+"px "+TITLE,74,50,4,1);
+      const H=fit(data.hook,TF,72,48,4,1);
       const hh=Math.round(H.fs*1.5);
       H.ls.slice(0,2).reverse().forEach(l=>{
-        g.font=H.fs+"px "+TITLE;
+        g.font=TF(H.fs);
         const bw=g.measureText(l).width+H.fs*0.8;
         g.fillStyle=PT;g.fillRect(M-8,y-hh+H.fs*0.28,bw,hh);
         g.fillStyle="#fff";g.fillText(l,M-8+H.fs*0.4,y);
@@ -918,16 +991,16 @@ function cardCanvas(kind,data,n,total){
     badge(String(n+1).padStart(2,"0")+" / "+String(data.of||total).padStart(2,"0"));
     shadow(true);
     if(data.b){
-      g.font="500 40px "+TEXT;
-      block(wrapWords(g,data.b,MAXW).slice(0,6),"500 40px "+TEXT,SUB,62);
+      g.font=FT.bw+" 44px "+TEXT;
+      block(wrapBal(g,data.b,MAXW).slice(0,6),FT.bw+" 44px "+TEXT,SUB,66);
       y-=30;
     }
     shadow(false);g.fillStyle=ACC;g.fillRect(M,y-4,90,10);y-=46;
     shadow(true);
-    const H=fit(data.h,f=>f+"px "+TITLE,96,72,4,3);
-    block(H.ls,H.fs+"px "+TITLE,INK,Math.round(H.fs*1.14));
+    const H=fit(data.h,TF,90,68,4,3);
+    block(H.ls,TF(H.fs),INK,Math.round(H.fs*1.18));
     /* 큰 장 번호 — 제목 위에 흐리게 */
-    g.font="150px "+TITLE;g.fillStyle=TH.acc+"8c";
+    g.font=TF(120);g.fillStyle=TH.acc+"8c";
     g.fillText(String(n+1).padStart(2,"0"),M-6,y-8);
     shadow(false);
     foot(n+2,total,data.sign);
@@ -938,16 +1011,16 @@ function cardCanvas(kind,data,n,total){
     if(data.contact){
       g.font="700 38px "+TEXT;g.fillStyle=ACC;g.fillText(data.contact,M,y);y-=70;
     }
-    const pl=[];g.font="500 38px "+TEXT;
+    const pl=[];g.font=FT.bw+" 38px "+TEXT;
     (data.promo||"").split("\n").forEach(line=>{
       if(line.trim())wrapWords(g,line.trim(),MAXW).forEach(l=>pl.push(l));
     });
-    block(pl.slice(0,5),"500 38px "+TEXT,SUB,58);
+    block(pl.slice(0,5),FT.bw+" 38px "+TEXT,SUB,58);
     y-=18;
     g.font="700 46px "+TEXT;g.fillStyle=INK;g.fillText(data.sign||"",M,y);y-=64;
     shadow(false);g.fillStyle=ACC;g.fillRect(M,y-4,110,10);y-=50;
     shadow(true);
-    g.font="84px "+TITLE;
+    g.font=TF(84);
     g.fillStyle=ACC;g.fillText("분석입니다",M,y);y-=98;
     g.fillStyle=INK;g.fillText("보험은 상품이 아니라",M,y);
     shadow(false);
@@ -966,6 +1039,30 @@ function riskyWords(){
 }
 /* 배경 사진 — 올리신 분이 직접 넣은 것만 쓴다 */
 let cardPhotos=[];
+/* 자동 배경: GitHub Actions 가 주제별로 네이버 이미지를 받아 bg/ 에 둔다 (vlog/backgrounds.py) */
+let BG=null,autoBg="",autoPhotos=[],autoFor="";
+fetch("bg/index.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{BG=d;autoBgNote()}).catch(()=>{});
+function setAutoBg(id){autoBg=id;autoBgNote()}
+function autoBgNote(){
+  const el=$("#cAutoBg");if(!el)return;
+  const list=BG&&BG.items&&(BG.items[autoBg]||BG.items.fallback);
+  if(!autoBg){el.textContent="주제를 고르면 여기에 자동 사진이 표시됩니다.";return}
+  if(!list||!list.length){el.textContent="이 주제의 자동 사진이 아직 준비되지 않았습니다. 사진을 올리지 않으면 색 바탕으로 만들어집니다.";return}
+  el.innerHTML=`자동 사진 ${list.length}장 준비됨 · 출처: `+list.map((x,i)=>`<a href="${esc(x.page)}" target="_blank" rel="noopener">${i+1}</a>`).join(" ")+
+    `<div style="display:flex;gap:6px;margin-top:8px">${list.map(x=>`<img src="${esc(x.file)}" alt="" style="width:54px;height:68px;object-fit:cover;border-radius:6px">`).join("")}</div>`;
+}
+async function bgPhotos(){
+  if(cardPhotos.length)return cardPhotos;
+  if(!$("#cAutoOn").checked||!autoBg||!BG||!BG.items)return[];
+  const list=BG.items[autoBg]||BG.items.fallback||[];
+  if(autoFor===autoBg&&autoPhotos.length)return autoPhotos;
+  const got=[];
+  for(const x of list){
+    try{const r=await fetch(x.file);if(r.ok)got.push(await createImageBitmap(await r.blob()))}catch(e){}
+  }
+  autoPhotos=got;autoFor=autoBg;return got;
+}
+$("#cAutoOn").addEventListener("change",()=>remake());
 $("#cPhoto").addEventListener("change",async e=>{
   const fs=[...e.target.files].slice(0,7);if(!fs.length)return;
   $("#cPhotoName").textContent="사진을 읽는 중…";
@@ -989,8 +1086,9 @@ const BRANCH={name:"굿리치 리치업지점",lines:["가입부터 권하지 �
 const PKEY="vlog.promo";
 function defaultPromo(){
   const who=holder?`${holder.name} ${holder.role}`:"담당 설계사";
-  return `가입 권유 없이 보장분석부터 해 드립니다.\n지금 가진 보험, 어디가 비어 있는지 같이 봅니다.\n궁금한 점은 편하게 문의 주세요.`;
+  return `가입 권유 없이 보장분석부터 해 드립니다.\n지금 가진 보험, 어디가 비어 있는지 같이 봅니다.`;
 }
+function contactText(){return $("#cContact").value.trim()||"궁금한 점은 인스타 DM 주세요"}
 function promoText(){
   const v=$("#cPromo").value.trim();
   return v||defaultPromo();
@@ -1051,6 +1149,90 @@ document.addEventListener("keydown",e=>{
   },{passive:true});
 }
 
+/* ── 카드뉴스 → 릴스 영상 (배경음악 포함) ── */
+let cardCanvases=[],cVidBlob=null,cMaking=false,remakeT=0;
+/* 색·글씨체를 바꾸면 다시 만든다. 만드는 중이면 끝난 뒤에 한 번만. */
+function remake(){
+  if(!cardImgs.length&&!cMaking)return;
+  clearTimeout(remakeT);
+  remakeT=setTimeout(()=>{if(cMaking){remake();return}$("#cMake").click()},200);
+}
+function cMoodSync(){
+  const v=$("#cMood").value,au=$("#cBgmPlay");
+  if(TRACKS[v]){au.classList.remove("hide");if(!au.src.endsWith(TRACKS[v]))au.src=TRACKS[v]}
+  else{au.pause();au.removeAttribute("src");au.classList.add("hide")}
+}
+$("#cMood").addEventListener("change",cMoodSync);cMoodSync();
+function vidFrame(g,cards,el,per){
+  const VW=1080,VH=1920,FADE=0.45;
+  const i=Math.min(cards.length-1,Math.floor(el/per)),t=el-i*per;
+  const draw=(cv,k,alpha)=>{
+    g.globalAlpha=alpha;
+    /* 위아래 빈 곳: 같은 카드를 크게 깔고 어둡게 */
+    g.filter="blur(28px) brightness(.45)";
+    g.drawImage(cv,-200,-60,VW+400,VH+120);
+    g.filter="none";
+    const z=1+0.035*k;                         /* 천천히 다가가는 느낌 */
+    const w=VW*z,h=1350*z;
+    g.drawImage(cv,(VW-w)/2,(VH-h)/2,w,h);
+    g.globalAlpha=1;
+  };
+  draw(cards[i],t/per,1);
+  if(i>0&&t<FADE)draw(cards[i-1],1,1-t/FADE);
+}
+$("#cVidMake").addEventListener("click",async()=>{
+  if(!cardCanvases.length)return;
+  const type=pickType();
+  if(!type){$("#cVidStatus").textContent="이 브라우저는 영상 저장을 지원하지 않습니다. 크롬이나 사파리 최신 버전에서 열어 주세요.";return}
+  $("#cVidMake").disabled=true;
+  const per=+$("#cSec").value,total=per*cardCanvases.length;
+  const cv=$("#cVidCv"),g=cv.getContext("2d");
+  cv.classList.remove("hide");$("#cVidOut").classList.add("hide");$("#cVidSave").classList.add("hide");
+  $("#cVidProgBox").classList.remove("hide");
+  const stream=cv.captureStream(30);let ac=null;
+  const mood=$("#cMood").value;
+  if(mood!=="none"){
+    ac=new (window.AudioContext||window.webkitAudioContext)();await ac.resume();
+    const dest=ac.createMediaStreamDestination();
+    let tb=null;try{tb=await trackBuf(mood)}catch(e){tb=null}
+    if(tb)playBuf(ac,dest,total+.2,tb);else music(ac,dest,"calm",total+.2);
+    dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t));
+  }
+  const rec=new MediaRecorder(stream,{mimeType:type,videoBitsPerSecond:8e6});const chunks=[];
+  rec.ondataavailable=e=>e.data.size&&chunks.push(e.data);
+  const done=new Promise(ok=>rec.onstop=ok);rec.start(250);
+  $("#cVidStatus").textContent=`만드는 중… (${total}초) 화면을 켜 둔 채 기다려 주세요.`;
+  const start=performance.now();
+  await new Promise(fin=>{
+    const tick=()=>{
+      const el=(performance.now()-start)/1000;
+      if(el>=total){fin();return}
+      vidFrame(g,cardCanvases,el,per);$("#cVidProg").style.width=(100*el/total)+"%";
+      requestAnimationFrame(tick);
+    };requestAnimationFrame(tick);
+  });
+  rec.stop();await done;if(ac)ac.close();
+  cVidBlob=new Blob(chunks,{type:type.split(";")[0]});
+  const ov=$("#cVidOut");ov.src=URL.createObjectURL(cVidBlob);ov.classList.remove("hide");cv.classList.add("hide");ov.load();
+  $("#cVidProg").style.width="100%";
+  $("#cVidStatus").innerHTML=`완성 (${total}초, ${(cVidBlob.size/1048576).toFixed(1)}MB) · 재생해서 소리까지 확인해 보세요.`+
+    (type.startsWith("video/webm")?' <span class="warn">이 브라우저는 webm으로 저장됩니다. 인스타그램은 mp4가 안전하니 크롬 최신 버전이나 아이폰 사파리를 권장합니다.</span>':"");
+  $("#cVidSave").classList.remove("hide");$("#cVidMake").disabled=false;
+});
+$("#cVidSave").addEventListener("click",async()=>{
+  if(!cVidBlob)return;
+  if([...document.querySelectorAll("#cChecks input")].some(c=>!c.checked)){
+    $("#cVidStatus").textContent="아래 ‘게시 전 확인’ 항목을 모두 체크한 뒤 저장해 주세요.";
+    $("#cCheckSec").scrollIntoView({behavior:"smooth"});return;
+  }
+  const d=new Date(),ext=cVidBlob.type.includes("mp4")?"mp4":"webm";
+  const f=new File([cVidBlob],`cardreel_${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}.${ext}`,{type:cVidBlob.type});
+  try{await navigator.clipboard.writeText($("#cCap").value)}catch(e){}
+  if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});return}catch(e){if(e.name==="AbortError")return}}
+  const a=$("#cDl");a.href=URL.createObjectURL(f);a.download=f.name;a.click();
+  $("#cVidStatus").textContent="저장했습니다. 갤러리에서 인스타그램 릴스로 올려 주세요. 게시 문구는 복사되어 있습니다.";
+});
+
 const CCHECKS=["사실과 다른 내용이 없고, 확인할 수 있는 근거가 있다","특정 보험상품을 권하거나 상품명을 쓰지 않았다","보험료·환급률·수익률·보장금액 같은 수치를 단정해 쓰지 않았다","고객 개인정보나 내부 자료가 들어가지 않았다"];
 $("#cMake").addEventListener("click",async()=>{
   const title=$("#cTitle").value.trim();
@@ -1062,18 +1244,21 @@ $("#cMake").addEventListener("click",async()=>{
   const allText=[$("#cHook").value,title,$("#cSub").value,promoText(),$("#cContact").value,
     "보험은 상품이 아니라 분석입니다 0123456789/ 마무리 리치업 굿리치 리치업지점",
     holder?holder.name+holder.role:"",autoFill.badge||"보험 정보",...body.flatMap(c=>[c.h,c.b])].join(" ");
-  await Promise.all(["96px 'Black Han Sans'","500 40px 'Gothic A1'","700 32px 'Gothic A1'"]
+  const FT=CFONTS[cardFont]||CFONTS.jua;
+  await Promise.all([`${FT.w} 96px ${FT.f}`,`${FT.bw} 44px ${FT.b}`,`700 32px ${FT.b}`]
     .map(f=>document.fonts.load(f,allText))).catch(()=>{});
   const sign=holder?`리치업 ${holder.name} ${holder.role}`:"굿리치 리치업지점";
   const T=body.length+2;                       /* 표지 + 내용 + 마무리 */
   const badge=autoFill.badge||"보험 정보";
-  const ph=i=>cardPhotos.length?cardPhotos[i%cardPhotos.length]:null;   /* 장마다 돌아가며 */
+  const usePh=await bgPhotos();
+  const ph=i=>usePh.length?usePh[i%usePh.length]:null;   /* 장마다 돌아가며 */
   const list=[cardCanvas("cover",{hook:$("#cHook").value.trim(),t:title,s:$("#cSub").value.trim(),sign,photo:ph(0),badge},0,T)];
   body.forEach((c,i)=>list.push(cardCanvas("body",
     {h:c.h.trim(),b:c.b.trim(),sign,photo:ph(i+1),of:body.length},i,T)));
-  list.push(cardCanvas("end",{sign,promo:promoText(),contact:$("#cContact").value.trim(),
+  list.push(cardCanvas("end",{sign,promo:promoText(),contact:contactText(),
     photo:ph(T-1),branch:BRANCH.name,branchLines:BRANCH.lines},0,T));
-  cardImgs=[];
+  cMaking=true;cardImgs=[];cardCanvases=list;
+  $("#cVidSec").classList.remove("hide");$("#cVidOut").classList.add("hide");$("#cVidSave").classList.add("hide");$("#cVidStatus").textContent="";
   $("#cOut").innerHTML="";
   $("#cPreview").classList.add("hide");$("#cPreviewNote").classList.add("hide");
   for(const[i,cv]of list.entries()){
@@ -1081,6 +1266,7 @@ $("#cMake").addEventListener("click",async()=>{
     cardImgs.push(blob);
     const im=new Image();im.src=URL.createObjectURL(blob);im.alt=`${i+1}번 카드`;$("#cOut").appendChild(im);
   }
+  cMaking=false;
   $("#cStatus").textContent=`${list.length}장 만들었습니다. 카드를 누르면 크게 볼 수 있습니다.`;
   $("#cPreview").classList.remove("hide");$("#cPreviewNote").classList.remove("hide");
   const risky=riskyWords();
@@ -1091,7 +1277,7 @@ $("#cMake").addEventListener("click",async()=>{
   $("#cScript").value=autoFill.script||"";
   $("#cCap").value=[$("#cHook").value.trim(),title,$("#cSub").value.trim(),
     body.map((c,i)=>`${i+1}. ${c.h.trim()}\n   ${c.b.trim()}`).join("\n\n"),
-    "보험은 상품이 아니라 분석입니다.\n"+promoText()+($("#cContact").value.trim()?"\n"+$("#cContact").value.trim():""),
+    "보험은 상품이 아니라 분석입니다.\n"+promoText()+"\n"+contactText(),
     autoFill.tags||"#보험정보 #보험상식 #보험설계사 #굿리치 #리치업지점 #보험상담 #재무설계 #생활정보"
   ].filter(Boolean).join("\n\n");
   $("#cCheckSec").classList.remove("hide");
@@ -1115,12 +1301,18 @@ $("#cSave").addEventListener("click",async()=>{
 $("#cScriptCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cScript").value);$("#cScriptCopy").textContent="복사했습니다"}catch(e){$("#cScript").select()}});
 $("#cCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cCap").value);$("#cCopy").textContent="복사했습니다"}catch(e){$("#cCap").select()}});
 cards=[cardDefault(),cardDefault(),cardDefault()];cDraw();
-themeDraw();
+themeDraw();fontDraw();
+$("#cFont").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  cardFont=b.dataset.fn;fontDraw();
+  try{localStorage.setItem("vlog.cardFont",cardFont)}catch(err){}
+  remake();
+});
 $("#cTheme").addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
   cardTheme=b.dataset.th;themeDraw();
   try{localStorage.setItem("vlog.cardTheme",cardTheme)}catch(err){}
-  if(cardImgs.length)$("#cMake").click();      /* 이미 만든 카드가 있으면 새 색으로 다시 만든다 */
+  remake();      /* 이미 만든 카드가 있으면 새 색으로 다시 만든다 */
 });
 
 /* ── 소재 후보 (네이버 검색 결과를 매일 모아 둔 파일) ── */
@@ -1138,18 +1330,81 @@ function drawTopics(){
 $("#topicTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;topicG=+b.dataset.g;drawTopics()});
 $("#topicList").addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
-  const news=b.dataset.t;
+  useNews(b.dataset.t);
+});
+function useNews(news){
   const t=pickTopic(news);
   if(t){applyTopic(t,news);return}
   // 맞는 주제가 없으면 빈 틀을 주고 직접 쓰게 한다
   const f=(LIB&&LIB.fallback)||null;
   if(!f){$("#cTitle").value=news.slice(0,36);$("#topicHint").classList.remove("hide");return}
+  setAutoBg("fallback");
   $("#cHook").value=f.hook||"";$("#cTitle").value=f.title;$("#cSub").value=f.sub;
   cards=f.cards.map(c=>({h:c.h,b:c.b}));cDraw();
   autoFill={script:f.script,tags:f.tags,badge:f.badge||"보험 정보",from:news};
   $("#cScript").value=f.script||"";
   $("#topicHint").classList.remove("hide");
   $("#cStatus").textContent="딱 맞는 초안이 없어 빈 틀을 넣었습니다. 각 카드의 안내대로 내용을 채워 주세요.";
+}
+
+/* ── 검색어로 찾기: 준비된 주제 + 모아 둔 뉴스 제목 + 네이버 뉴스 바로가기 ──
+   네이버 검색 API는 비밀 키가 필요해 이 정적 페이지에서 바로 부를 수 없다(키가 노출됨).
+   그래서 실시간 결과는 네이버 뉴스 검색 화면을 새 창으로 열어 보여 준다. */
+function libFind(q){
+  if(!LIB)return[];
+  const words=q.split(/[\s,]+/).filter(w=>w.length>=2);
+  return LIB.topics.map(t=>{
+    let sc=0;
+    try{if(new RegExp(t.match).test(q))sc+=5}catch(e){}
+    const hay=[t.name,t.title,t.sub,t.badge,t.tags,...t.cards.map(c=>c.h)].join(" ");
+    words.forEach(w=>{if(hay.includes(w))sc+=2});
+    return[sc,t];
+  }).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
+}
+function newsFind(q){
+  if(!topics)return[];
+  const words=q.split(/[\s,]+/).filter(w=>w.length>=2);
+  const out=[];
+  topics.groups.forEach(g=>g.items.forEach(it=>{
+    if(words.some(w=>it.title.includes(w)||(it.query||"").includes(w)))out.push(it);
+  }));
+  return out.slice(0,8);
+}
+$("#qForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const q=$("#qInput").value.trim();if(!q)return;
+  const libs=libFind(q),news=newsFind(q);
+  const nv="https://search.naver.com/search.naver?where=news&sort=1&query="+encodeURIComponent(q);
+  let h="";
+  if(libs.length){
+    applyTopic(libs[0],"",true);
+    h+=`<h4>「${esc(libs[0].name)}」 주제로 채웠습니다.</h4>`;
+    if(libs.length>1)h+=`<p class="note">다른 주제: </p><div class="chips">${libs.slice(1,4).map(t=>`<button class="chip" type="button" data-l="${LIB.topics.indexOf(t)}">${esc(t.name)}</button>`).join("")}</div>`;
+  }else{
+    h+=`<h4>딱 맞는 준비된 주제가 없습니다.</h4><button class="btn ghost" type="button" id="qBlank">‘${esc(q)}’ 빈 틀로 직접 쓰기</button>`;
+  }
+  if(news.length){
+    h+=`<h4 style="margin-top:12px">모아 둔 뉴스 제목</h4><ul class="topics">${news.map(it=>
+      `<li><button type="button" data-t="${esc(it.title)}">${esc(it.title)}<span class="d">${esc(it.date||"")}</span></button></li>`).join("")}</ul>`;
+  }
+  h+=`<a class="nv" href="${nv}" target="_blank" rel="noopener">네이버 뉴스에서 ‘${esc(q)}’ 최신 기사 보기 ↗</a>
+    <p class="note">기사는 소재를 보는 용도입니다. 기사 문장과 사진을 그대로 옮기지 마세요.</p>`;
+  $("#qResult").innerHTML=h;$("#qResult").classList.remove("hide");
+});
+$("#qResult").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.l!==undefined){applyTopic(LIB.topics[+b.dataset.l]);return}
+  if(b.dataset.t){useNews(b.dataset.t);return}
+  if(b.id==="qBlank"){
+    const q=$("#qInput").value.trim(),f=LIB&&LIB.fallback;
+    if(f){cards=f.cards.map(c=>({h:c.h,b:c.b}));cDraw();
+      autoFill={script:f.script,tags:f.tags,badge:f.badge||"보험 정보",from:q};$("#cScript").value=f.script||""}
+    setAutoBg("fallback");
+    $("#cHook").value=(f&&f.hook)||"";$("#cTitle").value=q.slice(0,36);$("#cSub").value=(f&&f.sub)||"";
+    document.querySelector("details.cover").open=true;
+    $("#cStatus").textContent="빈 틀을 넣었습니다. 표지와 각 카드를 내 말로 채워 주세요.";
+    $("#cTitle").focus();
+  }
 });
 fetch("topics.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   if(!d||!d.groups||!d.groups.some(g=>g.items.length))return;
