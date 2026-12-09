@@ -23,7 +23,26 @@ header{background:var(--navy);color:#fff;padding:28px max(5vw,16px) 24px}
 header h1{margin:0;font-size:clamp(26px,6vw,38px);line-height:1.15;font-weight:900;text-wrap:balance;word-break:keep-all}
 header p{margin:8px 0 0;color:#c8d0e0;max-width:34em}
 header b{color:var(--gold)}
-main{max-width:640px;margin:0 auto;padding:20px 16px 80px}
+main{max-width:1520px;margin:0 auto;padding:20px max(3vw,16px) 80px;display:grid;gap:20px;
+grid-template-columns:minmax(0,1fr)}
+.work{min-width:0}
+aside{min-width:0}
+.brand{background:var(--navy);color:#fff;border:0;border-radius:16px;padding:22px;margin-bottom:16px}
+.brand .mark{font-size:13px;letter-spacing:.14em;color:var(--gold);font-weight:700;margin:0 0 8px}
+.brand h3{margin:0;font-size:clamp(20px,2.4vw,25px);line-height:1.25;font-weight:900;word-break:keep-all}
+.brand .motto{margin:10px 0 0;color:var(--gold);font-weight:700}
+.brand p{color:#c8d0e0}
+.brand ul{list-style:none;padding:0;margin:16px 0 0}
+.brand li{padding:11px 0;border-top:1px solid #26324d}
+.brand li b{display:block;color:#fff}
+.brand li span{color:#c8d0e0;font-size:14px}
+.tipcard h3{margin:0 0 10px;font-size:17px}
+.tipcard ul{margin:0;padding-left:18px}.tipcard li{padding:4px 0}
+@media(min-width:980px){
+  main{grid-template-columns:minmax(0,1fr) minmax(320px,380px);align-items:start}
+  aside{position:sticky;top:20px}
+  header p{max-width:52em}
+}
 section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}
 h2{font-size:19px;margin:0 0 12px;display:flex;gap:10px;align-items:center}
 h2 i{font-style:normal;background:var(--gold);color:var(--navy);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:15px;flex:none}
@@ -40,6 +59,7 @@ h2 i{font-style:normal;background:var(--gold);color:var(--navy);width:28px;heigh
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{border:1px solid var(--line);background:transparent;color:inherit;border-radius:99px;padding:8px 12px;font:inherit;font-size:14px;min-height:40px;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:700}
+input.lab{margin-top:8px;font-size:16px;padding:10px 12px}
 .ctl{display:flex;gap:6px;margin-top:8px}
 .mini{border:1px solid var(--line);background:transparent;color:inherit;border-radius:8px;min-width:44px;min-height:40px;font:inherit;cursor:pointer}
 label.f{display:block;font-weight:700;margin:14px 0 6px}
@@ -85,6 +105,7 @@ section.locked .pick,section.locked .btn{pointer-events:none}
   <p>일과 사진·짧은 영상 <b>4~6개</b>를 고르면 촬영 시각 순서로 정리하고 <b>“09시 교육”</b> 같은 자막과 배경음악을 넣어 드립니다. 사진은 이 휴대폰 안에서만 처리되고 어디에도 올라가지 않습니다.</p>
 </header>
 <main>
+  <div class="work">
   <section class="today" id="s0">
     <h2><i>★</i><span id="dayName">오늘에 할 일</span></h2>
     <div class="days" id="days" role="group" aria-label="요일 고르기"></div>
@@ -103,7 +124,7 @@ section.locked .pick,section.locked .btn{pointer-events:none}
 
   <section id="s2" class="hide">
     <h2><i>2</i>하루 일정 확인</h2>
-    <p class="note">촬영 시각 순서로 자동 정렬했습니다. 활동을 한 번씩 눌러 주시면 자막에 들어갑니다. 고르지 않으면 시각만 나옵니다.</p>
+    <p class="note">촬영 시각 순서로 자동 정렬했습니다. 활동을 한 번 누르거나, 아래 칸에 원하는 문구를 직접 써 넣으시면 그대로 자막이 됩니다. 비워 두면 시각만 나옵니다.</p>
     <div id="list"></div>
     <label class="f" for="title">첫 화면 제목</label>
     <input class="t" id="title">
@@ -141,6 +162,31 @@ section.locked .pick,section.locked .btn{pointer-events:none}
     <button class="btn ghost" id="copy">문구 복사</button>
     <button class="btn ghost" id="again">처음부터 다시</button>
   </section>
+  </div>
+
+  <aside>
+    <div class="brand">
+      <p class="mark">GOODRICH · RICHUP</p>
+      <h3>굿리치 리치업지점</h3>
+      <p class="motto">보험은 상품이 아니라 분석입니다</p>
+      <p>신뢰로 함께 · 가치로 성장 · 미래로 동행</p>
+      <ul>
+        <li><b>분석으로 시작합니다</b><span>가입부터 권하지 않습니다. 지금 가진 것부터 짚어 봅니다.</span></li>
+        <li><b>혼자 두지 않습니다</b><span>교육과 동행으로 신인 설계사의 첫 일 년을 함께합니다.</span></li>
+        <li><b>같이 성장합니다</b><span>한 사람의 실적이 아니라 조직의 실력을 쌓습니다.</span></li>
+      </ul>
+    </div>
+    <section class="tipcard">
+      <h3>잘 찍는 요령</h3>
+      <ul>
+        <li>세로로 찍으면 꽉 찬 화면이 됩니다.</li>
+        <li>한 장면에 하나만 담으세요.</li>
+        <li>고객 얼굴은 피하거나 뒷모습으로.</li>
+        <li>영상은 5초면 충분합니다.</li>
+        <li>같은 장소만 이어지지 않게.</li>
+      </ul>
+    </section>
+  </aside>
 </main>
 
 <script src="exifr.umd.js"></script><!-- exifr 7.1.3, MIT -->
@@ -255,17 +301,31 @@ function draw(){
     <div class="tm"><input type="time" value="${hm(it.time)}" data-k="time" aria-label="${i+1}번 시각"><span class="src ${it.src==="추정"||it.src==="없음"?"bad":""}">${esc(it.src)}</span></div>
     <img class="th" alt="" src="${it.kind==="photo"?it.url:""}" ${it.kind==="video"?'data-v="1"':""}>
     <div><div class="chips">${LABELS.map(l=>`<button class="chip" data-l="${esc(l)}" aria-pressed="${it.label===l}">${esc(l)}</button>`).join("")}</div>
+    <input class="t lab" data-k="label" maxlength="12" placeholder="직접 쓰기 (예: 신입 교육)" value="${esc(it.label||"")}" aria-label="${i+1}번 자막 문구">
     <div class="ctl"><button class="mini" data-m="-1" aria-label="위로">▲</button><button class="mini" data-m="1" aria-label="아래로">▼</button><button class="mini" data-m="x" aria-label="빼기">빼기</button></div></div></div>`).join("");
   document.querySelectorAll("img[data-v]").forEach(im=>{const i=+im.closest(".row").dataset.i;const c=document.createElement("canvas");c.width=152;c.height=200;cover(c.getContext("2d"),items[i].el,152,200,1);im.src=c.toDataURL("image/jpeg",.7)});
   if(items.length<4)$("#list").insertAdjacentHTML("beforeend",'<p class="note warn">4개 이상 고르시면 더 자연스럽습니다.</p>');
 }
 $("#list").addEventListener("click",e=>{
   const row=e.target.closest(".row");if(!row)return;const i=+row.dataset.i;
-  if(e.target.dataset.l!==undefined){items[i].label=items[i].label===e.target.dataset.l?"":e.target.dataset.l;draw()}
+  if(e.target.dataset.l!==undefined){
+    items[i].label=items[i].label===e.target.dataset.l?"":e.target.dataset.l;
+    syncRow(row,items[i]);
+  }
   const m=e.target.dataset.m;
   if(m==="x"){items.splice(i,1);draw()}
   else if(m){const j=i+(+m);if(j>=0&&j<items.length){[items[i],items[j]]=[items[j],items[i]];draw()}}
 });
+$("#list").addEventListener("input",e=>{
+  if(e.target.dataset.k!=="label")return;
+  const row=e.target.closest(".row"),i=+row.dataset.i;
+  items[i].label=e.target.value.trim();
+  row.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",items[i].label===c.dataset.l));
+});
+function syncRow(row,it){
+  row.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",it.label===c.dataset.l));
+  const inp=row.querySelector("input[data-k=label]");if(inp)inp.value=it.label||"";
+}
 $("#list").addEventListener("change",e=>{
   if(e.target.dataset.k!=="time")return;const i=+e.target.closest(".row").dataset.i;const[h,mi]=e.target.value.split(":");
   const base=items[i].time||new Date();items[i].time=new Date(base.getFullYear(),base.getMonth(),base.getDate(),+h,+mi);items[i].src="직접 입력";
@@ -291,9 +351,10 @@ function scene(g,it,idx,t,opt){
   // 자막은 살짝 올라오며 나타난다
   const a=Math.min(1,t/0.35),dy=(1-a)*30;g.globalAlpha=a;
   if(it.label){
-    g.font="900 72px 'Noto Sans KR'";const tw=g.measureText(it.label).width;const ph=110,pw=tw+70,y=yb-ph+dy;
+    const fs=it.label.length>9?54:it.label.length>6?64:72;
+    g.font=`900 ${fs}px 'Noto Sans KR'`;const tw=g.measureText(it.label).width;const ph=110,pw=tw+70,y=yb-ph+dy;
     g.fillStyle="rgba(201,162,39,.95)";g.beginPath();g.roundRect(90,y,pw,ph,ph/2);g.fill();
-    g.fillStyle="#0f1b33";g.fillText(it.label,125,y+80);
+    g.fillStyle="#0f1b33";g.fillText(it.label,125,y+ph/2+fs*0.36);
   }
   if(tt){g.font="900 170px 'Noto Sans KR'";g.fillStyle="rgba(0,0,0,.45)";g.fillText(tt,95,yb-150+dy+5);g.fillStyle="#fff";g.fillText(tt,90,yb-150+dy)}
   g.globalAlpha=1;
