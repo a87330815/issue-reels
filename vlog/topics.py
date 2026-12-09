@@ -6,9 +6,10 @@ topics.py — 네이버 검색 API로 카드뉴스 소재 후보를 모은다.
 **기사 본문과 사진은 가져오지 않는다.** 표현은 저작권 대상이므로
 제목은 "무슨 이야기가 도는지" 보는 용도로만 쓰고, 카드뉴스 문장은 새로 쓴다.
 
-필요한 것: 네이버 개발자센터(developers.naver.com)에서 애플리케이션을 만들고
-검색 API를 추가한 뒤 받은 Client ID / Client Secret.
-저장소 Secrets에 NAVER_CLIENT_ID, NAVER_CLIENT_SECRET 으로 넣는다.
+이 저장소는 **NAVER API HUB**(naverapihub.apigw.ntruss.com)를 쓴다.
+collect_issues.py 와 같은 키·같은 방식이다. 인증 헤더가 X-NCP-APIGW-* 라서
+예전 openapi.naver.com 방식(X-Naver-Client-*)으로 부르면 401이 난다.
+저장소 Secrets의 NAVER_CLIENT_ID, NAVER_CLIENT_SECRET 을 그대로 쓴다.
 
 결과: docs/vlog/topics.json
 """
@@ -49,12 +50,15 @@ def clean(t):
     return t.strip()
 
 
+HUB = "https://naverapihub.apigw.ntruss.com/search/v1"
+
+
 def search(kind, query, cid, csec, display=10):
-    url = (f"https://openapi.naver.com/v1/search/{kind}.json"
-           f"?query={urllib.parse.quote(query)}&display={display}&sort=date")
+    url = (f"{HUB}/{kind}?query={urllib.parse.quote(query)}"
+           f"&display={display}&start=1&sort=date&format=json")
     req = urllib.request.Request(url, headers={
-        "X-Naver-Client-Id": cid,
-        "X-Naver-Client-Secret": csec,
+        "X-NCP-APIGW-API-KEY-ID": cid,
+        "X-NCP-APIGW-API-KEY": csec,
     })
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
