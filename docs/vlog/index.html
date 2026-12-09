@@ -253,6 +253,7 @@ body.locked-out{overflow:hidden}
       <h2><i>＋</i>요즘 이런 이야기가 많습니다</h2>
       <p class="step-note">제목을 누르면 <b>표지·내용 카드·대본·게시 문구·해시태그가 한 번에 채워집니다.</b> 채워진 글은 미리 준비해 둔 초안이라 기사 문장을 옮긴 것이 아닙니다. 그대로 쓰셔도 되고, 고치셔도 됩니다.</p>
       <div class="chips" id="topicTabs"></div>
+      <div id="topicSearch" class="hide" style="margin:8px 0"><form id="tsForm" class="qrow" autocomplete="off"><input class="t" id="tsInput" type="search" maxlength="30" placeholder="예: 본인부담상한제, 치매 보험"><button class="btn" type="submit">검색</button></form></div>
       <ul class="topics" id="topicList"></ul>
       <p class="note warn hide" id="topicHint">가져온 제목을 그대로 쓰지 마시고, 고객에게 설명하듯 내 말로 바꿔 주세요. 표지 제목 칸에서 고치시면 됩니다.</p>
       <p class="note" id="topicWhen"></p>
@@ -1319,15 +1320,38 @@ $("#cTheme").addEventListener("click",e=>{
 let topics=null,topicG=0;
 function drawTopics(){
   const g=topics.groups[topicG]||{items:[]};
+  const isSearch=topicG===-1;
   $("#topicTabs").innerHTML=topics.groups.map((x,i)=>
-    `<button class="chip" data-g="${i}" aria-pressed="${i===topicG}">${esc(x.label)}</button>`).join("");
-  $("#topicList").innerHTML=g.items.length?g.items.map(it=>
-    `<li><button type="button" data-t="${esc(it.title)}">${esc(it.title)}
-      <span class="d">${esc(it.date||"")} · ${esc(it.query||"")}</span></button></li>`).join("")
-    :'<li><p class="empty">모아 둔 소재가 없습니다.</p></li>';
-  $("#topicWhen").textContent=`${topics.updated} 기준 · 제목만 모읍니다. 기사 본문과 사진은 가져오지 않습니다.`;
+    `<button class="chip" data-g="${i}" aria-pressed="${i===topicG}">${esc(x.label)}</button>`).join("")
+    +`<button class="chip" data-g="-1" aria-pressed="${isSearch}">검색</button>`;
+  $("#topicSearch").classList.toggle("hide",!isSearch);
+  if(!isSearch){
+    $("#topicList").innerHTML=g.items.length?g.items.map(it=>
+      `<li><button type="button" data-t="${esc(it.title)}">${esc(it.title)}
+        <span class="d">${esc(it.date||"")} · ${esc(it.query||"")}</span></button></li>`).join("")
+      :'<li><p class="empty">모아 둔 소재가 없습니다.</p></li>';
+    $("#topicWhen").textContent=`${topics.updated} 기준 · 제목만 모읍니다. 기사 본문과 사진은 가져오지 않습니다.`;
+  }else{
+    if(!$("#topicList").querySelector("[data-t]"))
+      $("#topicList").innerHTML='<li><p class="empty">검색어를 넣고 검색 버튼을 눌러 주세요.</p></li>';
+    $("#topicWhen").textContent="";
+  }
 }
-$("#topicTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;topicG=+b.dataset.g;drawTopics()});
+$("#topicTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.g===undefined)return;topicG=+b.dataset.g;drawTopics();if(topicG===-1)setTimeout(()=>$("#tsInput").focus(),100)});
+$("#tsForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const q=$("#tsInput").value.trim();if(!q)return;
+  const news=newsFind(q);
+  const nv="https://search.naver.com/search.naver?where=news&sort=1&query="+encodeURIComponent(q);
+  let h="";
+  if(news.length){
+    h=news.map(it=>`<li><button type="button" data-t="${esc(it.title)}">${esc(it.title)}<span class="d">${esc(it.date||"")}</span></button></li>`).join("");
+  }
+  h+=`<li><a class="nv" href="${nv}" target="_blank" rel="noopener" style="display:block;padding:12px;font-weight:700;color:#03c75a">네이버 뉴스에서 '${esc(q)}' 검색 ↗</a></li>`;
+  if(!news.length) h=`<li><p class="empty">모아 둔 뉴스에 '${esc(q)}'이(가) 없습니다.</p></li>`+h;
+  $("#topicList").innerHTML=h;
+  $("#topicWhen").textContent="기사는 소재를 보는 용도입니다. 기사 문장과 사진을 그대로 옮기지 마세요.";
+});
 $("#topicList").addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
   useNews(b.dataset.t);
