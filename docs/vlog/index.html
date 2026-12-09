@@ -108,6 +108,16 @@ body.locked-out{overflow:hidden}
 .who{font-size:13px;color:#c8d0e0;margin:10px 0 0}
 .who b{color:var(--gold)}
 .who button{background:none;border:0;color:#9aa6bd;text-decoration:underline;font:inherit;font-size:13px;cursor:pointer;padding:0 0 0 8px}
+.tabs{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+.tabs button{border:1px solid #33415f;background:transparent;color:#c8d0e0;border-radius:99px;padding:10px 18px;font:inherit;font-weight:700;min-height:44px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin-top:14px}
+.cards img{width:100%;border-radius:10px;display:block;background:#000}
+.cardrow{border-top:1px solid var(--line);padding:14px 0}
+.cardrow:first-child{border-top:0}
+.cardrow .hd{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.cardrow .hd b{font-size:15px}
+.cardrow textarea{min-height:86px}
 @media(prefers-reduced-motion:reduce){.bar b{transition:none}}
 </style>
 </head>
@@ -126,12 +136,17 @@ body.locked-out{overflow:hidden}
   </div>
 </div>
 <header>
-  <h1>사진만 올리면, 오늘 하루가 릴스로</h1>
-  <p>일과 사진·짧은 영상 <b>4~6개</b>를 고르면 촬영 시각 순서로 정리하고 <b>“09시 교육”</b> 같은 자막과 배경음악을 넣어 드립니다. 사진은 이 휴대폰 안에서만 처리되고 어디에도 올라가지 않습니다.</p>
+  <h1>리치업 콘텐츠 도구</h1>
+  <p id="lead">사진만 올리면 하루가 릴스로, 글만 쓰면 카드뉴스로 바뀝니다. 사진과 글은 이 기기 안에서만 처리되고 어디에도 올라가지 않습니다.</p>
   <p class="who hide" id="who"></p>
+  <nav class="tabs" id="tabs">
+    <button data-t="vlog" aria-pressed="true">하루 브이로그</button>
+    <button data-t="card" aria-pressed="false">정보 카드뉴스</button>
+  </nav>
 </header>
 <main>
   <div class="work">
+  <div id="tab-vlog">
   <section class="today" id="s0">
     <h2><i>★</i><span id="dayName">오늘에 할 일</span></h2>
     <div class="days" id="days" role="group" aria-label="요일 고르기"></div>
@@ -195,6 +210,46 @@ body.locked-out{overflow:hidden}
     <button class="btn ghost" id="copy">문구 복사</button>
     <button class="btn ghost" id="again">처음부터 다시</button>
   </section>
+  </div>
+
+  <div id="tab-card" class="hide">
+    <section>
+      <h2><i>1</i>무엇을 알려 줄까요</h2>
+      <p class="step-note">고객이 자주 묻는 것 하나를 골라 쉽게 풀어 주는 게 가장 잘 읽힙니다.</p>
+      <label class="f" for="cTitle">표지 제목</label>
+      <input class="t" id="cTitle" maxlength="24" placeholder="예: 실손보험 청구, 이것만 알면 됩니다">
+      <label class="f" for="cSub">표지 한 줄 설명</label>
+      <input class="t" id="cSub" maxlength="34" placeholder="예: 3분이면 끝나는 절차">
+      <p class="note">예시를 눌러 보시면 어떤 식인지 바로 보입니다.</p>
+      <div class="chips" id="cPresets"></div>
+    </section>
+
+    <section>
+      <h2><i>2</i>내용 카드</h2>
+      <p class="step-note">카드 한 장에 한 가지만 담으세요. 2장에서 6장까지 됩니다.</p>
+      <div id="cList"></div>
+      <button class="btn ghost" id="cAdd">카드 한 장 더</button>
+    </section>
+
+    <section>
+      <h2><i>3</i>만들기</h2>
+      <button class="btn" id="cMake">카드뉴스 만들기</button>
+      <div id="cOut" class="cards"></div>
+      <p class="note" id="cStatus"></p>
+    </section>
+
+    <section id="cCheckSec" class="hide">
+      <h2><i>4</i>게시 전 확인</h2>
+      <p class="note">보험 정보 콘텐츠는 아래를 확인한 뒤 올려 주세요.</p>
+      <div id="cWarn"></div>
+      <div id="cChecks"></div>
+      <button class="btn gold" id="cSave" disabled>저장하기</button>
+      <a id="cDl" class="hide"></a>
+      <label class="f" for="cCap">게시 문구</label>
+      <textarea id="cCap"></textarea>
+      <button class="btn ghost" id="cCopy">문구 복사</button>
+    </section>
+  </div>
   </div>
 
   <aside>
@@ -565,6 +620,176 @@ $("#share").addEventListener("click",async()=>{
   $("#status").textContent="저장했습니다. 갤러리(사진첩)에서 인스타그램 릴스로 올려 주세요. 게시 문구는 복사되어 있습니다.";
 });
 $("#copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cap").value);$("#copy").textContent="복사했습니다"}catch(e){$("#cap").select()}});
+
+/* ══ 정보 카드뉴스 ══ */
+const CW=1080,CH=1350;
+const PRESETS=[
+ {t:"실손보험 청구, 이것만 알면 됩니다",s:"3분이면 끝나는 절차",c:[
+  ["진료비 영수증부터","병원에서 받은 영수증과 진료비 세부내역서를 챙깁니다. 요즘은 앱으로도 받을 수 있습니다."],
+  ["앱으로 바로 접수","보험사 앱에서 사진을 찍어 올리면 접수됩니다. 창구에 갈 일은 거의 없습니다."],
+  ["며칠이면 입금","서류가 맞으면 보통 며칠 안에 들어옵니다. 모자란 서류가 있으면 연락이 옵니다."]]},
+ {t:"보험 점검, 언제 해야 할까요",s:"이런 일이 있으면 한 번 보세요",c:[
+  ["결혼하거나 아이가 생겼을 때","지켜야 할 사람이 늘면 준비도 달라져야 합니다."],
+  ["이직하거나 소득이 바뀌었을 때","내는 돈과 버는 돈의 균형을 다시 봅니다."],
+  ["집을 사거나 대출이 생겼을 때","갚아야 할 것이 생기면 빈 곳이 보입니다."]]},
+ {t:"보험금 못 받는 흔한 이유",s:"미리 알면 막을 수 있습니다",c:[
+  ["알릴 의무를 지나친 경우","가입할 때 물어본 것에 사실대로 답해야 합니다."],
+  ["보장이 시작되기 전","기다리는 기간이 있는 항목이 있습니다. 가입 시 확인해 두세요."],
+  ["서류가 모자란 경우","진단서와 세부내역서가 함께 있어야 하는 경우가 많습니다."]]}
+];
+const RISKY=[[/\d[\d,]*\s*(만\s*)?원/,"금액"],[/\d+(\.\d+)?\s*(%|퍼센트)/,"비율"],[/환급(률|금)/,"환급"],[/수익률/,"수익률"],[/보험료/,"보험료"],[/무료/,"무료"],[/보장금액|보장한도/,"보장금액"],[/최대|최고|업계\s*1위|1위/,"최상급 표현"],[/가입하세요|보장받으세요|지금\s*신청/,"가입 권유"]];
+let cards=[],cardImgs=[];
+function cardDefault(){return{h:"",b:""}}
+function cDraw(){
+  $("#cList").innerHTML=cards.map((c,i)=>`<div class="cardrow" data-i="${i}">
+    <div class="hd"><b>${i+1}번 카드</b><span>
+      <button class="mini" data-m="-1" aria-label="위로">▲</button>
+      <button class="mini" data-m="1" aria-label="아래로">▼</button>
+      <button class="mini" data-m="x" aria-label="빼기">빼기</button></span></div>
+    <input class="t" data-k="h" maxlength="20" placeholder="소제목 (예: 진료비 영수증부터)" value="${esc(c.h)}" aria-label="${i+1}번 소제목">
+    <textarea data-k="b" maxlength="110" placeholder="두세 줄로 쉽게 풀어 주세요." aria-label="${i+1}번 내용">${esc(c.b)}</textarea>
+  </div>`).join("")||'<p class="empty">아래 버튼으로 카드를 추가하세요.</p>';
+  $("#cAdd").disabled=cards.length>=6;
+}
+$("#cAdd").addEventListener("click",()=>{if(cards.length<6){cards.push(cardDefault());cDraw()}});
+$("#cList").addEventListener("input",e=>{
+  const row=e.target.closest(".cardrow");if(!row)return;
+  const k=e.target.dataset.k;if(!k)return;cards[+row.dataset.i][k]=e.target.value;
+});
+$("#cList").addEventListener("click",e=>{
+  const row=e.target.closest(".cardrow");if(!row)return;const i=+row.dataset.i,m=e.target.dataset.m;
+  if(m==="x"){cards.splice(i,1);cDraw()}
+  else if(m){const j=i+(+m);if(j>=0&&j<cards.length){[cards[i],cards[j]]=[cards[j],cards[i]];cDraw()}}
+});
+$("#cPresets").innerHTML=PRESETS.map((p,i)=>`<button class="chip" data-p="${i}">${esc(p.t.slice(0,12))}…</button>`).join("");
+$("#cPresets").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;const p=PRESETS[+b.dataset.p];
+  $("#cTitle").value=p.t;$("#cSub").value=p.s;cards=p.c.map(([h,b2])=>({h,b:b2}));cDraw();
+});
+
+function wrap(g,text,max){
+  const out=[];let line="";
+  for(const ch of text){
+    if(ch==="\n"){out.push(line);line="";continue}
+    if(g.measureText(line+ch).width>max&&line){out.push(line);line=ch}else line+=ch;
+  }
+  if(line)out.push(line);return out;
+}
+function cardCanvas(kind,data,n,total){
+  const cv=document.createElement("canvas");cv.width=CW;cv.height=CH;
+  const g=cv.getContext("2d");
+  g.fillStyle="#0f1b33";g.fillRect(0,0,CW,CH);
+  // 얇은 골드 테두리
+  g.strokeStyle="rgba(201,162,39,.5)";g.lineWidth=3;g.strokeRect(34,34,CW-68,CH-68);
+  g.textBaseline="alphabetic";
+  if(kind==="cover"){
+    g.font="700 26px 'Noto Sans KR'";g.letterSpacing="4px";g.fillStyle="#c9a227";
+    g.fillText("GOODRICH · RICHUP",90,140);g.letterSpacing="0px";
+    g.font="900 78px 'Noto Sans KR'";g.fillStyle="#fff";
+    const ls=wrap(g,data.t,CW-180);
+    let y=CH/2-ls.length*52+40;
+    ls.forEach(l=>{g.fillText(l,90,y);y+=104});
+    if(data.s){g.font="400 40px 'Noto Sans KR'";g.fillStyle="#c8d0e0";
+      wrap(g,data.s,CW-180).forEach((l,i)=>g.fillText(l,90,y+20+i*58))}
+    g.font="400 30px 'Noto Sans KR'";g.fillStyle="#c9a227";
+    g.fillText("넘겨서 보기 →",90,CH-110);
+  }else if(kind==="body"){
+    g.font="900 44px 'Noto Sans KR'";g.fillStyle="#c9a227";
+    g.fillText(String(n+1).padStart(2,"0"),90,160);
+    g.font="900 62px 'Noto Sans KR'";const hl=wrap(g,data.h,CW-180);
+    g.font="400 42px 'Noto Sans KR'";const bl=wrap(g,data.b,CW-180);
+    const blockH=hl.length*84+(bl.length?36+bl.length*66:0);
+    let y=Math.max(300,(CH-blockH)/2+60);
+    g.font="900 62px 'Noto Sans KR'";g.fillStyle="#fff";
+    hl.forEach(l=>{g.fillText(l,90,y);y+=84});
+    y+=36;g.font="400 42px 'Noto Sans KR'";g.fillStyle="#c8d0e0";
+    bl.forEach(l=>{g.fillText(l,90,y);y+=66});
+    for(let k=0;k<total;k++){const cx=90+k*30;g.fillStyle=k===n?"#c9a227":"rgba(255,255,255,.3)";
+      g.beginPath();g.arc(cx,CH-110,k===n?9:6,0,7);g.fill()}
+  }else{
+    g.font="700 26px 'Noto Sans KR'";g.letterSpacing="4px";g.fillStyle="#c9a227";
+    g.fillText("GOODRICH · RICHUP",90,150);g.letterSpacing="0px";
+    g.font="900 64px 'Noto Sans KR'";g.fillStyle="#fff";
+    g.fillText("보험은 상품이 아니라",90,CH/2-120);g.fillText("분석입니다",90,CH/2-40);
+    g.font="400 38px 'Noto Sans KR'";g.fillStyle="#c8d0e0";
+    ["가입부터 권하지 않습니다.","지금 가지고 계신 것부터 같이 봅니다.","궁금한 점은 편하게 남겨 주세요."]
+      .forEach((l,i)=>g.fillText(l,90,CH/2+60+i*58));
+    g.font="400 34px 'Noto Sans KR'";g.fillStyle="#c9a227";
+    g.fillText(data.sign,90,CH-110);
+  }
+  return cv;
+}
+function riskyWords(){
+  const all=[$("#cTitle").value,$("#cSub").value,...cards.flatMap(c=>[c.h,c.b])].join(" ");
+  const hit=new Set();
+  RISKY.forEach(([re,label])=>{if(re.test(all))hit.add(label)});
+  return [...hit];
+}
+const CCHECKS=["사실과 다른 내용이 없고, 확인할 수 있는 근거가 있다","특정 보험상품을 권하거나 상품명을 쓰지 않았다","보험료·환급률·수익률·보장금액 같은 수치를 단정해 쓰지 않았다","고객 개인정보나 내부 자료가 들어가지 않았다"];
+$("#cMake").addEventListener("click",async()=>{
+  const title=$("#cTitle").value.trim();
+  if(!title){$("#cStatus").textContent="표지 제목을 먼저 써 주세요.";return}
+  const body=cards.filter(c=>c.h.trim()||c.b.trim());
+  if(body.length<2){$("#cStatus").textContent="내용 카드를 2장 이상 채워 주세요.";return}
+  await document.fonts.load("900 78px 'Noto Sans KR'").catch(()=>{});
+  const sign=holder?`리치업 ${holder.name} ${holder.role}`:"굿리치 리치업지점";
+  const list=[cardCanvas("cover",{t:title,s:$("#cSub").value.trim()},0,body.length)];
+  body.forEach((c,i)=>list.push(cardCanvas("body",{h:c.h.trim(),b:c.b.trim()},i,body.length)));
+  list.push(cardCanvas("end",{sign},0,0));
+  cardImgs=[];
+  $("#cOut").innerHTML="";
+  for(const[i,cv]of list.entries()){
+    const blob=await new Promise(r=>cv.toBlob(r,"image/png"));
+    cardImgs.push(blob);
+    const im=new Image();im.src=URL.createObjectURL(blob);im.alt=`${i+1}번 카드`;$("#cOut").appendChild(im);
+  }
+  $("#cStatus").textContent=`${list.length}장 만들었습니다.`;
+  const risky=riskyWords();
+  $("#cWarn").innerHTML=risky.length
+    ? `<p class="note warn">${esc(risky.join(", "))} 관련 표현이 보입니다. 금융광고 규정에 걸릴 수 있으니 한 번 더 봐 주세요.</p>`:"";
+  $("#cChecks").innerHTML=CCHECKS.map((c,i)=>`<label class="chk"><input type="checkbox" data-c="${i}"><span>${esc(c)}</span></label>`).join("");
+  $("#cSave").disabled=true;
+  $("#cCap").value=[title,$("#cSub").value.trim(),
+    body.map((c,i)=>`${i+1}. ${c.h.trim()}`).join("\n"),
+    "보험은 상품이 아니라 분석입니다.\n가입부터 권하지 않습니다. 지금 가지고 계신 것부터 같이 짚어 봅니다.\n궁금한 점은 편하게 댓글이나 메시지 주세요.",
+    "#보험정보 #보험상식 #보험설계사 #굿리치 #리치업지점 #보험상담 #재무설계 #생활정보 #알아두면좋은정보"
+  ].filter(Boolean).join("\n\n");
+  $("#cCheckSec").classList.remove("hide");
+  $("#cCheckSec").scrollIntoView({behavior:"smooth"});
+});
+$("#cChecks").addEventListener("change",()=>{$("#cSave").disabled=[...document.querySelectorAll("#cChecks input")].some(c=>!c.checked)});
+$("#cSave").addEventListener("click",async()=>{
+  if(!cardImgs.length)return;
+  const d=new Date();const stamp=`${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}`;
+  const files=cardImgs.map((b,i)=>new File([b],`card_${stamp}_${i+1}.png`,{type:"image/png"}));
+  try{await navigator.clipboard.writeText($("#cCap").value)}catch(e){}
+  if(navigator.canShare&&navigator.canShare({files})){
+    try{await navigator.share({files});return}catch(e){if(e.name==="AbortError")return}
+  }
+  for(const f of files){
+    const a=$("#cDl");a.href=URL.createObjectURL(f);a.download=f.name;a.click();
+    await new Promise(r=>setTimeout(r,350));
+  }
+  $("#cStatus").textContent="저장했습니다. 인스타그램에서 여러 장 올리기로 순서대로 선택하세요.";
+});
+$("#cCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cCap").value);$("#cCopy").textContent="복사했습니다"}catch(e){$("#cCap").select()}});
+cards=[cardDefault(),cardDefault(),cardDefault()];cDraw();
+
+/* ══ 탭 ══ */
+function tab(name){
+  const t=name==="card"?"card":"vlog";
+  $("#tab-vlog").classList.toggle("hide",t!=="vlog");
+  $("#tab-card").classList.toggle("hide",t!=="card");
+  document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.t===t));
+  $("#lead").textContent=t==="vlog"
+    ? "하루 일과 사진·영상 4~6개를 고르면 촬영 시각 순서로 정리하고 자막과 배경음악을 넣어 릴스를 만들어 드립니다."
+    : "고객이 자주 묻는 것 하나를 골라 쓰면 네이비·골드 디자인의 카드뉴스로 만들어 드립니다.";
+  if(location.hash.slice(1)!==t)location.hash=t;
+}
+$("#tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)tab(b.dataset.t)});
+addEventListener("hashchange",()=>tab(location.hash.slice(1)));
+tab(location.hash.slice(1)||"vlog");
+
 routine();
 $("#again").addEventListener("click",()=>{items=[];outBlob=null;$("#files").value="";["#s2","#s3","#s4"].forEach(s=>$(s).classList.add("hide"));scrollTo({top:0,behavior:"smooth"})});
 }
