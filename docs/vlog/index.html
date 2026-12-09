@@ -865,7 +865,7 @@ const CFONTS={
   gothic:{name:"깔끔한 고딕",f:"'Noto Sans KR'",w:"700",b:"'Noto Sans KR'",bw:"500"},
   bhs:{name:"굵은 제목체",f:"'Black Han Sans','Noto Sans KR'",w:"400",b:"'Gothic A1','Noto Sans KR'",bw:"500"}
 };
-let cardFont="jua";
+let cardFont="gowun";
 try{const v=localStorage.getItem("vlog.cardFont");if(CFONTS[v])cardFont=v}catch(e){}
 function fontDraw(){
   $("#cFont").innerHTML=Object.entries(CFONTS).map(([k,t])=>
