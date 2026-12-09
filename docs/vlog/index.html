@@ -906,7 +906,9 @@ function cardCanvas(kind,data,n,total){
     const r=Math.max(CW/ph.width,CH/ph.height);
     const w=ph.width*r,h=ph.height*r;
     g.drawImage(ph,(CW-w)/2,(CH-h)/2,w,h);
+    /* 밝은 색: 지점 계정 릴스처럼 사진 전체를 바탕색으로 뿌옇게 덮어 은은하게 */
     if(!LT){g.fillStyle="rgba(0,0,0,.12)";g.fillRect(0,0,CW,CH)}
+    else{g.fillStyle=TH.bg1+"9c";g.fillRect(0,0,CW,CH)}
   }else{
     const bg=g.createLinearGradient(0,0,CW,CH);
     bg.addColorStop(0,TH.bg1);bg.addColorStop(1,TH.bg2);
