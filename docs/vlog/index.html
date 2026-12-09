@@ -113,6 +113,16 @@ body.locked-out{overflow:hidden}
 .tabs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
 .cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin-top:14px}
 .cards img{width:100%;border-radius:10px;display:block;background:#fff;border:1px solid var(--line)}
+.cards img{cursor:zoom-in}
+.viewer{position:fixed;inset:0;background:rgba(10,14,24,.94);z-index:90;display:grid;grid-template-rows:auto 1fr auto;padding:14px;gap:10px}
+.viewer.hide{display:none}
+.viewer .vtop{display:flex;justify-content:space-between;align-items:center;color:#fff;font-weight:700}
+.viewer .vtop button{background:none;border:1px solid #4a5570;color:#fff;border-radius:99px;min-height:44px;padding:0 18px;font:inherit;font-weight:700;cursor:pointer}
+.viewer .vbody{display:grid;place-items:center;overflow:hidden;min-height:0}
+.viewer img{max-width:100%;max-height:calc(100vh - 170px);width:auto;height:auto;object-fit:contain;border-radius:12px;background:#fff}
+.viewer .vnav{display:flex;gap:10px;justify-content:center}
+.viewer .vnav button{flex:1;max-width:220px;min-height:52px;border-radius:12px;border:1px solid #4a5570;background:#17213a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.viewer .vnav button:disabled{opacity:.35;cursor:default}
 .cardrow{border-top:1px solid var(--line);padding:14px 0}
 .cardrow:first-child{border-top:0}
 .cardrow .hd{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
@@ -265,6 +275,8 @@ body.locked-out{overflow:hidden}
       <button class="btn" id="cMake">카드뉴스 만들기</button>
       <div id="cOut" class="cards"></div>
       <p class="note" id="cStatus"></p>
+      <button class="btn ghost hide" id="cPreview">크게 넘겨 보기</button>
+      <p class="step-note hide" id="cPreviewNote">올리기 전에 한 장씩 크게 보시고, 고칠 데가 있으면 위에서 고쳐 다시 만들면 됩니다.</p>
     </section>
 
     <section id="cCheckSec" class="hide">
@@ -309,6 +321,15 @@ body.locked-out{overflow:hidden}
   </aside>
 </main>
 
+<div id="cView" class="viewer hide" role="dialog" aria-modal="true" aria-label="카드뉴스 미리보기">
+  <div class="vtop"><span id="cViewNum">1 / 1</span><button type="button" id="cViewClose">닫기</button></div>
+  <div class="vbody"><img id="cViewImg" alt="미리보기"></div>
+  <div class="vnav">
+    <button type="button" id="cViewPrev">← 이전</button>
+    <button type="button" id="cViewNext">다음 →</button>
+  </div>
+</div>
+
 <script src="exifr.umd.js"></script><!-- exifr 7.1.3, MIT -->
 <script>
 {
@@ -331,8 +352,8 @@ function enter(c){
   $("#gate").classList.add("hide");
   $("#who").classList.remove("hide");
   promoLoad();
-  $("#who").innerHTML=`<b>${esc(c.name)} ${esc(c.role)}</b>님 전용 · <button type="button" id="out">코드 바꾸기</button>`;
-  $("#out").addEventListener("click",()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()});
+  $("#who").innerHTML=`<b>${esc(c.name)} ${esc(c.role)}</b>님 전용 · <button type="button" id="codeReset">코드 바꾸기</button>`;
+  $("#codeReset").addEventListener("click",()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()});
   const sg=$("#sign");if(sg){sg.value=`리치업 ${c.name} ${c.role}`;sg.readOnly=true}
 }
 (async()=>{
@@ -615,7 +636,9 @@ $("#make").addEventListener("click",async()=>{
   rec.stop();await done;if(ac)ac.close();
   outBlob=new Blob(chunks,{type:type.split(";")[0]});
   const ov=$("#out");ov.src=URL.createObjectURL(outBlob);ov.classList.remove("hide");cv.classList.add("hide");
-  $("#prog").style.width="100%";$("#status").textContent=`완성 (${total.toFixed(1)}초, ${(outBlob.size/1048576).toFixed(1)}MB)`;
+  ov.controls=true;ov.playsInline=true;ov.load();
+  ov.scrollIntoView({behavior:"smooth",block:"center"});
+  $("#prog").style.width="100%";$("#status").textContent=`완성 (${total.toFixed(1)}초, ${(outBlob.size/1048576).toFixed(1)}MB) · 재생 버튼을 눌러 소리까지 확인해 보세요.`;
   $("#fmt").innerHTML=type.startsWith("video/webm")?'<span class="warn">이 브라우저는 webm 형식으로 저장됩니다. 인스타그램은 mp4가 안전하니 크롬 최신 버전이나 아이폰 사파리를 권장합니다.</span>':"";
   buildChecks();buildCaption();$("#s4").classList.remove("hide");$("#make").disabled=false;
 });
@@ -836,6 +859,51 @@ function promoSave(){
 $("#cPromo").addEventListener("input",promoSave);
 $("#cContact").addEventListener("input",promoSave);
 
+/* ── 카드뉴스 미리보기 ── */
+let viewUrls=[],viewAt=0;
+function viewShow(){
+  if(!viewUrls.length)return;
+  viewAt=Math.max(0,Math.min(viewAt,viewUrls.length-1));
+  $("#cViewImg").src=viewUrls[viewAt];
+  $("#cViewImg").alt=`${viewAt+1}번 카드`;
+  $("#cViewNum").textContent=`${viewAt+1} / ${viewUrls.length}`;
+  $("#cViewPrev").disabled=viewAt===0;
+  $("#cViewNext").disabled=viewAt===viewUrls.length-1;
+}
+function viewOpen(i){
+  viewUrls=[...document.querySelectorAll("#cOut img")].map(im=>im.src);
+  if(!viewUrls.length)return;
+  viewAt=i||0;viewShow();
+  $("#cView").classList.remove("hide");
+  $("#cViewClose").focus();
+}
+function viewClose(){$("#cView").classList.add("hide")}
+$("#cOut").addEventListener("click",e=>{
+  const im=e.target.closest("img");if(!im)return;
+  viewOpen([...document.querySelectorAll("#cOut img")].indexOf(im));
+});
+$("#cPreview").addEventListener("click",()=>viewOpen(0));
+$("#cViewClose").addEventListener("click",viewClose);
+$("#cViewPrev").addEventListener("click",()=>{viewAt--;viewShow()});
+$("#cViewNext").addEventListener("click",()=>{viewAt++;viewShow()});
+document.addEventListener("keydown",e=>{
+  if($("#cView").classList.contains("hide"))return;
+  if(e.key==="Escape")viewClose();
+  if(e.key==="ArrowLeft"&&viewAt>0){viewAt--;viewShow()}
+  if(e.key==="ArrowRight"&&viewAt<viewUrls.length-1){viewAt++;viewShow()}
+});
+{/* 손가락으로 넘기기 */
+  let x0=null;
+  const vb=$("#cView").querySelector(".vbody");
+  vb.addEventListener("touchstart",e=>{x0=e.touches[0].clientX},{passive:true});
+  vb.addEventListener("touchend",e=>{
+    if(x0===null)return;
+    const dx=e.changedTouches[0].clientX-x0;x0=null;
+    if(dx<-40&&viewAt<viewUrls.length-1){viewAt++;viewShow()}
+    if(dx>40&&viewAt>0){viewAt--;viewShow()}
+  },{passive:true});
+}
+
 const CCHECKS=["사실과 다른 내용이 없고, 확인할 수 있는 근거가 있다","특정 보험상품을 권하거나 상품명을 쓰지 않았다","보험료·환급률·수익률·보장금액 같은 수치를 단정해 쓰지 않았다","고객 개인정보나 내부 자료가 들어가지 않았다"];
 $("#cMake").addEventListener("click",async()=>{
   const title=$("#cTitle").value.trim();
@@ -850,12 +918,14 @@ $("#cMake").addEventListener("click",async()=>{
     branch:BRANCH.name,branchLines:BRANCH.lines},0,0));
   cardImgs=[];
   $("#cOut").innerHTML="";
+  $("#cPreview").classList.add("hide");$("#cPreviewNote").classList.add("hide");
   for(const[i,cv]of list.entries()){
     const blob=await new Promise(r=>cv.toBlob(r,"image/png"));
     cardImgs.push(blob);
     const im=new Image();im.src=URL.createObjectURL(blob);im.alt=`${i+1}번 카드`;$("#cOut").appendChild(im);
   }
-  $("#cStatus").textContent=`${list.length}장 만들었습니다.`;
+  $("#cStatus").textContent=`${list.length}장 만들었습니다. 카드를 누르면 크게 볼 수 있습니다.`;
+  $("#cPreview").classList.remove("hide");$("#cPreviewNote").classList.remove("hide");
   const risky=riskyWords();
   $("#cWarn").innerHTML=risky.length
     ? `<p class="note warn">${esc(risky.join(", "))} 관련 표현이 보입니다. 금융광고 규정에 걸릴 수 있으니 한 번 더 봐 주세요.</p>`:"";
