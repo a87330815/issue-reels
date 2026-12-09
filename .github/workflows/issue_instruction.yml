@@ -25,11 +25,7 @@ jobs:
           python company/dispatch.py "$INSTRUCTION — $BODY" --account company
       - name: 큐 저장
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add company/queue company/state.json
-          git diff --cached --quiet || git commit -m "ops: intake executive instruction"
-          git push
+          bash ci/push_main.sh "ops: intake executive instruction" company/queue company/state.json
       - name: 접수 완료 표시
         env:
           GH_TOKEN: ${{ github.token }}

@@ -87,9 +87,4 @@ jobs:
 
       - name: 대본 커밋
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f out/scripts/
-          git diff --cached --quiet && exit 0
-          git commit -m "허용 분야 5종·본문 5장·출처 검증 대본 생성"
-          git push origin main
+          bash ci/push_main.sh "허용 분야 5종·본문 5장·출처 검증 대본 생성" out/scripts/

@@ -28,8 +28,4 @@ jobs:
         run: python company/dispatch.py "${{ inputs.instruction }}" --account "${{ inputs.account }}"
       - name: 지시 큐 저장
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add company/queue company/state.json
-          git diff --cached --quiet || git commit -m "ops: dispatch representative instruction"
-          git push
+          bash ci/push_main.sh "ops: dispatch representative instruction" company/queue company/state.json

@@ -22,8 +22,4 @@ jobs:
         run: python company/aggregate_results.py
       - name: 통합보고 저장
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add company/executive_report.json company/executive_report.md
-          git diff --cached --quiet || git commit -m "ops: aggregate department worker report"
-          git push
+          bash ci/push_main.sh "ops: aggregate department worker report" company/executive_report.json company/executive_report.md

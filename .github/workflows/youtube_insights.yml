@@ -35,8 +35,4 @@ jobs:
         run: python -u youtube_insights.py
       - name: 결과 저장
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/youtube_insights.json
-          git diff --cached --quiet || git commit -m "data: update YouTube insights"
-          git push
+          bash ci/push_main.sh "data: update YouTube insights" data/youtube_insights.json
