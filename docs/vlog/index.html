@@ -1248,7 +1248,7 @@ $("#cMake").addEventListener("click",async()=>{
   const FT=CFONTS[cardFont]||CFONTS.jua;
   await Promise.all([`${FT.w} 96px ${FT.f}`,`${FT.bw} 44px ${FT.b}`,`700 32px ${FT.b}`]
     .map(f=>document.fonts.load(f,allText))).catch(()=>{});
-  const sign=holder?`리치업 ${holder.name} ${holder.role}`:"굿리치 리치업지점";
+  const sign=holder?`굿리치 리치업지점 ${holder.name} ${holder.role}`:"굿리치 리치업지점";
   const T=body.length+2;                       /* 표지 + 내용 + 마무리 */
   const badge=autoFill.badge||"보험 정보";
   const usePh=await bgPhotos();
