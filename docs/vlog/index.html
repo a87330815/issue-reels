@@ -182,7 +182,7 @@ body.locked-out{overflow:hidden}
     <h2><i>1</i>사진·영상 고르기</h2>
     <p class="step-note">위에 적힌 장면들을 찍으셨으면, 그 사진·영상을 한 번에 고르세요. 순서는 신경 쓰지 않으셔도 됩니다.</p>
     <label class="pick"><input id="files" type="file" accept="image/*,video/*" multiple>
-      <span>여기를 눌러 오늘 찍은 사진·영상 선택<small>여러 개를 한 번에 고르세요. 영상은 앞 4초만 씁니다.</small></span></label>
+      <span>여기를 눌러 오늘 찍은 사진·영상 선택<small>여러 개를 한 번에 고르세요. 사진·영상은 장면마다 4초입니다. 짧은 영상은 마지막 화면을 유지합니다.</small></span></label>
   </section>
 
   <section id="s2" class="hide">
@@ -212,7 +212,7 @@ body.locked-out{overflow:hidden}
     </div>
     <p class="note">기본 배경음악 세 가지는 이 도구가 직접 만들어 내는 자작곡이라 저작권 걱정이 없습니다. 유행 음원을 쓰고 싶으면 ‘음악 없음’으로 만든 뒤 인스타그램 게시 화면에서 음악을 추가하세요.</p>
     <button class="btn" id="make">릴스 만들기</button>
-    <p class="note">만드는 동안(약 20초) 화면을 켜 두세요. 다 되면 아래에 영상이 나옵니다.</p>
+    <p class="note">장면당 4초로 만듭니다. 5장이면 20초입니다. 만드는 동안 화면을 켜 두세요.</p>
   </section>
 
   <section id="s3" class="hide">
@@ -425,7 +425,7 @@ function enter(c){
     if(m)enter(m);else{$("#gateErr").classList.remove("hide");$("#code").select()}
   });
 })();
-const W=1080,H=1920,FPS=30,PHOTO=2.8,VMAX=4,VMIN=1.5,SAFE_TOP=320,SAFE_BOT=520;
+const W=1080,H=1920,FPS=30,SCENE_SECONDS=4,SAFE_TOP=320,SAFE_BOT=520;
 const LABELS=["교육중","고객과의 상담","이동 하는중","사무실 업무중","회의중","점심 먹는중","출근하는중","퇴근하는중","공부하는중"];
 const KEYS=[["고객과의 상담",["상담","고객","미팅","consult","meeting"]],["교육중",["교육","강의","세미나","조회","edu"]],["이동 하는중",["이동","운전","지하철","drive"]],["점심 먹는중",["점심","lunch"]],["회의중",["회의"]],["사무실 업무중",["사무실","업무","office"]],["출근하는중",["출근"]],["퇴근하는중",["퇴근"]],["공부하는중",["공부","독서","운동"]]];
 const CHECKS=["고객 얼굴이 알아볼 수 있게 나오지 않는다 (나온다면 본인 동의를 받았다)","청약서·증권·화면 속 고객 이름·연락처·주민번호가 보이지 않는다","특정 보험상품명, 보험료, 환급률, 수익률 같은 수치가 나오지 않는다","회사·지점 내부 자료나 화면이 노출되지 않는다"];
@@ -502,11 +502,11 @@ async function loadMedia(it){
   if(it.kind==="photo"){
     let src=it.file;
     it.el=await createImageBitmap(src,{imageOrientation:"from-image"}).catch(()=>new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=it.url}));
-    it.dur=PHOTO;
+    it.dur=SCENE_SECONDS;
   }else{
     const v=document.createElement("video");v.muted=true;v.playsInline=true;v.preload="auto";v.src=it.url;
     await new Promise((ok,no)=>{v.onloadeddata=ok;v.onerror=no;setTimeout(ok,8000)});
-    it.el=v;it.dur=Math.max(VMIN,Math.min(VMAX,v.duration||VMAX));
+    it.el=v;it.dur=SCENE_SECONDS;
   }
 }
 
