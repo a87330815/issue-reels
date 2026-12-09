@@ -226,18 +226,21 @@ body.locked-out{overflow:hidden}
       <input class="t" id="cTitle" maxlength="36" placeholder="예: 실손보험 청구, 이것만 알면 됩니다">
       <label class="f" for="cSub">표지 한 줄 설명</label>
       <input class="t" id="cSub" maxlength="34" placeholder="예: 3분이면 끝나는 절차">
-      <p class="note">예시를 눌러 보시면 어떤 식인지 바로 보입니다.</p>
-      <div class="chips" id="cPresets"></div>
     </section>
 
     <section id="topicSec" class="hide">
       <h2><i>＋</i>요즘 이런 이야기가 많습니다</h2>
-      <p class="step-note">소재를 고르는 용도입니다. 제목을 누르면 표지 제목 칸에 들어갑니다.
-        <b>기사 문장을 그대로 옮기지 마시고</b> 고객에게 설명하듯 새로 써 주세요.</p>
+      <p class="step-note">제목을 누르면 <b>표지·내용 카드·대본·게시 문구·해시태그가 한 번에 채워집니다.</b> 채워진 글은 미리 준비해 둔 초안이라 기사 문장을 옮긴 것이 아닙니다. 그대로 쓰셔도 되고, 고치셔도 됩니다.</p>
       <div class="chips" id="topicTabs"></div>
       <ul class="topics" id="topicList"></ul>
       <p class="note warn hide" id="topicHint">가져온 제목을 그대로 쓰지 마시고, 고객에게 설명하듯 내 말로 바꿔 주세요. 표지 제목 칸에서 고치시면 됩니다.</p>
       <p class="note" id="topicWhen"></p>
+    </section>
+
+    <section>
+      <h2><i>＊</i>주제로 바로 만들기</h2>
+      <p class="step-note">뉴스가 아니어도 됩니다. 자주 묻는 주제를 누르면 똑같이 전부 채워집니다.</p>
+      <div class="chips" id="libList"></div>
     </section>
 
     <section>
@@ -261,6 +264,9 @@ body.locked-out{overflow:hidden}
       <div id="cChecks"></div>
       <button class="btn gold" id="cSave" disabled>저장하기</button>
       <a id="cDl" class="hide"></a>
+      <label class="f" for="cScript">읽을 대본 (릴스·스토리용)</label>
+      <textarea id="cScript"></textarea>
+      <button class="btn ghost" id="cScriptCopy">대본 복사</button>
       <label class="f" for="cCap">게시 문구</label>
       <textarea id="cCap"></textarea>
       <button class="btn ghost" id="cCopy">문구 복사</button>
@@ -644,20 +650,6 @@ $("#copy").addEventListener("click",async()=>{try{await navigator.clipboard.writ
 
 /* ══ 정보 카드뉴스 ══ */
 const CW=1080,CH=1350;
-const PRESETS=[
- {t:"실손보험 청구, 이것만 알면 됩니다",s:"3분이면 끝나는 절차",c:[
-  ["진료비 영수증부터","병원에서 받은 영수증과 진료비 세부내역서를 챙깁니다. 요즘은 앱으로도 받을 수 있습니다."],
-  ["앱으로 바로 접수","보험사 앱에서 사진을 찍어 올리면 접수됩니다. 창구에 갈 일은 거의 없습니다."],
-  ["며칠이면 입금","서류가 맞으면 보통 며칠 안에 들어옵니다. 모자란 서류가 있으면 연락이 옵니다."]]},
- {t:"보험 점검, 언제 해야 할까요",s:"이런 일이 있으면 한 번 보세요",c:[
-  ["결혼하거나 아이가 생겼을 때","지켜야 할 사람이 늘면 준비도 달라져야 합니다."],
-  ["이직하거나 소득이 바뀌었을 때","내는 돈과 버는 돈의 균형을 다시 봅니다."],
-  ["집을 사거나 대출이 생겼을 때","갚아야 할 것이 생기면 빈 곳이 보입니다."]]},
- {t:"보험금 못 받는 흔한 이유",s:"미리 알면 막을 수 있습니다",c:[
-  ["알릴 의무를 지나친 경우","가입할 때 물어본 것에 사실대로 답해야 합니다."],
-  ["보장이 시작되기 전","기다리는 기간이 있는 항목이 있습니다. 가입 시 확인해 두세요."],
-  ["서류가 모자란 경우","진단서와 세부내역서가 함께 있어야 하는 경우가 많습니다."]]}
-];
 const RISKY=[[/\d[\d,]*\s*(만\s*)?원/,"금액"],[/\d+(\.\d+)?\s*(%|퍼센트)/,"비율"],[/환급(률|금)/,"환급"],[/수익률/,"수익률"],[/보험료/,"보험료"],[/무료/,"무료"],[/보장금액|보장한도/,"보장금액"],[/최대|최고|업계\s*1위|1위/,"최상급 표현"],[/가입하세요|보장받으세요|지금\s*신청/,"가입 권유"]];
 let cards=[],cardImgs=[];
 function cardDefault(){return{h:"",b:""}}
@@ -682,12 +674,36 @@ $("#cList").addEventListener("click",e=>{
   if(m==="x"){cards.splice(i,1);cDraw()}
   else if(m){const j=i+(+m);if(j>=0&&j<cards.length){[cards[i],cards[j]]=[cards[j],cards[i]];cDraw()}}
 });
-$("#cPresets").innerHTML=PRESETS.map((p,i)=>`<button class="chip" data-p="${i}">${esc(p.t.slice(0,12))}…</button>`).join("");
-$("#cPresets").addEventListener("click",e=>{
-  const b=e.target.closest("button");if(!b)return;const p=PRESETS[+b.dataset.p];
-  $("#cTitle").value=p.t;$("#cSub").value=p.s;cards=p.c.map(([h,b2])=>({h,b:b2}));cDraw();
+/* ── 주제 라이브러리: 고르면 전부 채워진다 ── */
+let LIB=null;
+function applyTopic(t,newsTitle){
+  $("#cTitle").value=t.title;
+  $("#cSub").value=t.sub;
+  cards=t.cards.map(c=>({h:c.h,b:c.b}));
+  cDraw();
+  autoFill={script:t.script,tags:t.tags,from:newsTitle||t.name||""};
+  $("#cStatus").textContent=newsTitle
+    ? `「${newsTitle.slice(0,18)}…」에 맞는 초안을 채웠습니다. 읽어 보시고 고치실 데만 고치세요.`
+    : "초안을 채웠습니다. 읽어 보시고 고치실 데만 고치세요.";
+  $("#topicHint")&&$("#topicHint").classList.add("hide");
+  $("#cMake").scrollIntoView({behavior:"smooth",block:"center"});
+}
+function pickTopic(newsTitle){
+  if(!LIB)return null;
+  for(const t of LIB.topics){
+    if(new RegExp(t.match).test(newsTitle))return t;
+  }
+  return null;
+}
+let autoFill={script:"",tags:"",from:""};
+fetch("library.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
+  if(!d)return;LIB=d;
+  $("#libList").innerHTML=d.topics.map((t,i)=>`<button class="chip" data-l="${i}">${esc(t.name)}</button>`).join("");
+}).catch(()=>{});
+$("#libList").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b||!LIB)return;
+  applyTopic(LIB.topics[+b.dataset.l],"");
 });
-
 function wrap(g,text,max){
   const out=[];let line="";
   for(const ch of text){
@@ -748,7 +764,7 @@ function cardCanvas(kind,data,n,total){
   return cv;
 }
 function riskyWords(){
-  const all=[$("#cTitle").value,$("#cSub").value,...cards.flatMap(c=>[c.h,c.b])].join(" ");
+  const all=[$("#cTitle").value,$("#cSub").value,$("#cScript").value,...cards.flatMap(c=>[c.h,c.b])].join(" ");
   const hit=new Set();
   RISKY.forEach(([re,label])=>{if(re.test(all))hit.add(label)});
   return [...hit];
@@ -777,10 +793,11 @@ $("#cMake").addEventListener("click",async()=>{
     ? `<p class="note warn">${esc(risky.join(", "))} 관련 표현이 보입니다. 금융광고 규정에 걸릴 수 있으니 한 번 더 봐 주세요.</p>`:"";
   $("#cChecks").innerHTML=CCHECKS.map((c,i)=>`<label class="chk"><input type="checkbox" data-c="${i}"><span>${esc(c)}</span></label>`).join("");
   $("#cSave").disabled=true;
+  $("#cScript").value=autoFill.script||"";
   $("#cCap").value=[title,$("#cSub").value.trim(),
-    body.map((c,i)=>`${i+1}. ${c.h.trim()}`).join("\n"),
+    body.map((c,i)=>`${i+1}. ${c.h.trim()}\n   ${c.b.trim()}`).join("\n\n"),
     "보험은 상품이 아니라 분석입니다.\n가입부터 권하지 않습니다. 지금 가지고 계신 것부터 같이 짚어 봅니다.\n궁금한 점은 편하게 댓글이나 메시지 주세요.",
-    "#보험정보 #보험상식 #보험설계사 #굿리치 #리치업지점 #보험상담 #재무설계 #생활정보 #알아두면좋은정보"
+    autoFill.tags||"#보험정보 #보험상식 #보험설계사 #굿리치 #리치업지점 #보험상담 #재무설계 #생활정보"
   ].filter(Boolean).join("\n\n");
   $("#cCheckSec").classList.remove("hide");
   $("#cCheckSec").scrollIntoView({behavior:"smooth"});
@@ -800,6 +817,7 @@ $("#cSave").addEventListener("click",async()=>{
   }
   $("#cStatus").textContent="저장했습니다. 인스타그램에서 여러 장 올리기로 순서대로 선택하세요.";
 });
+$("#cScriptCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cScript").value);$("#cScriptCopy").textContent="복사했습니다"}catch(e){$("#cScript").select()}});
 $("#cCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cCap").value);$("#cCopy").textContent="복사했습니다"}catch(e){$("#cCap").select()}});
 cards=[cardDefault(),cardDefault(),cardDefault()];cDraw();
 
@@ -818,9 +836,17 @@ function drawTopics(){
 $("#topicTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;topicG=+b.dataset.g;drawTopics()});
 $("#topicList").addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
-  $("#cTitle").value=b.dataset.t.slice(0,36);
+  const news=b.dataset.t;
+  const t=pickTopic(news);
+  if(t){applyTopic(t,news);return}
+  // 맞는 주제가 없으면 빈 틀을 주고 직접 쓰게 한다
+  const f=(LIB&&LIB.fallback)||null;
+  if(!f){$("#cTitle").value=news.slice(0,36);$("#topicHint").classList.remove("hide");return}
+  $("#cTitle").value=f.title;$("#cSub").value=f.sub;
+  cards=f.cards.map(c=>({h:c.h,b:c.b}));cDraw();
+  autoFill={script:f.script,tags:f.tags,from:news};
   $("#topicHint").classList.remove("hide");
-  $("#cTitle").focus();
+  $("#cStatus").textContent="딱 맞는 초안이 없어 빈 틀을 넣었습니다. 각 카드의 안내대로 내용을 채워 주세요.";
 });
 fetch("topics.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   if(!d||!d.groups||!d.groups.some(g=>g.items.length))return;
