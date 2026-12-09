@@ -135,9 +135,15 @@ section.locked .pick,section.locked .btn{pointer-events:none}
       <option value="calm">잔잔한 (기본)</option>
       <option value="bright">산뜻한</option>
       <option value="warm">따뜻한</option>
+      <option value="file">내 음악 파일 올리기</option>
       <option value="none">음악 없음 — 인스타에서 직접 고르기</option>
     </select>
-    <p class="note">배경음악은 이 도구가 직접 만들어 내는 자작곡이라 저작권 걱정이 없습니다. 유행 음원을 쓰고 싶으면 ‘음악 없음’으로 만든 뒤 인스타그램 게시 화면에서 음악을 추가하세요.</p>
+    <div id="bgmBox" class="hide">
+      <label class="pick" style="min-height:84px;margin-top:10px"><input id="bgmFile" type="file" accept="audio/*">
+        <span id="bgmName">여기를 눌러 음악 파일 선택<small>mp3·m4a·wav. 영상 길이에 맞춰 잘리고, 길면 반복됩니다.</small></span></label>
+      <p class="note warn">올리신 음악의 저작권은 올리신 분 책임입니다. 저작권 있는 음원을 쓰면 인스타그램에서 소리가 지워지거나 영상이 내려갈 수 있습니다.</p>
+    </div>
+    <p class="note">기본 배경음악 세 가지는 이 도구가 직접 만들어 내는 자작곡이라 저작권 걱정이 없습니다. 유행 음원을 쓰고 싶으면 ‘음악 없음’으로 만든 뒤 인스타그램 게시 화면에서 음악을 추가하세요.</p>
     <button class="btn" id="make">릴스 만들기</button>
     <p class="note">만드는 동안(약 20초) 화면을 켜 두세요. 다 되면 아래에 영상이 나옵니다.</p>
   </section>
@@ -394,7 +400,24 @@ function music(ac,dest,mood,len){
 
 /* ── 조립: 녹화 ── */
 function pickType(){const c=["video/mp4;codecs=avc1.42E01F,mp4a.40.2","video/mp4;codecs=avc1,mp4a","video/mp4","video/webm;codecs=vp9,opus","video/webm"];return c.find(t=>window.MediaRecorder&&MediaRecorder.isTypeSupported(t))||""}
-let outBlob=null;
+let outBlob=null,bgmBuf=null,bgmLabel="";
+$("#mood").addEventListener("change",()=>{$("#bgmBox").classList.toggle("hide",$("#mood").value!=="file")});
+$("#bgmFile").addEventListener("change",async e=>{
+  const f=e.target.files[0];if(!f)return;
+  $("#bgmName").textContent="음악을 읽는 중…";
+  try{
+    const ac=new (window.AudioContext||window.webkitAudioContext)();
+    bgmBuf=await ac.decodeAudioData(await f.arrayBuffer());bgmLabel=f.name;ac.close();
+    $("#bgmName").textContent=`${f.name} (${Math.round(bgmBuf.duration)}초)`;
+  }catch(err){bgmBuf=null;$("#bgmName").textContent="이 파일은 읽지 못했습니다. mp3나 m4a로 올려 주세요."}
+});
+function playFile(ac,dest,len){
+  const src=ac.createBufferSource();src.buffer=bgmBuf;src.loop=true;
+  const g=ac.createGain();const t0=ac.currentTime+0.05;
+  g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(1,t0+0.8);
+  g.gain.setValueAtTime(1,t0+Math.max(0,len-1.5));g.gain.linearRampToValueAtTime(0,t0+len);
+  src.connect(g);g.connect(dest);src.start(t0);src.stop(t0+len+0.1);
+}
 $("#make").addEventListener("click",async()=>{
   if(!items.length)return;
   $("#make").disabled=true;$("#s3").classList.remove("hide");$("#s4").classList.add("hide");$("#out").classList.add("hide");$("#cv").classList.remove("hide");
@@ -408,7 +431,13 @@ $("#make").addEventListener("click",async()=>{
   const type=pickType();if(!type){$("#status").textContent="이 브라우저는 영상 저장을 지원하지 않습니다. 크롬이나 사파리 최신 버전에서 열어 주세요.";$("#make").disabled=false;return}
   const stream=cv.captureStream(FPS);let ac=null;
   const mood=$("#mood").value;
-  if(mood!=="none"){ac=new (window.AudioContext||window.webkitAudioContext)();await ac.resume();const dest=ac.createMediaStreamDestination();music(ac,dest,mood,total+.2);dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t))}
+  if(mood==="file"&&!bgmBuf){$("#status").textContent="음악 파일을 먼저 올려 주세요.";$("#make").disabled=false;return}
+  if(mood!=="none"){
+    ac=new (window.AudioContext||window.webkitAudioContext)();await ac.resume();
+    const dest=ac.createMediaStreamDestination();
+    if(mood==="file")playFile(ac,dest,total+.2);else music(ac,dest,mood,total+.2);
+    dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t));
+  }
   const rec=new MediaRecorder(stream,{mimeType:type,videoBitsPerSecond:8e6});const chunks=[];rec.ondataavailable=e=>e.data.size&&chunks.push(e.data);
   const done=new Promise(ok=>rec.onstop=ok);rec.start(250);
   $("#status").textContent="만드는 중… 화면을 켜 둔 채 기다려 주세요.";
