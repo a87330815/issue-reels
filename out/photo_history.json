@@ -958,5 +958,53 @@
     "query": "smartphone checking account investment portfolio balance",
     "url": "https://images.unsplash.com/photo-1619025786885-4598310de802?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTJ8fHNtYXJ0cGhvbmUlMjBjaGVja2luZyUyMGFjY291bnQlMjBpbnZlc3RtZW50JTIwcG9ydGZvbGlvJTIwYmFsYW5jZXxlbnwxfDF8fHwxNzk2NzM3NDU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/black-smartphone-on-white-table-8FnfTaMgI0E"
+  },
+  {
+    "time": "2026-12-09T07:15:51Z",
+    "stem": "20261206_03_숫자훅",
+    "slot": "cover",
+    "query": "person checking phone at night late evening trading",
+    "url": "https://images.unsplash.com/photo-1757492212961-6924d8d2d387?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTB8fHBlcnNvbiUyMGNoZWNraW5nJTIwcGhvbmUlMjBhdCUyMG5pZ2h0JTIwbGF0ZSUyMGV2ZW5pbmclMjB0cmFkaW5nfGVufDF8MXx8fDE3OTY4MDA1NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/person-in-mask-looking-at-phone-at-phone-at-night-DDnnjBi02lE"
+  },
+  {
+    "time": "2026-12-09T07:15:53Z",
+    "stem": "20261206_03_숫자훅",
+    "slot": "scene1",
+    "query": "nasdaq stock exchange building exterior",
+    "url": "https://images.unsplash.com/photo-1754965929667-41ed49e4a63a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bmFzZGFxJTIwc3RvY2slMjBleGNoYW5nZSUyMGJ1aWxkaW5nJTIwZXh0ZXJpb3J8ZW58MXwxfHx8MTc5NjgwMDU1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/new-york-stock-exchange-building-with-american-flag-ljll1KD2Kt8"
+  },
+  {
+    "time": "2026-12-09T07:15:55Z",
+    "stem": "20261206_03_숫자훅",
+    "slot": "scene2",
+    "query": "computer screen multiple charts graphs trading platform",
+    "url": "https://images.unsplash.com/photo-1621264448270-9ef00e88a935?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8Y29tcHV0ZXIlMjBzY3JlZW4lMjBtdWx0aXBsZSUyMGNoYXJ0cyUyMGdyYXBocyUyMHRyYWRpbmclMjBwbGF0Zm9ybXxlbnwxfDF8fHwxNzk2ODAwNTU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/black-flat-screen-computer-monitor-mp11_hrQXf8"
+  },
+  {
+    "time": "2026-12-09T07:15:57Z",
+    "stem": "20261206_03_숫자훅",
+    "slot": "scene3",
+    "query": "calendar clock schedule planning desk workspace",
+    "url": "https://images.unsplash.com/photo-1783099779419-c7c4705d9a97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OHx8Y2FsZW5kYXIlMjBjbG9jayUyMHNjaGVkdWxlJTIwcGxhbm5pbmclMjBkZXNrJTIwd29ya3NwYWNlfGVufDF8MXx8fDE3OTY4MDA1NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/notebook-with-pens-and-an-alarm-clock-on-a-desk-KDe8YMUbqk8"
+  },
+  {
+    "time": "2026-12-09T07:15:59Z",
+    "stem": "20261206_03_숫자훅",
+    "slot": "scene4",
+    "query": "notebook pen financial notes risk management written",
+    "url": "https://images.unsplash.com/photo-1508003937473-789a1839fd57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8bm90ZWJvb2slMjBwZW4lMjBmaW5hbmNpYWwlMjBub3RlcyUyMHJpc2slMjBtYW5hZ2VtZW50JTIwd3JpdHRlbnxlbnwxfDF8fHwxNzk2ODAwNTU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-notepad-with-the-words-the-risk-is-not-calculated-for-any-g6JrDs0e8KI"
+  },
+  {
+    "time": "2026-12-09T07:16:01Z",
+    "stem": "20261206_03_숫자훅",
+    "slot": "scene5",
+    "query": "asian investor analyzing stock charts late night",
+    "url": "https://images.unsplash.com/photo-1748609700323-483a007ed311?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTB8fGFzaWFuJTIwaW52ZXN0b3IlMjBhbmFseXppbmclMjBzdG9jayUyMGNoYXJ0cyUyMGxhdGUlMjBuaWdodHxlbnwxfDF8fHwxNzk2ODAwNTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/analyzing-stock-charts-with-a-stylus-kSuDK74izRk"
   }
 ]
