@@ -36,6 +36,17 @@ jobs:
             exit 1
           fi
 
+      - name: 키 모양 점검
+        env:
+          CID: ${{ secrets.NAVER_CLIENT_ID }}
+          CSEC: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: |
+          # 값은 찍지 않는다. 길이와 공백 여부만 본다. 네이버 키는 보통 ID 10자, Secret 10자.
+          printf 'ID  길이=%s 앞2=%s 공백포함=%s\n' "${#CID}" "$(printf %.2s "$CID")" \
+            "$(case "$CID" in *[[:space:]]*) echo 예;; *) echo 아니오;; esac)"
+          printf 'SEC 길이=%s 공백포함=%s\n' "${#CSEC}" \
+            "$(case "$CSEC" in *[[:space:]]*) echo 예;; *) echo 아니오;; esac)"
+
       - name: 소재 수집
         env:
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}

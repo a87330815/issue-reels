@@ -508,7 +508,12 @@ function scene(g,it,idx,t,opt){
   // 진행 점
   for(let k=0;k<opt.total;k++){const cx=W/2+(k-(opt.total-1)/2)*34,r=k===idx?9:6;g.fillStyle=k===idx?"rgba(255,255,255,.95)":"rgba(255,255,255,.45)";g.beginPath();g.arc(cx,SAFE_TOP-60,r,0,7);g.fill()}
   if(idx===0&&opt.title){g.font="900 64px 'Noto Sans KR'";g.textAlign="center";g.fillStyle="rgba(0,0,0,.5)";g.fillText(opt.title,W/2+3,SAFE_TOP+63);g.fillStyle="#fff";g.fillText(opt.title,W/2,SAFE_TOP+60);g.textAlign="left"}
-  if(opt.sign){g.font="700 36px 'Noto Sans KR'";g.fillStyle="rgba(255,255,255,.85)";g.fillText(opt.sign,90,H-SAFE_BOT+70)}
+  // 소속·이름은 자막보다 한참 아래에 둔다. 자막과 겹치면 안 된다.
+  if(opt.sign){
+    g.save();g.shadowColor="rgba(0,0,0,.5)";g.shadowBlur=16;
+    g.font="700 38px 'Noto Sans KR'";g.fillStyle="rgba(255,255,255,.9)";
+    g.fillText(opt.sign,90,H-210);g.restore();
+  }
   if(t<0.25){g.fillStyle=`rgba(0,0,0,${1-t/0.25})`;g.fillRect(0,0,W,H)}
 }
 
