@@ -190,12 +190,15 @@ body.locked-out{overflow:hidden}
     <p class="note">코드 주인 이름이 자동으로 들어갑니다. 바꿀 수 없습니다.</p>
     <label class="f" for="mood">배경음악</label>
     <select id="mood">
-      <option value="calm">잔잔한 (기본)</option>
-      <option value="bright">산뜻한</option>
-      <option value="warm">따뜻한</option>
+      <option value="calm">차분한 (기본)</option>
+      <option value="jazz">재즈</option>
+      <option value="upbeat">신나는</option>
+      <option value="cute">귀여운</option>
       <option value="file">내 음악 파일 올리기</option>
       <option value="none">음악 없음 — 인스타에서 직접 고르기</option>
     </select>
+    <audio id="bgmPlay" controls preload="none" style="width:100%;margin-top:10px"></audio>
+    <p class="note">▶ 를 눌러 미리 들어 보세요.</p>
     <div id="bgmBox" class="hide">
       <label class="pick" style="min-height:84px;margin-top:10px"><input id="bgmFile" type="file" accept="audio/*">
         <span id="bgmName">여기를 눌러 음악 파일 선택<small>mp3·m4a·wav. 영상 길이에 맞춰 잘리고, 길면 반복됩니다.</small></span></label>
@@ -578,7 +581,28 @@ function music(ac,dest,mood,len){
 /* ── 조립: 녹화 ── */
 function pickType(){const c=["video/mp4;codecs=avc1.42E01F,mp4a.40.2","video/mp4;codecs=avc1,mp4a","video/mp4","video/webm;codecs=vp9,opus","video/webm"];return c.find(t=>window.MediaRecorder&&MediaRecorder.isTypeSupported(t))||""}
 let outBlob=null,bgmBuf=null,bgmLabel="";
-$("#mood").addEventListener("change",()=>{$("#bgmBox").classList.toggle("hide",$("#mood").value!=="file")});
+/* 지점장님이 주신 기본 음악 네 곡 */
+const TRACKS={calm:"bgm/calm.mp3",jazz:"bgm/jazz.mp3",upbeat:"bgm/upbeat.mp3",cute:"bgm/cute.mp3"};
+const trackCache={};
+async function trackBuf(id){
+  if(trackCache[id])return trackCache[id];
+  const ac=new (window.AudioContext||window.webkitAudioContext)();
+  try{
+    const r=await fetch(TRACKS[id],{cache:"force-cache"});
+    if(!r.ok)throw new Error(r.status);
+    const buf=await ac.decodeAudioData(await r.arrayBuffer());
+    trackCache[id]=buf;return buf;
+  }finally{ac.close()}
+}
+function moodSync(){
+  const v=$("#mood").value;
+  $("#bgmBox").classList.toggle("hide",v!=="file");
+  const au=$("#bgmPlay");
+  if(TRACKS[v]){au.classList.remove("hide");if(!au.src.endsWith(TRACKS[v]))au.src=TRACKS[v]}
+  else{au.pause();au.removeAttribute("src");au.classList.add("hide")}
+}
+$("#mood").addEventListener("change",moodSync);
+moodSync();
 $("#bgmFile").addEventListener("change",async e=>{
   const f=e.target.files[0];if(!f)return;
   $("#bgmName").textContent="음악을 읽는 중…";
@@ -588,8 +612,8 @@ $("#bgmFile").addEventListener("change",async e=>{
     $("#bgmName").textContent=`${f.name} (${Math.round(bgmBuf.duration)}초)`;
   }catch(err){bgmBuf=null;$("#bgmName").textContent="이 파일은 읽지 못했습니다. mp3나 m4a로 올려 주세요."}
 });
-function playFile(ac,dest,len){
-  const src=ac.createBufferSource();src.buffer=bgmBuf;src.loop=true;
+function playBuf(ac,dest,len,buf){
+  const src=ac.createBufferSource();src.buffer=buf;src.loop=true;
   const g=ac.createGain();const t0=ac.currentTime+0.05;
   g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(1,t0+0.8);
   g.gain.setValueAtTime(1,t0+Math.max(0,len-1.5));g.gain.linearRampToValueAtTime(0,t0+len);
@@ -611,7 +635,13 @@ $("#make").addEventListener("click",async()=>{
   if(mood!=="none"){
     ac=new (window.AudioContext||window.webkitAudioContext)();await ac.resume();
     const dest=ac.createMediaStreamDestination();
-    if(mood==="file")playFile(ac,dest,total+.2);else music(ac,dest,mood,total+.2);
+    if(mood==="file")playBuf(ac,dest,total+.2,bgmBuf);
+    else{
+      let tb=null;
+      try{tb=await trackBuf(mood)}catch(e){tb=null}
+      /* 음악 파일을 못 읽으면 예전 합성음으로라도 소리를 넣는다 */
+      if(tb)playBuf(ac,dest,total+.2,tb);else music(ac,dest,"calm",total+.2);
+    }
     dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t));
   }
   const rec=new MediaRecorder(stream,{mimeType:type,videoBitsPerSecond:8e6});const chunks=[];rec.ondataavailable=e=>e.data.size&&chunks.push(e.data);
