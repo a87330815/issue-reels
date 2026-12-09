@@ -6,7 +6,7 @@
 <title>설계사 하루 릴스 만들기</title>
 <meta name="description" content="하루 일과 사진·영상을 올리면 촬영 시각 순서로 정리하고 시간·활동 자막과 배경음악을 넣어 세로 릴스를 만들어 주는 도구. 사진은 휴대폰 밖으로 나가지 않는다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700;900&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700;900&family=Nanum+Pen+Script&family=Black+Han+Sans&family=Gothic+A1:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
 /*
 VOICE  차분하고 믿음직한 업무 도구. 설명은 짧게, 버튼은 크게.
@@ -261,6 +261,15 @@ body.locked-out{overflow:hidden}
       <p class="step-note">카드 한 장에 한 가지만 담으세요. 2장에서 6장까지 됩니다.</p>
       <div id="cList"></div>
       <button class="btn ghost" id="cAdd">카드 한 장 더</button>
+    </section>
+
+    <section>
+      <h2><i>＃</i>배경 사진 (선택)</h2>
+      <p class="step-note">직접 찍으신 사진만 올려 주세요. 흐릿하게 깔려 글씨가 잘 보입니다. 안 올리시면 흰 바탕으로 만들어집니다.</p>
+      <label class="pick" style="min-height:84px"><input id="cPhoto" type="file" accept="image/*">
+        <span id="cPhotoName">여기를 눌러 사진 선택<small>한 장이면 됩니다. 모든 장에 같이 깔립니다.</small></span></label>
+      <button class="btn ghost hide" id="cPhotoClear">사진 빼기</button>
+      <p class="note warn">인터넷에서 받은 사진은 쓰지 마세요. 저작권 문제가 생길 수 있습니다.</p>
     </section>
 
     <section>
@@ -745,7 +754,7 @@ function applyTopic(t,newsTitle){
   $("#cSub").value=t.sub;
   cards=t.cards.map(c=>({h:c.h,b:c.b}));
   cDraw();
-  autoFill={script:t.script,tags:t.tags,from:newsTitle||t.name||""};
+  autoFill={script:t.script,tags:t.tags,badge:t.badge||"보험 정보",from:newsTitle||t.name||""};
   $("#cScript").value=t.script||"";
   $("#cStatus").textContent=newsTitle
     ? `「${newsTitle.slice(0,18)}…」에 맞는 초안을 채웠습니다. 읽어 보시고 고치실 데만 고치세요.`
@@ -760,7 +769,7 @@ function pickTopic(newsTitle){
   }
   return null;
 }
-let autoFill={script:"",tags:"",from:""};
+let autoFill={script:"",tags:"",badge:"보험 정보",from:""};
 fetch("library.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   if(!d)return;LIB=d;
   $("#libList").innerHTML=d.topics.map((t,i)=>`<button class="chip" data-l="${i}">${esc(t.name)}</button>`).join("");
@@ -777,84 +786,135 @@ function wrap(g,text,max){
   }
   if(line)out.push(line);return out;
 }
+/* 제목은 낱말이 잘리지 않게 띄어쓰기에서 끊는다 */
+function wrapWords(g,text,max){
+  const out=[];
+  text.split("\n").forEach(para=>{
+    let line="";
+    para.split(" ").forEach(w=>{
+      const t=line?line+" "+w:w;
+      if(g.measureText(t).width>max&&line){out.push(line);line=w}
+      else if(g.measureText(t).width>max){wrap(g,t,max).forEach(x=>out.push(x));line=""}
+      else line=t;
+    });
+    if(line)out.push(line);
+  });
+  return out;
+}
 function cardCanvas(kind,data,n,total){
-  const BG="#ffffff",INK="#1b1b1e",SUB="#55555e",OR="#f0572d";
+  /* 디자인 기준: 지점 계정 릴스의 짜임새(왼쪽 정렬, 큰 제목과 작은 부제의 또렷한 대비,
+     하단 배치, 넉넉한 여백)를 따르되 색과 글씨체는 다르게 간다. 지점은 주황 + 고딕,
+     여기는 청록(#0e8a7d) + Black Han Sans / Gothic A1. */
+  const BG="#ffffff",INK="#14151a",SUB="#5f6168",PT="#0e8a7d",PTSOFT="#e6f3f0";
+  const TITLE="'Black Han Sans','Noto Sans KR'",TEXT="'Gothic A1','Noto Sans KR'";
+  const M=92;                       /* 좌우 여백 */
   const cv=document.createElement("canvas");cv.width=CW;cv.height=CH;
   const g=cv.getContext("2d");
   g.fillStyle=BG;g.fillRect(0,0,CW,CH);
   g.textBaseline="alphabetic";
+
+  /* 배경 사진 — 올리신 분이 넣은 사진만 쓴다. 없으면 글씨만으로 보이게 둔다. */
+  const ph=data.photo;
+  if(ph){
+    const r=Math.max(CW/ph.width,CH/ph.height);
+    const w=ph.width*r,h=ph.height*r;
+    g.drawImage(ph,(CW-w)/2,(CH-h)/2,w,h);
+    g.fillStyle="rgba(255,255,255,.80)";g.fillRect(0,0,CW,CH);
+    /* 글씨가 앉는 아래쪽은 조금 더 하얗게 */
+    const gr=g.createLinearGradient(0,CH*0.35,0,CH);
+    gr.addColorStop(0,"rgba(255,255,255,0)");gr.addColorStop(1,"rgba(255,255,255,.75)");
+    g.fillStyle=gr;g.fillRect(0,CH*0.35,CW,CH*0.65);
+  }
+
+  /* 왼쪽 위 알약 배지 */
+  function badge(text){
+    g.font="700 34px "+TEXT;
+    const w=g.measureText(text).width+56,h=66,x=M,y=96;
+    g.fillStyle=PT;
+    if(g.roundRect){g.beginPath();g.roundRect(x,y,w,h,33);g.fill()}
+    else g.fillRect(x,y,w,h);
+    g.fillStyle="#fff";g.fillText(text,x+28,y+45);
+  }
+  /* 오른쪽 아래 장 번호 */
+  function pageNo(i,t){
+    if(!t)return;
+    g.font="700 30px "+TEXT;g.fillStyle="#8b8d95";
+    const s=`${i}/${t}`;
+    g.fillText(s,CW-M-g.measureText(s).width,CH-72);
+  }
+  /* 왼쪽 아래 서명 */
+  function signLine(){
+    g.font="700 32px "+TEXT;g.fillStyle=PT;
+    g.fillText(data.sign||"굿리치 리치업지점",M,CH-72);
+  }
+
   if(kind==="cover"){
-    // 위쪽에 굵은 오렌지 띠 하나
-    g.fillStyle=OR;g.fillRect(0,0,CW,22);
-    g.font="700 26px 'Noto Sans KR'";g.letterSpacing="4px";g.fillStyle=OR;
-    g.fillText("GOODRICH · RICHUP",90,150);g.letterSpacing="0px";
-    g.font="900 78px 'Noto Sans KR'";g.fillStyle=INK;
-    const ls=wrap(g,data.t,CW-180);
-    let y=CH/2-ls.length*52+40;
-    ls.forEach(l=>{g.fillText(l,90,y);y+=104});
-    if(data.s){g.font="400 40px 'Noto Sans KR'";g.fillStyle=SUB;
-      wrap(g,data.s,CW-180).forEach((l,i)=>g.fillText(l,90,y+20+i*58))}
-    g.fillStyle=OR;g.fillRect(90,CH-170,96,8);
-    g.font="700 30px 'Noto Sans KR'";g.fillStyle=OR;
-    g.fillText("넘겨서 보기 →",90,CH-100);
+    badge(data.badge||"보험 정보");
+    /* 글은 아래쪽에 앉힌다. 줄이 많으면 제목을 조금 줄여 넘치지 않게 한다. */
+    let fs=98,ls=[];
+    for(;fs>=66;fs-=6){
+      g.font=fs+"px "+TITLE;
+      ls=wrapWords(g,data.t,CW-M*2);
+      if(ls.length<=3)break;
+    }
+    ls=ls.slice(0,4);
+    const lh=Math.round(fs*1.18);
+    g.font="500 42px "+TEXT;
+    const sl=data.s?wrapWords(g,data.s,CW-M*2).slice(0,2):[];
+    let y=CH-186-(sl.length?sl.length*58:0);   /* 부제 블록의 윗선 */
+    if(sl.length){
+      g.font="500 42px "+TEXT;g.fillStyle=SUB;
+      let sy=y;sl.forEach(l=>{g.fillText(l,M,sy+44);sy+=58});
+    }
+    g.fillStyle=PT;g.fillRect(M,y-46,104,9);    /* 제목 아래 짧은 밑줄 */
+    let ty=y-104;                                /* 제목 마지막 줄의 기준선 */
+    g.font=fs+"px "+TITLE;g.fillStyle=INK;
+    for(let i=ls.length-1;i>=0;i--){g.fillText(ls[i],M,ty);ty-=lh}
+    signLine();pageNo(1,total);
   }else if(kind==="body"){
-    g.fillStyle=OR;g.fillRect(0,0,CW,22);
-    g.font="900 44px 'Noto Sans KR'";g.fillStyle=OR;
-    g.fillText(String(n+1).padStart(2,"0"),90,170);
-    g.font="900 62px 'Noto Sans KR'";const hl=wrap(g,data.h,CW-180);
-    g.font="400 42px 'Noto Sans KR'";const bl=wrap(g,data.b,CW-180);
-    const blockH=hl.length*84+(bl.length?36+bl.length*66:0);
-    let y=Math.max(320,(CH-blockH)/2+60);
-    g.fillStyle=OR;g.fillRect(90,y-78,70,7);
-    g.font="900 62px 'Noto Sans KR'";g.fillStyle=INK;
-    hl.forEach(l=>{g.fillText(l,90,y);y+=84});
-    y+=36;g.font="400 42px 'Noto Sans KR'";g.fillStyle=SUB;
-    bl.forEach(l=>{g.fillText(l,90,y);y+=66});
-    for(let k=0;k<total;k++){const cx=90+k*30;g.fillStyle=k===n?OR:"#dcdce2";
-      g.beginPath();g.arc(cx,CH-110,k===n?9:6,0,7);g.fill()}
+    badge(String(n+1).padStart(2,"0")+" / "+String(data.of||total).padStart(2,"0"));
+    g.font="500 44px "+TEXT;
+    const bl=wrapWords(g,data.b,CW-M*2).slice(0,6);
+    g.font="76px "+TITLE;
+    const hl=wrapWords(g,data.h,CW-M*2).slice(0,3);
+    let y=CH-180-(bl.length?bl.length*68:0);
+    if(bl.length){
+      g.font="500 44px "+TEXT;g.fillStyle=SUB;
+      let by=y;bl.forEach(l=>{g.fillText(l,M,by+46);by+=68});
+    }
+    let ty=y-46;
+    g.font="76px "+TITLE;g.fillStyle=INK;
+    for(let i=hl.length-1;i>=0;i--){g.fillText(hl[i],M,ty);ty-=92}
+    g.fillStyle=PT;g.fillRect(M,ty-18,76,9);
+    signLine();pageNo(n+2,total);
   }else{
-    /* 마무리 카드: 쓰신 분 본인 소개로 채운다. 빈 곳이 남지 않게 아래는 지점 소개 판. */
-    g.fillStyle=OR;g.fillRect(0,0,CW,22);
-    g.font="700 26px 'Noto Sans KR'";g.letterSpacing="4px";g.fillStyle=OR;
-    g.fillText("GOODRICH · RICHUP",90,150);g.letterSpacing="0px";
-
-    g.font="900 60px 'Noto Sans KR'";g.fillStyle=INK;
-    g.fillText("보험은 상품이 아니라",90,266);
-    g.fillStyle=OR;g.fillText("분석입니다",90,344);
-
-    g.fillStyle=OR;g.fillRect(90,410,70,7);
-
-    /* 본인 이름·소속 */
-    g.font="900 52px 'Noto Sans KR'";g.fillStyle=INK;
-    g.fillText(data.sign,90,500);
-
-    /* 본인 소개 문구 (세 줄까지) */
-    g.font="400 40px 'Noto Sans KR'";g.fillStyle=SUB;
+    /* 마무리 카드: 보장분석·문의 안내. 글은 아래에서부터 쌓는다. */
+    badge("마무리");
     const pl=[];
+    g.font="500 38px "+TEXT;
     (data.promo||"").split("\n").forEach(line=>{
       if(!line.trim())return;
-      wrap(g,line.trim(),CW-180).forEach(l=>pl.push(l));
+      wrapWords(g,line.trim(),CW-M*2).forEach(l=>pl.push(l));
     });
-    let py=576;
-    pl.slice(0,5).forEach(l=>{g.fillText(l,90,py);py+=60});
-
-    /* 연락 방법 */
-    if(data.contact){
-      g.font="700 36px 'Noto Sans KR'";g.fillStyle=OR;
-      g.fillText(data.contact,90,Math.min(py+34,CH-520));
+    const lines=pl.slice(0,5);
+    let y=CH-150-(data.contact?56:0)-lines.length*56;   /* 소개 문구 윗선 */
+    if(lines.length){
+      g.font="500 38px "+TEXT;g.fillStyle=SUB;
+      let py=y;lines.forEach(l=>{g.fillText(l,M,py+40);py+=56});
     }
-
-    /* 아래쪽 지점 소개 판 — 여백을 남기지 않는다 */
-    const panelY=CH-430;
-    g.fillStyle="#fdf1ec";g.fillRect(0,panelY,CW,CH-panelY);
-    g.fillStyle=OR;g.fillRect(0,panelY,CW,6);
-    g.font="700 34px 'Noto Sans KR'";g.fillStyle=INK;
-    g.fillText(data.branch||"굿리치 리치업지점",90,panelY+96);
-    g.font="400 34px 'Noto Sans KR'";g.fillStyle=SUB;
-    (data.branchLines||["가입부터 권하지 않습니다.","지금 가지고 계신 것부터 같이 봅니다."])
-      .slice(0,3).forEach((l,i)=>g.fillText(l,90,panelY+160+i*52));
-    g.font="700 30px 'Noto Sans KR'";g.fillStyle=OR;
-    g.fillText("신뢰로 함께 · 가치로 성장 · 미래로 동행",90,CH-70);
+    if(data.contact){
+      g.font="700 36px "+TEXT;g.fillStyle=PT;
+      g.fillText(data.contact,M,y+lines.length*56+46);
+    }
+    g.font="700 46px "+TEXT;g.fillStyle=INK;
+    g.fillText(data.sign||"",M,y-26);
+    g.fillStyle=PT;g.fillRect(M,y-104,104,9);
+    g.font="72px "+TITLE;
+    g.fillStyle=PT;g.fillText("분석입니다",M,y-150);
+    g.fillStyle=INK;g.fillText("보험은 상품이 아니라",M,y-236);
+    g.font="700 30px "+TEXT;g.fillStyle="#8b8d95";
+    g.fillText(data.branch||"굿리치 리치업지점",M,CH-72);
+    pageNo(total,total);
   }
   return cv;
 }
@@ -865,6 +925,23 @@ function riskyWords(){
   RISKY.forEach(([re,label])=>{if(re.test(all))hit.add(label)});
   return [...hit];
 }
+/* 배경 사진 — 올리신 분이 직접 넣은 것만 쓴다 */
+let cardPhoto=null;
+$("#cPhoto").addEventListener("change",async e=>{
+  const f=e.target.files[0];if(!f)return;
+  $("#cPhotoName").textContent="사진을 읽는 중…";
+  try{
+    cardPhoto=await createImageBitmap(f);
+    $("#cPhotoName").textContent=`${f.name} (${cardPhoto.width}×${cardPhoto.height})`;
+    $("#cPhotoClear").classList.remove("hide");
+  }catch(err){cardPhoto=null;$("#cPhotoName").textContent="이 사진은 읽지 못했습니다. 다른 사진으로 올려 주세요."}
+});
+$("#cPhotoClear").addEventListener("click",()=>{
+  cardPhoto=null;$("#cPhoto").value="";
+  $("#cPhotoName").textContent="여기를 눌러 사진 선택";
+  $("#cPhotoClear").classList.add("hide");
+});
+
 /* 지점 공식 소개·연락처는 아직 받지 못했다. 받으면 이 세 줄만 고치면 된다. */
 const BRANCH={name:"굿리치 리치업지점",lines:["가입부터 권하지 않습니다.","지금 가지고 계신 것부터 같이 봅니다."]};
 
@@ -872,7 +949,7 @@ const BRANCH={name:"굿리치 리치업지점",lines:["가입부터 권하지 �
 const PKEY="vlog.promo";
 function defaultPromo(){
   const who=holder?`${holder.name} ${holder.role}`:"담당 설계사";
-  return `보험은 숫자보다 사람을 먼저 봅니다.\n가지고 계신 것부터 같이 짚어 드립니다.\n${who}에게 편하게 물어보세요.`;
+  return `가입 권유 없이 보장분석부터 해 드립니다.\n지금 가진 보험, 어디가 비어 있는지 같이 봅니다.\n궁금한 점은 편하게 문의 주세요.`;
 }
 function promoText(){
   const v=$("#cPromo").value.trim();
@@ -940,12 +1017,18 @@ $("#cMake").addEventListener("click",async()=>{
   if(!title){$("#cStatus").textContent="표지 제목을 먼저 써 주세요.";return}
   const body=cards.filter(c=>c.h.trim()||c.b.trim());
   if(body.length<2){$("#cStatus").textContent="내용 카드를 2장 이상 채워 주세요.";return}
-  await document.fonts.load("900 78px 'Noto Sans KR'").catch(()=>{});
+  await Promise.all([document.fonts.load("96px 'Black Han Sans'"),
+    document.fonts.load("76px 'Black Han Sans'"),
+    document.fonts.load("500 44px 'Gothic A1'"),
+    document.fonts.load("700 34px 'Gothic A1'")]).catch(()=>{});
   const sign=holder?`리치업 ${holder.name} ${holder.role}`:"굿리치 리치업지점";
-  const list=[cardCanvas("cover",{t:title,s:$("#cSub").value.trim()},0,body.length)];
-  body.forEach((c,i)=>list.push(cardCanvas("body",{h:c.h.trim(),b:c.b.trim()},i,body.length)));
+  const T=body.length+2;                       /* 표지 + 내용 + 마무리 */
+  const ph=cardPhoto,badge=autoFill.badge||"보험 정보";
+  const list=[cardCanvas("cover",{t:title,s:$("#cSub").value.trim(),sign,photo:ph,badge},0,T)];
+  body.forEach((c,i)=>list.push(cardCanvas("body",
+    {h:c.h.trim(),b:c.b.trim(),sign,photo:ph,of:body.length},i,T)));
   list.push(cardCanvas("end",{sign,promo:promoText(),contact:$("#cContact").value.trim(),
-    branch:BRANCH.name,branchLines:BRANCH.lines},0,0));
+    photo:ph,branch:BRANCH.name,branchLines:BRANCH.lines},0,T));
   cardImgs=[];
   $("#cOut").innerHTML="";
   $("#cPreview").classList.add("hide");$("#cPreviewNote").classList.add("hide");
@@ -1012,7 +1095,7 @@ $("#topicList").addEventListener("click",e=>{
   if(!f){$("#cTitle").value=news.slice(0,36);$("#topicHint").classList.remove("hide");return}
   $("#cTitle").value=f.title;$("#cSub").value=f.sub;
   cards=f.cards.map(c=>({h:c.h,b:c.b}));cDraw();
-  autoFill={script:f.script,tags:f.tags,from:news};
+  autoFill={script:f.script,tags:f.tags,badge:f.badge||"보험 정보",from:news};
   $("#cScript").value=f.script||"";
   $("#topicHint").classList.remove("hide");
   $("#cStatus").textContent="딱 맞는 초안이 없어 빈 틀을 넣었습니다. 각 카드의 안내대로 내용을 채워 주세요.";
