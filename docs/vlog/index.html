@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>설계사 하루 릴스 만들기</title>
+<meta name="description" content="하루 일과 사진·영상을 올리면 촬영 시각 순서로 정리하고 시간·활동 자막과 배경음악을 넣어 세로 릴스를 만들어 주는 도구. 사진은 휴대폰 밖으로 나가지 않는다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE  차분하고 믿음직한 업무 도구. 설명은 짧게, 버튼은 크게.
+IDEA   하루 일정표: 왼쪽에 큰 시각, 오른쪽에 장면 카드가 시간순으로 이어진다.
+PICTURE 업로드한 장면들이 곧 일정표이자 화면의 주인공.
+COLOUR 네이비 바탕 위 골드 포인트 하나.
+LAYOUT 한 열. 1) 고르기 2) 일정 확인 3) 만들기 4) 저장·게시 전 확인.
+*/
+:root{color-scheme:light dark;--bg:light-dark(#f4f5f8,#0c1424);--card:light-dark(#fff,#15203a);--ink:light-dark(#0f1b33,#eef1f7);--mut:light-dark(#5b6579,#9aa6bd);--line:light-dark(#dfe3ec,#26324d);--navy:#0f1b33;--gold:#c9a227;--warn:#b4441c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+header{background:var(--navy);color:#fff;padding:28px max(5vw,16px) 24px}
+header h1{margin:0;font-size:clamp(26px,6vw,38px);line-height:1.15;font-weight:900;text-wrap:balance;word-break:keep-all}
+header p{margin:8px 0 0;color:#c8d0e0;max-width:34em}
+header b{color:var(--gold)}
+main{max-width:640px;margin:0 auto;padding:20px 16px 80px}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}
+h2{font-size:19px;margin:0 0 12px;display:flex;gap:10px;align-items:center}
+h2 i{font-style:normal;background:var(--gold);color:var(--navy);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:15px;flex:none}
+.pick{display:grid;place-items:center;min-height:120px;border:2px dashed var(--line);border-radius:14px;cursor:pointer;text-align:center;padding:16px;font-weight:700}
+.pick small{display:block;font-weight:500;color:var(--mut);margin-top:4px}
+.pick input{display:none}
+.row{display:grid;grid-template-columns:96px 72px minmax(0,1fr);gap:10px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.tm{font-size:24px;font-weight:900;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tm input{width:100%;font:inherit;font-size:16px;font-weight:700;border:1px solid var(--line);border-radius:8px;padding:6px;background:transparent;color:inherit}
+.src{font-size:13px;color:var(--mut);display:block;margin-top:4px}
+.src.bad{color:var(--warn)}
+.th{width:72px;height:96px;border-radius:10px;object-fit:cover;background:#000}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:transparent;color:inherit;border-radius:99px;padding:8px 12px;font:inherit;font-size:14px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:700}
+.ctl{display:flex;gap:6px;margin-top:8px}
+.mini{border:1px solid var(--line);background:transparent;color:inherit;border-radius:8px;min-width:44px;min-height:40px;font:inherit;cursor:pointer}
+label.f{display:block;font-weight:700;margin:14px 0 6px}
+input.t,select{width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit}
+.btn{display:block;width:100%;border:0;border-radius:12px;background:var(--navy);color:#fff;font:inherit;font-size:18px;font-weight:900;padding:16px;min-height:56px;cursor:pointer;margin-top:12px}
+:root[data-theme=dark] .btn,.btn.gold{background:var(--gold);color:var(--navy)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn{background:var(--gold);color:var(--navy)}}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.ghost{background:transparent;color:inherit;border:1px solid var(--line)}
+button:focus-visible,input:focus-visible,select:focus-visible,.pick:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.stage{display:grid;place-items:center;background:#000;border-radius:14px;overflow:hidden}
+.stage canvas,.stage video{width:100%;max-width:360px;aspect-ratio:9/16;display:block}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:12px}
+.bar b{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}
+.note{font-size:14px;color:var(--mut)}
+.warn{color:var(--warn);font-weight:700}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:8px 0}
+.chk input{width:22px;height:22px;flex:none;margin-top:2px}
+textarea{width:100%;min-height:150px;font:inherit;font-size:15px;padding:12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit}
+.hide{display:none!important}
+.empty{color:var(--mut);text-align:center;padding:12px 0}
+.today{background:var(--navy);color:#fff;border:0}
+.today h2{color:#fff}.today h2 i{background:var(--gold)}
+.today .big{font-size:clamp(22px,5.5vw,30px);font-weight:900;margin:4px 0 2px;word-break:keep-all}
+.today .sub{color:#c8d0e0;margin:0 0 14px}
+.days{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:14px}
+.days button{flex:none;width:46px;height:46px;border-radius:50%;border:1px solid #33415f;background:transparent;color:#c8d0e0;font:inherit;font-weight:700;cursor:pointer}
+.days button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.shots{list-style:none;padding:0;margin:0 0 4px}
+.shots li{display:flex;gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid #26324d}
+.shots li:first-child{border-top:0}
+.shots b{color:var(--gold);font-variant-numeric:tabular-nums;flex:none;width:3.4em}
+.rest{color:#c8d0e0}
+section.locked{opacity:.45}
+section.locked .pick,section.locked .btn{pointer-events:none}
+.step-note{font-size:14px;color:var(--mut);margin:0 0 12px}
+@media(prefers-reduced-motion:reduce){.bar b{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>사진만 올리면, 오늘 하루가 릴스로</h1>
+  <p>일과 사진·짧은 영상 <b>4~6개</b>를 고르면 촬영 시각 순서로 정리하고 <b>“09시 교육”</b> 같은 자막과 배경음악을 넣어 드립니다. 사진은 이 휴대폰 안에서만 처리되고 어디에도 올라가지 않습니다.</p>
+</header>
+<main>
+  <section class="today" id="s0">
+    <h2><i>★</i><span id="dayName">오늘</span>에 할 일</h2>
+    <div class="days" id="days" role="group" aria-label="요일 고르기"></div>
+    <p class="big" id="routineTitle"></p>
+    <p class="sub" id="routineWhy"></p>
+    <ul class="shots" id="shots"></ul>
+    <p class="sub" id="restNote"></p>
+  </section>
+
+  <section id="s1">
+    <h2><i>1</i>사진·영상 고르기</h2>
+    <p class="step-note">위에 적힌 장면들을 찍으셨으면, 그 사진·영상을 한 번에 고르세요. 순서는 신경 쓰지 않으셔도 됩니다.</p>
+    <label class="pick"><input id="files" type="file" accept="image/*,video/*" multiple>
+      <span>여기를 눌러 오늘 찍은 사진·영상 선택<small>여러 개를 한 번에 고르세요. 영상은 앞 4초만 씁니다.</small></span></label>
+  </section>
+
+  <section id="s2" class="hide">
+    <h2><i>2</i>하루 일정 확인</h2>
+    <p class="note">촬영 시각 순서로 자동 정렬했습니다. 활동을 한 번씩 눌러 주시면 자막에 들어갑니다. 고르지 않으면 시각만 나옵니다.</p>
+    <div id="list"></div>
+    <label class="f" for="title">첫 화면 제목</label>
+    <input class="t" id="title">
+    <label class="f" for="sign">하단 이름 표시 (선택)</label>
+    <input class="t" id="sign" placeholder="예: 리치업 홍길동 팀장" autocomplete="off">
+    <label class="f" for="mood">배경음악</label>
+    <select id="mood">
+      <option value="calm">잔잔한 (기본)</option>
+      <option value="bright">산뜻한</option>
+      <option value="warm">따뜻한</option>
+      <option value="none">음악 없음 — 인스타에서 직접 고르기</option>
+    </select>
+    <p class="note">배경음악은 이 도구가 직접 만들어 내는 자작곡이라 저작권 걱정이 없습니다. 유행 음원을 쓰고 싶으면 ‘음악 없음’으로 만든 뒤 인스타그램 게시 화면에서 음악을 추가하세요.</p>
+    <button class="btn" id="make">릴스 만들기</button>
+    <p class="note">만드는 동안(약 20초) 화면을 켜 두세요. 다 되면 아래에 영상이 나옵니다.</p>
+  </section>
+
+  <section id="s3" class="hide">
+    <h2><i>3</i>미리보기</h2>
+    <div class="stage"><canvas id="cv" width="1080" height="1920"></canvas><video id="out" class="hide" controls playsinline></video></div>
+    <div class="bar"><b id="prog"></b></div>
+    <p class="note" id="status"></p>
+    <p class="step-note">마음에 안 들면 위에서 순서나 자막을 고치고 다시 만들면 됩니다.</p>
+  </section>
+
+  <section id="s4" class="hide">
+    <h2><i>4</i>게시 전 확인</h2>
+    <p class="note">보험 영업 영상이라 네 가지만 확인하면 됩니다. 모두 체크해야 저장 버튼이 열립니다.</p>
+    <div id="checks"></div>
+    <p id="fmt" class="note"></p>
+    <button class="btn gold" id="share" disabled>저장 / 인스타로 보내기</button>
+    <a id="dl" class="hide"></a>
+    <label class="f" for="cap">게시 문구 (복사해서 붙여넣기)</label>
+    <textarea id="cap"></textarea>
+    <button class="btn ghost" id="copy">문구 복사</button>
+    <button class="btn ghost" id="again">처음부터 다시</button>
+  </section>
+</main>
+
+<script src="exifr.umd.js"></script><!-- exifr 7.1.3, MIT -->
+<script>
+{
+const $=s=>document.querySelector(s);
+const W=1080,H=1920,FPS=30,PHOTO=2.8,VMAX=4,VMIN=1.5,SAFE_TOP=320,SAFE_BOT=520;
+const LABELS=["교육","고객상담","이동중","사무실 업무","회의","점심","출근","퇴근","자기계발"];
+const KEYS=[["고객상담",["상담","고객","미팅","consult","meeting"]],["교육",["교육","강의","세미나","조회","edu"]],["이동중",["이동","운전","지하철","drive"]],["점심",["점심","lunch"]],["회의",["회의"]],["사무실 업무",["사무실","업무","office"]],["출근",["출근"]],["퇴근",["퇴근"]],["자기계발",["공부","독서","운동"]]];
+const CHECKS=["고객 얼굴이 알아볼 수 있게 나오지 않는다 (나온다면 본인 동의를 받았다)","청약서·증권·화면 속 고객 이름·연락처·주민번호가 보이지 않는다","특정 보험상품명, 보험료, 환급률, 수익률 같은 수치가 나오지 않는다","회사·지점 내부 자료나 화면이 노출되지 않는다"];
+let items=[];
+const DAYS=["일","월","화","수","목","금","토"];
+const ROUTINE=[
+ {t:"쉬는 날 — 올리지 않아도 됩니다",w:"주 5회면 충분합니다. 쉬는 날은 쉬세요.",rest:1,shots:[]},
+ {t:"한 주 시작하는 하루",w:"월요일은 성실한 모습이 가장 잘 먹힙니다.",shots:[["아침","출근길 또는 사무실 도착"],["오전","조회·교육 받는 모습"],["점심","동료들과 식사"],["오후","고객 만나러 이동"],["저녁","하루 정리하는 책상"]]},
+ {t:"고객을 만난 하루",w:"사람을 만나는 직업이라는 게 보이면 신뢰가 생깁니다.",shots:[["오전","상담 준비하는 자료·노트"],["오전","사무실에서 나서는 길"],["낮","카페 또는 고객 사무실 (얼굴은 피해서)"],["오후","이동하는 차 안·지하철"],["저녁","상담 내용 정리하는 모습"]]},
+ {t:"하루 일과 브이로그",w:"가장 기본이 되는 날입니다. 아침부터 저녁까지 쭉 담아 보세요.",shots:[["아침","출근"],["오전","교육 또는 업무"],["점심","식사"],["오후","고객 상담 또는 이동"],["저녁","퇴근"]]},
+ {t:"공부하는 하루",w:"계속 배우는 설계사라는 인상이 남습니다.",shots:[["오전","교육장·강의 자료"],["낮","필기한 노트"],["오후","업무에 적용해 보는 모습"],["저녁","읽는 책 또는 자격증 공부"]]},
+ {t:"한 주 마무리",w:"금요일은 가볍고 사람 냄새 나는 내용이 좋습니다.",shots:[["오전","한 주 일정표 정리"],["낮","동료들과 한 컷"],["오후","마지막 고객 만남"],["저녁","퇴근길 한 컷"]]},
+ {t:"쉬는 날 — 올리고 싶으면 가볍게",w:"일상 한두 장면이면 충분합니다. 영업 이야기는 빼세요.",rest:1,shots:[["낮","취미·운동"],["오후","가족·반려동물"],["저녁","다음 주 준비"]]}
+];
+let day=new Date().getDay();
+function routine(){
+  const r=ROUTINE[day];
+  $("#dayName").textContent=DAYS[day]+"요일";
+  $("#routineTitle").textContent=r.t;
+  $("#routineWhy").textContent=r.w;
+  $("#shots").innerHTML=r.shots.map(([a,b])=>`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join("");
+  $("#restNote").textContent=r.shots.length?`이 중 4~6장면만 찍으면 됩니다.`:"";
+  $("#days").innerHTML=DAYS.map((d,i)=>`<button data-d="${i}" aria-pressed="${i===day}">${d}</button>`).join("");
+}
+$("#days").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;day=+b.dataset.d;routine()});
+
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const hm=d=>d?pad(d.getHours())+":"+pad(d.getMinutes()):"";
+
+/* ── 1. 정렬팀: 촬영 시각 읽기 ── */
+function fromName(n){
+  let m=n.match(/(20\d{2})(\d{2})(\d{2})[_\-\s]?(\d{2})(\d{2})(\d{2})/)||n.match(/(20\d{2})-(\d{2})-(\d{2})\D{1,4}(\d{2})[.:](\d{2})[.:](\d{2})/);
+  if(!m)return null;const d=new Date(+m[1],+m[2]-1,+m[3],+m[4],+m[5],+m[6]);return isNaN(d)?null:d;
+}
+async function readU8(f,a,b){return new Uint8Array(await f.slice(a,b).arrayBuffer())}
+async function mp4Time(f){
+  // moov 상자를 찾아 아이폰 creationdate(현지 시각) 또는 mvhd(UTC)를 읽는다
+  try{
+    let off=0,moov=null;
+    while(off<f.size){
+      const h=await readU8(f,off,off+16);if(h.length<8)break;
+      let size=((h[0]<<24)>>>0)+(h[1]<<16)+(h[2]<<8)+h[3];const type=String.fromCharCode(h[4],h[5],h[6],h[7]);
+      if(size===1){size=Number(new DataView(h.buffer).getBigUint64(8))}else if(size===0){size=f.size-off}
+      if(type==="moov"){moov=await readU8(f,off,Math.min(off+size,off+8e6));break}
+      if(size<8)break;off+=size;
+    }
+    if(!moov)return null;
+    const txt=new TextDecoder("latin1").decode(moov);
+    const ap=txt.match(/(20\d{2}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})([+-]\d{2}):?(\d{2})/);
+    if(ap){const d=new Date(ap[1]+ap[2]+":"+ap[3]);if(!isNaN(d))return d}
+    const i=txt.indexOf("mvhd");if(i<0)return null;
+    const dv=new DataView(moov.buffer,i+4);const ver=dv.getUint8(0);
+    const secs=ver===1?Number(dv.getBigUint64(4)):dv.getUint32(4);
+    if(!secs)return null;const d=new Date((secs-2082844800)*1000);
+    return d.getFullYear()>2010?d:null;
+  }catch(e){return null}
+}
+async function shotTime(f){
+  if(f.type.startsWith("image")){
+    try{if(!window.exifr)throw 0;const e=await exifr.parse(f,["DateTimeOriginal","CreateDate"]);const d=e&&(e.DateTimeOriginal||e.CreateDate);if(d instanceof Date&&!isNaN(d))return[d,"사진 정보"]}catch(e){}
+  }else{const d=await mp4Time(f);if(d)return[d,"영상 정보"]}
+  const n=fromName(f.name);if(n)return[n,"파일 이름"];
+  if(f.lastModified)return[new Date(f.lastModified),"추정"];
+  return[null,"없음"];
+}
+const guess=n=>{const l=n.toLowerCase();for(const[k,ws]of KEYS)if(ws.some(w=>l.includes(w)))return k;return""};
+
+async function loadMedia(it){
+  it.url=URL.createObjectURL(it.file);
+  if(it.kind==="photo"){
+    let src=it.file;
+    it.el=await createImageBitmap(src,{imageOrientation:"from-image"}).catch(()=>new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=it.url}));
+    it.dur=PHOTO;
+  }else{
+    const v=document.createElement("video");v.muted=true;v.playsInline=true;v.preload="auto";v.src=it.url;
+    await new Promise((ok,no)=>{v.onloadeddata=ok;v.onerror=no;setTimeout(ok,8000)});
+    it.el=v;it.dur=Math.max(VMIN,Math.min(VMAX,v.duration||VMAX));
+  }
+}
+
+$("#files").addEventListener("change",async e=>{
+  const fs=[...e.target.files].filter(f=>/^(image|video)\//.test(f.type));
+  if(!fs.length)return;
+  $("#s2").classList.remove("hide");$("#list").innerHTML='<p class="empty">사진을 읽는 중…</p>';
+  items=[];
+  for(const[i,f]of fs.entries()){
+    const[t,src]=await shotTime(f);
+    const it={file:f,kind:f.type.startsWith("video")?"video":"photo",time:t,src,order:i,label:guess(f.name)};
+    try{await loadMedia(it);items.push(it)}catch(err){console.warn("읽기 실패",f.name)}
+  }
+  items.sort((a,b)=>(a.time&&b.time)?a.time-b.time:a.order-b.order);
+  const d=items.find(i=>i.time)?.time||new Date();
+  $("#title").value=`${ROUTINE[d.getDay()].rest?"설계사의 하루":ROUTINE[d.getDay()].t} · ${d.getMonth()+1}월 ${d.getDate()}일`;
+  try{$("#sign").value=localStorage.getItem("vlog.sign")||""}catch(e){}
+  draw();$("#s2").scrollIntoView({behavior:"smooth"});
+});
+
+function draw(){
+  if(!items.length){$("#list").innerHTML='<p class="empty">선택된 사진이 없습니다.</p>';return}
+  $("#list").innerHTML=items.map((it,i)=>`<div class="row" data-i="${i}">
+    <div class="tm"><input type="time" value="${hm(it.time)}" data-k="time" aria-label="${i+1}번 시각"><span class="src ${it.src==="추정"||it.src==="없음"?"bad":""}">${esc(it.src)}</span></div>
+    <img class="th" alt="" src="${it.kind==="photo"?it.url:""}" ${it.kind==="video"?'data-v="1"':""}>
+    <div><div class="chips">${LABELS.map(l=>`<button class="chip" data-l="${esc(l)}" aria-pressed="${it.label===l}">${esc(l)}</button>`).join("")}</div>
+    <div class="ctl"><button class="mini" data-m="-1" aria-label="위로">▲</button><button class="mini" data-m="1" aria-label="아래로">▼</button><button class="mini" data-m="x" aria-label="빼기">빼기</button></div></div></div>`).join("");
+  document.querySelectorAll("img[data-v]").forEach(im=>{const i=+im.closest(".row").dataset.i;const c=document.createElement("canvas");c.width=152;c.height=200;cover(c.getContext("2d"),items[i].el,152,200,1);im.src=c.toDataURL("image/jpeg",.7)});
+  if(items.length<4)$("#list").insertAdjacentHTML("beforeend",'<p class="note warn">4개 이상 고르시면 더 자연스럽습니다.</p>');
+}
+$("#list").addEventListener("click",e=>{
+  const row=e.target.closest(".row");if(!row)return;const i=+row.dataset.i;
+  if(e.target.dataset.l!==undefined){items[i].label=items[i].label===e.target.dataset.l?"":e.target.dataset.l;draw()}
+  const m=e.target.dataset.m;
+  if(m==="x"){items.splice(i,1);draw()}
+  else if(m){const j=i+(+m);if(j>=0&&j<items.length){[items[i],items[j]]=[items[j],items[i]];draw()}}
+});
+$("#list").addEventListener("change",e=>{
+  if(e.target.dataset.k!=="time")return;const i=+e.target.closest(".row").dataset.i;const[h,mi]=e.target.value.split(":");
+  const base=items[i].time||new Date();items[i].time=new Date(base.getFullYear(),base.getMonth(),base.getDate(),+h,+mi);items[i].src="직접 입력";
+  items.sort((a,b)=>(a.time&&b.time)?a.time-b.time:0);draw();
+});
+
+/* ── 3. 편집팀: 캔버스에 그리기 ── */
+function srcSize(el){return[el.videoWidth||el.naturalWidth||el.width,el.videoHeight||el.naturalHeight||el.height]}
+function cover(g,el,w,h,z){const[sw,sh]=srcSize(el);const s=Math.max(w/sw,h/sh)*z;const dw=sw*s,dh=sh*s;g.drawImage(el,(w-dw)/2,(h-dh)/2,dw,dh)}
+function contain(g,el,w,h,z){const[sw,sh]=srcSize(el);const s=Math.min(w/sw,h/sh)*z;const dw=sw*s,dh=sh*s;g.drawImage(el,(w-dw)/2,(h-dh)/2,dw,dh)}
+function capText(it){return it.time?pad(it.time.getHours())+"시":""}
+function scene(g,it,idx,t,opt){
+  const[sw,sh]=srcSize(it.el);const p=Math.min(1,t/it.dur);
+  const z=it.kind==="photo"?(idx%2?1.10-0.10*p:1+0.10*p):1;
+  g.fillStyle="#000";g.fillRect(0,0,W,H);
+  if(sw/sh<=0.75){cover(g,it.el,W,H,z)}else{
+    g.save();g.filter="blur(40px) brightness(0.65)";cover(g,it.el,W,H,1.2);g.restore();contain(g,it.el,W,H,z);
+  }
+  // 하단 그라데이션
+  const gr=g.createLinearGradient(0,H-900,0,H);gr.addColorStop(0,"rgba(0,0,0,0)");gr.addColorStop(1,"rgba(0,0,0,.6)");g.fillStyle=gr;g.fillRect(0,H-900,W,900);
+  const yb=H-SAFE_BOT-40;g.textBaseline="alphabetic";
+  const tt=capText(it);
+  // 자막은 살짝 올라오며 나타난다
+  const a=Math.min(1,t/0.35),dy=(1-a)*30;g.globalAlpha=a;
+  if(it.label){
+    g.font="900 72px 'Noto Sans KR'";const tw=g.measureText(it.label).width;const ph=110,pw=tw+70,y=yb-ph+dy;
+    g.fillStyle="rgba(201,162,39,.95)";g.beginPath();g.roundRect(90,y,pw,ph,ph/2);g.fill();
+    g.fillStyle="#0f1b33";g.fillText(it.label,125,y+80);
+  }
+  if(tt){g.font="900 170px 'Noto Sans KR'";g.fillStyle="rgba(0,0,0,.45)";g.fillText(tt,95,yb-150+dy+5);g.fillStyle="#fff";g.fillText(tt,90,yb-150+dy)}
+  g.globalAlpha=1;
+  // 진행 점
+  for(let k=0;k<opt.total;k++){const cx=W/2+(k-(opt.total-1)/2)*34,r=k===idx?9:6;g.fillStyle=k===idx?"rgba(255,255,255,.95)":"rgba(255,255,255,.45)";g.beginPath();g.arc(cx,SAFE_TOP-60,r,0,7);g.fill()}
+  if(idx===0&&opt.title){g.font="900 64px 'Noto Sans KR'";g.textAlign="center";g.fillStyle="rgba(0,0,0,.5)";g.fillText(opt.title,W/2+3,SAFE_TOP+63);g.fillStyle="#fff";g.fillText(opt.title,W/2,SAFE_TOP+60);g.textAlign="left"}
+  if(opt.sign){g.font="700 36px 'Noto Sans KR'";g.fillStyle="rgba(255,255,255,.85)";g.fillText(opt.sign,90,H-SAFE_BOT+70)}
+  if(t<0.25){g.fillStyle=`rgba(0,0,0,${1-t/0.25})`;g.fillRect(0,0,W,H)}
+}
+
+/* ── 4. 음악팀: 저작권 없는 자작 배경음악을 즉석에서 연주 ── */
+const MOODS={calm:{bpm:80,prog:[[60,64,67,71],[57,60,64,67],[53,57,60,64],[55,59,62,65]],wave:"triangle",hat:.02},
+  bright:{bpm:108,prog:[[60,64,67,72],[55,59,62,67],[57,60,64,69],[53,57,60,65]],wave:"square",hat:.05},
+  warm:{bpm:70,prog:[[57,60,64,67],[53,57,60,64],[60,64,67,71],[55,59,62,67]],wave:"sine",hat:0}};
+const hz=m=>440*2**((m-69)/12);
+function music(ac,dest,mood,len){
+  const M=MOODS[mood];if(!M)return;const beat=60/M.bpm,bar=beat*4,t0=ac.currentTime+0.05;
+  const master=ac.createGain();master.gain.setValueAtTime(0,t0);master.gain.linearRampToValueAtTime(.55,t0+1);master.gain.setValueAtTime(.55,t0+len-1.5);master.gain.linearRampToValueAtTime(0,t0+len);
+  const lp=ac.createBiquadFilter();lp.type="lowpass";lp.frequency.value=2200;master.connect(lp);lp.connect(dest);
+  const note=(f,s,d,type,vol)=>{const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0,s);g.gain.linearRampToValueAtTime(vol,s+.02);g.gain.exponentialRampToValueAtTime(.0008,s+d);o.connect(g);g.connect(master);o.start(s);o.stop(s+d+.05)};
+  const noise=ac.createBuffer(1,ac.sampleRate*.1,ac.sampleRate);const nd=noise.getChannelData(0);for(let i=0;i<nd.length;i++)nd[i]=Math.random()*2-1;
+  for(let b=0;b*bar<len;b++){
+    const ch=M.prog[b%4],s=t0+b*bar;
+    ch.forEach(m=>note(hz(m),s,bar*.95,"sine",.05));note(hz(ch[0]-24),s,bar*.9,"sine",.12);
+    for(let k=0;k<8;k++){const st=s+k*beat/2;if(st>t0+len)break;note(hz(ch[[0,1,2,3,2,1,2,3][k]]+12),st,beat*.9,M.wave,M.wave==="square"?.012:.035);
+      if(M.hat&&k%2){const src=ac.createBufferSource(),hp=ac.createBiquadFilter(),g=ac.createGain();src.buffer=noise;hp.type="highpass";hp.frequency.value=7000;g.gain.value=M.hat;src.connect(hp);hp.connect(g);g.connect(master);src.start(st)}
+      if(k%4===0&&M.hat){const o=ac.createOscillator(),g=ac.createGain();o.frequency.setValueAtTime(120,st);o.frequency.exponentialRampToValueAtTime(40,st+.15);g.gain.setValueAtTime(.25,st);g.gain.exponentialRampToValueAtTime(.001,st+.2);o.connect(g);g.connect(master);o.start(st);o.stop(st+.25)}}
+  }
+}
+
+/* ── 조립: 녹화 ── */
+function pickType(){const c=["video/mp4;codecs=avc1.42E01F,mp4a.40.2","video/mp4;codecs=avc1,mp4a","video/mp4","video/webm;codecs=vp9,opus","video/webm"];return c.find(t=>window.MediaRecorder&&MediaRecorder.isTypeSupported(t))||""}
+let outBlob=null;
+$("#make").addEventListener("click",async()=>{
+  if(!items.length)return;
+  $("#make").disabled=true;$("#s3").classList.remove("hide");$("#s4").classList.add("hide");$("#out").classList.add("hide");$("#cv").classList.remove("hide");
+  $("#s3").scrollIntoView({behavior:"smooth"});
+  try{localStorage.setItem("vlog.sign",$("#sign").value)}catch(e){}
+  await document.fonts.load("900 64px 'Noto Sans KR'").catch(()=>{});
+  const cv=$("#cv"),g=cv.getContext("2d");const opt={total:items.length,title:$("#title").value.trim(),sign:$("#sign").value.trim()};
+  const total=items.reduce((s,i)=>s+i.dur,0);
+  const type=pickType();if(!type){$("#status").textContent="이 브라우저는 영상 저장을 지원하지 않습니다. 크롬이나 사파리 최신 버전에서 열어 주세요.";$("#make").disabled=false;return}
+  const stream=cv.captureStream(FPS);let ac=null;
+  const mood=$("#mood").value;
+  if(mood!=="none"){ac=new (window.AudioContext||window.webkitAudioContext)();await ac.resume();const dest=ac.createMediaStreamDestination();music(ac,dest,mood,total+.2);dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t))}
+  const rec=new MediaRecorder(stream,{mimeType:type,videoBitsPerSecond:8e6});const chunks=[];rec.ondataavailable=e=>e.data.size&&chunks.push(e.data);
+  const done=new Promise(ok=>rec.onstop=ok);rec.start(250);
+  $("#status").textContent="만드는 중… 화면을 켜 둔 채 기다려 주세요.";
+  const starts=[];items.reduce((s,i)=>(starts.push(s),s+i.dur),0);
+  let idx=-1;const start=performance.now();
+  await new Promise(fin=>{
+    const tick=()=>{
+      const el=(performance.now()-start)/1000;
+      if(el>=total){fin();return}
+      let j=0;while(j<items.length-1&&el>=starts[j+1])j++;
+      if(j!==idx){
+        if(idx>=0&&items[idx].kind==="video")items[idx].el.pause();
+        idx=j;if(items[idx].kind==="video"){const v=items[idx].el;v.currentTime=0;v.play().catch(()=>{})}
+      }
+      scene(g,items[idx],idx,el-starts[idx],opt);$("#prog").style.width=(100*el/total)+"%";
+      requestAnimationFrame(tick);
+    };requestAnimationFrame(tick);
+  });
+  items.forEach(i=>i.kind==="video"&&i.el.pause());
+  rec.stop();await done;if(ac)ac.close();
+  outBlob=new Blob(chunks,{type:type.split(";")[0]});
+  const ov=$("#out");ov.src=URL.createObjectURL(outBlob);ov.classList.remove("hide");cv.classList.add("hide");
+  $("#prog").style.width="100%";$("#status").textContent=`완성 (${total.toFixed(1)}초, ${(outBlob.size/1048576).toFixed(1)}MB)`;
+  $("#fmt").innerHTML=type.startsWith("video/webm")?'<span class="warn">이 브라우저는 webm 형식으로 저장됩니다. 인스타그램은 mp4가 안전하니 크롬 최신 버전이나 아이폰 사파리를 권장합니다.</span>':"";
+  buildChecks();buildCaption();$("#s4").classList.remove("hide");$("#make").disabled=false;
+});
+
+/* ── 5. 검수팀: 게시 전 확인 ── */
+function buildChecks(){
+  const hasConsult=items.some(i=>i.label==="고객상담");
+  $("#checks").innerHTML=CHECKS.map((c,i)=>`<label class="chk"><input type="checkbox" data-c="${i}"><span>${esc(c)}${i===0&&hasConsult?' <span class="warn">(고객상담 장면 있음)</span>':""}</span></label>`).join("");
+  $("#share").disabled=true;
+}
+$("#checks").addEventListener("change",()=>{$("#share").disabled=[...document.querySelectorAll("#checks input")].some(c=>!c.checked)});
+function buildCaption(){
+  const lines=items.filter(i=>i.time||i.label).map(i=>`${capText(i)} ${i.label||""}`.trim());
+  $("#cap").value=`${$("#title").value}\n\n${lines.join("\n")}\n\n오늘도 고객님 곁에서 한 걸음 더.\n\n#보험설계사 #설계사브이로그 #설계사일상 #직장인브이로그 #하루기록 #보험설계사일상`;
+}
+$("#share").addEventListener("click",async()=>{
+  if(!outBlob)return;const d=items.find(i=>i.time)?.time||new Date();
+  const ext=outBlob.type.includes("mp4")?"mp4":"webm";
+  const f=new File([outBlob],`vlog_${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}.${ext}`,{type:outBlob.type});
+  try{await navigator.clipboard.writeText($("#cap").value)}catch(e){}
+  if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});return}catch(e){if(e.name==="AbortError")return}}
+  const a=$("#dl");a.href=URL.createObjectURL(f);a.download=f.name;a.click();
+  $("#status").textContent="저장했습니다. 갤러리(사진첩)에서 인스타그램 릴스로 올려 주세요. 게시 문구는 복사되어 있습니다.";
+});
+$("#copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cap").value);$("#copy").textContent="복사했습니다"}catch(e){$("#cap").select()}});
+routine();
+$("#again").addEventListener("click",()=>{items=[];outBlob=null;$("#files").value="";["#s2","#s3","#s4"].forEach(s=>$(s).classList.add("hide"));scrollTo({top:0,behavior:"smooth"})});
+}
+</script>
+</body>
+</html>
