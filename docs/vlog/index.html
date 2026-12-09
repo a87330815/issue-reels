@@ -251,14 +251,24 @@ body.locked-out{overflow:hidden}
     </section>
 
     <section>
-      <h2><i>3</i>만들기</h2>
+      <h2><i>3</i>마지막 장 · 내 소개</h2>
+      <p class="step-note">카드뉴스 마지막 장에 들어갑니다. 한 번 써 두면 이 기기에 저장되어 다음에도 그대로 쓰입니다. 비워 두시면 기본 문구가 들어갑니다.</p>
+      <label class="f" for="cPromo">내 소개 문구 (세 줄까지)</label>
+      <textarea id="cPromo" maxlength="120" placeholder="예: 보험은 숫자보다 사람을 먼저 봅니다.&#10;가입 전에 가지고 계신 것부터 같이 짚어 드립니다."></textarea>
+      <label class="f" for="cContact">연락 방법 (선택)</label>
+      <input class="t" id="cContact" maxlength="40" placeholder="예: 인스타 메시지 주세요 / 프로필 링크 참고">
+      <p class="note">보험료·환급률 같은 수치나 가입을 권하는 표현은 넣지 마세요. 넣으시면 다음 단계에서 경고가 뜹니다.</p>
+    </section>
+
+    <section>
+      <h2><i>4</i>만들기</h2>
       <button class="btn" id="cMake">카드뉴스 만들기</button>
       <div id="cOut" class="cards"></div>
       <p class="note" id="cStatus"></p>
     </section>
 
     <section id="cCheckSec" class="hide">
-      <h2><i>4</i>게시 전 확인</h2>
+      <h2><i>5</i>게시 전 확인</h2>
       <p class="note">보험 정보 콘텐츠는 아래를 확인한 뒤 올려 주세요.</p>
       <div id="cWarn"></div>
       <div id="cChecks"></div>
@@ -320,6 +330,7 @@ function enter(c){
   document.body.classList.remove("locked-out");
   $("#gate").classList.add("hide");
   $("#who").classList.remove("hide");
+  promoLoad();
   $("#who").innerHTML=`<b>${esc(c.name)} ${esc(c.role)}</b>님 전용 · <button type="button" id="out">코드 바꾸기</button>`;
   $("#out").addEventListener("click",()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()});
   const sg=$("#sign");if(sg){sg.value=`리치업 ${c.name} ${c.role}`;sg.readOnly=true}
@@ -749,27 +760,82 @@ function cardCanvas(kind,data,n,total){
     for(let k=0;k<total;k++){const cx=90+k*30;g.fillStyle=k===n?OR:"#dcdce2";
       g.beginPath();g.arc(cx,CH-110,k===n?9:6,0,7);g.fill()}
   }else{
+    /* 마무리 카드: 쓰신 분 본인 소개로 채운다. 빈 곳이 남지 않게 아래는 지점 소개 판. */
     g.fillStyle=OR;g.fillRect(0,0,CW,22);
     g.font="700 26px 'Noto Sans KR'";g.letterSpacing="4px";g.fillStyle=OR;
     g.fillText("GOODRICH · RICHUP",90,150);g.letterSpacing="0px";
-    g.font="900 64px 'Noto Sans KR'";g.fillStyle=INK;
-    g.fillText("보험은 상품이 아니라",90,CH/2-120);
-    g.fillStyle=OR;g.fillText("분석입니다",90,CH/2-40);
-    g.font="400 38px 'Noto Sans KR'";g.fillStyle=SUB;
-    ["가입부터 권하지 않습니다.","지금 가지고 계신 것부터 같이 봅니다.","궁금한 점은 편하게 남겨 주세요."]
-      .forEach((l,i)=>g.fillText(l,90,CH/2+60+i*58));
-    g.fillStyle=OR;g.fillRect(90,CH-170,96,8);
+
+    g.font="900 60px 'Noto Sans KR'";g.fillStyle=INK;
+    g.fillText("보험은 상품이 아니라",90,266);
+    g.fillStyle=OR;g.fillText("분석입니다",90,344);
+
+    g.fillStyle=OR;g.fillRect(90,410,70,7);
+
+    /* 본인 이름·소속 */
+    g.font="900 52px 'Noto Sans KR'";g.fillStyle=INK;
+    g.fillText(data.sign,90,500);
+
+    /* 본인 소개 문구 (세 줄까지) */
+    g.font="400 40px 'Noto Sans KR'";g.fillStyle=SUB;
+    const pl=[];
+    (data.promo||"").split("\n").forEach(line=>{
+      if(!line.trim())return;
+      wrap(g,line.trim(),CW-180).forEach(l=>pl.push(l));
+    });
+    let py=576;
+    pl.slice(0,5).forEach(l=>{g.fillText(l,90,py);py+=60});
+
+    /* 연락 방법 */
+    if(data.contact){
+      g.font="700 36px 'Noto Sans KR'";g.fillStyle=OR;
+      g.fillText(data.contact,90,Math.min(py+34,CH-520));
+    }
+
+    /* 아래쪽 지점 소개 판 — 여백을 남기지 않는다 */
+    const panelY=CH-430;
+    g.fillStyle="#fdf1ec";g.fillRect(0,panelY,CW,CH-panelY);
+    g.fillStyle=OR;g.fillRect(0,panelY,CW,6);
     g.font="700 34px 'Noto Sans KR'";g.fillStyle=INK;
-    g.fillText(data.sign,90,CH-100);
+    g.fillText(data.branch||"굿리치 리치업지점",90,panelY+96);
+    g.font="400 34px 'Noto Sans KR'";g.fillStyle=SUB;
+    (data.branchLines||["가입부터 권하지 않습니다.","지금 가지고 계신 것부터 같이 봅니다."])
+      .slice(0,3).forEach((l,i)=>g.fillText(l,90,panelY+160+i*52));
+    g.font="700 30px 'Noto Sans KR'";g.fillStyle=OR;
+    g.fillText("신뢰로 함께 · 가치로 성장 · 미래로 동행",90,CH-70);
   }
   return cv;
 }
 function riskyWords(){
-  const all=[$("#cTitle").value,$("#cSub").value,$("#cScript").value,...cards.flatMap(c=>[c.h,c.b])].join(" ");
+  const all=[$("#cTitle").value,$("#cSub").value,$("#cScript").value,
+    promoText(),$("#cContact").value,...cards.flatMap(c=>[c.h,c.b])].join(" ");
   const hit=new Set();
   RISKY.forEach(([re,label])=>{if(re.test(all))hit.add(label)});
   return [...hit];
 }
+/* 지점 공식 소개·연락처는 아직 받지 못했다. 받으면 이 세 줄만 고치면 된다. */
+const BRANCH={name:"굿리치 리치업지점",lines:["가입부터 권하지 않습니다.","지금 가지고 계신 것부터 같이 봅니다."]};
+
+/* 마지막 장 소개 문구 — 이 기기에 저장된다 */
+const PKEY="vlog.promo";
+function defaultPromo(){
+  const who=holder?`${holder.name} ${holder.role}`:"담당 설계사";
+  return `보험은 숫자보다 사람을 먼저 봅니다.\n가지고 계신 것부터 같이 짚어 드립니다.\n${who}에게 편하게 물어보세요.`;
+}
+function promoText(){
+  const v=$("#cPromo").value.trim();
+  return v||defaultPromo();
+}
+function promoLoad(){
+  let s=null;try{s=JSON.parse(localStorage.getItem(PKEY)||"null")}catch(e){}
+  if(s){$("#cPromo").value=s.promo||"";$("#cContact").value=s.contact||""}
+  if(!$("#cPromo").value)$("#cPromo").placeholder=defaultPromo();
+}
+function promoSave(){
+  try{localStorage.setItem(PKEY,JSON.stringify({promo:$("#cPromo").value,contact:$("#cContact").value}))}catch(e){}
+}
+$("#cPromo").addEventListener("input",promoSave);
+$("#cContact").addEventListener("input",promoSave);
+
 const CCHECKS=["사실과 다른 내용이 없고, 확인할 수 있는 근거가 있다","특정 보험상품을 권하거나 상품명을 쓰지 않았다","보험료·환급률·수익률·보장금액 같은 수치를 단정해 쓰지 않았다","고객 개인정보나 내부 자료가 들어가지 않았다"];
 $("#cMake").addEventListener("click",async()=>{
   const title=$("#cTitle").value.trim();
@@ -780,7 +846,8 @@ $("#cMake").addEventListener("click",async()=>{
   const sign=holder?`리치업 ${holder.name} ${holder.role}`:"굿리치 리치업지점";
   const list=[cardCanvas("cover",{t:title,s:$("#cSub").value.trim()},0,body.length)];
   body.forEach((c,i)=>list.push(cardCanvas("body",{h:c.h.trim(),b:c.b.trim()},i,body.length)));
-  list.push(cardCanvas("end",{sign},0,0));
+  list.push(cardCanvas("end",{sign,promo:promoText(),contact:$("#cContact").value.trim(),
+    branch:BRANCH.name,branchLines:BRANCH.lines},0,0));
   cardImgs=[];
   $("#cOut").innerHTML="";
   for(const[i,cv]of list.entries()){
@@ -797,7 +864,7 @@ $("#cMake").addEventListener("click",async()=>{
   $("#cScript").value=autoFill.script||"";
   $("#cCap").value=[title,$("#cSub").value.trim(),
     body.map((c,i)=>`${i+1}. ${c.h.trim()}\n   ${c.b.trim()}`).join("\n\n"),
-    "보험은 상품이 아니라 분석입니다.\n가입부터 권하지 않습니다. 지금 가지고 계신 것부터 같이 짚어 봅니다.\n궁금한 점은 편하게 댓글이나 메시지 주세요.",
+    "보험은 상품이 아니라 분석입니다.\n"+promoText()+($("#cContact").value.trim()?"\n"+$("#cContact").value.trim():""),
     autoFill.tags||"#보험정보 #보험상식 #보험설계사 #굿리치 #리치업지점 #보험상담 #재무설계 #생활정보"
   ].filter(Boolean).join("\n\n");
   $("#cCheckSec").classList.remove("hide");
