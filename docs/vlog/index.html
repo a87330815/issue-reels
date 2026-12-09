@@ -159,7 +159,7 @@ body.locked-out{overflow:hidden}
 </div>
 <header>
   <h1>리치업 콘텐츠 도구</h1>
-  <p id="lead">사진만 올리면 하루가 릴스로, 글만 쓰면 카드뉴스로 바뀝니다. 사진과 글은 이 기기 안에서만 처리되고 어디에도 올라가지 않습니다.</p>
+  <p id="lead">사진만 올리면 하루가 릴스로, 글만 쓰면 카드뉴스로 바뀝니다. 사진은 이 기기 안에서 처리됩니다. 음성 생성 시 대본은 일레븐랩스로 전송됩니다.</p>
   <p class="who hide" id="who"></p>
   <nav class="tabs" id="tabs">
     <button data-t="vlog" aria-pressed="true">하루 브이로그</button>
@@ -311,18 +311,13 @@ body.locked-out{overflow:hidden}
 
     <section id="cVidSec" class="hide">
       <h2><i>＋</i>릴스 영상으로도 만들기</h2>
-      <p class="step-note">만든 카드를 한 장씩 넘기는 세로 영상(릴스)으로 바꿉니다. 배경음악을 골라 주세요.</p>
-      <label class="f" for="cMood">배경음악</label>
-      <select id="cMood">
-        <option value="calm">차분한 (기본)</option>
-        <option value="jazz">재즈</option>
-        <option value="upbeat">신나는</option>
-        <option value="cute">귀여운</option>
-        <option value="none">음악 없음 — 인스타에서 직접 고르기</option>
-      </select>
-      <audio id="cBgmPlay" controls preload="none" style="width:100%;margin-top:10px"></audio>
-      <label class="f" for="cSec">한 장에 머무는 시간</label>
-      <select id="cSec"><option value="3">3초</option><option value="4" selected>4초 (기본)</option><option value="5">5초</option></select>
+      <p class="step-note">배경음악 없이 카드별 대본을 읽고, 낭독이 끝나면 다음 장으로 자동 전환합니다.</p>
+      <label class="f" for="cTtsKey">일레븐랩스 API 키</label>
+      <input class="t" id="cTtsKey" type="password" autocomplete="off" spellcheck="false" placeholder="API 키 입력">
+      <p class="note">키는 저장하지 않고 일레븐랩스에만 전송합니다. 새로고침하면 다시 입력해야 합니다. 음성 생성 시 대본이 일레븐랩스로 전송되고 사용량이 차감됩니다.</p>
+      <label class="f" for="cVoice">일레븐랩스 음성 ID</label>
+      <input class="t" id="cVoice" value="Eoy5HdTKE6FvmPdFQzHN" autocomplete="off" spellcheck="false">
+      <p class="note">아래 ‘카드별 읽을 대본’의 문단 하나가 카드 한 장입니다. 빈 줄로 구분해 주세요. 장면 길이는 실제 낭독 길이에 맞춰집니다.</p>
       <button class="btn" id="cVidMake" style="margin-top:12px">릴스 영상 만들기</button>
       <div class="bar hide" id="cVidProgBox"><b id="cVidProg"></b></div>
       <canvas id="cVidCv" width="1080" height="1920" class="hide" style="width:100%;max-width:320px;border-radius:12px;margin-top:10px"></canvas>
@@ -339,7 +334,7 @@ body.locked-out{overflow:hidden}
       <div id="cChecks"></div>
       <button class="btn gold" id="cSave" disabled>저장하기</button>
       <a id="cDl" class="hide"></a>
-      <label class="f" for="cScript">읽을 대본 (릴스·스토리용)</label>
+      <label class="f" for="cScript">카드별 읽을 대본 (빈 줄로 페이지 구분)</label>
       <textarea id="cScript"></textarea>
       <button class="btn ghost" id="cScriptCopy">대본 복사</button>
       <label class="f" for="cCap">게시 문구</label>
@@ -1154,71 +1149,119 @@ document.addEventListener("keydown",e=>{
 let cardCanvases=[],cVidBlob=null,cMaking=false,remakeT=0;
 /* 색·글씨체를 바꾸면 다시 만든다. 만드는 중이면 끝난 뒤에 한 번만. */
 function remake(){
+  if(cardRecording)return;
   if(!cardImgs.length&&!cMaking)return;
   clearTimeout(remakeT);
   remakeT=setTimeout(()=>{if(cMaking){remake();return}$("#cMake").click()},200);
 }
-function cMoodSync(){
-  const v=$("#cMood").value,au=$("#cBgmPlay");
-  if(TRACKS[v]){au.classList.remove("hide");if(!au.src.endsWith(TRACKS[v]))au.src=TRACKS[v]}
-  else{au.pause();au.removeAttribute("src");au.classList.add("hide")}
+
+const speechCache=new Map();
+let cardRecording=false;
+function narrationTimeline(durations){
+  let at=0;
+  const scenes=durations.map(duration=>{
+    if(!Number.isFinite(duration)||duration<=0)throw new Error("음성 길이를 확인할 수 없습니다.");
+    const s={start:at,duration,end:at+duration+0.25};at=s.end;return s;
+  });
+  return {scenes,total:at};
 }
-$("#cMood").addEventListener("change",cMoodSync);cMoodSync();
-function vidFrame(g,cards,el,per){
-  const VW=1080,VH=1920,FADE=0.45;
-  const i=Math.min(cards.length-1,Math.floor(el/per)),t=el-i*per;
-  const draw=(cv,k,alpha)=>{
-    g.globalAlpha=alpha;
-    /* 위아래 빈 곳: 같은 카드를 크게 깔고 어둡게 */
-    g.filter="blur(28px) brightness(.45)";
-    g.drawImage(cv,-200,-60,VW+400,VH+120);
-    g.filter="none";
-    const z=1+0.035*k;                         /* 천천히 다가가는 느낌 */
-    const w=VW*z,h=1350*z;
-    g.drawImage(cv,(VW-w)/2,(VH-h)/2,w,h);
-    g.globalAlpha=1;
-  };
-  draw(cards[i],t/per,1);
-  if(i>0&&t<FADE)draw(cards[i-1],1,1-t/FADE);
+function narrationIndex(scenes,time){
+  let i=0;while(i<scenes.length-1&&time>=scenes[i].end)i++;return i;
+}
+function vidFrame(g,images,i,progress){
+  const cv=images[i];g.globalAlpha=1;g.filter="blur(28px) brightness(.45)";
+  g.drawImage(cv,-200,-60,1480,2040);g.filter="none";
+  const z=1+0.035*Math.min(1,Math.max(0,progress)),w=1080*z,h=1350*z;
+  g.drawImage(cv,(1080-w)/2,(1920-h)/2,w,h);
+}
+async function cardSpeech(ac,text,key,voice){
+  const id=JSON.stringify([voice,text]);
+  if(speechCache.has(id))return speechCache.get(id);
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),90000);
+  try{
+    const r=await fetch("https://api.elevenlabs.io/v1/text-to-speech/"+encodeURIComponent(voice)+"?output_format=mp3_44100_128",{
+      method:"POST",headers:{"Content-Type":"application/json","xi-api-key":key},
+      body:JSON.stringify({text,model_id:"eleven_multilingual_v2",voice_settings:{stability:0.5,similarity_boost:0.75,speed:1}}),signal:controller.signal
+    });
+    if(!r.ok)throw new Error(({401:"API 키가 올바르지 않습니다.",403:"음성 생성 권한이나 음성 ID를 확인해 주세요.",429:"일레븐랩스 사용량 또는 요청 한도를 확인해 주세요."})[r.status]||"일레븐랩스 생성 실패 (HTTP "+r.status+")");
+    const buffer=await ac.decodeAudioData(await r.arrayBuffer());
+    if(!buffer.duration)throw new Error("빈 음성이 반환됐습니다.");
+    if(speechCache.size>=16)speechCache.delete(speechCache.keys().next().value);
+    speechCache.set(id,buffer);return buffer;
+  }catch(e){
+    if(e.name==="AbortError")throw new Error("음성 생성 시간이 초과됐습니다. 다시 시도해 주세요.");
+    if(e instanceof TypeError)throw new Error("일레븐랩스에 연결할 수 없습니다. 인터넷 연결을 확인해 주세요.");
+    throw e;
+  }finally{clearTimeout(timer)}
 }
 $("#cVidMake").addEventListener("click",async()=>{
-  if(!cardCanvases.length)return;
-  const type=pickType();
-  if(!type){$("#cVidStatus").textContent="이 브라우저는 영상 저장을 지원하지 않습니다. 크롬이나 사파리 최신 버전에서 열어 주세요.";return}
-  $("#cVidMake").disabled=true;
-  const per=+$("#cSec").value,total=per*cardCanvases.length;
-  const cv=$("#cVidCv"),g=cv.getContext("2d");
-  cv.classList.remove("hide");$("#cVidOut").classList.add("hide");$("#cVidSave").classList.add("hide");
-  $("#cVidProgBox").classList.remove("hide");
-  const stream=cv.captureStream(30);let ac=null;
-  const mood=$("#cMood").value;
-  if(mood!=="none"){
-    ac=new (window.AudioContext||window.webkitAudioContext)();await ac.resume();
-    const dest=ac.createMediaStreamDestination();
-    let tb=null;try{tb=await trackBuf(mood)}catch(e){tb=null}
-    if(tb)playBuf(ac,dest,total+.2,tb);else music(ac,dest,"calm",total+.2);
-    dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t));
+  if(!cardCanvases.length||cardRecording||cMaking)return;
+  const type=pickType(),status=$("#cVidStatus");
+  if(!type){status.textContent="이 브라우저는 영상 저장을 지원하지 않습니다.";return}
+  let key=$("#cTtsKey").value.trim();
+  const voice=$("#cVoice").value.trim();
+  if(!key){status.textContent="일레븐랩스 API 키를 입력해 주세요.";$("#cTtsKey").focus();return}
+  if(!/^[A-Za-z0-9_-]{10,100}$/.test(voice)){status.textContent="음성 ID를 확인해 주세요.";return}
+  const images=[...cardCanvases],scripts=$("#cScript").value.trim().split(/\n\s*\n/).map(t=>t.trim()).filter(Boolean);
+  if(scripts.length!==images.length){status.textContent="빈 줄로 구분한 대본 문단을 카드 "+images.length+"장과 같은 개수로 작성해 주세요.";$("#cScript").focus();return}
+  if(scripts.some(t=>t.length>4000)){status.textContent="한 카드의 대본은 4,000자 이내로 줄여 주세요.";return}
+  cardRecording=true;$("#cVidMake").disabled=true;$("#cMake").disabled=true;
+  cVidBlob=null;$("#cVidSave").classList.add("hide");$("#cVidOut").classList.add("hide");
+  $("#cVidProgBox").classList.remove("hide");$("#cVidProg").style.width="0%";
+  let ac=null,stream=null,rec=null,sources=[],hidden=false;
+  const visibility=()=>{if(document.hidden)hidden=true};
+  document.addEventListener("visibilitychange",visibility);
+  try{
+    ac=new(window.AudioContext||window.webkitAudioContext)();await ac.resume();
+    const buffers=[];
+    for(let i=0;i<scripts.length;i++){
+      status.textContent="일레븐랩스 음성 생성 중… "+(i+1)+"/"+scripts.length+"장";
+      buffers.push(await cardSpeech(ac,scripts[i],key,voice));
+    }
+    key="";
+    if(document.hidden||hidden)throw new Error("화면이 숨겨져 제작을 멈췄습니다. 화면을 켜 두고 다시 눌러 주세요.");
+    await ac.resume();
+    const timeline=narrationTimeline(buffers.map(b=>b.duration)),cv=$("#cVidCv"),g=cv.getContext("2d");
+    cv.classList.remove("hide");vidFrame(g,images,0,0);stream=cv.captureStream(30);
+    const dest=ac.createMediaStreamDestination();dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t));
+    rec=new MediaRecorder(stream,{mimeType:type,videoBitsPerSecond:8e6});
+    const chunks=[];rec.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
+    let recordingError=null;rec.onerror=()=>{recordingError=new Error("영상 녹화에 실패했습니다.")};
+    const done=new Promise(resolve=>rec.onstop=resolve);rec.start(250);
+    const origin=ac.currentTime+0.1;
+    buffers.forEach((buffer,i)=>{
+      const src=ac.createBufferSource();src.buffer=buffer;src.connect(dest);
+      src.start(origin+timeline.scenes[i].start);sources.push(src);
+    });
+    status.textContent="낭독에 맞춰 영상 제작 중… ("+timeline.total.toFixed(1)+"초) 화면을 켜 두세요.";
+    await new Promise((resolve,reject)=>{
+      const tick=()=>{
+        if(recordingError){reject(recordingError);return}
+        if(hidden||document.hidden||ac.state!=="running"){reject(new Error("화면 또는 오디오가 중단됐습니다. 화면을 켜 두고 다시 만들어 주세요."));return}
+        const elapsed=Math.max(0,ac.currentTime-origin);
+        if(elapsed>=timeline.total){resolve();return}
+        const i=narrationIndex(timeline.scenes,elapsed),scene=timeline.scenes[i];
+        vidFrame(g,images,i,(elapsed-scene.start)/(scene.end-scene.start));
+        $("#cVidProg").style.width=(100*elapsed/timeline.total)+"%";requestAnimationFrame(tick);
+      };requestAnimationFrame(tick);
+    });
+    rec.stop();await done;if(recordingError)throw recordingError;
+    cVidBlob=new Blob(chunks,{type:type.split(";")[0]});
+    if(!cVidBlob.size)throw new Error("영상이 비어 있습니다.");
+    const out=$("#cVidOut");if(out.src.startsWith("blob:"))URL.revokeObjectURL(out.src);
+    out.src=URL.createObjectURL(cVidBlob);out.load();out.classList.remove("hide");cv.classList.add("hide");
+    $("#cVidProg").style.width="100%";$("#cVidSave").classList.remove("hide");
+    status.textContent="완성 ("+timeline.total.toFixed(1)+"초) · 일레븐랩스 낭독 / 배경음악 없음. 재생해서 음성과 전환을 확인해 주세요."+(type.startsWith("video/webm")?" WebM 형식으로 저장됩니다.":"");
+  }catch(e){
+    cVidBlob=null;$("#cVidSave").classList.add("hide");status.textContent=e.message||"영상 제작에 실패했습니다.";
+  }finally{
+    key="";document.removeEventListener("visibilitychange",visibility);
+    sources.forEach(s=>{try{s.stop()}catch(e){}});
+    if(rec&&rec.state!=="inactive"){try{rec.stop()}catch(e){}}
+    if(stream)stream.getTracks().forEach(t=>t.stop());
+    if(ac)await ac.close().catch(()=>{});
+    cardRecording=false;$("#cVidMake").disabled=false;$("#cMake").disabled=false;
   }
-  const rec=new MediaRecorder(stream,{mimeType:type,videoBitsPerSecond:8e6});const chunks=[];
-  rec.ondataavailable=e=>e.data.size&&chunks.push(e.data);
-  const done=new Promise(ok=>rec.onstop=ok);rec.start(250);
-  $("#cVidStatus").textContent=`만드는 중… (${total}초) 화면을 켜 둔 채 기다려 주세요.`;
-  const start=performance.now();
-  await new Promise(fin=>{
-    const tick=()=>{
-      const el=(performance.now()-start)/1000;
-      if(el>=total){fin();return}
-      vidFrame(g,cardCanvases,el,per);$("#cVidProg").style.width=(100*el/total)+"%";
-      requestAnimationFrame(tick);
-    };requestAnimationFrame(tick);
-  });
-  rec.stop();await done;if(ac)ac.close();
-  cVidBlob=new Blob(chunks,{type:type.split(";")[0]});
-  const ov=$("#cVidOut");ov.src=URL.createObjectURL(cVidBlob);ov.classList.remove("hide");cv.classList.add("hide");ov.load();
-  $("#cVidProg").style.width="100%";
-  $("#cVidStatus").innerHTML=`완성 (${total}초, ${(cVidBlob.size/1048576).toFixed(1)}MB) · 재생해서 소리까지 확인해 보세요.`+
-    (type.startsWith("video/webm")?' <span class="warn">이 브라우저는 webm으로 저장됩니다. 인스타그램은 mp4가 안전하니 크롬 최신 버전이나 아이폰 사파리를 권장합니다.</span>':"");
-  $("#cVidSave").classList.remove("hide");$("#cVidMake").disabled=false;
 });
 $("#cVidSave").addEventListener("click",async()=>{
   if(!cVidBlob)return;
@@ -1236,6 +1279,7 @@ $("#cVidSave").addEventListener("click",async()=>{
 
 const CCHECKS=["사실과 다른 내용이 없고, 확인할 수 있는 근거가 있다","특정 보험상품을 권하거나 상품명을 쓰지 않았다","보험료·환급률·수익률·보장금액 같은 수치를 단정해 쓰지 않았다","고객 개인정보나 내부 자료가 들어가지 않았다"];
 $("#cMake").addEventListener("click",async()=>{
+  if(cardRecording)return;
   const title=$("#cTitle").value.trim();
   if(!title){$("#cStatus").textContent="표지 제목을 먼저 써 주세요.";return}
   const body=cards.filter(c=>c.h.trim()||c.b.trim());
@@ -1275,7 +1319,7 @@ $("#cMake").addEventListener("click",async()=>{
     ? `<p class="note warn">${esc(risky.join(", "))} 관련 표현이 보입니다. 금융광고 규정에 걸릴 수 있으니 한 번 더 봐 주세요.</p>`:"";
   $("#cChecks").innerHTML=CCHECKS.map((c,i)=>`<label class="chk"><input type="checkbox" data-c="${i}"><span>${esc(c)}</span></label>`).join("");
   $("#cSave").disabled=true;
-  $("#cScript").value=autoFill.script||"";
+  $("#cScript").value=[$("#cHook").value.trim()+"\n"+title+"\n"+$("#cSub").value.trim(),...body.map(c=>c.h.trim()+"\n"+c.b.trim()),sign+"\n보험은 상품이 아니라 분석입니다.\n"+promoText()+"\n"+contactText()].map(t=>t.trim().replace(/\n\s*\n/g,"\n")).join("\n\n");
   $("#cCap").value=[$("#cHook").value.trim(),title,$("#cSub").value.trim(),
     body.map((c,i)=>`${i+1}. ${c.h.trim()}\n   ${c.b.trim()}`).join("\n\n"),
     "보험은 상품이 아니라 분석입니다.\n"+promoText()+"\n"+contactText(),
