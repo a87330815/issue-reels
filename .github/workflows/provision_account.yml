@@ -46,8 +46,4 @@ jobs:
           python company/provision_account.py             --name "${{ inputs.name }}"             --topic "${{ inputs.topic }}"             --audience "${{ inputs.audience }}"             --platforms "${{ inputs.platforms }}"             --ratio "${{ inputs.ratio }}"             --goal "${{ inputs.goal }}"
       - name: 온보딩 설정 저장
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add company/accounts
-          git commit -m "feat: provision account ${{ inputs.name }}" || true
-          git push
+          bash ci/push_main.sh "feat: provision account ${{ inputs.name }}" company/accounts

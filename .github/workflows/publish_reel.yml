@@ -91,19 +91,8 @@ jobs:
         if: always()
         run: |
           set -e
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          for p in out/publish_reel.log out/uploaded.json out/published.json; do
-            [ -f "$p" ] && git add -f "$p" || true
-          done
-          git diff --cached --quiet && { echo "커밋할 변경 없음"; exit 0; }
-          git commit -m "릴스 발행 기록 $(date +%Y-%m-%d)"
-          for i in 1 2 3; do
-            git pull --rebase --autostash origin main && git push origin main && exit 0
-            sleep 5
-          done
-          echo "::error::발행 기록 푸시 실패"
-          exit 1
+          bash ci/push_main.sh "릴스 발행 기록 $(date +%Y-%m-%d)" \
+            out/publish_reel.log out/uploaded.json out/published.json
 
       - uses: actions/upload-artifact@v4
         if: always()
