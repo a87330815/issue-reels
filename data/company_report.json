@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:22:04.489008+09:00",
+  "generated_at": "2026-12-10T14:50:12.424477+09:00",
   "analysis_priority": [
     "views",
     "saves",
@@ -15,7 +15,7 @@
       "repository": "a87330815/issue-reels",
       "status": "active",
       "avg_views": 342,
-      "avg_engagement_rate": 0.61,
+      "avg_engagement_rate": 0.6,
       "followers_growth": 0,
       "best_hours_kst": [
         21,
@@ -25,15 +25,15 @@
       "best_categories": [
         {
           "name": "연예",
-          "count": 13,
-          "avg_views": 530,
+          "count": 12,
+          "avg_views": 564,
           "save_rate": 0.0,
           "share_rate": 0.11
         },
         {
           "name": "재테크",
-          "count": 36,
-          "avg_views": 331,
+          "count": 38,
+          "avg_views": 325,
           "save_rate": 0.2,
           "share_rate": 0.04
         },
@@ -48,8 +48,8 @@
       "best_formats": [
         {
           "name": "숫자훅",
-          "count": 50,
-          "avg_views": 378,
+          "count": 51,
+          "avg_views": 377,
           "save_rate": 0.12,
           "share_rate": 0.06
         },
@@ -74,7 +74,7 @@
         "AI 버블 꺼지니 구리값 16% 추락…당신의 포트폴리오는?  · AI 투"
       ],
       "snapshot_available": false,
-      "generated_at": "2026-12-09T01:05:14+00:00"
+      "generated_at": "2026-12-10T05:23:26+00:00"
     },
     {
       "id": "richup",

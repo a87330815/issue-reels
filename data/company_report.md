@@ -1,18 +1,18 @@
 # AI 콘텐츠 자동화 회사 일일 성과보고
 
-- 기준시각: 2026-12-09 10:22 KST
+- 기준시각: 2026-12-10 14:50 KST
 - 분석 우선순위: 조회수 → 저장 → 공유 → 팔로워 증가 → 우수 주제/형식
 
 | 계정 | 상태 | 평균 조회수 | 참여율 | 팔로워 증감 | 최고 시간(KST) |
 |---|---:|---:|---:|---:|---|
-| 쫌봐봐 | active | 342 | 0.61% | +0 | 21, 15, 18 |
+| 쫌봐봐 | active | 342 | 0.60% | +0 | 21, 15, 18 |
 | 굿리치 리치업지점 | waiting | 0 | 0.00% | +0 | 수집 중 |
 
 ## 계정별 성과가 좋은 콘텐츠 유형
 
 ### 쫌봐봐
-- 우수 주제: {'name': '연예', 'count': 13, 'avg_views': 530, 'save_rate': 0.0, 'share_rate': 0.11}, {'name': '재테크', 'count': 36, 'avg_views': 331, 'save_rate': 0.2, 'share_rate': 0.04}, {'name': '경제상식', 'count': 1, 'avg_views': 301, 'save_rate': 0.0, 'share_rate': 0.0}
-- 우수 형식: {'name': '숫자훅', 'count': 50, 'avg_views': 378, 'save_rate': 0.12, 'share_rate': 0.06}, {'name': '오해정정', 'count': 1, 'avg_views': 364, 'save_rate': 0.61, 'share_rate': 0.0}, {'name': '체크리스트', 'count': 2, 'avg_views': 186, 'save_rate': 0.6, 'share_rate': 0.0}
+- 우수 주제: {'name': '연예', 'count': 12, 'avg_views': 564, 'save_rate': 0.0, 'share_rate': 0.11}, {'name': '재테크', 'count': 38, 'avg_views': 325, 'save_rate': 0.2, 'share_rate': 0.04}, {'name': '경제상식', 'count': 1, 'avg_views': 301, 'save_rate': 0.0, 'share_rate': 0.0}
+- 우수 형식: {'name': '숫자훅', 'count': 51, 'avg_views': 377, 'save_rate': 0.12, 'share_rate': 0.06}, {'name': '오해정정', 'count': 1, 'avg_views': 364, 'save_rate': 0.61, 'share_rate': 0.0}, {'name': '체크리스트', 'count': 2, 'avg_views': 186, 'save_rate': 0.6, 'share_rate': 0.0}
 - 상위 콘텐츠: 원현주 남편 불륜설 26일 만에 SNS 복귀  · 26일 만에 SNS 복 / 비트코인 반토막 났을 때 사람들이 한 실수  · 급등할 때 사고 급락할  / AI 버블 꺼지니 구리값 16% 추락…당신의 포트폴리오는?  · AI 투
 
 ### 굿리치 리치업지점
