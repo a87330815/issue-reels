@@ -1046,5 +1046,37 @@
     "query": "hands organizing investment cards into folders",
     "url": "https://images.unsplash.com/photo-1793097332856-0ba2b3be9495?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8aGFuZHMlMjBvcmdhbml6aW5nJTIwaW52ZXN0bWVudCUyMGNhcmRzJTIwaW50byUyMGZvbGRlcnN8ZW58MXwxfHx8MTc5NjgzMDg4NXww&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/translucent-blue-folder-with-stacked-papers-R4CilU0uunM"
+  },
+  {
+    "time": "2026-12-10T10:53:51Z",
+    "stem": "20261206_01_오해정정",
+    "slot": "cover",
+    "query": "worried middle aged man checking bank account smartphone",
+    "url": "https://images.unsplash.com/photo-1788238025911-6070d9fbf3d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8d29ycmllZCUyMG1pZGRsZSUyMGFnZWQlMjBtYW4lMjBjaGVja2luZyUyMGJhbmslMjBhY2NvdW50JTIwc21hcnRwaG9uZXxlbnwxfDF8fHwxNzk2OTAwMDMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/man-using-smartphone-in-kitchen-DPsfCI8hheQ"
+  },
+  {
+    "time": "2026-12-10T10:53:53Z",
+    "stem": "20261206_01_오해정정",
+    "slot": "scene1",
+    "query": "downward arrow graph declining portfolio chart",
+    "url": "https://images.unsplash.com/photo-1738737271801-d404a575d870?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8N3x8ZG93bndhcmQlMjBhcnJvdyUyMGdyYXBoJTIwZGVjbGluaW5nJTIwcG9ydGZvbGlvJTIwY2hhcnR8ZW58MXwxfHx8MTc5NjkwMDAzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hand-pointing-at-stock-market-chart-Pyd-_nId-cY"
+  },
+  {
+    "time": "2026-12-10T10:54:00Z",
+    "stem": "20261206_01_오해정정",
+    "slot": "scene3",
+    "query": "notebook pen calculator financial planning checklist",
+    "url": "https://images.unsplash.com/photo-1762427354566-2b6902a9fd06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8N3x8bm90ZWJvb2slMjBwZW4lMjBjYWxjdWxhdG9yJTIwZmluYW5jaWFsJTIwcGxhbm5pbmclMjBjaGVja2xpc3R8ZW58MXwxfHx8MTc5NjkwMDA0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/desk-with-calculator-pens-and-yellow-envelope-UuxwEGwkIgk"
+  },
+  {
+    "time": "2026-12-10T10:54:02Z",
+    "stem": "20261206_01_오해정정",
+    "slot": "scene4",
+    "query": "korean won bills and financial documents organized on",
+    "url": "https://images.unsplash.com/photo-1766503498598-494939f8d3b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8a29yZWFuJTIwd29uJTIwYmlsbHMlMjBhbmQlMjBmaW5hbmNpYWwlMjBkb2N1bWVudHMlMjBvcmdhbml6ZWQlMjBvbnxlbnwxfDF8fHwxNzk2OTAwMDQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/polish-currency-scattered-on-a-desk-with-office-supplies-48lue4r7-3o"
   }
 ]

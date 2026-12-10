@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:45:24.336380+00:00",
+  "updated_at": "2026-12-10T10:56:43.604839+00:00",
   "items": [
     {
       "name": "20261028_01_숫자훅",
@@ -1090,6 +1090,27 @@
         "status": "api_verified",
         "checked_at": "2026-12-09T15:45:24.111471+00:00",
         "permalink": "https://www.instagram.com/reel/Dgu7gETToPK/",
+        "public_visibility": "unverified"
+      }
+    },
+    {
+      "name": "20261206_01_오해정정",
+      "media_id": "18091641410307800",
+      "published_at": "2026-12-10T10:56:42.793950+00:00",
+      "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-10/20261206_01.mp4",
+      "ig_id": "17841459210979722",
+      "category": "재테크",
+      "insights": {
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "total_interactions": 0
+      },
+      "verification": {
+        "status": "api_verified",
+        "checked_at": "2026-12-10T10:56:43.340288+00:00",
+        "permalink": "https://www.instagram.com/reel/Dgw_RzWh01P/",
         "public_visibility": "unverified"
       }
     }
