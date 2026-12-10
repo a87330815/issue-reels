@@ -30,6 +30,20 @@ OUT = os.path.join(ROOT, "docs", "vlog", "bg")
 HUB = "https://naverapihub.apigw.ntruss.com/search/v1/image"
 UA = "Mozilla/5.0 (compatible; richup-cardnews/1.0)"
 PER = 4                     # 주제마다 받아 둘 장 수
+
+COMMONS_QUERIES = {
+    "silson-claim": "hospital reception desk",
+    "yearend-tax": "calculator paperwork desk",
+    "pension": "senior couple walking park",
+    "checkup": "medical checkup hospital",
+    "denied": "insurance documents consultation",
+    "car": "car driving road",
+    "health-fee": "healthcare bill calculator",
+    "cancel": "financial documents consultation",
+    "choose-advisor": "financial advisor consultation",
+    "young": "young family financial planning",
+    "fallback": "warm cafe consultation",
+}
 W, H = 1080, 1350           # 카드 크기
 MIN_PX = 700
 
@@ -59,6 +73,42 @@ def search(query, cid, csec, n=40):
             continue                      # 너무 작거나 너무 납작한 것(배너) 제외
         out.append({"url": it["link"], "title": title, "page": it.get("link")})
     return out
+
+
+def search_commons(query, n=40):
+    """네이버 이미지 API가 꺼져 있어도 저작권 표시가 있는 Commons 사진을 찾는다."""
+    r = requests.get("https://commons.wikimedia.org/w/api.php", timeout=30,
+                     headers={"User-Agent": UA}, params={
+                         "action": "query", "generator": "search",
+                         "gsrsearch": query, "gsrnamespace": 6, "gsrlimit": min(n, 50),
+                         "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
+                         "iiurlwidth": 1600, "format": "json"
+                     })
+    r.raise_for_status()
+    out = []
+    for page in r.json().get("query", {}).get("pages", {}).values():
+        infos = page.get("imageinfo") or []
+        if not infos:
+            continue
+        info = infos[0]
+        if info.get("mime") not in ("image/jpeg", "image/png", "image/webp"):
+            continue
+        w, h = int(info.get("width") or 0), int(info.get("height") or 0)
+        if min(w, h) < MIN_PX or (h and w / h > 2.2):
+            continue
+        meta = info.get("extmetadata") or {}
+        title = page.get("title", "").replace("File:", "")
+        if DROP.search(title):
+            continue
+        out.append({
+            "url": info.get("thumburl") or info.get("url"),
+            "title": title,
+            "page": info.get("descriptionurl") or
+                    ("https://commons.wikimedia.org/wiki/" +
+                     urllib.parse.quote(page.get("title", "").replace(" ", "_"))),
+            "license": (meta.get("LicenseShortName") or {}).get("value", "")
+        })
+    return [x for x in out if x.get("url")]
 
 
 def cover(im):
@@ -95,10 +145,17 @@ def main():
         got = []
         try:
             cands = search(q, cid, csec)
+            source = "네이버"
         except Exception as e:
-            print(f"[{tid}] 검색 실패: {e}")
-            fails += 1
-            continue
+            # 네이버 애플리케이션에서 이미지 검색 API가 꺼진 경우 자동 대체한다.
+            print(f"[{tid}] 네이버 이미지 사용 불가: {e}")
+            try:
+                cands = search_commons(COMMONS_QUERIES.get(tid, q))
+                source = "Wikimedia Commons"
+            except Exception as ce:
+                print(f"[{tid}] 대체 사진 검색 실패: {ce}")
+                fails += 1
+                continue
         for c in cands:
             if len(got) >= PER:
                 break
@@ -109,14 +166,14 @@ def main():
                 print(f"  [{tid}] 건너뜀 {c['url'][:60]}: {e}")
                 continue
             got.append({"file": f"bg/{tid}_{len(got) + 1}.jpg", "title": c["title"], "page": c["page"]})
-        print(f"[{tid}] '{q}' → {len(got)}장")
+        print(f"[{tid}] '{q}' ({source}) → {len(got)}장")
         if got:
             index[tid] = got
     if not index:
         print("한 장도 받지 못했습니다.")
         return 1
     json.dump({"updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
-               "note": "네이버 이미지 검색 결과입니다. 저작권은 원저작자에게 있습니다. 게시 전 출처를 확인하세요.",
+               "note": "주제별 자동 배경 사진입니다. 사진별 원문 링크와 이용조건을 게시 전에 확인하세요.",
                "items": index},
               open(os.path.join(OUT, "index.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
