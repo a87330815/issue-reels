@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 09:58",
+ "updated": "2026-12-10 10:00",
  "note": "주제별 자동 배경 사진입니다. 사진별 원문 링크와 이용조건을 게시 전에 확인하세요.",
  "items": {
   "silson-claim": [
@@ -78,11 +78,128 @@
   "choose-advisor": [
    {
     "file": "bg/choose-advisor_1.jpg",
+    "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0047).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0047).jpg"
+   },
+   {
+    "file": "bg/choose-advisor_2.jpg",
     "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0066).jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0066).jpg"
    },
    {
+    "file": "bg/choose-advisor_3.jpg",
+    "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0068).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0068).jpg"
+   }
+  ],
+  "yearend-tax": [
+   {
+    "file": "bg/choose-advisor_1.jpg",
+    "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0047).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0047).jpg"
+   },
+   {
     "file": "bg/choose-advisor_2.jpg",
+    "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0066).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0066).jpg"
+   },
+   {
+    "file": "bg/choose-advisor_3.jpg",
+    "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0068).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0068).jpg"
+   }
+  ],
+  "denied": [
+   {
+    "file": "bg/silson-claim_1.jpg",
+    "title": "Emergency Department in the Wagga Wagga Rural Referral Hospital (10).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Emergency_Department_in_the_Wagga_Wagga_Rural_Referral_Hospital_(10).jpg"
+   },
+   {
+    "file": "bg/silson-claim_2.jpg",
+    "title": "Emergency Department in the Wagga Wagga Rural Referral Hospital (5).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Emergency_Department_in_the_Wagga_Wagga_Rural_Referral_Hospital_(5).jpg"
+   },
+   {
+    "file": "bg/silson-claim_3.jpg",
+    "title": "Heilen Happiness Calicut.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Heilen_Happiness_Calicut.jpg"
+   },
+   {
+    "file": "bg/silson-claim_4.jpg",
+    "title": "Heilen Happiness Kozhikode.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Heilen_Happiness_Kozhikode.jpg"
+   }
+  ],
+  "health-fee": [
+   {
+    "file": "bg/silson-claim_1.jpg",
+    "title": "Emergency Department in the Wagga Wagga Rural Referral Hospital (10).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Emergency_Department_in_the_Wagga_Wagga_Rural_Referral_Hospital_(10).jpg"
+   },
+   {
+    "file": "bg/silson-claim_2.jpg",
+    "title": "Emergency Department in the Wagga Wagga Rural Referral Hospital (5).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Emergency_Department_in_the_Wagga_Wagga_Rural_Referral_Hospital_(5).jpg"
+   },
+   {
+    "file": "bg/silson-claim_3.jpg",
+    "title": "Heilen Happiness Calicut.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Heilen_Happiness_Calicut.jpg"
+   },
+   {
+    "file": "bg/silson-claim_4.jpg",
+    "title": "Heilen Happiness Kozhikode.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Heilen_Happiness_Kozhikode.jpg"
+   }
+  ],
+  "cancel": [
+   {
+    "file": "bg/choose-advisor_1.jpg",
+    "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0047).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0047).jpg"
+   },
+   {
+    "file": "bg/choose-advisor_2.jpg",
+    "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0066).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0066).jpg"
+   },
+   {
+    "file": "bg/choose-advisor_3.jpg",
+    "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0068).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0068).jpg"
+   }
+  ],
+  "young": [
+   {
+    "file": "bg/choose-advisor_1.jpg",
+    "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0047).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0047).jpg"
+   },
+   {
+    "file": "bg/choose-advisor_2.jpg",
+    "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0066).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0066).jpg"
+   },
+   {
+    "file": "bg/choose-advisor_3.jpg",
+    "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0068).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0068).jpg"
+   }
+  ],
+  "fallback": [
+   {
+    "file": "bg/choose-advisor_1.jpg",
+    "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0047).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0047).jpg"
+   },
+   {
+    "file": "bg/choose-advisor_2.jpg",
+    "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0066).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0066).jpg"
+   },
+   {
+    "file": "bg/choose-advisor_3.jpg",
     "title": "Agriculture Secretary Vilsack at Nations Legislative Summit (20120307-OSEC-LSC-0068).jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Secretary_Vilsack_at_Nations_Legislative_Summit_(20120307-OSEC-LSC-0068).jpg"
    }
