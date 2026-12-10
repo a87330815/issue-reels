@@ -172,6 +172,18 @@ def main():
     if not index:
         print("한 장도 받지 못했습니다.")
         return 1
+
+    # 검색 결과가 부족한 주제도 빈 배경으로 남기지 않는다.
+    # 가장 가까운 상담·병원·생활 사진을 같은 출처 파일로 재사용한다.
+    consultation = index.get("choose-advisor") or index.get("pension") or next(iter(index.values()))
+    medical = index.get("silson-claim") or index.get("checkup") or consultation
+    for tid, _ in jobs:
+        if tid in index:
+            continue
+        pool = medical if tid in ("denied", "health-fee") else consultation
+        index[tid] = [dict(x) for x in pool]
+        print(f"[{tid}] 검색 결과 부족 → 관련 기본 사진 {len(pool)}장 자동 적용")
+
     json.dump({"updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
                "note": "주제별 자동 배경 사진입니다. 사진별 원문 링크와 이용조건을 게시 전에 확인하세요.",
                "items": index},
