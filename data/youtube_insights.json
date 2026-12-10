@@ -1,19 +1,37 @@
 {
-  "generated_at": "2026-12-09T01:21:17.135945+00:00",
+  "generated_at": "2026-12-10T05:49:46.469095+00:00",
   "channel": {
     "channel_id": "UCLtQFtfFE1KE7Ed5pVCbscQ",
     "title": "쫌봐봐",
-    "subscribers": 9,
-    "videos": 25,
-    "views": 11046
+    "subscribers": 10,
+    "videos": 27,
+    "views": 12329
   },
   "recent_videos": [
+    {
+      "video_id": "rztS9Uyolqc",
+      "title": "레버리지 ETF에 8조 몰린 이유, 손해 보는 개미들",
+      "published_at": "2026-12-09T15:45:55Z",
+      "privacy": "public",
+      "views": 751,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "eEe5nIysp1A",
+      "title": "미국 증시 23시간 열린다…한국 투자자가 놓치는 것",
+      "published_at": "2026-12-09T07:20:31Z",
+      "privacy": "public",
+      "views": 371,
+      "likes": 1,
+      "comments": 0
+    },
     {
       "video_id": "nnBKwiOTA3I",
       "title": "4조원 쥐고도 못 쓰는 펀드의 비극",
       "published_at": "2026-12-08T13:47:25Z",
       "privacy": "public",
-      "views": 178,
+      "views": 176,
       "likes": 0,
       "comments": 0
     },
@@ -22,7 +40,7 @@
       "title": "공제회 자금이 반토막 난 이유",
       "published_at": "2026-12-08T09:11:31Z",
       "privacy": "public",
-      "views": 10,
+      "views": 15,
       "likes": 0,
       "comments": 0
     },
@@ -31,7 +49,7 @@
       "title": "비트코인 반토막 났을 때 사람들이 한 실수",
       "published_at": "2026-12-06T11:00:01Z",
       "privacy": "public",
-      "views": 36,
+      "views": 39,
       "likes": 2,
       "comments": 0
     },
@@ -40,7 +58,7 @@
       "title": "AI 보안 주가 134% 폭등, 당신의 포트폴리오는 안전한가",
       "published_at": "2026-12-06T03:39:04Z",
       "privacy": "public",
-      "views": 562,
+      "views": 561,
       "likes": 5,
       "comments": 0
     },
@@ -103,7 +121,7 @@
       "title": "내년 상반기 성장주, 하반기 배당주로 갈아타야 하는 이유",
       "published_at": "2026-11-29T17:18:49Z",
       "privacy": "public",
-      "views": 1068,
+      "views": 1069,
       "likes": 3,
       "comments": 0
     },
