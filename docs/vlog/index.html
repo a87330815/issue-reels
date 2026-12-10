@@ -332,7 +332,8 @@ body.locked-out{overflow:hidden}
       <p class="note">보험 정보 콘텐츠는 아래를 확인한 뒤 올려 주세요.</p>
       <div id="cWarn"></div>
       <div id="cChecks"></div>
-      <button class="btn gold" id="cSave" disabled>저장하기</button>
+      <button class="btn gold" id="cSave" disabled>카드뉴스 사진 저장하기</button>
+      <p class="note" id="cSaveNote">카드뉴스를 만들면 저장 버튼이 열립니다. 휴대폰은 공유 화면에서 사진에 저장을 선택하세요.</p>
       <a id="cDl" class="hide"></a>
       <label class="f" for="cScript">카드별 읽을 대본 (빈 줄로 페이지 구분)</label>
       <textarea id="cScript"></textarea>
@@ -1318,7 +1319,9 @@ $("#cMake").addEventListener("click",async()=>{
   $("#cWarn").innerHTML=risky.length
     ? `<p class="note warn">${esc(risky.join(", "))} 관련 표현이 보입니다. 금융광고 규정에 걸릴 수 있으니 한 번 더 봐 주세요.</p>`:"";
   $("#cChecks").innerHTML=CCHECKS.map((c,i)=>`<label class="chk"><input type="checkbox" data-c="${i}"><span>${esc(c)}</span></label>`).join("");
-  $("#cSave").disabled=true;
+  $("#cSave").disabled=false;
+  $("#cSave").textContent=`카드뉴스 사진 ${list.length}장 저장하기`;
+  $("#cSaveNote").textContent="사진 파일이 준비됐습니다. 이 버튼을 눌러 휴대폰 사진 또는 다운로드 폴더에 저장하세요.";
   $("#cScript").value=[$("#cHook").value.trim()+"\n"+title+"\n"+$("#cSub").value.trim(),...body.map(c=>c.h.trim()+"\n"+c.b.trim()),sign+"\n보험은 상품이 아니라 분석입니다.\n"+promoText()+"\n"+contactText()].map(t=>t.trim().replace(/\n\s*\n/g,"\n")).join("\n\n");
   $("#cCap").value=[$("#cHook").value.trim(),title,$("#cSub").value.trim(),
     body.map((c,i)=>`${i+1}. ${c.h.trim()}\n   ${c.b.trim()}`).join("\n\n"),
@@ -1328,7 +1331,7 @@ $("#cMake").addEventListener("click",async()=>{
   $("#cCheckSec").classList.remove("hide");
   $("#cCheckSec").scrollIntoView({behavior:"smooth"});
 });
-$("#cChecks").addEventListener("change",()=>{$("#cSave").disabled=[...document.querySelectorAll("#cChecks input")].some(c=>!c.checked)});
+$("#cChecks").addEventListener("change",()=>{});
 $("#cSave").addEventListener("click",async()=>{
   if(!cardImgs.length)return;
   const d=new Date();const stamp=`${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}`;
