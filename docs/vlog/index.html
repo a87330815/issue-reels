@@ -230,6 +230,7 @@ body.locked-out{overflow:hidden}
     <p id="fmt" class="note"></p>
     <button class="btn gold" id="share" disabled>저장 / 인스타로 보내기</button>
     <a id="dl" class="hide"></a>
+    <button class="btn hide" id="instaOpen" style="margin-top:8px;background:#E1306C;color:#fff">인스타그램 열기</button>
     <label class="f" for="cap">게시 문구 (복사해서 붙여넣기)</label>
     <textarea id="cap"></textarea>
     <button class="btn ghost" id="copy">문구 복사</button>
@@ -312,11 +313,15 @@ body.locked-out{overflow:hidden}
     <section id="cVidSec" class="hide">
       <h2><i>＋</i>릴스 영상으로도 만들기</h2>
       <p class="step-note">배경음악 없이 카드별 대본을 읽고, 낭독이 끝나면 다음 장으로 자동 전환합니다.</p>
-      <label class="f" for="cTtsKey">일레븐랩스 API 키</label>
-      <input class="t" id="cTtsKey" type="password" autocomplete="off" spellcheck="false" placeholder="API 키 입력">
-      <p class="note">키는 저장하지 않고 일레븐랩스에만 전송합니다. 새로고침하면 다시 입력해야 합니다. 음성 생성 시 대본이 일레븐랩스로 전송되고 사용량이 차감됩니다.</p>
-      <label class="f" for="cVoice">일레븐랩스 음성 ID</label>
-      <input class="t" id="cVoice" value="Eoy5HdTKE6FvmPdFQzHN" autocomplete="off" spellcheck="false">
+      <label class="f" for="cVoiceSel">음성 선택</label>
+      <select id="cVoiceSel"><option value="">음성 설정을 불러오는 중…</option></select>
+      <details style="margin-top:8px"><summary class="note" style="cursor:pointer">직접 키·음성 ID 입력하기</summary>
+        <label class="f" for="cTtsKey">일레븐랩스 API 키</label>
+        <input class="t" id="cTtsKey" type="password" autocomplete="off" spellcheck="false" placeholder="비워 두면 기본 키 사용">
+        <label class="f" for="cVoice">일레븐랩스 음성 ID</label>
+        <input class="t" id="cVoice" autocomplete="off" spellcheck="false" placeholder="비워 두면 위 메뉴에서 선택한 음성 사용">
+      </details>
+      <p class="note">음성은 기본 설정(여자/남자)에서 고르거나, 직접 키와 음성 ID를 넣을 수 있습니다. 음성 생성 시 대본이 일레븐랩스로 전송됩니다.</p>
       <p class="note">아래 ‘카드별 읽을 대본’의 문단 하나가 카드 한 장입니다. 빈 줄로 구분해 주세요. 장면 길이는 실제 낭독 길이에 맞춰집니다.</p>
       <button class="btn" id="cVidMake" style="margin-top:12px">릴스 영상 만들기</button>
       <div class="bar hide" id="cVidProgBox"><b id="cVidProg"></b></div>
@@ -336,6 +341,7 @@ body.locked-out{overflow:hidden}
       <button class="btn gold" id="cSave" disabled>카드뉴스 사진 휴대폰에 저장</button>
       <p class="note" id="cSaveNote">카드뉴스를 만들면 저장 버튼이 열립니다. 휴대폰은 공유 화면에서 사진에 저장을 선택하세요.</p>
       <a id="cDl" class="hide"></a>
+      <button class="btn hide" id="cInstaOpen" style="margin-top:8px;background:#E1306C;color:#fff">인스타그램 열기</button>
       <label class="f" for="cScript">카드별 읽을 대본 (빈 줄로 페이지 구분)</label>
       <textarea id="cScript"></textarea>
       <button class="btn ghost" id="cScriptCopy">대본 복사</button>
@@ -753,9 +759,15 @@ $("#share").addEventListener("click",async()=>{
   const ext=outBlob.type.includes("mp4")?"mp4":"webm";
   const f=new File([outBlob],`vlog_${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}.${ext}`,{type:outBlob.type});
   try{await navigator.clipboard.writeText($("#cap").value)}catch(e){}
-  if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});return}catch(e){if(e.name==="AbortError")return}}
-  const a=$("#dl");a.href=URL.createObjectURL(f);a.download=f.name;a.click();
-  $("#status").textContent="저장했습니다. 갤러리(사진첩)에서 인스타그램 릴스로 올려 주세요. 게시 문구는 복사되어 있습니다.";
+  const a=$("#dl"),url=URL.createObjectURL(f);
+  a.href=url;a.download=f.name;a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),10000);
+  $("#status").textContent="릴스 영상을 휴대폰 다운로드 폴더에 저장했습니다. 게시 문구는 복사했습니다.";
+  $("#instaOpen").classList.remove("hide");
+});
+$("#instaOpen").addEventListener("click",()=>{
+  window.location.href="instagram://app";
+  setTimeout(()=>{window.open("https://www.instagram.com/","_blank")},1500);
 });
 $("#copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cap").value);$("#copy").textContent="복사했습니다"}catch(e){$("#cap").select()}});
 
@@ -1149,6 +1161,14 @@ document.addEventListener("keydown",e=>{
 
 /* ── 카드뉴스 → 릴스 영상 (배경음악 포함) ── */
 let cardCanvases=[],cVidBlob=null,cMaking=false,remakeT=0;
+let voiceCfg=null;
+fetch("voice.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
+  if(!d)return;voiceCfg=d;
+  const sel=$("#cVoiceSel");
+  if(!d.voices||!d.voices.length||!d.key){sel.innerHTML='<option value="">지점장님이 음성 설정을 아직 넣지 않았습니다</option>';return}
+  sel.innerHTML=d.voices.map((v,i)=>`<option value="${i}">${esc(v.label)}</option>`).join("")
+    +'<option value="">직접 입력</option>';
+}).catch(()=>{$("#cVoiceSel").innerHTML='<option value="">음성 설정 파일을 불러오지 못했습니다</option>'});
 /* 색·글씨체를 바꾸면 다시 만든다. 만드는 중이면 끝난 뒤에 한 번만. */
 function remake(){
   if(cardRecording)return;
@@ -1201,9 +1221,12 @@ $("#cVidMake").addEventListener("click",async()=>{
   const type=pickType(),status=$("#cVidStatus");
   if(!type){status.textContent="이 브라우저는 영상 저장을 지원하지 않습니다.";return}
   let key=$("#cTtsKey").value.trim();
-  const voice=$("#cVoice").value.trim();
-  if(!key){status.textContent="일레븐랩스 API 키를 입력해 주세요.";$("#cTtsKey").focus();return}
-  if(!/^[A-Za-z0-9_-]{10,100}$/.test(voice)){status.textContent="음성 ID를 확인해 주세요.";return}
+  let voice=$("#cVoice").value.trim();
+  const selIdx=$("#cVoiceSel").value;
+  if(!key&&voiceCfg&&voiceCfg.key)key=voiceCfg.key;
+  if(!voice&&selIdx!==""&&voiceCfg&&voiceCfg.voices[+selIdx])voice=voiceCfg.voices[+selIdx].id;
+  if(!key){status.textContent="일레븐랩스 API 키가 없습니다. 지점장님께 문의하시거나 직접 입력해 주세요.";return}
+  if(!/^[A-Za-z0-9_-]{10,100}$/.test(voice)){status.textContent="음성을 선택해 주세요.";return}
   const images=[...cardCanvases],scripts=$("#cScript").value.trim().split(/\n\s*\n/).map(t=>t.trim()).filter(Boolean);
   if(scripts.length!==images.length){status.textContent="빈 줄로 구분한 대본 문단을 카드 "+images.length+"장과 같은 개수로 작성해 주세요.";$("#cScript").focus();return}
   if(scripts.some(t=>t.length>4000)){status.textContent="한 카드의 대본은 4,000자 이내로 줄여 주세요.";return}
@@ -1277,7 +1300,8 @@ $("#cVidSave").addEventListener("click",async()=>{
   const a=$("#cDl"),url=URL.createObjectURL(f);
   a.href=url;a.download=f.name;a.click();
   setTimeout(()=>URL.revokeObjectURL(url),10000);
-  $("#cVidStatus").textContent="릴스 영상을 휴대폰 다운로드 폴더에 저장했습니다. 인스타그램 앱에서 직접 선택해 올려 주세요. 게시 문구는 복사했습니다.";
+  $("#cVidStatus").textContent="릴스 영상을 휴대폰 다운로드 폴더에 저장했습니다. 게시 문구는 복사했습니다.";
+  $("#cInstaOpen").classList.remove("hide");
 });
 
 const CCHECKS=["사실과 다른 내용이 없고, 확인할 수 있는 근거가 있다","특정 보험상품을 권하거나 상품명을 쓰지 않았다","보험료·환급률·수익률·보장금액 같은 수치를 단정해 쓰지 않았다","고객 개인정보나 내부 자료가 들어가지 않았다"];
@@ -1346,9 +1370,14 @@ $("#cSave").addEventListener("click",async()=>{
     await new Promise(r=>setTimeout(r,500));
   }
   $("#cStatus").textContent="카드뉴스 사진을 휴대폰 다운로드 폴더에 저장했습니다. 인스타그램에서 ‘여러 장 선택’으로 번호 순서대로 올려 주세요.";
+  $("#cInstaOpen").classList.remove("hide");
 });
 $("#cScriptCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cScript").value);$("#cScriptCopy").textContent="복사했습니다"}catch(e){$("#cScript").select()}});
 $("#cCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("#cCap").value);$("#cCopy").textContent="복사했습니다"}catch(e){$("#cCap").select()}});
+$("#cInstaOpen").addEventListener("click",()=>{
+  window.location.href="instagram://app";
+  setTimeout(()=>{window.open("https://www.instagram.com/","_blank")},1500);
+});
 cards=[cardDefault(),cardDefault(),cardDefault()];cDraw();
 themeDraw();fontDraw();
 $("#cFont").addEventListener("click",e=>{
@@ -1491,7 +1520,7 @@ function tab(name){
   document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.t===t));
   $("#lead").textContent=t==="vlog"
     ? "하루 일과 사진·영상 4~6개를 고르면 촬영 시각 순서로 정리하고 자막과 배경음악을 넣어 릴스를 만들어 드립니다."
-    : "고객이 자주 묻는 것 하나를 골라 쓰면 네이비·골드 디자인의 카드뉴스로 만들어 드립니다.";
+    : "고객이 자주 묻는 것 하나를 골라 쓰면 카드뉴스로 만들어 드립니다.";
   if(location.hash.slice(1)!==t)location.hash=t;
 }
 $("#tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)tab(b.dataset.t)});
