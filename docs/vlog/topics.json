@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-09 19:43",
+  "updated": "2026-12-10 10:40",
   "note": "소재를 고르는 용도입니다. 기사 제목과 문장을 그대로 옮겨 쓰지 않습니다.",
   "groups": [
     {
       "label": "보험",
       "items": [
         {
-          "title": "백내장 실손보험금 91% 급감…안과의사회, 통계 왜곡 우려",
+          "title": "7만원 수술이 1688만원, 비급여 로봇수술의 민낯",
           "query": "실손보험",
-          "link": "https://www.medipana.com/news/articleView.html?idxno=423817",
-          "date": "2026-12-09"
+          "link": "https://www.mhj21.com/news/articleView.html?idxno=255203",
+          "date": "2026-12-10"
         },
         {
-          "title": "[위클리 경제이슈] ‘평생 월급’ 연금으로 눈 돌리는 2030",
+          "title": "에이아이트릭스, 바이탈케어 고시 위반 논란에 반박···\"19종 실측 근거...",
           "query": "실손보험",
-          "link": "https://kookbang.dema.mil.kr/newsWeb/20261210/1/ATCE_CTGR_0020020007/view.do",
-          "date": "2026-12-09"
+          "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36850",
+          "date": "2026-12-10"
         },
         {
-          "title": "전통시장 떡집에서도 얼굴로 계산…토스·네이버페이, 얼굴결제 매장 어...",
+          "title": "동부제일병원, 실손보험 청구 전산화 ‘실손24’ 도입…환자 편의 강화",
           "query": "실손보험",
-          "link": "http://www.dailypop.kr/news/articleView.html?idxno=105536",
-          "date": "2026-12-09"
+          "link": "https://isplus.com/article/view/isp202612080155",
+          "date": "2026-12-10"
         },
         {
-          "title": "동구, 보호종료 청년 지원 '민·관 협력 체계' 강화",
+          "title": "간병급여 수가안 공개…간병보험 실손화 '속도'",
           "query": "실손보험",
-          "link": "https://view.asiae.co.kr/article/2026120916140318457",
-          "date": "2026-12-09"
+          "link": "http://www.fins.co.kr/news/articleView.html?idxno=110877",
+          "date": "2026-12-10"
         },
         {
-          "title": "플랜비보험, 11개 보험 상품군 설명을 개별 페이지로 이동",
+          "title": "IBM 출신 AI 전문가가 꿈꾸는 의료기관 네트워크",
           "query": "실손보험",
-          "link": "https://www.vegannews.co.kr/news/article.html?no=419130",
-          "date": "2026-12-09"
+          "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172349&ref=naverpc",
+          "date": "2026-12-10"
         },
         {
-          "title": "찾기 힘든 보험약관 바뀐다…가입한 특약만 담고 면책 조항은 붉은 글씨...",
-          "query": "실손보험",
-          "link": "http://www.dailypop.kr/news/articleView.html?idxno=105497",
-          "date": "2026-12-09"
+          "title": "공청회 임박…박상혁 “비금전신탁 수익증권 관련법 개정할 것”",
+          "query": "보험금 청구",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=02473126645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "date": "2026-12-10"
         },
         {
-          "title": "하나금융, 기금형 퇴직연금 TFT 출범…교보생명, 그룹 차원에서 AX본격 ...",
-          "query": "실손보험",
-          "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206815",
-          "date": "2026-12-09"
+          "title": "\"AI 눈으로 허위 서류 걸러내고 1127억원 사기 잡아냈다\"… 메리츠화재...",
+          "query": "보험금 청구",
+          "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133916",
+          "date": "2026-12-10"
         },
         {
-          "title": "동구, 자립준비청년 64명에 맞춤형 지원 강화",
-          "query": "실손보험",
-          "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772142",
-          "date": "2026-12-09"
+          "title": "메리츠화재, 1127억원대 백내장 보험사기 적발…기관·직원 모두 금감원...",
+          "query": "보험금 청구",
+          "link": "https://www.etnews.com/20261210000083",
+          "date": "2026-12-10"
         }
       ]
     },
@@ -59,105 +59,105 @@
       "label": "생활경제",
       "items": [
         {
-          "title": "세무사회, 서울 성북구 · 남양주시와 고향사랑기부 활성화 맞손",
+          "title": "자비스앤빌런즈, 연말정산 공제 항목 50여개 세분화",
           "query": "연말정산",
-          "link": "https://www.tfmedia.co.kr/news/article.html?no=209622",
-          "date": "2026-12-09"
+          "link": "http://www.beyondpost.co.kr/view.php?ud=20261210100528614646a9e4dd7f_30",
+          "date": "2026-12-10"
         },
         {
-          "title": "청주상공회의소 '2026년 연말정산 실무강좌' 개최",
+          "title": "세무사회, 성북구·남양주시와 고향사랑기부제 활성화 맞손",
           "query": "연말정산",
-          "link": "http://www.cctimes.kr/news/articleView.html?idxno=941576",
-          "date": "2026-12-09"
+          "link": "http://www.joseilbo.com/news/news_read.php?uid=581479&class=10&grp=",
+          "date": "2026-12-10"
         },
         {
-          "title": "연말정산 미리보기 절세 항목은?…혼인세액공제 부부 최대액 눈길",
+          "title": "[1인가구 필수템] 삼쩜삼, '2026 연말정산 미리보기'...예상 환급액→절...",
           "query": "연말정산",
-          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634631",
-          "date": "2026-12-09"
+          "link": "https://www.slist.kr/news/articleView.html?idxno=788645",
+          "date": "2026-12-10"
         },
         {
-          "title": "자녀장려금 언제 받나…반기 신청 가구 2027년 6월 정산",
+          "title": "삼쩜삼, 환급액 조회 넘어 연말 절세까지…‘2026 연말정산 미리보기’...",
           "query": "연말정산",
-          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634633",
-          "date": "2026-12-09"
+          "link": "https://www.venturesquare.net/1135557/",
+          "date": "2026-12-10"
         },
         {
-          "title": "전북형 지정기부사업 참여 열기 확산",
-          "query": "연말정산",
-          "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1059675",
-          "date": "2026-12-09"
+          "title": "중앙대 재단 부담금 53억, 학생 등록금으로 충당…동문들 집단행동",
+          "query": "건강보험료",
+          "link": "https://www.etnews.com/20261210000166",
+          "date": "2026-12-10"
         },
         {
-          "title": "세무사회, 고향사랑기부 전국 협력망 확대 총력",
-          "query": "연말정산",
-          "link": "https://www.taxtimes.co.kr/news/article.html?no=278176",
-          "date": "2026-12-09"
+          "title": "경기도, 대학생·청년 주거비 부담 덜어준다···2027년 기숙사 입사생...",
+          "query": "건강보험료",
+          "link": "https://www.kmaeil.com/news/articleView.html?idxno=661603",
+          "date": "2026-12-10"
         },
         {
-          "title": "게임으로 돌아보는 한 해, '플레이스테이션 연말정산' 공개",
-          "query": "연말정산",
-          "link": "https://www.inven.co.kr/webzine/news/?news=324383",
-          "date": "2026-12-09"
+          "title": "\"임금체불과 휴직은 다르다\"…중소병원 주의 필요",
+          "query": "건강보험료",
+          "link": "https://dailymedi.com/news/news_view.php?wr_id=943487",
+          "date": "2026-12-10"
         },
         {
-          "title": "당진시, 대한전선 본사서 고향사랑기부제 홍보…400만 원 모금",
-          "query": "연말정산",
-          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777190",
-          "date": "2026-12-09"
+          "title": "건강보험료 조정 신청 오늘(10일) 마감…하루 늦으면 한 달치 그대로",
+          "query": "건강보험료",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635039",
+          "date": "2026-12-10"
         }
       ]
     },
     {
-      "label": "설계사",
+      "label": "건강·의료",
       "items": [
         {
-          "title": "'보험왕' 조민아 \"위·간·난소서 이상 소견.. 추적관찰 위해 3개월 후 ...",
-          "query": "보험설계사",
-          "link": "https://www.tvreport.co.kr/star/article/1097425/",
-          "date": "2026-12-09"
+          "title": "딥노이드, 건강검진 오류도 AI로 잡는다…KMI 첫 공급계약",
+          "query": "건강검진",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892484",
+          "date": "2026-12-10"
         },
         {
-          "title": "GA업계, 금융당국 '수수료 지급한도 제한'에···법적 대응 검토",
-          "query": "보험설계사",
-          "link": "http://www.finomy.com/news/articleView.html?idxno=269432",
-          "date": "2026-12-09"
+          "title": "자궁경부암 조기발견ㆍ예방 위해서는 2년마다 정기검진 받아야",
+          "query": "건강검진",
+          "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630728",
+          "date": "2026-12-10"
         },
         {
-          "title": "이찬진 금감원장, 민생특사경 도입 추진…불법사금융 직접 수사 나선다",
-          "query": "보험설계사",
-          "link": "https://www.betanews.net/article/view/beta202612090123",
-          "date": "2026-12-09"
+          "title": "\"검진 오류 잡아내는 AI\"…딥노이드, KMI 첫 공급",
+          "query": "건강검진",
+          "link": "https://www.newsis.com/view/NISX20261210_0003903218",
+          "date": "2026-12-10"
         },
         {
-          "title": "조민아, 건강 적신호 고백… \"위·간·난소·신장 이상 소견\"",
-          "query": "보험설계사",
-          "link": "https://www.hankookilbo.com/news/article/A2026120916140005121?did=NA",
-          "date": "2026-12-09"
+          "title": "여자축구 국가대표 5명 중 1명, 대표팀 출전 보상금 못 받아",
+          "query": "건강검진",
+          "link": "https://www.etoday.co.kr/news/view/2659263",
+          "date": "2026-12-10"
         },
         {
-          "title": "[2027 보험사 자본③] 고객도 자본도 놓칠 수 없다...보험사의 딜레마",
-          "query": "보험설계사",
-          "link": "https://www.smarttoday.co.kr/ko-kr/articles/114459",
-          "date": "2026-12-09"
+          "title": "GS25, 점포당 최대 840만원 지원…내년 상생지원제도 발표",
+          "query": "건강검진",
+          "link": "https://www.cnbizm.com/news/articleView.html?idxno=324414",
+          "date": "2026-12-10"
         },
         {
-          "title": "금감원, 보이스피싱·보험사기·불법사금융 대응 역량 높인다",
-          "query": "보험설계사",
-          "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305886",
-          "date": "2026-12-09"
+          "title": "\"정신 안 차리냐\"…정형돈, 조혜련 덕에 연예인 병 고쳐 \"크게 한 방 맞...",
+          "query": "건강검진",
+          "link": "https://www.tenasia.co.kr/article/2026121011374",
+          "date": "2026-12-10"
         },
         {
-          "title": "경남도의회 경제환경위, 이태식 경남투자경제진흥원장 후보자 인사청문...",
-          "query": "보험 상담",
-          "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772209",
-          "date": "2026-12-09"
+          "title": "GS25, 가맹점당 최대 840만원 지원…'2027년 상생지원제도'로 동반성장 ...",
+          "query": "건강검진",
+          "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69247",
+          "date": "2026-12-10"
         },
         {
-          "title": "[생산적금융의 대전환⑤] 15조원 포용금융…고객의 재기와 성장 잇는 신...",
-          "query": "보험 상담",
-          "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408938",
-          "date": "2026-12-09"
+          "title": "영양제·진통제 복용 시 '약인성 간손상' 주의",
+          "query": "건강검진",
+          "link": "https://www.pharmnews.com/news/articleView.html?idxno=308816",
+          "date": "2026-12-10"
         }
       ]
     }
