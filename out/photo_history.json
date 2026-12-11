@@ -1166,5 +1166,53 @@
     "query": "portfolio diversification multiple investment categories pie chart",
     "url": "https://d2v80xjmx68n4w.cloudfront.net/members/portfolios/NH5Uc1780193325.jpg",
     "page": "https://d2v80xjmx68n4w.cloudfront.net/members/portfolios/NH5Uc1780193325.jpg"
+  },
+  {
+    "time": "2026-12-11T18:43:48Z",
+    "stem": "20261205_01_체크리스트",
+    "slot": "cover",
+    "query": "worried middle-aged man looking at bank statement papers",
+    "url": "https://images.unsplash.com/photo-1753955671270-57a5dd1295db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8d29ycmllZCUyMG1pZGRsZS1hZ2VkJTIwbWFuJTIwbG9va2luZyUyMGF0JTIwYmFuayUyMHN0YXRlbWVudCUyMHBhcGVyc3xlbnwxfDF8fHwxNzk3MDE0NjI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/man-looking-dejected-with-phone-and-papers-gb9qCyPKUm8"
+  },
+  {
+    "time": "2026-12-11T18:43:51Z",
+    "stem": "20261205_01_체크리스트",
+    "slot": "scene1",
+    "query": "retirement planning documents pension booklet on desk",
+    "url": "https://images.unsplash.com/photo-1783000043251-2a7966ef3fcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cmV0aXJlbWVudCUyMHBsYW5uaW5nJTIwZG9jdW1lbnRzJTIwcGVuc2lvbiUyMGJvb2tsZXQlMjBvbiUyMGRlc2t8ZW58MXwxfHx8MTc5NzAxNDYzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-red-swiss-certificate-of-competence-on-a-dark-desk-5WEBUqRXIak"
+  },
+  {
+    "time": "2026-12-11T18:43:54Z",
+    "stem": "20261205_01_체크리스트",
+    "slot": "scene2",
+    "query": "comparison checklist two options decision making",
+    "url": "https://www.reportworld.co.kr/data/preview_new/01636/data1636259_001_b.gif",
+    "page": "https://www.reportworld.co.kr/data/preview_new/01636/data1636259_001_b.gif"
+  },
+  {
+    "time": "2026-12-11T18:43:57Z",
+    "stem": "20261205_01_체크리스트",
+    "slot": "scene3",
+    "query": "tax calculation notebook calculator coins",
+    "url": "https://images.unsplash.com/photo-1772588627354-ca3617853217?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8dGF4JTIwY2FsY3VsYXRpb24lMjBub3RlYm9vayUyMGNhbGN1bGF0b3IlMjBjb2luc3xlbnwxfDF8fHwxNzk3MDE0NjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/tax-forms-with-calculator-and-pen-on-desk-S0II1AQa9GI"
+  },
+  {
+    "time": "2026-12-11T18:44:00Z",
+    "stem": "20261205_01_체크리스트",
+    "slot": "scene4",
+    "query": "smartphone banking app screen financial portal",
+    "url": "https://images.unsplash.com/photo-1764231467896-73f0ef4438aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8c21hcnRwaG9uZSUyMGJhbmtpbmclMjBhcHAlMjBzY3JlZW4lMjBmaW5hbmNpYWwlMjBwb3J0YWx8ZW58MXwxfHx8MTc5NzAxNDYzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hand-using-calculator-on-smartphone-over-money-SQMKCU7m0Lw"
+  },
+  {
+    "time": "2026-12-11T18:44:03Z",
+    "stem": "20261205_01_체크리스트",
+    "slot": "scene5",
+    "query": "senior man reviewing financial plan at home",
+    "url": "https://images.unsplash.com/photo-1698059087157-fca3b1a1bc75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8c2VuaW9yJTIwbWFuJTIwcmV2aWV3aW5nJTIwZmluYW5jaWFsJTIwcGxhbiUyMGF0JTIwaG9tZXxlbnwxfDF8fHwxNzk3MDE0NjQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-man-sitting-at-a-table-reading-a-book-prC7cY1_-sE"
   }
 ]
