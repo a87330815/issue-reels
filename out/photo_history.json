@@ -1118,5 +1118,53 @@
     "query": "investor thinking decision making notepad analysis",
     "url": "https://images.unsplash.com/photo-1665241908863-2ec64d96ead6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8aW52ZXN0b3IlMjB0aGlua2luZyUyMGRlY2lzaW9uJTIwbWFraW5nJTIwbm90ZXBhZCUyMGFuYWx5c2lzfGVufDF8MXx8fDE3OTY5MjMyOTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/a-hand-holding-a-pen-PklPEWU02xw"
+  },
+  {
+    "time": "2026-12-11T11:50:57Z",
+    "stem": "20261205_03_숫자훅",
+    "slot": "cover",
+    "query": "person shocked surprised looking at phone screen worried",
+    "url": "https://images.unsplash.com/photo-1728904570178-f8beeddc4f85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTB8fHBlcnNvbiUyMHNob2NrZWQlMjBzdXJwcmlzZWQlMjBsb29raW5nJTIwYXQlMjBwaG9uZSUyMHNjcmVlbiUyMHdvcnJpZWR8ZW58MXwxfHx8MTc5Njk4OTg1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-person-sitting-at-a-table-looking-at-a-cell-phone-ZAmU04OAlU4"
+  },
+  {
+    "time": "2026-12-11T11:50:59Z",
+    "stem": "20261205_03_숫자훅",
+    "slot": "scene1",
+    "query": "stock market chart green candlesticks rapid uptrend",
+    "url": "https://images.unsplash.com/photo-1690248217888-cba42740ae3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OHx8c3RvY2slMjBtYXJrZXQlMjBjaGFydCUyMGdyZWVuJTIwY2FuZGxlc3RpY2tzJTIwcmFwaWQlMjB1cHRyZW5kfGVufDF8MXx8fDE3OTY5ODk4NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-green-sign-that-has-the-letters-e-b-c-d-e-5EFuL7g2Zxc"
+  },
+  {
+    "time": "2026-12-11T11:51:03Z",
+    "stem": "20261205_03_숫자훅",
+    "slot": "scene2",
+    "query": "cybersecurity lock shield digital protection network",
+    "url": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/08/bm-card-1123435-3f6074b7.jpg",
+    "page": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/08/bm-card-1123435-3f6074b7.jpg"
+  },
+  {
+    "time": "2026-12-11T11:51:05Z",
+    "stem": "20261205_03_숫자훅",
+    "slot": "scene3",
+    "query": "financial report red numbers loss negative earnings",
+    "url": "https://images.unsplash.com/photo-1640458240527-6f27eabe8368?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8ZmluYW5jaWFsJTIwcmVwb3J0JTIwcmVkJTIwbnVtYmVycyUyMGxvc3MlMjBuZWdhdGl2ZSUyMGVhcm5pbmdzfGVufDF8MXx8fDE3OTY5ODk4NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-computer-screen-with-numbers-on-it-OKNJX7B-cbc"
+  },
+  {
+    "time": "2026-12-11T11:51:07Z",
+    "stem": "20261205_03_숫자훅",
+    "slot": "scene4",
+    "query": "checklist notepad pen business planning desk",
+    "url": "https://images.unsplash.com/photo-1762341111239-4e64fe997ae6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8Y2hlY2tsaXN0JTIwbm90ZXBhZCUyMHBlbiUyMGJ1c2luZXNzJTIwcGxhbm5pbmclMjBkZXNrfGVufDF8MXx8fDE3OTY5ODk4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/woman-writing-on-a-clipboard-at-a-desk-zGDpbxdYNo4"
+  },
+  {
+    "time": "2026-12-11T11:51:09Z",
+    "stem": "20261205_03_숫자훅",
+    "slot": "scene5",
+    "query": "portfolio diversification multiple investment categories pie chart",
+    "url": "https://d2v80xjmx68n4w.cloudfront.net/members/portfolios/NH5Uc1780193325.jpg",
+    "page": "https://d2v80xjmx68n4w.cloudfront.net/members/portfolios/NH5Uc1780193325.jpg"
   }
 ]
