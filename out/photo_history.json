@@ -1214,5 +1214,45 @@
     "query": "senior man reviewing financial plan at home",
     "url": "https://images.unsplash.com/photo-1698059087157-fca3b1a1bc75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8c2VuaW9yJTIwbWFuJTIwcmV2aWV3aW5nJTIwZmluYW5jaWFsJTIwcGxhbiUyMGF0JTIwaG9tZXxlbnwxfDF8fHwxNzk3MDE0NjQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/a-man-sitting-at-a-table-reading-a-book-prC7cY1_-sE"
+  },
+  {
+    "time": "2026-12-12T12:01:32Z",
+    "stem": "20261205_01_오해정정",
+    "slot": "cover",
+    "query": "worried middle aged man korean office desk documents",
+    "url": "https://images.unsplash.com/photo-1781364812613-ff74c44417ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8d29ycmllZCUyMG1pZGRsZSUyMGFnZWQlMjBtYW4lMjBrb3JlYW4lMjBvZmZpY2UlMjBkZXNrJTIwZG9jdW1lbnRzfGVufDF8MXx8fDE3OTcwNzY4OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/man-focused-on-work-at-his-office-desk-C5VMlp02KkM"
+  },
+  {
+    "time": "2026-12-12T12:01:36Z",
+    "stem": "20261205_01_오해정정",
+    "slot": "scene1",
+    "query": "korean government pension document guidebook 2026",
+    "url": "https://images.unsplash.com/photo-1762499802161-eed9f19af8fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8a29yZWFuJTIwZ292ZXJubWVudCUyMHBlbnNpb24lMjBkb2N1bWVudCUyMGd1aWRlYm9vayUyMDIwMjZ8ZW58MXwxfHx8MTc5NzA3Njg5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/people-walking-near-traditional-korean-building-G3vWBDCwLDE"
+  },
+  {
+    "time": "2026-12-12T12:01:39Z",
+    "stem": "20261205_01_오해정정",
+    "slot": "scene2",
+    "query": "investment growth chart arrows upward increasing",
+    "url": "https://images.unsplash.com/photo-1635850967683-17df1f33e749?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTF8fGludmVzdG1lbnQlMjBncm93dGglMjBjaGFydCUyMGFycm93cyUyMHVwd2FyZCUyMGluY3JlYXNpbmd8ZW58MXwxfHx8MTc5NzA3Njg5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/gold-arrow-above-white-arrows-klidkegqfoo"
+  },
+  {
+    "time": "2026-12-12T12:01:41Z",
+    "stem": "20261205_01_오해정정",
+    "slot": "scene3",
+    "query": "tax calculation percentage money korean won bills",
+    "url": "https://images.unsplash.com/photo-1711437757492-d32d660495db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8dGF4JTIwY2FsY3VsYXRpb24lMjBwZXJjZW50YWdlJTIwbW9uZXklMjBrb3JlYW4lMjB3b24lMjBiaWxsc3xlbnwxfDF8fHwxNzk3MDc2OTAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-red-calculator-sitting-on-top-of-a-pile-of-money-_YlnD940kZw"
+  },
+  {
+    "time": "2026-12-12T12:01:46Z",
+    "stem": "20261205_01_오해정정",
+    "slot": "scene5",
+    "query": "korean man calculator notebook planning financial future",
+    "url": "https://images.unsplash.com/photo-1616325629750-65545267f2d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8a29yZWFuJTIwbWFuJTIwY2FsY3VsYXRvciUyMG5vdGVib29rJTIwcGxhbm5pbmclMjBmaW5hbmNpYWwlMjBmdXR1cmV8ZW58MXwxfHx8MTc5NzA3NjkwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/man-in-white-crew-neck-t-shirt-holding-white-ipad-Y4fdsqJNUMA"
   }
 ]
