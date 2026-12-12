@@ -1,21 +1,5 @@
 [
   {
-    "time": "2026-11-29T17:14:25Z",
-    "stem": "20261129_02_숫자훅",
-    "slot": "cover",
-    "query": "calendar planning financial strategy seasonal change",
-    "url": "https://images.unsplash.com/photo-1529651737248-dad5e287768e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8Y2FsZW5kYXIlMjBwbGFubmluZyUyMGZpbmFuY2lhbCUyMHN0cmF0ZWd5JTIwc2Vhc29uYWwlMjBjaGFuZ2V8ZW58MXwxfHx8MTc5NTk3MjQ2NXww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/grey-and-black-pen-on-calendar-book-ebvCsRypmxM"
-  },
-  {
-    "time": "2026-11-29T17:14:26Z",
-    "stem": "20261129_02_숫자훅",
-    "slot": "scene1",
-    "query": "notebook calendar investment planning desk",
-    "url": "https://images.unsplash.com/photo-1529651737248-dad5e287768e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8bm90ZWJvb2slMjBjYWxlbmRhciUyMGludmVzdG1lbnQlMjBwbGFubmluZyUyMGRlc2t8ZW58MXwxfHx8MTc5NTk3MjQ2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/grey-and-black-pen-on-calendar-book-ebvCsRypmxM"
-  },
-  {
     "time": "2026-11-29T17:14:29Z",
     "stem": "20261129_02_숫자훅",
     "slot": "scene2",
@@ -1254,5 +1238,45 @@
     "query": "korean man calculator notebook planning financial future",
     "url": "https://images.unsplash.com/photo-1616325629750-65545267f2d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8a29yZWFuJTIwbWFuJTIwY2FsY3VsYXRvciUyMG5vdGVib29rJTIwcGxhbm5pbmclMjBmaW5hbmNpYWwlMjBmdXR1cmV8ZW58MXwxfHx8MTc5NzA3NjkwNXww&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/man-in-white-crew-neck-t-shirt-holding-white-ipad-Y4fdsqJNUMA"
+  },
+  {
+    "time": "2026-12-12T17:24:32Z",
+    "stem": "20261204_04_숫자훅",
+    "slot": "cover",
+    "query": "worried investor checking phone portfolio loss",
+    "url": "https://d2v80xjmx68n4w.cloudfront.net/gigs/nGpkR1554166142.jpg",
+    "page": "https://d2v80xjmx68n4w.cloudfront.net/gigs/nGpkR1554166142.jpg"
+  },
+  {
+    "time": "2026-12-12T17:24:34Z",
+    "stem": "20261204_04_숫자훅",
+    "slot": "scene1",
+    "query": "downward stock chart red decline desktop",
+    "url": "https://images.unsplash.com/photo-1642097817523-619e43483c20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OXx8ZG93bndhcmQlMjBzdG9jayUyMGNoYXJ0JTIwcmVkJTIwZGVjbGluZSUyMGRlc2t0b3B8ZW58MXwxfHx8MTc5NzA5NjI3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-desk-k3MiCzyOWQ8"
+  },
+  {
+    "time": "2026-12-12T17:24:36Z",
+    "stem": "20261204_04_숫자훅",
+    "slot": "scene2",
+    "query": "frozen trading screen candlestick chart stagnant",
+    "url": "https://images.unsplash.com/photo-1714846201700-35b42d937158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTF8fGZyb3plbiUyMHRyYWRpbmclMjBzY3JlZW4lMjBjYW5kbGVzdGljayUyMGNoYXJ0JTIwc3RhZ25hbnR8ZW58MXwxfHx8MTc5NzA5NjI3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-computer-screen-with-a-lot-of-data-on-it-ktmQBr5hNd8"
+  },
+  {
+    "time": "2026-12-12T17:24:41Z",
+    "stem": "20261204_04_숫자훅",
+    "slot": "scene4",
+    "query": "notebook pen financial planning checklist writing",
+    "url": "https://images.unsplash.com/photo-1780535393597-922070f9a9cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTF8fG5vdGVib29rJTIwcGVuJTIwZmluYW5jaWFsJTIwcGxhbm5pbmclMjBjaGVja2xpc3QlMjB3cml0aW5nfGVufDF8MXx8fDE3OTcwOTYyODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-white-notepad-and-gold-pen-on-a-purple-background-P81gvKJq2fk"
+  },
+  {
+    "time": "2026-12-12T17:24:43Z",
+    "stem": "20261204_04_숫자훅",
+    "slot": "scene5",
+    "query": "cash money korean won bills hand holding",
+    "url": "https://images.unsplash.com/photo-1671469905067-9b15f9335d23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OHx8Y2FzaCUyMG1vbmV5JTIwa29yZWFuJTIwd29uJTIwYmlsbHMlMjBoYW5kJTIwaG9sZGluZ3xlbnwxfDF8fHwxNzk3MDk2MjgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-person-holding-a-bunch-of-money-in-their-hand-Ii6SjRjof3o"
   }
 ]
