@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T07:20:21+00:00",
-  "avg_views": 347,
-  "avg_engagement_rate": 0.52,
+  "generated_at": "2026-12-13T05:46:38+00:00",
+  "avg_views": 350,
+  "avg_engagement_rate": 0.51,
   "best_hours_kst": [
     18,
-    21,
-    15
+    15,
+    21
   ],
   "top_captions": [
     "원현주 남편 불륜설 26일 만에 SNS 복귀  · 26일 만에 SNS 복",
@@ -15,25 +15,25 @@
   "follower_growth": {
     "available": true,
     "username": "jjombwabwa",
-    "start_followers": 1222,
-    "end_followers": 1214,
-    "net_followers": -8,
-    "growth_rate": -0.65,
+    "start_followers": 1224,
+    "end_followers": 1213,
+    "net_followers": -11,
+    "growth_rate": -0.9,
     "snapshot_count": 7
   },
   "best_categories": [
     {
       "name": "연예",
-      "count": 6,
-      "avg_views": 918,
+      "count": 5,
+      "avg_views": 1063,
       "save_rate": 0.0,
       "share_rate": 0.12
     },
     {
       "name": "재테크",
-      "count": 42,
-      "avg_views": 315,
-      "save_rate": 0.19,
+      "count": 44,
+      "avg_views": 313,
+      "save_rate": 0.2,
       "share_rate": 0.03
     },
     {
@@ -47,23 +47,23 @@
   "best_formats": [
     {
       "name": "숫자훅",
-      "count": 47,
-      "avg_views": 394,
-      "save_rate": 0.12,
+      "count": 46,
+      "avg_views": 399,
+      "save_rate": 0.13,
       "share_rate": 0.06
     },
     {
       "name": "오해정정",
-      "count": 2,
-      "avg_views": 270,
-      "save_rate": 0.4,
+      "count": 3,
+      "avg_views": 267,
+      "save_rate": 0.41,
       "share_rate": 0.0
     },
     {
       "name": "체크리스트",
       "count": 3,
-      "avg_views": 180,
-      "save_rate": 0.61,
+      "avg_views": 199,
+      "save_rate": 0.74,
       "share_rate": 0.0
     }
   ]
