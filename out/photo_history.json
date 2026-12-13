@@ -1,45 +1,5 @@
 [
   {
-    "time": "2026-11-30T03:49:10Z",
-    "stem": "20261130_01_비교분석",
-    "slot": "scene1",
-    "query": "korean government bonds fund application form",
-    "url": "https://images.unsplash.com/photo-1643134756961-e2f24abc2919?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8N3x8a29yZWFuJTIwZ292ZXJubWVudCUyMGJvbmRzJTIwZnVuZCUyMGFwcGxpY2F0aW9uJTIwZm9ybXxlbnwxfDF8fHwxNzk2MDEwNTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-picture-of-a-korean-currency-bill-TFIXbQAv6ag"
-  },
-  {
-    "time": "2026-11-30T03:49:11Z",
-    "stem": "20261130_01_비교분석",
-    "slot": "scene2",
-    "query": "interest rate comparison chart fixed deposit",
-    "url": "https://images.unsplash.com/photo-1617871772974-26b107fc4c88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8aW50ZXJlc3QlMjByYXRlJTIwY29tcGFyaXNvbiUyMGNoYXJ0JTIwZml4ZWQlMjBkZXBvc2l0fGVufDF8MXx8fDE3OTYwMTA1NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/white-printer-paper-with-green-line-pKHWFu0BqYU"
-  },
-  {
-    "time": "2026-11-30T03:49:12Z",
-    "stem": "20261130_01_비교분석",
-    "slot": "scene3",
-    "query": "fund value fluctuation graph rising falling",
-    "url": "https://images.unsplash.com/photo-1745270917331-787c80129680?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8ZnVuZCUyMHZhbHVlJTIwZmx1Y3R1YXRpb24lMjBncmFwaCUyMHJpc2luZyUyMGZhbGxpbmd8ZW58MXwxfHx8MTc5NjAxMDU1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/stock-market-graph-shows-fluctuating-trends-9rz5x8LGBb8"
-  },
-  {
-    "time": "2026-11-30T03:49:14Z",
-    "stem": "20261130_01_비교분석",
-    "slot": "scene4",
-    "query": "calendar timeline long term investment plan",
-    "url": "https://images.unsplash.com/photo-1649298173603-9c95aa950879?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8Y2FsZW5kYXIlMjB0aW1lbGluZSUyMGxvbmclMjB0ZXJtJTIwaW52ZXN0bWVudCUyMHBsYW58ZW58MXwxfHx8MTc5NjAxMDU1NHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-close-up-of-a-calendar-on-a-table-r1CDF8HXgJY"
-  },
-  {
-    "time": "2026-11-30T03:49:15Z",
-    "stem": "20261130_01_비교분석",
-    "slot": "scene5",
-    "query": "notebook checklist personal finance planning",
-    "url": "https://images.unsplash.com/photo-1763729625610-f356196f587a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8bm90ZWJvb2slMjBjaGVja2xpc3QlMjBwZXJzb25hbCUyMGZpbmFuY2UlMjBwbGFubmluZ3xlbnwxfDF8fHwxNzk2MDEwNTU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/hands-writing-in-notebook-near-laptop-and-phone-C9HUHreoPc0"
-  },
-  {
     "time": "2026-12-01T11:18:52Z",
     "stem": "20261201_03_숫자훅",
     "slot": "cover",
@@ -1278,5 +1238,45 @@
     "query": "diverse investment portfolio bonds stocks cash allocation",
     "url": "https://images.unsplash.com/photo-1579689252125-767b773f3f69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OXx8ZGl2ZXJzZSUyMGludmVzdG1lbnQlMjBwb3J0Zm9saW8lMjBib25kcyUyMHN0b2NrcyUyMGNhc2glMjBhbGxvY2F0aW9ufGVufDF8MXx8fDE3OTcxNTU0Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/white-printer-paper-with-black-text-69ppqHiG9Xo"
+  },
+  {
+    "time": "2026-12-13T16:44:04Z",
+    "stem": "20261204_01_오해정정",
+    "slot": "cover",
+    "query": "person looking at phone skeptical confused expression",
+    "url": "https://images.unsplash.com/photo-1733246548417-baf7a5e26769?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8cGVyc29uJTIwbG9va2luZyUyMGF0JTIwcGhvbmUlMjBza2VwdGljYWwlMjBjb25mdXNlZCUyMGV4cHJlc3Npb258ZW58MXwxfHx8MTc5NzE4MDI0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-man-sitting-at-a-table-holding-a-cell-phone-wrRXENb8_1o"
+  },
+  {
+    "time": "2026-12-13T16:44:07Z",
+    "stem": "20261204_01_오해정정",
+    "slot": "scene1",
+    "query": "lecture hall seminar business presentation crowd",
+    "url": "https://images.unsplash.com/photo-1794436252801-66591aa1414b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8bGVjdHVyZSUyMGhhbGwlMjBzZW1pbmFyJTIwYnVzaW5lc3MlMjBwcmVzZW50YXRpb24lMjBjcm93ZHxlbnwxfDF8fHwxNzk3MTgwMjQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/blue-chairs-in-church-hall-nAoORLSmGIk"
+  },
+  {
+    "time": "2026-12-13T16:44:10Z",
+    "stem": "20261204_01_오해정정",
+    "slot": "scene2",
+    "query": "mobile phone advertising banner social media",
+    "url": "https://images.unsplash.com/photo-1747572939162-2de74dcdf3f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8bW9iaWxlJTIwcGhvbmUlMjBhZHZlcnRpc2luZyUyMGJhbm5lciUyMHNvY2lhbCUyMG1lZGlhfGVufDF8MXx8fDE3OTcxODAyNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-phone-displays-a-social-media-profile-9VPIy0a-OxE"
+  },
+  {
+    "time": "2026-12-13T16:44:17Z",
+    "stem": "20261204_01_오해정정",
+    "slot": "scene3",
+    "query": "credit card payment korean won transaction",
+    "url": "https://images.unsplash.com/photo-1777113310068-48d0d9789baa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8Y3JlZGl0JTIwY2FyZCUyMHBheW1lbnQlMjBrb3JlYW58ZW58MXwxfHx8MTc5NzE4MDI1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hand-holding-a-blue-line-friends-sally-pop-card-H1Z2KcKioBA"
+  },
+  {
+    "time": "2026-12-13T16:44:25Z",
+    "stem": "20261204_01_오해정정",
+    "slot": "scene4",
+    "query": "korean won bills cash payment hands",
+    "url": "https://images.unsplash.com/photo-1579279263260-7034fd849799?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OXx8a29yZWFuJTIwd29uJTIwYmlsbHMlMjBjYXNofGVufDF8MXx8fDE3OTcxODAyNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/three-banknotes-mZK-aoaovBQ"
   }
 ]
