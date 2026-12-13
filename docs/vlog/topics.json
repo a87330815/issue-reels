@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-12 20:41",
+  "updated": "2026-12-13 18:25",
   "note": "소재를 고르는 용도입니다. 기사 제목과 문장을 그대로 옮겨 쓰지 않습니다.",
   "groups": [
     {
       "label": "보험",
       "items": [
         {
-          "title": "'더 서울의사포럼 출범'…관리급여·수가협상·지역의료 해법 모색",
+          "title": "진료비·평점보고 의사 선택…비만치료제는 비대면 불가",
           "query": "실손보험",
-          "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200547",
-          "date": "2026-12-12"
+          "link": "https://www.hankyung.com/article/2026121367491",
+          "date": "2026-12-13"
         },
         {
-          "title": "서울 의료의 미래 모색…'더 서울의사포럼' 출범",
+          "title": "하지정맥류 치료 2천만원…줄줄 새는 실손",
           "query": "실손보험",
-          "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018747",
-          "date": "2026-12-12"
+          "link": "https://www.mk.co.kr/article/12232989",
+          "date": "2026-12-13"
         },
         {
-          "title": "겨울철 코막힘·콧물 반복된다면 비염 원인부터 살펴야",
+          "title": "비대칭 인상 만드는 휜코, 외형과 호흡 기능 함께 살펴야",
           "query": "실손보험",
-          "link": "https://www.segye.com/newsView/20261212504679?OutUrl=naver",
-          "date": "2026-12-12"
+          "link": "https://www.thebigdata.co.kr/view.php?ud=20261211145649495337600e7ec7_23",
+          "date": "2026-12-13"
         },
         {
-          "title": "독감 치료비, 실손보험 외에 받을 수 있는 보험금은?",
+          "title": "“옛날 짜장은 좋지만, 옛날 이건 싫어”…月 20만원 육박 실손, 5세대에...",
           "query": "실손보험",
-          "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293682&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-          "date": "2026-12-12"
+          "link": "https://www.mk.co.kr/article/12232774",
+          "date": "2026-12-13"
         },
         {
-          "title": "생활비에 빠듯한 살림, 연말정산 공제 빠뜨리지 않으려면 [양극화 가계...",
+          "title": "[취재여담] 아픈 뒤 발견한 '보험료 미납'…되살렸다면 후속 치료는 보...",
           "query": "실손보험",
-          "link": "https://www.newsis.com/view/NISX20261211_0003905617",
-          "date": "2026-12-12"
+          "link": "https://biz.sbs.co.kr/article_hub/20000352255?division=NAVER",
+          "date": "2026-12-13"
         },
         {
-          "title": "실손 지급액 증가 불구 손보사 이익 '반등'…계리가정 변경 등 영향",
-          "query": "실손보험",
-          "link": "https://www.asiatime.co.kr/article/20261208500044",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "보험료 인상·보장 축소 내세워…연말 보험시장 ‘절판마케팅’ 한창",
-          "query": "실손보험",
-          "link": "https://www.kukinews.com/article/view/kuk202612110157?mtm_campaign=naver",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "美 건강보험 청구 5건 중 1건 지급 거부…이의신청 비율은 1% 미만",
+          "title": "'서프라이즈 미스터리 살롱' 이찬원, 4명의 목숨을 앗아간 와카야마 카...",
           "query": "보험금 청구",
-          "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631250",
-          "date": "2026-12-12"
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299938",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "수도계량기 동파에 아랫집 누수까지…집주인·세입자 중 누가 수리비 내...",
+          "query": "보험금 청구",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635851",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "유족에게까지 \"무죄 집회 와달라\"…28년째 결백 주장하는 일본 사형수 ...",
+          "query": "보험금 청구",
+          "link": "https://mhnse.com/news/articleView.html?idxno=1734881",
+          "date": "2026-12-13"
         }
       ]
     },
@@ -59,52 +59,52 @@
       "label": "생활경제",
       "items": [
         {
-          "title": "고려아연 온산제련소, ‘고향사랑 상생챌린지’ 동참",
+          "title": "동부창고서 올해를 추억하고 내년은 설렘으로",
           "query": "연말정산",
-          "link": "https://biz.heraldcorp.com/article/10967505?ref=naver",
-          "date": "2026-12-12"
+          "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117270",
+          "date": "2026-12-13"
         },
         {
-          "title": "\"1월에 하면 늦습니다\"···13월의 월급 키우는 12월의 절세 작전 [머니...",
+          "title": "2026년 연말정산 일괄제공, 회사는 1월 14일·근로자는 19일까지",
           "query": "연말정산",
-          "link": "https://www.fnnews.com/news/202612110825210988",
-          "date": "2026-12-12"
+          "link": "https://www.jemin.com/news/articleView.html?idxno=851661",
+          "date": "2026-12-13"
         },
         {
-          "title": "‘1박 2일’ 19년 차 김종민, 대학생 팀원에 초면부터 엄포…“용서하지...",
+          "title": "난방유 지원·고향사랑 캠페인…울산 기업, 연말 온정 나눔",
           "query": "연말정산",
-          "link": "https://www.wikitree.co.kr/articles/1182657",
-          "date": "2026-12-12"
+          "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071625",
+          "date": "2026-12-13"
         },
         {
-          "title": "1000만원 기부하면 세금 얼마나 줄어들까 [ECONO TAX]",
+          "title": "비트겟 EWY·SOXX 선물 15일 연말 정산…추정치 적용 땐 차액 미조정",
           "query": "연말정산",
-          "link": "https://economist.co.kr/article/view/ecn202612090022",
-          "date": "2026-12-12"
+          "link": "https://www.jemin.com/news/articleView.html?idxno=851654",
+          "date": "2026-12-13"
         },
         {
-          "title": "“남들 따라 IRP 900만원 넣었다간 손해”…연말정산 전 내 진짜 절세 한...",
+          "title": "구미상의, 세무·회계 담당자 200여 명에 연말정산 실무교육",
           "query": "연말정산",
-          "link": "https://www.sedaily.com/article/20125882?ref=naver",
-          "date": "2026-12-12"
+          "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094076",
+          "date": "2026-12-13"
         },
         {
-          "title": "연말정산 미리보기 18일 종료…카드 공제 기준은 총급여 25%",
+          "title": "고려아연 온산제련소, 울주군 고향사랑 상생챌린지 동참",
           "query": "연말정산",
-          "link": "https://www.vegannews.co.kr/news/article.html?no=420714",
-          "date": "2026-12-12"
+          "link": "https://www.viva100.com/article/20261213500552",
+          "date": "2026-12-13"
         },
         {
-          "title": "연말정산 월세 세액공제 챙기려면…임대차계약서·납부 내역 점검",
+          "title": "세금 돌려받고 한우·쌀까지…올해 지나기 전 확인하세요",
           "query": "연말정산",
-          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635176",
-          "date": "2026-12-12"
+          "link": "https://www.ajunews.com/view/20261213160326299",
+          "date": "2026-12-13"
         },
         {
-          "title": "연말정산 미리보기 마감…12월 카드 결제 전 '이것' 넘었는지부터 확인...",
+          "title": "연금저축·IRP 세액공제 900만원 채우면…총급여 5500만원 기준에 주목",
           "query": "연말정산",
-          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779930",
-          "date": "2026-12-12"
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635843",
+          "date": "2026-12-13"
         }
       ]
     },
@@ -112,52 +112,52 @@
       "label": "건강·의료",
       "items": [
         {
-          "title": "뇌 소혈관질환, 혈압·혈당 함께 관리하세요 [김태정의 진료실은 오늘도...",
+          "title": "\"행정통합 후 대규모 투자, 실질적 경제효과 이어져야\"",
           "query": "건강검진",
-          "link": "https://www.segye.com/newsView/20261208520021?OutUrl=naver",
-          "date": "2026-12-12"
+          "link": "http://www.jndn.com/article.php?aid=1797152680444885029",
+          "date": "2026-12-13"
         },
         {
-          "title": "[기자수첩] 건보공단에 수사권부터 주겠다는 국회…풀리지 않은 수사의...",
+          "title": "언어발달지연 늘고 사회성 떨어지는 어린이들",
           "query": "건강검진",
-          "link": "https://www.ppss.kr/news/articleView.html?idxno=326289",
-          "date": "2026-12-12"
+          "link": "https://www.hankyung.com/article/2026121368201",
+          "date": "2026-12-13"
         },
         {
-          "title": "출산 후 산모 5명 중 1명 우울증 경험…산후 의료서비스 개선 필요",
+          "title": "폐배터리로 이차전지 소재 만드는 새빗켐, 김천시 '내고장 TOP기업' 선정",
           "query": "건강검진",
-          "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631272",
-          "date": "2026-12-12"
+          "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094098",
+          "date": "2026-12-13"
         },
         {
-          "title": "위기 청소년 홀로 두지 않는다…의성군, 생명안전망 강화",
+          "title": "국세청, 건강검진 지원비 '비과세' 기준 세운다",
           "query": "건강검진",
-          "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093997",
-          "date": "2026-12-12"
+          "link": "https://www.mk.co.kr/article/12233049",
+          "date": "2026-12-13"
         },
         {
-          "title": "일본 선진 의료 벤치마킹… 좋은병원들, 한일 교류 17년 이어",
+          "title": "합천군 대양면 12월 이장회의 개최",
           "query": "건강검진",
-          "link": "https://view.asiae.co.kr/article/2026121209290919124",
-          "date": "2026-12-12"
+          "link": "http://www.gndomin.com/news/articleView.html?idxno=500689",
+          "date": "2026-12-13"
         },
         {
-          "title": "가슴 두근거림 대수롭지 않게 넘겼다간…뇌졸중·급사 부르는 '부정맥'",
+          "title": "짝수년도 출생자 서두르세요…12월 31일 마감되는 무료 검진",
           "query": "건강검진",
-          "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81244",
-          "date": "2026-12-12"
+          "link": "https://www.ajunews.com/view/20261213153452287",
+          "date": "2026-12-13"
         },
         {
-          "title": "건보공단, 감사원 콘테스트 우수기관 표창·한국감사인대회 기관 대상 ...",
+          "title": "충북 사회복지시설 종사자 처우개선에 533억 투입",
           "query": "건강검진",
-          "link": "https://www.cstimes.com/news/articleView.html?idxno=731697",
-          "date": "2026-12-12"
+          "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117256",
+          "date": "2026-12-13"
         },
         {
-          "title": "'나 혼자 산다' 이주승 모친, 밤비 입양-죽은 어미 곁 지켜",
+          "title": "국가암검진 31일까지…치매안심센터 무료 선별검사·치료비 월 최대 3만...",
           "query": "건강검진",
-          "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96833",
-          "date": "2026-12-12"
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635850",
+          "date": "2026-12-13"
         }
       ]
     }
