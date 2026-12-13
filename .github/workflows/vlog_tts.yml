@@ -1,0 +1,41 @@
+name: "Vlog TTS 음성 생성"
+on:
+  push:
+    paths: ["docs/vlog/library.json"]
+  workflow_dispatch:
+
+concurrency:
+  group: vlog-tts
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate TTS audio
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+          ELEVENLABS_VOICE_FEMALE: ${{ secrets.ELEVENLABS_VOICE_FEMALE }}
+          ELEVENLABS_VOICE_MALE: ${{ secrets.ELEVENLABS_VOICE_MALE }}
+        run: python vlog/tts_gen.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/vlog/tts/
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: update TTS audio files"
+            git push
+          fi
