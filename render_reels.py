@@ -237,10 +237,26 @@ def post_process_voice(src, dst, voice=DEFAULT_VOICE, preset=None):
     )
 
 
-def _synth_elevenlabs(text, path):
+def _el_voice_id(female=False):
+    """성별에 맞는 ElevenLabs Voice ID.
+
+    시크릿 ELEVENLABS_VOICE_ID_MALE / ELEVENLABS_VOICE_ID_FEMALE 를 쓴다.
+    해당 성별 ID가 없으면 예전 단일 시크릿 ELEVENLABS_VOICE_ID 로,
+    그것도 없으면 반대 성별 ID로 내려간다. 셋 다 없으면 빈 문자열.
+    """
+    male = os.environ.get("ELEVENLABS_VOICE_ID_MALE", "").strip()
+    fem = os.environ.get("ELEVENLABS_VOICE_ID_FEMALE", "").strip()
+    legacy = os.environ.get("ELEVENLABS_VOICE_ID", "").strip()
+    first = fem if female else male
+    other = male if female else fem
+    return first or legacy or other
+
+
+def _synth_elevenlabs(text, path, voice_id=None):
     """ElevenLabs API로 음성 생성. 성공 True / 실패 False."""
     api_key = os.environ.get("ELEVENLABS_API_KEY", "")
-    voice_id = os.environ.get("ELEVENLABS_VOICE_ID", "")
+    if voice_id is None:
+        voice_id = _el_voice_id()
     if not api_key or not voice_id:
         return False
     try:
@@ -280,12 +296,15 @@ def _check_elevenlabs():
     if _el_available is not None:
         return _el_available
     api_key = os.environ.get("ELEVENLABS_API_KEY", "")
-    voice_id = os.environ.get("ELEVENLABS_VOICE_ID", "")
+    voice_id = _el_voice_id(False) or _el_voice_id(True)
     if api_key and voice_id:
         try:
             from elevenlabs.client import ElevenLabs  # noqa: F401
             _el_available = True
-            print("[TTS] ElevenLabs 엔진 사용")
+            has_m = bool(os.environ.get("ELEVENLABS_VOICE_ID_MALE", "").strip())
+            has_f = bool(os.environ.get("ELEVENLABS_VOICE_ID_FEMALE", "").strip())
+            print(f"[TTS] ElevenLabs 엔진 사용 (남성 ID {'O' if has_m else 'X'}"
+                  f" / 여성 ID {'O' if has_f else 'X'})")
             return True
         except ImportError:
             print("[TTS] elevenlabs 패키지 미설치 → edge-tts 폴백")
@@ -342,7 +361,9 @@ async def generate_tts(texts, voice, out_dir, style=True, rate=DEFAULT_RATE,
         el_ok = False
         if use_el:
             # ElevenLabs 원음의 음높이는 유지하고 재생 속도만 살짝 올린다.
-            el_ok = _synth_elevenlabs(text, mp3)
+            # 프리셋의 음성이 여성(SunHi)이면 여성 Voice ID, 아니면 남성.
+            el_female = cur_voice in FEMALE_VOICES
+            el_ok = _synth_elevenlabs(text, mp3, _el_voice_id(el_female))
             if el_ok:
                 speed = float(os.environ.get("ELEVENLABS_SPEED", "1.08"))
                 if abs(speed - 1.0) > 0.001:
@@ -357,7 +378,8 @@ async def generate_tts(texts, voice, out_dir, style=True, rate=DEFAULT_RATE,
                         os.replace(fast_mp3, mp3)
                     except Exception as e:
                         print(f"  [경고] ElevenLabs 속도 조정 실패: {e}")
-                tag = f" [EL]" if not cur else f" [EL·{cur}]"
+                g = "여" if el_female else "남"
+                tag = f" [EL{g}]" if not cur else f" [EL{g}·{cur}]"
             else:
                 print(f"  [폴백] ElevenLabs 실패 → edge-tts 시도")
 
