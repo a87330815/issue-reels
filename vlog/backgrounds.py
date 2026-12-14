@@ -19,7 +19,7 @@ backgrounds.py — 카드뉴스 배경 사진을 주제·장별로 미리 받아
   - 장마다 따로 검색, 후보의 제목·태그가 검색어와 얼마나 맞는지 점수로 골라 씀
   - 표지는 핵심 단어가 반드시 맞아야 하고 점수 기준도 더 높다
   - 다른 주제 사진은 절대 빌려 쓰지 않는다(없으면 같은 주제의 다른 장 사진, 그것도 없으면 색 바탕)
-  - 대체 사진은 Openverse(상업 이용 가능 라이선스만) → Commons 순, 429 는 잠깐 쉬었다 재시도
+  - 대체 사진은 Openverse(상업 이용 가능 라이선스만), 사람 나온 사진 제외. Commons 는 사용 중지
 
 팀장용 페이지는 정적 페이지라 브라우저에서 네이버 API를 부를 수 없다(비밀 키가 드러나고
 CORS 에 막힘). 그래서 사진을 미리 받아 docs/vlog/bg/ 에 같은 출처로 둔다.
@@ -60,6 +60,13 @@ DROP_EN = re.compile(r"\b(army|navy|naval|military|soldiers?|war|usns|uss|ship|s
                      r"operating|blood|corpse|dead|injur\w*|wreck\w*|crash\w*|burn\w*|protest\w*|"
                      r"maps?|diagram|chart|screenshot|icon|clipart|illustration|drawing|painting|"
                      r"poster|logo|museum|statue|vintage|antique|1[89]\d\d)\b", re.I)
+# 2026-12-14 지점장님: "외국인 사진이 말도 안 된다." 외국 무료 사진에서는 사람이 나온 사진을 아예 쓰지 않는다.
+# (사람이 나오는 장면은 네이버 이미지 검색이 켜졌을 때 한국 사진으로만 쓴다)
+PEOPLE_EN = re.compile(r"\b(man|men|woman|women|people|person|persons|portrait|couple|family|families|"
+                       r"girl|boy|child|children|kids?|baby|senior|elderly|doctor|nurse|patient|worker|"
+                       r"business ?man|businesswoman|student|team|crowd|speaker|conference|meeting|"
+                       r"lady|gentleman|guy|selfie|face|smil\w*|hands?|mr|mrs|ms|dr|prof\w*|"
+                       r"president|minister|ceo|staff|employee|volunteer|wedding|bride|groom)\b", re.I)
 
 
 def dropped(title):
@@ -90,11 +97,11 @@ def ok_size(w, h):
 
 def get(url, **kw):
     """429(요청 과다)는 잠깐 쉬었다 다시 시도한다."""
-    for i in range(4):
-        r = requests.get(url, timeout=30, **kw)
+    for i in range(3):
+        r = requests.get(url, timeout=20, **kw)
         if r.status_code != 429:
             return r
-        time.sleep(3 * (i + 1))
+        time.sleep(5 * (i + 1))
     return r
 
 
@@ -130,7 +137,7 @@ def search_openverse(q, n=40):
     for it in r.json().get("results", []):
         title = it.get("title") or ""
         tags = " ".join(t.get("name", "") for t in (it.get("tags") or []))
-        if dropped(title) or not it.get("url"):
+        if dropped(title) or PEOPLE_EN.search(f"{title} {tags}") or not it.get("url"):
             continue
         if not ok_size(int(it.get("width") or 0), int(it.get("height") or 0)):
             continue
@@ -163,6 +170,8 @@ def search_commons(q, n=40):
             continue
         cats = (meta.get("Categories") or {}).get("value", "")
         desc = re.sub(r"<.*?>", "", (meta.get("ImageDescription") or {}).get("value", ""))
+        if PEOPLE_EN.search(f"{title} {cats} {desc[:300]}"):
+            continue
         out.append({
             "url": info.get("thumburl") or info.get("url"), "title": title,
             "page": info.get("descriptionurl") or ("https://commons.wikimedia.org/wiki/" +
@@ -215,6 +224,7 @@ class Finder:
     def __init__(self, cid, csec):
         self.cid, self.csec = cid, csec
         self.naver_ok = bool(cid and csec)
+        self.ov_fail = 0          # Openverse 연속 실패 수. 3번이면 이번 실행에서는 그만 부른다
 
     def candidates(self, slot, cover):
         """네이버(한국어) → Openverse(영어) → Commons(영어) 순으로, 맞는 후보가 나오면 멈춘다."""
@@ -222,8 +232,10 @@ class Finder:
         if self.naver_ok:
             tries.append(("네이버", lambda: rank(search_naver(slot["q"], self.cid, self.csec),
                                                 slot["q"], cover, loose=True)))
-        tries.append(("Openverse", lambda: rank(search_openverse(slot["en"]), slot["en"], cover)))
-        tries.append(("Wikimedia Commons", lambda: rank(search_commons(slot["en"]), slot["en"], cover)))
+        if self.ov_fail < 3:
+            tries.append(("Openverse", lambda: rank(search_openverse(slot["en"]), slot["en"], cover)))
+        # Wikimedia Commons 는 2026-12-14 부터 쓰지 않는다: 제목·설명만으로는 사람(외국인)이 나온
+        # 사진을 거를 수 없어 '말도 안 되는 사진'이 나왔다. search_commons 는 참고용으로만 남겨 둔다.
         for name, fn in tries:
             try:
                 got = fn()
@@ -231,7 +243,11 @@ class Finder:
                 print(f"    {name} 검색 실패: {e}")
                 if name == "네이버" and "401" in str(e):
                     self.naver_ok = False     # 꺼져 있으면 이번 실행에서는 다시 부르지 않는다
+                if name == "Openverse":
+                    self.ov_fail += 1
                 continue
+            if name == "Openverse":
+                self.ov_fail = 0
             if got:
                 return name, got
             time.sleep(1)
@@ -253,7 +269,8 @@ def main():
         print("NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 이 없어 무료 사진으로만 찾습니다.")
     lib = json.load(open(LIB, encoding="utf-8"))
     jobs = [(t["id"], topic_slots(t)) for t in lib["topics"]]
-    jobs.append(("fallback", topic_slots(lib["fallback"])))
+    # 준비된 주제에 안 맞는 뉴스(fallback)는 사진 없이 색 바탕으로 둔다.
+    # 어떤 뉴스든 같은 사진이 깔려 "계속 비슷한 사진만 나온다"는 지적을 받았다(2026-12-14).
     os.makedirs(OUT, exist_ok=True)
     finder = Finder(cid, csec)
     index, keep = {}, {"index.json"}
@@ -286,7 +303,7 @@ def main():
             if saved:
                 got.append(saved)
                 keep.add(f"{tid}_{n}.jpg")
-            time.sleep(1)
+            time.sleep(3)             # Openverse 무료 한도(분당 요청 수)를 넘지 않게
         if got:
             index[tid] = got
         else:
