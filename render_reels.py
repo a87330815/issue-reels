@@ -237,15 +237,24 @@ def post_process_voice(src, dst, voice=DEFAULT_VOICE, preset=None):
     )
 
 
+# 2026-12-14 지점장님이 정해 주신 쫌봐봐 기본 목소리.
+# Voice ID는 비밀값이 아니라서 코드에 둔다. 시크릿
+# ELEVENLABS_VOICE_ID_MALE / _FEMALE 을 넣으면 그 값이 우선한다.
+EL_VOICE_MALE = "iWLjl1zCuqXRkW6494ve"
+EL_VOICE_FEMALE = "Eoy5HdTKE6FvmPdFQzHN"
+
+
 def _el_voice_id(female=False):
     """성별에 맞는 ElevenLabs Voice ID.
 
-    시크릿 ELEVENLABS_VOICE_ID_MALE / ELEVENLABS_VOICE_ID_FEMALE 를 쓴다.
-    해당 성별 ID가 없으면 예전 단일 시크릿 ELEVENLABS_VOICE_ID 로,
-    그것도 없으면 반대 성별 ID로 내려간다. 셋 다 없으면 빈 문자열.
+    시크릿 ELEVENLABS_VOICE_ID_MALE / _FEMALE → 위 기본값 순으로 쓴다.
+    기본값을 비우면 예전 단일 시크릿 ELEVENLABS_VOICE_ID, 그다음 반대
+    성별 ID로 내려간다.
     """
-    male = os.environ.get("ELEVENLABS_VOICE_ID_MALE", "").strip()
-    fem = os.environ.get("ELEVENLABS_VOICE_ID_FEMALE", "").strip()
+    male = (os.environ.get("ELEVENLABS_VOICE_ID_MALE", "").strip()
+            or EL_VOICE_MALE)
+    fem = (os.environ.get("ELEVENLABS_VOICE_ID_FEMALE", "").strip()
+           or EL_VOICE_FEMALE)
     legacy = os.environ.get("ELEVENLABS_VOICE_ID", "").strip()
     first = fem if female else male
     other = male if female else fem
@@ -301,10 +310,8 @@ def _check_elevenlabs():
         try:
             from elevenlabs.client import ElevenLabs  # noqa: F401
             _el_available = True
-            has_m = bool(os.environ.get("ELEVENLABS_VOICE_ID_MALE", "").strip())
-            has_f = bool(os.environ.get("ELEVENLABS_VOICE_ID_FEMALE", "").strip())
-            print(f"[TTS] ElevenLabs 엔진 사용 (남성 ID {'O' if has_m else 'X'}"
-                  f" / 여성 ID {'O' if has_f else 'X'})")
+            print(f"[TTS] ElevenLabs 엔진 사용 (남성 {_el_voice_id(False)}"
+                  f" / 여성 {_el_voice_id(True)})")
             return True
         except ImportError:
             print("[TTS] elevenlabs 패키지 미설치 → edge-tts 폴백")
