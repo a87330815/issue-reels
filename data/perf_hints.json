@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-13T05:46:38+00:00",
-  "avg_views": 350,
-  "avg_engagement_rate": 0.51,
+  "generated_at": "2026-12-14T05:27:04+00:00",
+  "avg_views": 143,
+  "avg_engagement_rate": 1.57,
   "best_hours_kst": [
     18,
-    15,
-    21
+    1,
+    11
   ],
   "top_captions": [
     "원현주 남편 불륜설 26일 만에 SNS 복귀  · 26일 만에 SNS 복",
-    "비트코인 반토막 났을 때 사람들이 한 실수  · 급등할 때 사고 급락할 ",
-    "AI 버블 꺼지니 구리값 16% 추락…당신의 포트폴리오는?  · AI 투"
+    "200조 자산가가 맥도날드에서 3달러 아침식사한 이유  · 200조 자산",
+    "증시 폭락할 때 정부가 쓰는 비상카드  · 증안펀드란 증권시장안정펀드 ·"
   ],
   "follower_growth": {
     "available": true,
     "username": "jjombwabwa",
-    "start_followers": 1224,
-    "end_followers": 1213,
+    "start_followers": 1223,
+    "end_followers": 1212,
     "net_followers": -11,
     "growth_rate": -0.9,
     "snapshot_count": 7
@@ -30,40 +30,40 @@
       "share_rate": 0.12
     },
     {
-      "name": "재테크",
-      "count": 44,
-      "avg_views": 313,
-      "save_rate": 0.2,
-      "share_rate": 0.03
-    },
-    {
       "name": "경제상식",
       "count": 1,
       "avg_views": 301,
+      "save_rate": 0,
+      "share_rate": 0
+    },
+    {
+      "name": "국내 정치",
+      "count": 1,
+      "avg_views": 148,
       "save_rate": 0.0,
       "share_rate": 0.0
     }
   ],
   "best_formats": [
     {
+      "name": "돈습관",
+      "count": 1,
+      "avg_views": 161,
+      "save_rate": 0,
+      "share_rate": 0
+    },
+    {
       "name": "숫자훅",
-      "count": 46,
-      "avg_views": 399,
-      "save_rate": 0.13,
-      "share_rate": 0.06
+      "count": 47,
+      "avg_views": 159,
+      "save_rate": 0.36,
+      "share_rate": 0.1
     },
     {
-      "name": "오해정정",
-      "count": 3,
-      "avg_views": 267,
-      "save_rate": 0.41,
-      "share_rate": 0.0
-    },
-    {
-      "name": "체크리스트",
-      "count": 3,
-      "avg_views": 199,
-      "save_rate": 0.74,
+      "name": "미분류",
+      "count": 1,
+      "avg_views": 145,
+      "save_rate": 0.0,
       "share_rate": 0.0
     }
   ]
