@@ -319,13 +319,15 @@ body.locked-out{overflow:hidden}
         <option value="Eoy5HdTKE6FvmPdFQzHN">기본 남자 음성</option>
         <option value="custom">음성 ID 직접 입력</option>
       </select>
-      <details style="margin-top:8px"><summary class="note" style="cursor:pointer">직접 키·음성 ID 입력하기</summary>
-        <label class="f" for="cTtsKey">일레븐랩스 API 키</label>
-        <input class="t" id="cTtsKey" type="password" autocomplete="off" spellcheck="false" placeholder="한 번 넣으면 이 기기에 기억됩니다">
-        <label class="f" for="cVoice">일레븐랩스 음성 ID</label>
-        <input class="t" id="cVoice" autocomplete="off" spellcheck="false" placeholder="비워 두면 위 메뉴에서 선택한 음성 사용">
+      <details id="cVoiceSetup" style="margin-top:8px"><summary class="note" style="cursor:pointer">운영자 음성 설정 · 직접 입력</summary>
+        <label class="f" for="cTtsKey">일레븐랩스 API 키 (이 기기에 최초 1회)</label>
+        <input class="t" id="cTtsKey" type="password" autocomplete="off" spellcheck="false" placeholder="입력하면 별표로 가려져 이 기기에 기억됩니다">
+        <div id="cCustomVoiceBox" class="hide">
+          <label class="f" for="cVoice">일레븐랩스 음성 ID</label>
+          <input class="t" id="cVoice" autocomplete="off" spellcheck="false" placeholder="직접 입력을 선택한 경우에만 입력">
+        </div>
       </details>
-      <p class="note">음성은 기본 설정(여자/남자)에서 고르거나, 직접 키와 음성 ID를 넣을 수 있습니다. 음성 생성 시 대본이 일레븐랩스로 전송됩니다.</p>
+      <p class="note">운영자가 이 기기에 API 키를 한 번 등록하면 이후에는 기본 여자·남자 음성만 골라 사용하면 됩니다. ‘음성 ID 직접 입력’을 고른 경우에만 음성 ID 칸이 나타납니다.</p>
       <p class="note">아래 ‘카드별 읽을 대본’의 문단 하나가 카드 한 장입니다. 빈 줄로 구분해 주세요. 장면 길이는 실제 낭독 길이에 맞춰집니다.</p>
       <button class="btn" id="cVidMake" style="margin-top:12px">릴스 영상 만들기</button>
       <div class="bar hide" id="cVidProgBox"><b id="cVidProg"></b></div>
@@ -1200,18 +1202,20 @@ function voiceMenu(voices){
   const wanted=saved||current;
   if(wanted&&[...sel.options].some(o=>o.value===wanted))sel.value=wanted;
   else sel.value=voices[0]&&voices[0].id||"custom";
-  $("#cVoice").closest("details").open=sel.value==="custom";
+  $("#cCustomVoiceBox").classList.toggle("hide",sel.value!=="custom");
+  $("#cVoiceSetup").open=sel.value==="custom";
 }
 voiceMenu(DEFAULT_VOICES);
 fetch("voice.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   const voices=d&&Array.isArray(d.voices)?d.voices.filter(v=>v&&v.id):DEFAULT_VOICES;
   voiceCfg={key:d&&d.key||"",voices};
   voiceMenu(voices);
-  if(!voiceCfg.key&&!$("#cTtsKey").value)$("#cTtsKey").closest("details").open=true;
+  /* 기본 음성에서는 설정칸을 자동으로 펼치지 않는다. 키가 없을 때만 제작 버튼에서 운영자에게 알린다. */
 }).catch(()=>{voiceCfg={key:"",voices:DEFAULT_VOICES};voiceMenu(DEFAULT_VOICES)});
 $("#cVoiceSel").addEventListener("change",e=>{
   try{localStorage.setItem(TTS_VOICE,e.target.value)}catch(err){}
-  $("#cVoice").closest("details").open=e.target.value==="custom";
+  $("#cCustomVoiceBox").classList.toggle("hide",e.target.value!=="custom");
+  $("#cVoiceSetup").open=e.target.value==="custom";
 });
 $("#cTtsKey").addEventListener("change",e=>{
   try{const v=e.target.value.trim();v?localStorage.setItem(TTS_KEY,v):localStorage.removeItem(TTS_KEY)}catch(err){}
@@ -1271,10 +1275,10 @@ $("#cVidMake").addEventListener("click",async()=>{
   const voiceMode=$("#cVoiceSel").value;
   const voice=voiceMode==="custom"?$("#cVoice").value.trim():voiceMode;
   if(!key&&voiceCfg&&voiceCfg.key)key=voiceCfg.key;
-  if(!key){status.textContent="일레븐랩스 API 키를 ‘직접 키·음성 ID 입력하기’에 넣어 주세요.";$("#cTtsKey").closest("details").open=true;$("#cTtsKey").focus();return}
+  if(!key){status.textContent="이 기기에 운영자 API 키가 아직 등록되지 않았습니다. 운영자가 최초 한 번만 입력해 주세요.";$("#cVoiceSetup").open=true;$("#cTtsKey").focus();return}
   if(!/^[A-Za-z0-9_-]{10,100}$/.test(voice)){
     status.textContent=voiceMode==="custom"?"직접 사용할 음성 ID를 입력해 주세요.":"기본 음성을 다시 선택해 주세요.";
-    if(voiceMode==="custom"){$("#cVoice").closest("details").open=true;$("#cVoice").focus()}
+    if(voiceMode==="custom"){$("#cVoiceSetup").open=true;$("#cCustomVoiceBox").classList.remove("hide");$("#cVoice").focus()}
     return;
   }
   const images=[...cardCanvases],scripts=$("#cScript").value.trim().split(/\n\s*\n/).map(t=>t.trim()).filter(Boolean);
