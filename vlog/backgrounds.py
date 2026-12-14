@@ -54,7 +54,15 @@ MIN_PX = 700
 DROP = re.compile(r"(사망|사고현장|시신|혈흔|로고|logo|배너|banner|광고|이벤트|포스터|"
                   r"카드뉴스|인포그래픽|도표|그래프|캡처|캡쳐|썸네일|일러스트|아이콘|"
                   r"보험사|삼성|한화|교보|DB|현대해상|KB|메리츠|롯데|흥국|동양|라이나|AIA|"
-                  r"연예|배우|가수|아이돌|선수|대통령|의원|장관)", re.I)
+                  r"연예|배우|가수|아이돌|선수|대통령|의원|장관|"
+                  # 2026-12-14 실제 수집 결과에서 나온 잡음: 쇼핑 상품, 그림·글씨 이미지, 게임, 정치·행사
+                  r"크몽|벡터|vector|freepik|스톡|stock|unsplash|pixabay|pexels|게티|getty|셔터스톡|"
+                  r"OGQ|템플릿|엑셀|PPT|양식|서식|만화|웹툰|캐릭터|이모티콘|굿즈|"
+                  r"게임|인벤|엽기|격투기|모델링|3D|AI로|"
+                  r"세트|무료배송|판매|구매|스토어|쿠팡|11번가|G마켓|옥션|최저가|정품|사이즈|색상|"
+                  r"\d+\s*[Pp]\b|\d+\s*ml|제거제|용품|케이스|수납|거치|"
+                  r"위원회|국회|기자회견|훈련|시장|군수|구청장|도지사|청장|총재|회장|대표이사|"
+                  r"사형|살인|범죄|경찰|검찰|재판|무죄)", re.I)
 # 무료 사진(영어 제목)용 — 외국 군·의료선, 수술·사고, 그림·지도 같은 엉뚱한 것. 단어 단위로만 막는다.
 DROP_EN = re.compile(r"\b(army|navy|naval|military|soldiers?|war|usns|uss|ship|surgery|surgical|"
                      r"operating|blood|corpse|dead|injur\w*|wreck\w*|crash\w*|burn\w*|protest\w*|"
@@ -209,6 +217,24 @@ def cover_crop(im):
     return im.crop((l, t, l + W, t + H))
 
 
+def looks_like_photo(im):
+    """흰 바탕 상품 사진·문서·글씨 안내 이미지·일러스트를 거른다(2026-12-14 실제 결과로 기준을 잡음).
+    흰 픽셀이 30% 넘으면 상품·문서, 색이 몇 가지뿐이면 그림·도표로 본다."""
+    sm = im.convert("RGB").resize((64, 80))
+    px = list(sm.getdata())
+    white = sum(1 for p in px if min(p) > 225) / len(px)
+    if white > 0.30:
+        return False, f"흰 바탕 {white:.0%}"
+    buckets = {}
+    for p in px:
+        k = (p[0] // 32, p[1] // 32, p[2] // 32)
+        buckets[k] = buckets.get(k, 0) + 1
+    top = sum(sorted(buckets.values(), reverse=True)[:6]) / len(px)
+    if top > 0.85:
+        return False, f"단색 위주 {top:.0%}"
+    return True, ""
+
+
 def fetch(c):
     r = get(c["url"], headers={"User-Agent": UA})
     r.raise_for_status()
@@ -217,6 +243,9 @@ def fetch(c):
     im = Image.open(io.BytesIO(r.content))
     if min(im.size) < MIN_PX:
         raise ValueError("low res")
+    ok, why = looks_like_photo(im)
+    if not ok:
+        raise ValueError(why)
     return cover_crop(im)
 
 
@@ -254,6 +283,39 @@ class Finder:
         return None, []
 
 
+CAND = os.path.join(ROOT, "docs", "vlog", "bg_cand")
+PINNED = os.path.join(OUT, "pinned.json")
+
+
+def dump_candidates(jobs, finder, per=10):
+    """사람이 고를 수 있게 장마다 후보를 작은 사진으로 받아 둔다(docs/vlog/bg_cand/).
+    고른 것은 docs/vlog/bg/pinned.json 에 {"items": {주제id: {"1": {url,title,page}}}} 로 적는다."""
+    import shutil
+    shutil.rmtree(CAND, ignore_errors=True)
+    os.makedirs(CAND)
+    meta = {}
+    for tid, slots in jobs:
+        for n, slot in enumerate(slots, 1):
+            src, cands = finder.candidates(slot, False)   # 사람이 고르니 넓게
+            k = 0
+            for c in cands[:30]:
+                if k >= per:
+                    break
+                try:
+                    im = fetch(c)
+                except Exception:
+                    continue
+                k += 1
+                name = f"{tid}_{n}_{k}.jpg"
+                im.resize((240, 300)).save(os.path.join(CAND, name), "JPEG", quality=70)
+                meta[name] = {"url": c["url"], "title": c["title"], "page": c["page"], "source": src}
+            print(f"[{tid}] {n}번 '{slot['q']}' 후보 {k}장")
+            time.sleep(1)
+    json.dump(meta, open(os.path.join(CAND, "cand.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    return 0
+
+
 def topic_slots(t):
     bg = list(t.get("bg") or [])
     q = t.get("bgq") or t.get("name") or ""
@@ -275,14 +337,24 @@ def main():
     # 어떤 뉴스든 같은 사진이 깔려 "계속 비슷한 사진만 나온다"는 지적을 받았다(2026-12-14).
     os.makedirs(OUT, exist_ok=True)
     finder = Finder(cid, csec)
-    index, keep = {}, {"index.json"}
+    if os.environ.get("CAND", "").lower() in ("1", "true"):
+        return dump_candidates(jobs, finder)
+    pinned = {}
+    if os.path.exists(PINNED):
+        pinned = json.load(open(PINNED, encoding="utf-8")).get("items", {})
+    index, keep = {}, {"index.json", "pinned.json"}
     for tid, slots in jobs:
         got, used = [], set()
         for n, slot in enumerate(slots, 1):
             cover = n == 1
-            src, cands = finder.candidates(slot, cover)
+            pin = (pinned.get(tid) or {}).get(str(n))
+            if pin:
+                # 사람이 직접 보고 고른 사진. 검색하지 않고 그 사진을 쓴다.
+                src, cands = "고정", [dict(pin, page=pin.get("page") or pin["url"])]
+            else:
+                src, cands = finder.candidates(slot, cover)
             saved = None
-            for c in cands[:8]:
+            for c in cands[:12]:
                 if c["url"] in used:
                     continue
                 name = f"{tid}_{n}.jpg"
@@ -302,6 +374,10 @@ def main():
             mark = "표지" if cover else f"{n - 1}번 카드"
             print(f"[{tid}] {mark} '{slot['q']}' / '{slot['en']}' → "
                   + (f"{src}: {saved['title'][:60]}" if saved else "맞는 사진 없음"))
+            if not saved and pin and os.path.exists(os.path.join(OUT, f"{tid}_{n}.jpg")):
+                # 고정 사진 주소가 잠깐 안 열리면 지난번 받아 둔 파일을 그대로 둔다
+                saved = {"slot": n, "file": f"bg/{tid}_{n}.jpg", "q": slot["q"], "source": "고정",
+                         "title": pin.get("title", ""), "page": pin.get("page") or pin["url"]}
             if saved:
                 got.append(saved)
                 keep.add(f"{tid}_{n}.jpg")
