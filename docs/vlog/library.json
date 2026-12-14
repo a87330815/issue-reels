@@ -1,5 +1,5 @@
 {
-  "note": "고객에게 보여 드리는 카드뉴스 초안입니다. 설계사 모집이 아니라 고객 유치가 목적입니다. 기사 문장을 옮기지 않았고, 보험료·환급률·수익률·보장금액 같은 수치와 상품명은 넣지 않았습니다. match 는 뉴스 제목에 맞춰 보는 정규식입니다. hook 은 표지 맨 위에 크게 들어가는 첫 장 훅 문구입니다(겁주는 표현·수치는 넣지 않습니다). bgq 는 배경 사진을 찾을 네이버 이미지 검색어입니다.",
+  "note": "고객에게 보여 드리는 카드뉴스 초안입니다. 설계사 모집이 아니라 고객 유치가 목적입니다. 기사 문장을 옮기지 않았고, 보험료·환급률·수익률·보장금액 같은 수치와 상품명은 넣지 않았습니다. match 는 뉴스 제목에 맞춰 보는 정규식입니다. hook 은 표지 맨 위에 크게 들어가는 첫 장 훅 문구입니다(겁주는 표현·수치는 넣지 않습니다). bgq 는 주제 전체의 배경 사진 검색어입니다. bg 는 장별 배경 사진 검색어 5개입니다(1번=표지, 2~5번=내용 카드, 마지막 장은 사진 없음). q 는 네이버용 한국어, en 은 무료 사진 대체 검색용 영어입니다. 표지(1번)는 주제와 가장 정확히 맞는 장면으로 씁니다.",
   "updated": "2026-12-09",
   "topics": [
     {
@@ -9,6 +9,7 @@
       "match": "실손|청구 간소화|보험금 청구|실비",
       "hook": "영수증만 받아 오셨나요?",
       "bgq": "병원 접수 창구",
+      "bg": [{"q": "병원 진료비 영수증", "en": "medical bill receipt hospital"}, {"q": "병원 원무과 접수 창구", "en": "hospital reception desk"}, {"q": "스마트폰 서류 사진 촬영", "en": "smartphone photographing document"}, {"q": "병원 입원실 병상", "en": "hospital ward bed"}, {"q": "보험 상담 대화", "en": "consultation meeting table"}],
       "title": "실손 청구, 병원에서 이것만 받아 오세요",
       "sub": "순서만 알면 혼자서도 됩니다",
       "cards": [
@@ -27,6 +28,7 @@
       "match": "연말정산|소득공제|세액공제|홈택스",
       "hook": "12월 지나면 늦습니다",
       "bgq": "책상 위 계산기 서류",
+      "bg": [{"q": "연말정산 계산기 서류", "en": "tax calculator documents"}, {"q": "노트북 서류 정리 책상", "en": "laptop paperwork desk"}, {"q": "보험 서류 파일", "en": "insurance documents folder"}, {"q": "12월 달력", "en": "december calendar"}, {"q": "영수증 모음 정리", "en": "receipts pile"}],
       "title": "연말정산, 12월에 해야 끝이 다릅니다",
       "sub": "지금 할 수 있는 것부터",
       "cards": [
@@ -45,6 +47,7 @@
       "match": "연금|노후|퇴직연금|국민연금|은퇴",
       "hook": "노후 준비, 한 군데만 보셨죠?",
       "bgq": "노부부 산책 공원",
+      "bg": [{"q": "노부부 공원 산책", "en": "elderly couple walking park"}, {"q": "노후 은퇴 저축", "en": "retirement savings coins"}, {"q": "직장인 사무실 동료", "en": "office workers desk"}, {"q": "저금통 동전 저축", "en": "piggy bank coins"}, {"q": "노부부 대화 계획", "en": "senior couple talking"}],
       "title": "노후 준비, 셋으로 나눠서 보세요",
       "sub": "한 군데만 보면 꼭 빈 데가 생깁니다",
       "cards": [
@@ -63,6 +66,7 @@
       "match": "보험 점검|리모델링|보장 분석|보험 정리",
       "hook": "하나라도 해당되면 꼭 보세요",
       "bgq": "가족 거실 소파",
+      "bg": [{"q": "가족 보험 서류 점검", "en": "family reviewing documents"}, {"q": "신혼부부 아기", "en": "parents newborn baby"}, {"q": "이사 박스 새집", "en": "moving boxes new home"}, {"q": "의사 환자 진료 상담", "en": "doctor patient consultation"}, {"q": "가계부 고지서 계산", "en": "household budget bills calculator"}],
       "title": "이 네 가지 중 하나라도 있으면 점검하세요",
       "sub": "보험은 한 번 들고 끝이 아닙니다",
       "cards": [
@@ -81,6 +85,7 @@
       "match": "보험금|지급 거절|부지급|분쟁|면책",
       "hook": "보험금, 이것 때문에 막힙니다",
       "bgq": "서류 검토 책상",
+      "bg": [{"q": "보험금 청구서 작성", "en": "insurance claim form"}, {"q": "병원 문진표 작성", "en": "patient filling form"}, {"q": "달력 기다리는 기간", "en": "calendar waiting clock"}, {"q": "계약서 약관 돋보기", "en": "contract magnifying glass"}, {"q": "서류 검토 상담", "en": "reviewing documents consultation"}],
       "title": "보험금이 막히는 건 대개 이 세 가지입니다",
       "sub": "가입할 때 한 번만 챙기면 됩니다",
       "cards": [
@@ -99,6 +104,7 @@
       "match": "자동차보험|车|사고 접수|할증|과실",
       "hook": "사고 나면 제일 먼저 뭐 하세요?",
       "bgq": "도로 위 자동차 운전",
+      "bg": [{"q": "자동차 접촉사고 차량", "en": "car accident fender bender"}, {"q": "도로 갓길 안전 삼각대", "en": "roadside warning triangle"}, {"q": "차량 파손 사진 촬영", "en": "photographing car damage"}, {"q": "운전자 전화 통화", "en": "driver phone call car"}, {"q": "자동차 블랙박스", "en": "dashcam car"}],
       "title": "사고 났을 때 순서, 외워 두세요",
       "sub": "당황하면 순서를 놓칩니다",
       "cards": [
@@ -117,6 +123,7 @@
       "match": "건강보험료|지역가입자|피부양자|보험료 인상",
       "hook": "퇴사하고 고지서 보고 놀라셨죠?",
       "bgq": "우편물 고지서 책상",
+      "bg": [{"q": "건강보험료 고지서 우편", "en": "bill envelope mail"}, {"q": "직장인 사무실 책상", "en": "office worker desk"}, {"q": "퇴사 짐 박스", "en": "office box leaving job"}, {"q": "계산기 가계부", "en": "calculator household budget"}, {"q": "가족 거실 대화", "en": "family living room"}],
       "title": "건강보험료, 왜 갑자기 올랐을까요",
       "sub": "직장에서 나오면 기준이 바뀝니다",
       "cards": [
@@ -135,6 +142,7 @@
       "match": "해지|해약|중도인출|보험료 부담|감액",
       "hook": "해지 버튼, 아직 누르지 마세요",
       "bgq": "스마트폰 손 클로즈업",
+      "bg": [{"q": "스마트폰 버튼 누르는 손가락", "en": "finger touching smartphone screen"}, {"q": "서류 보며 고민하는 사람", "en": "worried person paperwork"}, {"q": "저울 균형", "en": "balance scale"}, {"q": "일시정지 버튼", "en": "pause button"}, {"q": "서류 파일 정리", "en": "organizing files folders"}],
       "title": "해지하기 전에 이것부터 보세요",
       "sub": "줄이는 방법이 여러 가지 있습니다",
       "cards": [
@@ -153,6 +161,7 @@
       "match": "설계사|상담|GA|보험 영업|가입 권유",
       "hook": "상담받기 전에 이것만 보세요",
       "bgq": "카페 상담 대화",
+      "bg": [{"q": "보험 상담 고객 대화", "en": "financial advisor client meeting"}, {"q": "서류 함께 보는 상담", "en": "reviewing documents together"}, {"q": "카페 대화", "en": "conversation cafe"}, {"q": "커피 차분한 대화", "en": "coffee meeting"}, {"q": "스마트폰 통화 미소", "en": "phone call smiling"}],
       "title": "이렇게 말하는 사람과 상담하세요",
       "sub": "좋은 상담에는 공통점이 있습니다",
       "cards": [
@@ -171,6 +180,7 @@
       "match": "사회초년생|첫 보험|2030|신입|취업",
       "hook": "첫 보험, 겁먹지 마세요",
       "bgq": "사회초년생 출근길",
+      "bg": [{"q": "사회초년생 출근길", "en": "young office worker commute"}, {"q": "병원 접수", "en": "clinic reception"}, {"q": "저축 동전 유리병", "en": "saving money jar coins"}, {"q": "계단 오르기", "en": "stairs climbing"}, {"q": "부모님 자녀 대화", "en": "parents adult child talking"}],
       "title": "첫 보험, 크게 들 필요 없습니다",
       "sub": "처음엔 작게 시작해도 됩니다",
       "cards": [
@@ -187,6 +197,7 @@
     "badge": "보험 정보",
     "hook": "이 이야기, 나와도 상관있습니다",
     "bgq": "따뜻한 카페 창가",
+    "bg": [{"q": "신문 뉴스 읽기", "en": "reading newspaper"}, {"q": "스마트폰 뉴스 보기", "en": "smartphone news reading"}, {"q": "창가 생각하는 사람", "en": "thinking person window"}, {"q": "체크리스트 메모", "en": "checklist notebook"}, {"q": "상담 대화", "en": "consultation conversation"}],
     "title": "요즘 이 이야기, 짚어 봅니다",
     "sub": "고객분들이 자주 물으시는 내용입니다",
     "cards": [
