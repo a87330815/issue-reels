@@ -33,6 +33,7 @@ render.py가 소비하는 대본 JSON 3편을 생성한다.
 """
 import argparse
 import hashlib
+import glob
 import json
 import os
 import random
@@ -300,6 +301,7 @@ def trends_to_angles(trend_items):
             "data": {
                 "source": "google_trends",
                 "category": category,
+                "url": item.get("url", ""),
             },
         })
     return angles
@@ -1043,8 +1045,8 @@ def _call_openai(api_key, prompt, model=None, system=None):
         "https://api.openai.com/v1/chat/completions",
         headers={"Authorization": f"Bearer {api_key}",
                  "content-type": "application/json"},
-        json={"model": model or os.environ.get("LLM_MODEL", "gpt-4o-mini"),
-              "max_tokens": 1024,
+        json={"model": model or os.environ.get("LLM_MODEL", "").strip() or "gpt-4o-mini",
+              "max_tokens": 2048,
               "response_format": {"type": "json_object"},
               "messages": [{"role": "system", "content": system or LLM_SYSTEM},
                            {"role": "user", "content": prompt}]},
@@ -1415,7 +1417,7 @@ def _build_trend_prompt(angle):
 7. meta 안에 "keywords" 배열(자연어 검색 키워드 3~5개)을 넣으세요. "#" 없이 순수 자연어로."""
 
 
-def llm_generate(angle, api_key, provider="anthropic"):
+def llm_generate(angle, api_key, provider="anthropic", model=None):
     """LLM으로 대본을 생성한다. provider는 anthropic | openai."""
     import requests as req
 
@@ -1424,7 +1426,7 @@ def llm_generate(angle, api_key, provider="anthropic"):
     is_tips = bool(angle.get("tip_topic"))
 
     first_item = angle.get("items", [{}])[0] if angle.get("items") else {}
-    source_url = first_item.get("url", "") if isinstance(first_item, dict) else ""
+    source_url = (first_item.get("url", "") if isinstance(first_item, dict) else "") or angle.get("data", {}).get("url", "")
     if is_fun:
         prompt = _build_fun_prompt(angle)
     elif is_tips:
@@ -1475,9 +1477,9 @@ def llm_generate(angle, api_key, provider="anthropic"):
 
     system = TIPS_LLM_SYSTEM if is_tips else (FUN_LLM_SYSTEM if is_fun else LLM_SYSTEM)
     if provider == "openai":
-        text = _call_openai(api_key, prompt, system=system)
+        text = _call_openai(api_key, prompt, model=model, system=system)
     else:
-        text = _call_anthropic(api_key, prompt, system=system)
+        text = _call_anthropic(api_key, prompt, model=model, system=system)
 
     # JSON 추출 (코드블록 감싸져 있을 수도 있음)
     if text.startswith("```"):
@@ -1555,6 +1557,174 @@ def llm_generate(angle, api_key, provider="anthropic"):
 #  메인
 # ═══════════════════════════════════════════════════════════
 
+
+def provider_candidates():
+    """Preferred provider first; model names do not cross providers."""
+    primary, _ = llm_provider()
+    defaults = {"anthropic": "claude-haiku-4-5", "openai": "gpt-4o-mini"}
+    for provider in [primary] + [p for p in defaults if p != primary]:
+        if provider not in defaults:
+            continue
+        prefix = "ANTHROPIC" if provider == "anthropic" else "OPENAI"
+        key = os.environ.get(prefix + "_API_KEY", "").strip()
+        if not key:
+            continue
+        model = os.environ.get(prefix + "_MODEL", "").strip()
+        legacy = os.environ.get("LLM_MODEL", "").strip()
+        if not model and provider == primary and legacy:
+            if (provider == "anthropic") == legacy.startswith("claude"):
+                model = legacy
+        yield provider, key, model or defaults[provider]
+
+
+def validate_candidate(script):
+    if not isinstance(script, dict):
+        return "empty result"
+    meta = script.get("meta") or {}
+    if meta.get("category", "") not in ALLOWED_CATEGORIES:
+        return "category"
+    scenes = script.get("scenes") or []
+    cover = script.get("cover") or {}
+    lines = cover.get("lines") or []
+    if len(scenes) != 5 or not lines or validate_cover(lines) is not True:
+        return "cover or scene count"
+    if any(not sc.get("narration") or not sc.get("subtitle") for sc in scenes):
+        return "empty scene"
+    queries = [cover.get("photo_query")] + [sc.get("photo_query") for sc in scenes]
+    normalized = [re.sub(r"[^a-z]+", " ", str(q or "").lower()).strip() for q in queries]
+    if not all(normalized) or len(set(normalized)) != 6:
+        return "missing or duplicate photo query"
+    joined = " ".join([script.get("title", "")] + lines +
+                      [sc.get("narration", "") + " " + sc.get("subtitle", "") for sc in scenes])
+    if any(word in joined for word in BLOCKED_KEYWORDS):
+        return "blocked topic"
+    if re.search(r"\d", joined) and not meta.get("source_url"):
+        return "numeric claim without source URL"
+    return None
+
+
+def generate_with_failover(angle, candidates, unavailable):
+    for provider, key, model in candidates:
+        if provider in unavailable:
+            continue
+        try:
+            script = llm_generate(angle, key, provider, model=model)
+            problem = validate_candidate(script)
+            if problem:
+                print(f"  [경고] {provider} 검수 실패: {problem} — 다음 공급자")
+                continue
+            script.setdefault("meta", {})["llm_provider"] = provider
+            print(f"  ✓ {provider} 대본 생성 완료")
+            return script
+        except Exception as exc:
+            status = getattr(getattr(exc, "response", None), "status_code", None)
+            if status is None and isinstance(exc, RuntimeError):
+                match = re.match(r"^(\d{3})\b", str(exc))
+                status = int(match.group(1)) if match else None
+            if status in (400, 401, 402, 403, 429):
+                unavailable.add(provider)
+            print(f"  [경고] {provider} 실패 ({status or type(exc).__name__}) — 다음 공급자")
+    return None
+
+
+# API 장애 때만 쓰는 자체 제작 금융 기초 소재. 뉴스나 수치 주장을 만들어내지 않는다.
+# 고정 ID로 동일 비상 소재의 재게시를 방지한다.
+EMERGENCY_TOPICS = [
+    ("subscription", "돈습관", "자동결제", "새는 돈 확인",
+     ["정기 결제는 쓰지 않는 서비스부터 확인하면 지출을 파악하기 쉽습니다.",
+      "카드 이용내역에서 반복 결제되는 서비스를 찾아보세요.",
+      "최근 실제로 이용한 서비스인지 구분해 보세요.",
+      "해지 전에 남은 기간과 환불 조건도 확인하세요.",
+      "결제일을 기록하고 다음 달 지출 내역과 비교해 보세요."],
+     ["person reviewing bank statement", "phone subscription settings", "unused streaming remote", "calendar payment reminder", "household budget notebook", "woman checking monthly expenses"]),
+    ("deposit", "저축·투자", "예금 금리", "이자 비교법",
+     ["예금 상품을 비교할 때 표시 금리만 보면 조건을 놓칠 수 있습니다.",
+      "기본 금리와 우대 금리를 따로 확인하세요.",
+      "우대 조건을 실제로 충족할 수 있는지 살펴보세요.",
+      "만기 전 해지할 경우의 적용 금리도 확인하세요.",
+      "세후 이자와 자금 사용 계획까지 함께 비교해 보세요."],
+     ["person reading savings leaflet", "bank counter customer", "calculator on interest document", "hands reading account terms", "calendar beside savings book", "family reviewing bank accounts"]),
+    ("insurance", "보험·연금", "보험 점검", "계약 확인법",
+     ["보험을 점검할 때는 납입액뿐 아니라 보장 조건도 살펴봐야 합니다.",
+      "가입한 계약의 보험기간과 납입기간을 확인하세요.",
+      "보장받는 상황과 보장 제외 조건을 구분하세요.",
+      "갱신형인지와 갱신 시 납입 조건을 살펴보세요.",
+      "기존 계약 변경은 불이익 여부를 확인한 뒤 판단하세요."],
+     ["family reviewing insurance documents", "insurance policy folder desk", "hand marking contract terms", "appointment calendar closeup", "advisor explaining policy", "person organizing document folders"]),
+    ("fx", "경제상식", "환전 비용", "환율만 볼까",
+     ["환전 비용을 비교할 때는 실제 받는 외화 금액을 확인하는 것이 중요합니다.",
+      "매매기준율과 고객에게 적용되는 환율은 구분해서 보세요.",
+      "환전 수수료와 우대 조건이 어떻게 적용되는지 확인하세요.",
+      "카드 결제는 별도의 해외 이용 비용이 있는지도 살펴보세요.",
+      "같은 금액을 기준으로 실제 지급액을 비교해 보세요."],
+     ["traveler holding foreign currency", "currency exchange counter", "banknotes beside calculator", "mobile banking exchange screen", "traveler paying with card", "passport and wallet on table"]),
+    ("tax_receipt", "세금·절약", "세금 자료", "미리 정리",
+     ["세금 관련 증빙은 필요한 시기에 찾을 수 있도록 정리해 두면 편리합니다.",
+      "소득과 지출에 관한 증빙을 구분해 보세요.",
+      "본인에게 적용되는 공제 요건은 공식 안내에서 확인하세요.",
+      "제출 기한과 서류 누락 여부를 함께 확인하세요.",
+      "공제 가능 여부를 임의로 단정하지 말고 자료부터 챙겨 보세요."],
+     ["person sorting tax receipts", "receipt folder on desk", "laptop government document page", "hand checking calendar deadline", "paper filing cabinet", "organized envelope and pen"]),
+    ("fund_fee", "재테크", "펀드 비용", "수익률 외에",
+     ["펀드를 비교할 때 수익률과 함께 비용 구조도 살펴봐야 합니다.",
+      "투자설명서에서 보수와 수수료 항목을 구분해 확인하세요.",
+      "가입하거나 환매할 때 적용되는 비용이 있는지 살펴보세요.",
+      "과거 수익률이 앞으로의 성과를 보장하지는 않습니다.",
+      "투자 대상과 위험 수준까지 함께 확인해 보세요."],
+     ["investor reading fund prospectus", "financial brochure on table", "calculator and fee statement", "person comparing investment documents", "analyst reviewing market screen", "hands organizing research papers"]),
+    ("card_bill", "돈습관", "카드 명세서", "놓친 지출",
+     ["카드 명세서를 보면 기억하지 못했던 지출을 확인할 수 있습니다.",
+      "고정 지출과 변동 지출을 구분해 보세요.",
+      "할부 결제는 남은 납부 기간을 따로 확인하세요.",
+      "모르는 결제 내역은 카드사에 문의해 보세요.",
+      "다음 결제일까지 필요한 자금을 미리 점검해 보세요."],
+     ["person opening credit card bill", "household expense spreadsheet", "shopping receipts on table", "hand holding payment calendar", "customer calling bank support", "wallet beside budget planner"]),
+    ("pension", "보험·연금", "노후 준비", "연금 확인법",
+     ["노후 준비를 점검할 때는 예상 소득과 예상 지출을 함께 살펴보세요.",
+      "가입한 연금의 종류와 예상 수령 시기를 정리해 보세요.",
+      "수령 방식과 중도 인출 조건도 계약별로 확인하세요.",
+      "생활비와 의료비 등 예상 지출을 구분해 보세요.",
+      "현재 준비 상황에서 부족한 정보가 무엇인지 기록해 보세요."],
+     ["older couple planning retirement", "person checking pension statement", "desk with retirement calendar", "hands reviewing financial agreement", "family household expense discussion", "notebook and glasses at home"]),
+]
+
+
+def emergency_scripts(limit, out_dir):
+    used = {os.path.splitext(os.path.basename(p))[0]
+            for folder in {SCRIPT_DIR, out_dir}
+            for p in glob.glob(os.path.join(folder, "*.json"))}
+    try:
+        with open(os.path.join(ROOT, "out", "published.json"), encoding="utf-8") as f:
+            for row in json.load(f).get("items", []):
+                used.add(os.path.splitext(os.path.basename(str(row.get("name") or row.get("script") or "")))[0])
+    except (OSError, ValueError):
+        pass
+    output = []
+    if limit <= 0:
+        return output
+    for ident, category, title, hook, narrations, photos in EMERGENCY_TOPICS:
+        stem = "0000_fallback_" + ident
+        if stem in used:
+            continue
+        script = {
+            "title": title + " " + hook,
+            "cover": {"image": None, "lines": [title, "<r>" + hook + "</r>"],
+                      "summary": narrations[0], "badge": _category_badge(category),
+                      "photo_query": photos[0]},
+            "scenes": [{"image": None, "narration": n, "subtitle": short_subtitle(n),
+                        "photo_query": q} for n, q in zip(narrations, photos[1:])],
+            "meta": {"format": "체크리스트", "source": "editorial_reserve",
+                     "category": category, "attribution": "자체 제작 · 금융 기초 확인 가이드",
+                     "fallback_id": ident, "generated_at": datetime.now(timezone.utc).isoformat()},
+        }
+        if validate_candidate(script):
+            continue
+        output.append(script)
+        if len(output) >= limit:
+            break
+    return output
+
+
 def main():
     ap = argparse.ArgumentParser(description="대본 생성기")
     ap.add_argument("-n", "--count", type=int, default=3, help="생성할 대본 수 (기본 3)")
@@ -1613,19 +1783,20 @@ def main():
         return 0
 
     if not angles:
-        print("[오류] 스토리 앵글 추출 실패 — 수집 데이터에 분석 가능한 항목 없음")
-        sys.exit(1)
+        print("[경고] 수집 소재 없음 — 일반 모드는 검수된 상시 소재로 대체")
+        if args.fun or args.tips:
+            sys.exit(1)
 
     print(f"스토리 앵글 {len(angles)}개 추출")
     for i, a in enumerate(angles):
         print(f"  {i+1}. [{a['type']}] {a['hook']}")
 
     # LLM 공급자 결정 (Anthropic / OpenAI 중 설정된 쪽)
-    provider, api_key = llm_provider()
-    use_llm = not args.template and bool(api_key)
+    candidates = [] if args.template else list(provider_candidates())
+    unavailable = set()
+    use_llm = bool(candidates)
     if use_llm:
-        model = os.environ.get("LLM_MODEL", "기본값")
-        print(f"[LLM] {provider} (모델: {model})")
+        print("[LLM] " + " → ".join(f"{p} ({m})" for p, _, m in candidates))
     elif args.fun or args.tips:
         label = "돈습관·공감" if args.fun else "절약·꿀팁"
         print(f"[오류] {label} 모드는 LLM이 필수입니다 (ANTHROPIC_API_KEY 또는 OPENAI_API_KEY 설정 필요)")
@@ -1674,22 +1845,9 @@ def main():
     for i, angle in enumerate(selected_angles):
         print(f"\n── 대본 {i+1}/{min(args.count, len(angles))} [{angle['type']}] {angle['hook']}")
 
-        script = None
-        if use_llm:
-            try:
-                script = llm_generate(angle, api_key, provider)
-                if script:
-                    print("  ✓ LLM 생성 완료")
-            except Exception as e:
-                print(f"  [경고] LLM 실패: {e}")
-
+        script = generate_with_failover(angle, candidates, unavailable) if use_llm else None
         if not script:
-            if angle.get("fun_topic") or angle.get("tip_topic"):
-                label = "돈습관·공감" if angle.get("fun_topic") else "절약·꿀팁"
-                print(f"  [건너뜀] {label}은 LLM 전용 — 템플릿 폴백 불가")
-                continue
-            script = template_generate(angle)
-            print("  ✓ 템플릿 생성 완료")
+            continue
 
         # 최종 검증 — 허용 분야·금지 주제·7장 구조
         category = (script.get("meta") or {}).get("category", "").strip()
@@ -1736,6 +1894,10 @@ def main():
 
         scripts.append(script)
 
+    if not scripts and not (args.fun or args.tips):
+        scripts.extend(emergency_scripts(args.count, args.out))
+        print(f"[비상 대본] 검수된 금융 기초 소재 {len(scripts)}편")
+
     if not scripts:
         print("\n[오류] 생성된 대본 없음")
         sys.exit(1)
@@ -1746,7 +1908,12 @@ def main():
         today = datetime.now().strftime("%Y%m%d")
         prefix = "fun_" if args.fun else ("tips_" if args.tips else "")
         for i, sc in enumerate(scripts):
-            fname = f"{today}_{prefix}{i+1:02d}_{sc['meta']['format']}.json"
+            fallback_id = sc["meta"].get("fallback_id")
+            if fallback_id:
+                fname = f"0000_fallback_{fallback_id}.json"
+            else:
+                digest = hashlib.sha1(sc["title"].encode("utf-8")).hexdigest()[:8]
+                fname = f"{today}_{prefix}{i+1:02d}_{digest}_{sc['meta']['format']}.json"
             path = os.path.join(args.out, fname)
             with open(path, "w", encoding="utf-8") as f:
                 json.dump(sc, f, ensure_ascii=False, indent=2)
