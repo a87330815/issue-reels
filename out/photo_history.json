@@ -1,53 +1,5 @@
 [
   {
-    "time": "2026-12-01T11:18:52Z",
-    "stem": "20261201_03_숫자훅",
-    "slot": "cover",
-    "query": "bank consultation Korean customer person looking at smartphone stock chart thoughtful expression",
-    "url": "https://images.unsplash.com/photo-1764231467860-aaa2a307ec56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8bW9uZXklMjBzYXZpbmdzJTIwaW52ZXN0bWVudCUyMHBsYW5uaW5nJTIwZGVza3xlbnwxfDF8fHwxNzk2MTIzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/hands-counting-money-over-papers-and-around-papers-Ey692-7rHBM"
-  },
-  {
-    "time": "2026-12-01T11:18:53Z",
-    "stem": "20261201_03_숫자훅",
-    "slot": "scene1",
-    "query": "korean stock market indicator line chart recovery trend",
-    "url": "https://images.unsplash.com/photo-1767424196045-030bbde122a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8a29yZWFuJTIwc3RvY2slMjBtYXJrZXQlMjBpbmRpY2F0b3IlMjBsaW5lJTIwY2hhcnQlMjByZWNvdmVyeSUyMHRyZW5kfGVufDF8MXx8fDE3OTYxMjM5MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/hand-holding-tablet-showing-stock-market-candlestick-chart-h_H1KtjNOAk"
-  },
-  {
-    "time": "2026-12-01T11:18:54Z",
-    "stem": "20261201_03_숫자훅",
-    "slot": "scene2",
-    "query": "federal reserve policy announcement financial markets",
-    "url": "https://images.unsplash.com/photo-1656049471454-ff3c59812741?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bW9uZXklMjBzYXZpbmdzJTIwaW52ZXN0bWVudCUyMHBsYW5uaW5nJTIwZGVza3xlbnwxfDF8fHwxNzk2MTIzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-piggy-bank-and-coins-Rel6bBC6AuA"
-  },
-  {
-    "time": "2026-12-01T11:18:55Z",
-    "stem": "20261201_03_숫자훅",
-    "slot": "scene3",
-    "query": "calendar january notebook planning financial strategy",
-    "url": "https://images.unsplash.com/photo-1543168256-4ae2229821f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8Y2FsZW5kYXIlMjBqYW51YXJ5JTIwbm90ZWJvb2slMjBwbGFubmluZyUyMGZpbmFuY2lhbCUyMHN0cmF0ZWd5fGVufDF8MXx8fDE3OTYxMjM5MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/january-calendar-waNAJOI7Jz8"
-  },
-  {
-    "time": "2026-12-01T11:18:57Z",
-    "stem": "20261201_03_숫자훅",
-    "slot": "scene4",
-    "query": "notebook checklist pen financial planning budget",
-    "url": "https://images.unsplash.com/photo-1600522551226-cbe97f2f23bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bm90ZWJvb2slMjBjaGVja2xpc3QlMjBwZW4lMjBmaW5hbmNpYWwlMjBwbGFubmluZyUyMGJ1ZGdldHxlbnwxfDF8fHwxNzk2MTIzOTM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/white-notebook-beside-black-pen-0FUPsJWQQhU"
-  },
-  {
-    "time": "2026-12-01T11:18:58Z",
-    "stem": "20261201_03_숫자훅",
-    "slot": "scene5",
-    "query": "person at desk writing investment plan with financial",
-    "url": "https://images.unsplash.com/photo-1763730512449-f1a505f432a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cGVyc29uJTIwYXQlMjBkZXNrJTIwd3JpdGluZyUyMGludmVzdG1lbnQlMjBwbGFuJTIwd2l0aCUyMGZpbmFuY2lhbHxlbnwxfDF8fHwxNzk2MTIzOTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/hand-writing-in-notebook-with-calculator-and-cash-leLj_06wjJQ"
-  },
-  {
     "time": "2026-12-01T19:58:44Z",
     "stem": "20261201_02_숫자훅",
     "slot": "cover",
@@ -1278,5 +1230,53 @@
     "query": "korean won bills cash payment hands",
     "url": "https://images.unsplash.com/photo-1579279263260-7034fd849799?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OXx8a29yZWFuJTIwd29uJTIwYmlsbHMlMjBjYXNofGVufDF8MXx8fDE3OTcxODAyNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/three-banknotes-mZK-aoaovBQ"
+  },
+  {
+    "time": "2026-12-14T22:02:04Z",
+    "stem": "0000_fallback_tax_receipt",
+    "slot": "cover",
+    "query": "person sorting tax receipts",
+    "url": "https://images.unsplash.com/photo-1623123096602-35c9aabf9407?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8cGVyc29uJTIwc29ydGluZyUyMHRheCUyMHJlY2VpcHRzfGVufDF8MXx8fDE3OTcyODU3MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/person-holding-white-and-black-tag-vKbqctqiZEg"
+  },
+  {
+    "time": "2026-12-14T22:02:06Z",
+    "stem": "0000_fallback_tax_receipt",
+    "slot": "scene1",
+    "query": "receipt folder on desk",
+    "url": "https://images.unsplash.com/photo-1585119192382-71236d43b689?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cmVjZWlwdCUyMGZvbGRlciUyMG9uJTIwZGVza3xlbnwxfDF8fHwxNzk3Mjg1NzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/white-printer-paper-beside-black-pen-IqVqS1V1ch8"
+  },
+  {
+    "time": "2026-12-14T22:02:08Z",
+    "stem": "0000_fallback_tax_receipt",
+    "slot": "scene2",
+    "query": "laptop government document page",
+    "url": "https://images.unsplash.com/photo-1689421755145-79309cf887ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bGFwdG9wJTIwZ292ZXJubWVudCUyMGRvY3VtZW50JTIwcGFnZXxlbnwxfDF8fHwxNzk3Mjg1NzI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-desk-5kS9nTPTZqg"
+  },
+  {
+    "time": "2026-12-14T22:02:10Z",
+    "stem": "0000_fallback_tax_receipt",
+    "slot": "scene3",
+    "query": "hand checking calendar deadline",
+    "url": "https://images.unsplash.com/photo-1617106400337-66e7d72a466e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8aGFuZCUyMGNoZWNraW5nJTIwY2FsZW5kYXIlMjBkZWFkbGluZXxlbnwxfDF8fHwxNzk3Mjg1NzMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/person-holding-black-android-smartphone-kmikcu4jrsY"
+  },
+  {
+    "time": "2026-12-14T22:02:24Z",
+    "stem": "0000_fallback_tax_receipt",
+    "slot": "scene4",
+    "query": "paper filing cabinet",
+    "url": "https://images.unsplash.com/photo-1711437757489-f739a581c55b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OXx8dGF4JTIwY2FsY3VsYXRvciUyMHJlY2VpcHQlMjBzYXZpbmdzJTIwcGlnZ3liYW5rfGVufDF8MXx8fDE3OTcyODU3NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-red-calculator-sitting-on-top-of-a-cement-block-1_ZSDPx4o8k"
+  },
+  {
+    "time": "2026-12-14T22:02:27Z",
+    "stem": "0000_fallback_tax_receipt",
+    "slot": "scene5",
+    "query": "organized envelope and pen",
+    "url": "https://images.unsplash.com/photo-1774891937561-da8dd95bd9c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OXx8b3JnYW5pemVkJTIwZW52ZWxvcGUlMjBhbmQlMjBwZW58ZW58MXwxfHx8MTc5NzI4NTc0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/envelopes-with-wax-seals-and-a-quill-pen-MJz9mbBBoBE"
   }
 ]
