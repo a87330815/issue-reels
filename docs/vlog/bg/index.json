@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 16:26",
+ "updated": "2026-12-14 21:13",
  "note": "주제별 자동 배경 사진입니다. slot 1=표지, 2~5=내용 카드, 마지막 장은 사진 없음. 사진별 원문 링크와 이용조건을 게시 전에 확인하세요.",
  "items": {
   "silson-claim": [
@@ -8,8 +8,8 @@
     "file": "bg/silson-claim_1.jpg",
     "q": "병원 진료비 영수증",
     "source": "네이버",
-    "title": "이미 낸 병원비, 영수증을 버리기 전에 확인할 항목이 있습니다. 출처: 건강보험심사평가원 #진료비확인 #비급여 #병원비환불 #오늘클립챌린지... ",
-    "page": "https://pup-post-phinf.pstatic.net/MjAyNjEwMThfMTUw/MDAxNzkyMzAwNTA0NjE4.jBmaLN-KHRGPOCVLio8khINQkay-ObezTaGMV_J88Q8g.9TSE6heCr36hsqohBYeJJemTopJK3_ITGPS87UAYukog.JPEG/POST_IMAGE_ENC_20261018_141458_739.jpg"
+    "title": "무료로 서류 발급 가능합니다  병원에 가신다면 통원 기준으로  첫번째 진료비 영수증 두번째로 진료비 세부 내역서 세번째로 환자 보관용 처방전... ",
+    "page": "https://pup-post-phinf.pstatic.net/MjAyNjA4MjZfMzgg/MDAxNzg3NzQ5MzM5NjI4.AZv11wDhWbFRhPUJ2YQj_LPGtu_swtbkGO2Z2Elqw5Mg.NA2CY-MxILy8Ylq4UJawCVZHEoWKfO076yKNX9I6J5Ag.JPEG/POST_IMAGE_ENC_20260826_220016_949.jpg"
    },
    {
     "slot": 2,
@@ -24,16 +24,16 @@
     "file": "bg/silson-claim_3.jpg",
     "q": "스마트폰 서류 사진 촬영",
     "source": "네이버",
-    "title": "인생사진을 완성할 추천 스마트폰 촬영용품",
-    "page": "http://imgnews.naver.net/image/5198/2020/11/25/0000023251_002_20201125145756199.jpeg"
+    "title": "서울시 강북센터 | [활동스케치] 스마트폰 촬영부터 작가 등록까지, 내 사진의 새로운 쓰임 [활동스케치] 스마트폰 촬영부터 작가 등록까지, 내... ",
+    "page": "https://www.withcan.or.kr/res/editor/1794900928864-05642.png"
    },
    {
     "slot": 4,
     "file": "bg/silson-claim_4.jpg",
     "q": "병원 입원실 병상",
     "source": "네이버",
-    "title": "대전보훈병원, '국가지정입원치료병상 모의훈련' 실시",
-    "page": "http://imgnews.naver.net/image/5347/2024/09/09/0000419837_001_20240909113218278.jpeg"
+    "title": "8월부터 300병상 이상 종합병원 등 '임종실' 의무 설치",
+    "page": "http://imgnews.naver.net/image/5229/2024/07/24/0000103550_001_20240724113814004.jpg"
    },
    {
     "slot": 5,
@@ -58,74 +58,50 @@
     "file": "bg/yearend-tax_2.jpg",
     "q": "노트북 서류 정리 책상",
     "source": "네이버",
-    "title": "책상 모니터 받침대 서류 정리 책 노트북 거치 수납 사무실 : 엘그라티아",
-    "page": "https://shop-phinf.pstatic.net/20260210_8/1770681230987Rp1cS_JPEG/38427657823081201_1485829647.jpg"
+    "title": "보어쉰 책상 정리함 - 사무실 가정 학교 작업 공간 서류 우편 노트북 문구용 3단 우드 & 메탈 메시 데스크 3 Tier : 오아즈리빙",
+    "page": "https://shop-phinf.pstatic.net/20260315_242/17735071010520fcq7_JPEG/12337343229603144_1769605828.jpeg"
    },
    {
     "slot": 3,
     "file": "bg/yearend-tax_3.jpg",
     "q": "보험 서류 파일",
     "source": "네이버",
-    "title": "A4 파일홀더케이스 부동산보험화일철 L자형 서류보관함 : 벼리벼리상점",
-    "page": "https://shop-phinf.pstatic.net/20250916_15/1757985143821PFS2o_JPEG/26409738919970077_1375191790.jpg"
-   },
-   {
-    "slot": 4,
-    "file": "bg/yearend-tax_4.jpg",
-    "q": "12월 달력",
-    "source": "네이버",
-    "title": "달력에 있는 병희님의 핀 | 플래너, 12월 달력, 달력",
-    "page": "https://i.pinimg.com/originals/27/05/92/2705928e055f5ed0f40e9005c063212c.jpg"
-   },
-   {
-    "slot": 5,
-    "file": "bg/yearend-tax_5.jpg",
-    "q": "영수증 모음 정리",
-    "source": "네이버",
-    "title": "영수증 서류 정리 컬러 클립 혼합형 50P 간편한 학생 여성 공부",
-    "page": "http://shopping.phinf.naver.net/main_5877123/58771238536.20260202212858.jpg"
+    "title": "퍼스트샵 클리어화일 A4 녹색 클리어파일 보험증권파일 서류화일 : 퍼스트추천샵",
+    "page": "https://shop-phinf.pstatic.net/20260906_248/1788664426700wzYC7_JPEG/11217707841249726_1328379155.jpg"
    }
   ],
   "pension": [
-   {
-    "slot": 1,
-    "file": "bg/pension_1.jpg",
-    "q": "노부부 공원 산책",
-    "source": "네이버",
-    "title": "무료 스톡 영상 - 따뜻한 가을날 도시 공원을 산책하는 노부부",
-    "page": "https://videocdn.cdnpk.net/videos/774def70-c128-4816-a3f3-e9004ef3445c/horizontal/thumbnails/large.jpg"
-   },
    {
     "slot": 2,
     "file": "bg/pension_2.jpg",
     "q": "노후 은퇴 저축",
     "source": "네이버",
-    "title": "팔로우 하시면 더 많은 정보가 기다립니다! #저축습관 #오늘클립챌린지 #노후준비 #은퇴후생활 #자산관리전략",
-    "page": "https://pup-post-phinf.pstatic.net/MjAyNjA4MTZfOTMg/MDAxNzg2ODU5MTQzNTA2.WiU3M16YoZs0ZpmmJd1ne31nJiH3256-8vPoHYpXxCQg.RXVf4LmBRHjHuZyKimkwzJVlil0ndYp97TnTI0gQlA8g.JPEG/POST_IMAGE_ENC_20260816_144437_511.jpg"
+    "title": "막연하게 노후가 걱정될 때보다 국민연금 예상액과 퇴직연금, 연금저축 잔액을 직접 확인했을... 저도 각 연금의 역할을 구분하고, 은퇴 후 매달... ",
+    "page": "https://pup-post-phinf.pstatic.net/MjAyNjEwMjdfMTQ3/MDAxNzkzMDg1NDE0NzA0.4aoWQJIPF4p-m0R8B7QrE_cZ-m8YFlvVDSjowUMxmSog.zYVIk1xgdyPybEV4EEoqHdkOd0CaOfCaK9vIiVF9E9kg.JPEG/POST_IMAGE_ENC_20261027_161645_097.jpg"
    },
    {
     "slot": 3,
     "file": "bg/pension_3.jpg",
     "q": "직장인 사무실 동료",
     "source": "네이버",
-    "title": "동료와 함께 사무실에서 일정표를 가지고 일하는 여성 직장인의 측면 모습 사진 – Unsplash의 기술 이미지 Unsplash에 있는 Getty... ",
-    "page": "https://plus.unsplash.com/premium_photo-1661757574081-4b2c04fc6bd5?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI4fHx8ZW58MHx8fHx8"
+    "title": "08화 직장동료에 대하여",
+    "page": "https://img1.daumcdn.net/thumb/R1280x0.fpng/?fname=http://t1.daumcdn.net/brunch/service/user/eZFY/image/rURJ8HMVsv2vdvyPYSkdF7h-sq8.png"
    },
    {
     "slot": 4,
     "file": "bg/pension_4.jpg",
     "q": "저금통 동전 저축",
     "source": "네이버",
-    "title": "동전 을위한 저금통빨간 새로운 그림같이 박스 캐릭터 배터리 센서 저축 토끼 먹는 페이스 : 앙제트레이딩008",
-    "page": "http://shop1.phinf.naver.net/20260123_42/1769141848792kzgv6_JPEG/103274755934962392_1128176093.jpg"
+    "title": "ZEAYEA 4피스 귀여운 박스 동전 플라스틱 않는 돼지 깨지지 저금통 머니 저축 은행 Small : 노란꽃잎",
+    "page": "http://shop1.phinf.naver.net/20260520_233/1779242569444wuXqx_JPEG/31955452600654231_647298235.jpg"
    },
    {
     "slot": 5,
     "file": "bg/pension_5.jpg",
     "q": "노부부 대화 계획",
     "source": "네이버",
-    "title": "바 카운터에 앉아 있는 노부부 사진 – Unsplash의 대화 이미지 Unsplash에 있는 Getty Images의 사진",
-    "page": "https://plus.unsplash.com/premium_photo-1682436679867-93d640003019?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDM2fHx8ZW58MHx8fHx8"
+    "title": "[월드피플+] 75년 함께 산 90대 노부부의 리마인드 웨딩… “비결은 대화”",
+    "page": "http://imgnews.naver.net/image/081/2019/04/24/0002993843_002_20190424160610002.jpg"
    }
   ],
   "checkup": [
@@ -134,51 +110,43 @@
     "file": "bg/checkup_1.jpg",
     "q": "가족 보험 서류 점검",
     "source": "네이버",
-    "title": "가족 보험 점검 금융 전문가가 도와드림 - 크몽",
-    "page": "https://static.cdn.kmong.com/gigs/KwlgV1773633107.jpg"
+    "title": "보험 가입·보험금 청구도 '서류 없는 시대'…가족관계증명서 자동 제출",
+    "page": "http://imgnews.naver.net/image/018/2026/07/21/0006333839_001_20260721120224719.jpg"
    },
    {
     "slot": 2,
     "file": "bg/checkup_2.jpg",
     "q": "신혼부부 아기",
     "source": "네이버",
-    "title": "베어그릇 ( 3p 세트 ) 이유식 접시 아기 돌선물 이사 신혼부부 집들이 선물 : 빛내는 사람들",
-    "page": "https://shop-phinf.pstatic.net/20240702_170/1719914699764lvhsN_JPEG/1240997583983458_965153827.jpeg"
+    "title": "'혼자'에서 '함께'가 된 신혼부부들의 인테리어 스토리 | 1boon '혼자'에서 '함께'가 된 신혼부부들의 인테리어 스토리",
+    "page": "https://img1.daumcdn.net/thumb/R720x0/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fliveboard%2Fggulhouse%2Fc97268a2deb74a91a9e14c3a806446d8.JPG"
    },
    {
     "slot": 3,
     "file": "bg/checkup_3.jpg",
     "q": "이사 박스 새집",
     "source": "네이버",
-    "title": "이사 박스 이삿짐 정리함 짐 수납 이전 포장용 계단 정렬 새집 화이트4mm 택배 : 슈엔몰",
-    "page": "http://shop1.phinf.naver.net/20261111_81/1794374584940j41O3_JPEG/74359943986736940_1048708918.jpeg"
+    "title": "새집으로 이사했는데, 실측을 그냥 재면 안되겠더라구요, 도면에 나와있는 커튼박스 사 | 일상을 스타일링하다, 데코뷰 일상을 스타일링하다, 데코뷰",
+    "page": "https://www.decoview.co.kr/file_data/greentea9842/2021/10/12/dcbb843c5fc43123b63a98cd9ebbf080.jpg"
    },
    {
     "slot": 4,
     "file": "bg/checkup_4.jpg",
     "q": "의사 환자 진료 상담",
     "source": "네이버",
-    "title": "상담, 의사, 환자, 진료실, 대화 이미지 (a14494949) - 게티이미지뱅크 a14494949 - 게티이미지뱅크",
-    "page": "https://preview.gettyimagesbank.com/67/2025/12/94/949/a14494949.jpg?s=1024"
+    "title": "\"의사 양심적 진료 거부 인정해야\"…세계의사회, 윤리강령 개정",
+    "page": "http://imgnews.naver.net/image/5229/2022/10/17/0000087620_001_20221017053001576.jpg"
    },
    {
     "slot": 5,
     "file": "bg/checkup_5.jpg",
     "q": "가계부 고지서 계산",
     "source": "네이버",
-    "title": "2027 자동 계산 가계부 엑셀 - 애기 고양이 - 크몽",
-    "page": "https://static.cdn.kmong.com/gigs/SQif31796355670.jpg"
+    "title": "네이버 인플루언서 [네이버 인플루언서] 경제왕 욱스의 종부세계산기",
+    "page": "https://dthumb-phinf.pstatic.net/?src=%22https://mblogthumb-phinf.pstatic.net/MjAyNjA2MjFfMjY1/MDAxNzgyMDQ2NTAyNjkz.fMOemeyWB4zCNyAXz6RELg136cRw51SdPzi2e3BjTXYg.C5JhF0O8g7My-aV8-zHc0wtMSmvtrVEvTj8IdOapmjUg.PNG/%25C1%25A6%25B8%25F1%25C0%25BB_%25C0%25D4%25B7%25C2%25C7%25D8%25C1%25D6%25BC%25BC%25BF%25E4._-_2026-06-21T215451.785.png?type=w800%22&opts=2&twidth=700&theight=700"
    }
   ],
   "denied": [
-   {
-    "slot": 1,
-    "file": "bg/denied_1.jpg",
-    "q": "보험금 청구서 작성",
-    "source": "네이버",
-    "title": "보험금청구서",
-    "page": "https://dbscthumb-phinf.pstatic.net/2453_000_18/20220722135926758_WAL7LCFDA.png/hb10_9501_i1.png?type=m4500_4500_fst"
-   },
    {
     "slot": 2,
     "file": "bg/denied_2.jpg",
@@ -192,8 +160,8 @@
     "file": "bg/denied_3.jpg",
     "q": "달력 기다리는 기간",
     "source": "네이버",
-    "title": "파이널판타지14 인벤 : 파판 달력 2차 입력기간 - 파이널판타지14 인벤 자유게시판 파판 달력 2차 입력기간",
-    "page": "https://upload3.inven.co.kr/upload/2023/01/02/bbs/i13583924519.png?MW=800"
+    "title": "새해 계획 기간 탁상달력 계획 수립 2027년달력 : 플러스몰365",
+    "page": "https://shop-phinf.pstatic.net/20261110_292/1794278566339F0EcH_JPEG/14272124363973313_570217690.jpg"
    },
    {
     "slot": 4,
@@ -208,8 +176,8 @@
     "file": "bg/denied_5.jpg",
     "q": "서류 검토 상담",
     "source": "네이버",
-    "title": "서류 검토 : Panda - 네이버 OGQ마켓",
-    "page": "https://storep-phinf.pstatic.net/ogq-5c84f80672b5c/img/pesors04.jpg?type=o720_mask"
+    "title": "댓글 : [학부모상담] 서류",
+    "page": "https://scs-phinf.pstatic.net/MjAyNjEwMDVfMjYw/MDAxNzkxMjA1Njk5ODc2.xWs_dDExB6f9fYQh8QtdfV0O3P80QQgK5jmDsaoGVhMg.dPudXoXqvQZnP_r8KfqaEqXmgkg7Fh6UYhgcgxbeqh4g.PNG/KakaoTalk_20261005_215338345.png?type=w800"
    }
   ],
   "car": [
@@ -218,40 +186,40 @@
     "file": "bg/car_1.jpg",
     "q": "자동차 접촉사고 차량",
     "source": "네이버",
-    "title": "임페리얼2 (380ml) 차량용 흠집 제거제 기스 분진 녹물 관리 접촉 사고 흔적 자동차용품 : 용키스토어",
-    "page": "http://shop1.phinf.naver.net/20230420_225/16819947738121m3Wm_JPEG/35825416.jpg"
+    "title": "접촉사고가 났는데 문의드립니다. (사진있음) - 뽐뿌:자동차포럼 접촉사고가 났는데 문의드립니다. (사진있음)",
+    "page": "https://cdn4.ppomppu.co.kr/zboard/data3/2022/1104/20221104213136_cfJMpFZdLy.jpg"
    },
    {
     "slot": 2,
     "file": "bg/car_2.jpg",
     "q": "도로 갓길 안전 삼각대",
     "source": "네이버",
-    "title": "차량용 접이식 안전 삼각대 비상용 고속도로 갓길 야간운전 트렁크 필수품 사고대비 튼튼한 : 담아보세오",
-    "page": "http://shop1.phinf.naver.net/20260707_245/17834345864599dKES_PNG/53942623594923210_1477794021.png"
+    "title": "차량 삼각 경고판 비상 주차 삼각대 장착 반사 브래킷 고가시성 도로 안전 장치 주황색 : 헤브밍",
+    "page": "http://shop1.phinf.naver.net/20251018_277/1760722864607Jo3EV_JPEG/4354311479018674_513205492.jpg"
    },
    {
     "slot": 3,
     "file": "bg/car_3.jpg",
     "q": "차량 파손 사진 촬영",
     "source": "네이버",
-    "title": "■ 10. 차량 파손에 대처하는 사례 모음 - 엽기사진실 - 이종격투기 ■ 10. 차량 파손에 대처하는 사례 모음",
-    "page": "https://t1.daumcdn.net/cafeattach/Uzlo/dea92150c2ea0558f7b27769c3ca21427fb0643e"
+    "title": "파손된 차량 ",
+    "page": "http://imgnews.naver.net/image/421/2018/07/11/0003476889_001_20180711162148106.jpg"
    },
    {
     "slot": 4,
     "file": "bg/car_4.jpg",
     "q": "운전자 전화 통화",
     "source": "네이버",
-    "title": "차를 운전하면서 전화로 통화하는 남자 사진 – Unsplash의 무료 자동차 이미지 Unsplash에 있는 Vitaly Gariev의 사진",
-    "page": "https://images.unsplash.com/photo-1758521961602-74b39c624e6d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDF8fHxlbnwwfHx8fHw%3D"
+    "title": "\"당신이 뭔데\"…'전화 통화 운전자'의 적반하장",
+    "page": "http://imgnews.naver.net/image/057/2021/09/07/0001605865_001_20210907172508639.jpg"
    },
    {
     "slot": 5,
     "file": "bg/car_5.jpg",
     "q": "자동차 블랙박스",
     "source": "네이버",
-    "title": "::네비인사이드::블랙박스 포럼::차량용 IT 기기 정보 포털::내비게이션/블랙박스/매립/자동차/DIY/하이패스",
-    "page": "http://img.danawa.com/images/descFiles/4/281/3280269_1479194529526.jpeg"
+    "title": "NF 쏘나타 블랙박스 출장 설치 하였습니다 리드아이F2 블박 추천 - 자동차 차량 교체 비용 장착 부천 인천 안양 광명 시흥 - 우리들의 이야기... ",
+    "page": "https://t1.daumcdn.net/cafeattach/1Z3JQ/4f433caecd3626ce3bce9837439e31edd10e7451"
    }
   ],
   "health-fee": [
@@ -260,8 +228,8 @@
     "file": "bg/health-fee_1.jpg",
     "q": "건강보험료 고지서 우편",
     "source": "네이버",
-    "title": "건강보험 '전자고지' 10%대…매년 우편발송료만 건보료에서 1000억원",
-    "page": "http://imgnews.naver.net/image/030/2020/10/14/0002907359_002_20201014193743103.jpg"
+    "title": "방문·우편·팩스로 신청해요. 첫 납부는 12월 10일, 그 전에 고지서 꼭 확인하세요.  출처: 국민건강보험공단 (2026.11.26 발표) 출처... ",
+    "page": "https://pup-post-phinf.pstatic.net/MjAyNjEyMDRfMjU5/MDAxNzk2MzM2NTY3OTYx.sjS0veD4j_tuzcJb5G9xjENRYcAzYhc5pf-dcVixCPQg.fmBwT-nHtogJ4_4pCGOtufVOVd6NVcPEZR5OMyVBOrMg.JPEG/PostEncodingTask.5DDD7734-C49D-492F-AA1B-247F81EADA74.jpg"
    },
    {
     "slot": 2,
@@ -276,16 +244,16 @@
     "file": "bg/health-fee_3.jpg",
     "q": "퇴사 짐 박스",
     "source": "네이버",
-    "title": "손잡이달린 서류보관종이박스 퇴사 짐정리상자 : 리버스하이",
-    "page": "https://shop-phinf.pstatic.net/20230524_7/1684931699748oX01M_JPEG/3435775724004815_926446475.jpg"
+    "title": "퇴사박스 무지 이사짐 박스 낱장 소형 보관 종이 자취방 서류 : 에이심플",
+    "page": "https://shop-phinf.pstatic.net/20260331_3/17749662741243i0oz_JPEG/109099069237070296_735590832.jpg"
    },
    {
     "slot": 4,
     "file": "bg/health-fee_4.jpg",
     "q": "계산기 가계부",
     "source": "네이버",
-    "title": "귀여운 예쁜 파스텔 카페 계산기 인테리어 가계부 용동계산 키보드식 자판 동그란 버튼 : 주식회사 오피스허브",
-    "page": "http://shop1.phinf.naver.net/20250331_283/1743408699457mmFwQ_JPEG/31302195543707116_535191642.jpg"
+    "title": "저축계산기 사칙연산 계산기 기계식 가계부 : 올웨이즈햅비",
+    "page": "http://shop1.phinf.naver.net/20240701_43/1719816691037u15eE_JPEG/64376579779115207_490037067.jpg"
    },
    {
     "slot": 5,
@@ -293,7 +261,7 @@
     "q": "가족 거실 대화",
     "source": "네이버",
     "title": "로망 중 하나, 거실은 티비 없이  가족들 다같이 모여서 대화할 수 있는 공간으로",
-    "page": "https://pup-post-phinf.pstatic.net/MjAyNTA5MjZfMjcz/MDAxNzU4ODk2MTA4MzEx.TMM6-ARDHylV8vpGHHSkTDtIl4tSHr5kS1OszZ63cIQg.0THKKJ3feLz4iueDPGTfzF-a10LOxbglr7ipZekJk7Eg.JPEG/9ABDA3B4-FBB9-4476-BD86-C63F5BEE8238.jpg"
+    "page": "https://pup-post-phinf.pstatic.net/MjAyNTA5MjZfMjY3/MDAxNzU4ODk2MTA2MjA3.z9SXwRmpRzmGeOocWqJvGu8_V4-Bx4W1I-P_2BrdC_Eg.ivtSO6Tt7pGAS9t0TCT9X32mjM3woZ9R2b0M01r1Rzcg.JPEG/1EA86AF5-64EC-40DD-98FB-9B9BAE68F755.jpg"
    }
   ],
   "cancel": [
@@ -302,40 +270,40 @@
     "file": "bg/cancel_1.jpg",
     "q": "스마트폰 버튼 누르는 손가락",
     "source": "네이버",
-    "title": "모바일 게임 트리거 스마트폰 화면 조작 버튼 손가락 보조 컨트롤러 휴대용 : 너의 PICK",
-    "page": "https://shop-phinf.pstatic.net/20261210_7/17969063412698aFfO_JPEG/131039282383724074_1526290957.jpg"
+    "title": "인지발달 버튼을 누르면 뽀로로 까꿍 스마트폰 숫자놀이 다양한 멜로디 3세 아기장난감 : 아기유아키즈어린이 놀이터",
+    "page": "http://shop1.phinf.naver.net/20210901_111/16304657945294hWa1_JPEG/31601629361723918_1124064157.jpg"
    },
    {
     "slot": 2,
     "file": "bg/cancel_2.jpg",
     "q": "서류 보며 고민하는 사람",
     "source": "네이버",
-    "title": "24 페이지 | 고민하는 사람 벡터 - Freepik에서 무료 고품질 벡터를 다운로드하세요 | Freepik",
-    "page": "https://img.freepik.com/premium-vector/senility-alzheimer-dementia-concept-confused-old-male-character-memory-loss-isolated-white-background_87771-20552.jpg?semt=ais_hybrid&w=740&q=80"
+    "title": "이른 퇴직에 고민하는 사람들에게 전하는 이야기",
+    "page": "https://img1.kakaocdn.net/thumb/R1280x0.fpng/?fname=http://t1.kakaocdn.net/brunch/service/user/2P72/image/LpHFHjJMeHjJhXEGqfSb8Oxg904.png"
    },
    {
     "slot": 3,
     "file": "bg/cancel_3.jpg",
     "q": "저울 균형",
     "source": "네이버",
-    "title": "철제 모형 저울 장식 인테리어 소품 균형 미니 오브제 A_천장 저울 소형 : 몽시글로벌",
-    "page": "https://shop-phinf.pstatic.net/20260214_188/1771078098680DYpeT_JPEG/43898152833860417_1914636232.jpg"
+    "title": "수평저울 레트로 소품 장식 양팔 엔틱 스케일소형 신형 천칭 저울 : 스톤브릿지상사",
+    "page": "https://shop-phinf.pstatic.net/20250614_113/1749841684875dxQE9_JPEG/27492580639262910_164047950.jpeg"
    },
    {
     "slot": 4,
     "file": "bg/cancel_4.jpg",
     "q": "일시정지 버튼",
     "source": "네이버",
-    "title": "금속 일시 정지 버튼 스톡 벡터 - ©GalaStudio 36102211 금속 일시 정지 버튼",
-    "page": "https://st.depositphotos.com/2899123/3610/v/950/depositphotos_36102211-stock-illustration-metal-pause-button.jpg"
+    "title": "07화 정지버튼을 눌러야 할 때…",
+    "page": "https://img1.kakaocdn.net/thumb/R1280x0.fpng/?fname=http://t1.kakaocdn.net/brunch/service/user/cgtf/image/IIUBzZfw5KF-e_jcdJShqQH_ba4.png"
    },
    {
     "slot": 5,
     "file": "bg/cancel_5.jpg",
     "q": "서류 파일 정리",
     "source": "네이버",
-    "title": "🔎스토어에서 제품명을 검색해 주세요👇 🏷️ 파일상자 _  #서류정리 #살림꿀팁 #파일상자 #클립챌린저 #클커왕 #클커왕리빙 #오늘클립챌린지",
-    "page": "https://pup-post-phinf.pstatic.net/MjAyNjA0MjlfNTYg/MDAxNzc3NDA5ODY0MzM4.tFAZunF0L78FWfZ-7sYrxObYOqOwedQMAIAzz9UzG0og.5CgJIKkHvB65hO9NlhlcHpwP5UhqFJK79c4jw2YtAZMg.JPEG/680A3E68-FDBA-44E0-BEEE-B1A1AAEBF190.jpg"
+    "title": "학생 회사 문서 서류 자료 정리 보관 고급 파일 : 진월드스타",
+    "page": "http://shop1.phinf.naver.net/20200827_172/1598503233319SRVqb_JPEG/35863067837104790_271797431.jpg"
    }
   ],
   "choose-advisor": [
@@ -352,32 +320,32 @@
     "file": "bg/choose-advisor_2.jpg",
     "q": "서류 함께 보는 상담",
     "source": "네이버",
-    "title": "상담 없이 서류만 맡기면 이런 일도 생깁니다.",
-    "page": "https://img1.daumcdn.net/thumb/R1280x0.fpng/?fname=http://t1.daumcdn.net/brunch/service/user/uq1/image/PP7goYYmRcNw-WvJXUoYnLt7oJY.png"
+    "title": "클릭 한 번에 구비서류 ZERO! 클릭 한 번에 구비서류 ZERO! ",
+    "page": "https://www.korea.kr/tg_movie/upload/encoding/video/2025/01/4de235182fe24268883cfb73433ab57a_mplayer1_5.png"
    },
    {
     "slot": 3,
     "file": "bg/choose-advisor_3.jpg",
     "q": "카페 대화",
     "source": "네이버",
-    "title": "카페 사람들 대화 - Pixabay의 무료 이미지",
-    "page": "https://cdn.pixabay.com/photo/2026/06/07/18/39/18-39-07-977_1280.jpg"
+    "title": "건물, 고요한, 공유하다, 남자, 낮, 대화, 도시, 도시의, 뒷모습, 레저... 친구, 카페, 카프, 캐주얼한, 캡 모자, 커플, 커피, 컵, 타블렛, 테라스... ",
+    "page": "https://images.pexels.com/photos/6205746/pexels-photo-6205746.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
    },
    {
     "slot": 4,
     "file": "bg/choose-advisor_4.jpg",
     "q": "커피 차분한 대화",
     "source": "네이버",
-    "title": "전화로 대화를 나누고 커피 한 잔을 들고 있는 차분한 여자 사진 – Unsplash의 여자 이미지 Unsplash에 있는 Getty Images의 사진",
-    "page": "https://plus.unsplash.com/premium_photo-1683121655085-c8695a61ba2a?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDJ8fHxlbnwwfHx8fHw%3D"
+    "title": "3화 커피와 대화",
+    "page": "https://img1.kakaocdn.net/thumb/R1280x0.fpng/?fname=http://t1.kakaocdn.net/brunch/service/guest/image/PQAx0mYMt3FGPJwXOU-rsFDXSvw.png"
    },
    {
     "slot": 5,
     "file": "bg/choose-advisor_5.jpg",
     "q": "스마트폰 통화 미소",
     "source": "네이버",
-    "title": "스터 학생들은 미소 짓고 스마트폰을 보고 있습니다. | 프리미엄 스톡 동영상 자료",
-    "page": "https://videocdn.cdnpk.net/videos/aca43f0f-5a09-5547-be00-7c31df7a70ac/horizontal/thumbnails/large.jpg"
+    "title": "단둘이 영상으로 통하는 즐거운 통화 '영상 통통' - 2020 | 스마트폰",
+    "page": "https://i.pinimg.com/736x/62/ae/a4/62aea41e618917da8ffa0f53ed1a75e6.jpg"
    }
   ],
   "young": [
@@ -394,32 +362,32 @@
     "file": "bg/young_2.jpg",
     "q": "병원 접수",
     "source": "네이버",
-    "title": "대학병원 접수ㆍ수납",
-    "page": "http://imgnews.naver.net/image/001/2024/05/16/PYH2024051620930005400_P4_20240516180306021.jpg"
+    "title": "'병원 접수창구 앞 긴 줄'",
+    "page": "http://imgnews.naver.net/image/421/2024/06/14/0007601489_001_20240614114119870.jpg"
    },
    {
     "slot": 3,
     "file": "bg/young_3.jpg",
     "q": "저축 동전 유리병",
     "source": "네이버",
-    "title": "유리병에서 흘러나오는 동전들 — 스톡 사진 © barbiebow #120930960 유리병에서 흘러나오는 동전들",
-    "page": "https://st2.depositphotos.com/4519129/12093/i/950/depositphotos_120930960-stock-photo-coins-spilling-out-of-a.jpg"
+    "title": "곰 토끼 돼지 저금통 돈 플라스틱 동전, 항아리 동전 상자, 큰 저축 상자 동전, 어린이 부활절 선물 Bear Rabbit... ",
+    "page": "https://i.pinimg.com/736x/1a/36/a5/1a36a580797deacd79702fbfdefcf130.jpg"
    },
    {
     "slot": 4,
     "file": "bg/young_4.jpg",
     "q": "계단 오르기",
     "source": "네이버",
-    "title": "계단오르기 운동 효과 - 엽기사진실 - 이종격투기 계단오르기 운동 효과",
-    "page": "https://t1.daumcdn.net/cafeattach/Uzlo/4def055b12a4fd8e376300e027a5bb6419eeab27"
+    "title": "함께 도전해요 - 15일 계단 오르기 - 15일 계단 오르기 1일차 성공! - 다이어트신 다이어트신 - 다신 살찌지 말자",
+    "page": "https://data.0app0.com/diet/Board/5580/wm_5579599_1653592431_2.jpg"
    },
    {
     "slot": 5,
     "file": "bg/young_5.jpg",
     "q": "부모님 자녀 대화",
     "source": "네이버",
-    "title": "부모와 자녀를 이어주는 [부모 자녀 마음 대화 질문 카드] | 텀블벅 - 크리에이터를 위한 크라우드펀딩 부모와 자녀를 이어주는 [부모 자녀 마음... ",
-    "page": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzYyMGRjMGNiLWFkNTgtNDM5OS1iNjc0LTYyYzIwNTMyMmUzMC84YmU5MjJjOS03NzcxLTQ4ZDMtYWI2OS1kMDMxZmE5Nzc3OTAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0="
+    "title": "놀이치료사가 알려 주는 부모자녀 대화스킬 | 최형주 | 학지사 - 예스24",
+    "page": "https://image.yes24.com/goods/195240609/XL"
    }
   ],
   "health-exam": [
@@ -428,32 +396,32 @@
     "file": "bg/health-exam_1.jpg",
     "q": "병원 건강검진 문진",
     "source": "네이버",
-    "title": "건강검진 문진표 | 건강증진센터 | 진료안내 | 영주적십자병원",
-    "page": "https://www.rch.or.kr/web/rchyoungju/file/image/uu/8841677d15f64df685b6940d127eadd5"
+    "title": "병원 건강검진 문진표 (컬러/흑백) 양면 1,000장 : 앤루트",
+    "page": "http://shop1.phinf.naver.net/20210528_52/1622190546659ApKqi_JPEG/23326392373793234_822215419.jpg"
    },
    {
     "slot": 2,
     "file": "bg/health-exam_2.jpg",
     "q": "건강검진 안내문 우편",
     "source": "네이버",
-    "title": "건강검진에 대한 안내문",
-    "page": "https://yimgf-thinkzon.yesform.com/docimgs/public/1/1/499/498122.jpg"
+    "title": "건강검진 안내문 네이버·PASS ·카톡으로 발송",
+    "page": "http://imgnews.naver.net/image/5234/2026/01/26/0000129400_001_20260126111811578.jpg"
    },
    {
     "slot": 3,
     "file": "bg/health-exam_3.jpg",
     "q": "달력 일정 표시",
     "source": "네이버",
-    "title": "2014년 월간일정달력(일정누적, 세로형, 날짜계산기, 음력표시) 양식 다운로드 - 비즈폼",
-    "page": "https://www.bizforms.co.kr/excel_openpreview/form_1874_1.jpg?v=6ad03ceb"
+    "title": "다이어리 달력 주요일정표시 체크 포인트 스티커 (링/원) : 모던필",
+    "page": "http://shop1.phinf.naver.net/20210821_146/1629531849838Y7Wqy_JPEG/30667738507207743_1898158699.jpg"
    },
    {
     "slot": 4,
     "file": "bg/health-exam_4.jpg",
     "q": "병원 대기실",
     "source": "네이버",
-    "title": "병원 대기실 인테리어, 3D 공간 모델링 포트폴리오 - 크몽",
-    "page": "https://d2v80xjmx68n4w.cloudfront.net/members/portfolios/0iiL71718065884.jpg"
+    "title": "CH268 병원 쇼파 대기실 대기석 소파 스툴의자 스툴 보조의자 2M : 초이스소파",
+    "page": "http://shop1.phinf.naver.net/20221207_65/1670376117894xq4eq_JPEG/71512016604447997_1209614266.jpg"
    },
    {
     "slot": 5,
