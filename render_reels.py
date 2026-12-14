@@ -240,8 +240,8 @@ def post_process_voice(src, dst, voice=DEFAULT_VOICE, preset=None):
 # 2026-12-14 지점장님이 정해 주신 쫌봐봐 기본 목소리.
 # Voice ID는 비밀값이 아니라서 코드에 둔다. 시크릿
 # ELEVENLABS_VOICE_ID_MALE / _FEMALE 을 넣으면 그 값이 우선한다.
-EL_VOICE_MALE = "iWLjl1zCuqXRkW6494ve"
-EL_VOICE_FEMALE = "Eoy5HdTKE6FvmPdFQzHN"
+EL_VOICE_MALE = "Eoy5HdTKE6FvmPdFQzHN"
+EL_VOICE_FEMALE = "iWLjl1zCuqXRkW6494ve"
 
 
 def _el_voice_id(female=False):
