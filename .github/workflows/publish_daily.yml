@@ -233,6 +233,8 @@ jobs:
           STEM: ${{ steps.pick.outputs.stem }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+          ELEVENLABS_VOICE_ID_MALE: ${{ secrets.ELEVENLABS_VOICE_ID_MALE }}
+          ELEVENLABS_VOICE_ID_FEMALE: ${{ secrets.ELEVENLABS_VOICE_ID_FEMALE }}
           PRESET: ${{ vars.REEL_PRESET || '이슈남' }}
         run: |
           set -o pipefail
