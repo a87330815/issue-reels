@@ -37,6 +37,9 @@ jobs:
         env:
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          # 이미지 검색을 켠 애플리케이션이 따로 있으면 이 두 값을 넣는다(없으면 위 값을 씀)
+          NAVER_IMAGE_CLIENT_ID: ${{ secrets.NAVER_IMAGE_CLIENT_ID }}
+          NAVER_IMAGE_CLIENT_SECRET: ${{ secrets.NAVER_IMAGE_CLIENT_SECRET }}
         run: python -u vlog/backgrounds.py
       - name: 저장
         run: |

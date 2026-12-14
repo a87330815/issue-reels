@@ -263,8 +263,10 @@ def topic_slots(t):
 
 
 def main():
-    cid = os.environ.get("NAVER_CLIENT_ID", "").strip()
-    csec = os.environ.get("NAVER_CLIENT_SECRET", "").strip()
+    # 이미지 검색을 켠 애플리케이션이 뉴스용과 다르면 NAVER_IMAGE_CLIENT_ID/SECRET 에 따로 넣는다.
+    cid = (os.environ.get("NAVER_IMAGE_CLIENT_ID") or os.environ.get("NAVER_CLIENT_ID") or "").strip()
+    csec = (os.environ.get("NAVER_IMAGE_CLIENT_SECRET") or os.environ.get("NAVER_CLIENT_SECRET") or "").strip()
+    print(f"네이버 애플리케이션 ID 끝자리: ...{cid[-3:] if cid else '없음'}")
     if not cid or not csec:
         print("NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 이 없어 무료 사진으로만 찾습니다.")
     lib = json.load(open(LIB, encoding="utf-8"))
