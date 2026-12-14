@@ -812,7 +812,22 @@ function applyTopic(t,newsTitle,stay){
     ? `「${newsTitle.slice(0,18)}…」에 맞는 초안을 채웠습니다. 읽어 보시고 고치실 데만 고치세요.`
     : "초안을 채웠습니다. 읽어 보시고 고치실 데만 고치세요.";
   $("#topicHint")&&$("#topicHint").classList.add("hide");
-  if(!stay)$("#cMake").scrollIntoView({behavior:"smooth",block:"center"});
+  if(!stay)autoMake();
+}
+/* 2026-12-14 지점장님: "뉴스를 고르면 자동으로 만들어지는 것도 있고 아무 반응 없는 것도 있다."
+   준비된 주제에 안 맞는 뉴스는 빈 틀만 채우고 조용히 끝나서 반응이 없어 보였다.
+   이제 맞든 안 맞든 뉴스를 고르면 바로 카드를 만들고 결과 쪽으로 화면을 옮긴다. */
+function autoMake(){
+  setTimeout(()=>{
+    if(!cMaking&&!cardRecording)$("#cMake").click();
+    $("#cMake").scrollIntoView({behavior:"smooth",block:"start"});
+  },120);
+}
+/* 뉴스 제목을 표지 제목으로 다듬는다: [말머리]·따옴표·말줄임 정리, 너무 길면 쉼표·말줄임표 앞에서 끊음 */
+function newsCoverTitle(n){
+  let t=String(n||"").replace(/\[[^\]]*\]|\([^)]*\)/g," ").replace(/["“”'‘’]/g,"").replace(/\.{2,}|…+$/g,"").replace(/\s+/g," ").trim();
+  if(t.length>30){const cut=t.slice(0,30).search(/[…,·]\s*[^…,·]*$/);t=cut>8?t.slice(0,cut):t.slice(0,30)}
+  return t.replace(/[…,·\s]+$/,"");
 }
 function pickTopic(newsTitle){
   if(!LIB)return null;
@@ -1055,9 +1070,9 @@ fetch("bg/index.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{B
 function setAutoBg(id){autoBg=id;autoBgNote()}
 function autoBgNote(){
   const el=$("#cAutoBg");if(!el)return;
-  const list=BG&&BG.items&&(BG.items[autoBg]||BG.items.fallback);
+  const list=BG&&BG.items&&BG.items[autoBg];
   if(!autoBg){el.textContent="주제를 고르면 여기에 자동 사진이 표시됩니다.";return}
-  if(!list||!list.length){el.textContent="이 주제의 자동 사진이 아직 준비되지 않았습니다. 사진을 올리지 않으면 색 바탕으로 만들어집니다.";return}
+  if(!list||!list.length){el.textContent="이 주제는 어울리는 자동 사진이 없어 색 바탕으로 만듭니다. 직접 찍은 사진을 올리시면 그 사진이 깔립니다.";return}
   el.innerHTML=`자동 사진 ${list.length}장 준비됨 (첫 사진=표지, 마지막 장은 사진 없음) · 출처: `+list.map((x,i)=>`<a href="${esc(x.page)}" target="_blank" rel="noopener">${i?i+1:"표지"}</a>`).join(" ")+
     `<div style="display:flex;gap:6px;margin-top:8px">${list.map(x=>`<img src="${esc(x.file)}" alt="" style="width:54px;height:68px;object-fit:cover;border-radius:6px">`).join("")}</div>`;
 }
@@ -1065,7 +1080,7 @@ async function bgPhotos(){
   if(cardPhotos.length)return cardPhotos;
   if(!$("#cAutoOn").checked||!autoBg||!BG||!BG.items)return[];
   /* slot 1 = 표지, 2~5 = 내용 카드 (vlog/backgrounds.py) */
-  const list=[...(BG.items[autoBg]||BG.items.fallback||[])].sort((a,b)=>(a.slot||0)-(b.slot||0));
+  const list=[...(BG.items[autoBg]||[])].sort((a,b)=>(a.slot||0)-(b.slot||0));
   if(autoFor===autoBg&&autoPhotos.length)return autoPhotos;
   const got=[];
   for(const x of list){
@@ -1455,14 +1470,15 @@ function useNews(news){
   if(t){applyTopic(t,news);return}
   // 맞는 주제가 없으면 빈 틀을 주고 직접 쓰게 한다
   const f=(LIB&&LIB.fallback)||null;
-  if(!f){$("#cTitle").value=news.slice(0,36);$("#topicHint").classList.remove("hide");return}
+  if(!f){$("#cTitle").value=newsCoverTitle(news);$("#topicHint").classList.remove("hide");autoMake();return}
   setAutoBg("fallback");
-  $("#cHook").value=f.hook||"";$("#cTitle").value=f.title;$("#cSub").value=f.sub;
+  $("#cHook").value=f.hook||"";$("#cTitle").value=newsCoverTitle(news)||f.title;$("#cSub").value=f.sub;
   cards=f.cards.map(c=>({h:c.h,b:c.b}));cDraw();
   autoFill={script:f.script,tags:f.tags,badge:f.badge||"보험 정보",from:news};
   $("#cScript").value=f.script||"";
   $("#topicHint").classList.remove("hide");
-  $("#cStatus").textContent="딱 맞는 초안이 없어 빈 틀을 넣었습니다. 각 카드의 안내대로 내용을 채워 주세요.";
+  $("#cStatus").textContent="딱 맞는 초안이 없어 뉴스 제목으로 표지를 만들고 기본 틀을 넣었습니다. 각 카드 내용을 내 말로 고쳐 주세요.";
+  autoMake();
 }
 
 /* ── 검색어로 찾기: 준비된 주제 + 모아 둔 뉴스 제목 + 네이버 뉴스 바로가기 ──
