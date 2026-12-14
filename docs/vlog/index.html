@@ -278,7 +278,7 @@ body.locked-out{overflow:hidden}
 
     <section>
       <h2><i>＃</i>배경 사진</h2>
-      <p class="step-note">주제를 고르면 <b>네이버 이미지에서 찾아 둔 사진이 자동으로</b> 장마다 깔립니다. 직접 찍은 사진을 올리시면 그 사진을 먼저 씁니다.</p>
+      <p class="step-note">주제를 고르면 <b>네이버 이미지에서 찾아 둔 사진이 자동으로</b> 깔립니다. 표지에는 주제와 가장 맞는 사진, 내용 카드 4장에는 장별 사진, 마지막 장은 사진 없이 만들어집니다. 직접 찍은 사진을 올리시면 그 사진을 먼저 씁니다.</p>
       <label class="chk"><input type="checkbox" id="cAutoOn" checked><span>주제에 맞는 사진 자동으로 깔기</span></label>
       <div id="cAutoBg" class="note"></div>
       <label class="pick" style="min-height:84px"><input id="cPhoto" type="file" accept="image/*" multiple>
@@ -1058,13 +1058,14 @@ function autoBgNote(){
   const list=BG&&BG.items&&(BG.items[autoBg]||BG.items.fallback);
   if(!autoBg){el.textContent="주제를 고르면 여기에 자동 사진이 표시됩니다.";return}
   if(!list||!list.length){el.textContent="이 주제의 자동 사진이 아직 준비되지 않았습니다. 사진을 올리지 않으면 색 바탕으로 만들어집니다.";return}
-  el.innerHTML=`자동 사진 ${list.length}장 준비됨 · 출처: `+list.map((x,i)=>`<a href="${esc(x.page)}" target="_blank" rel="noopener">${i+1}</a>`).join(" ")+
+  el.innerHTML=`자동 사진 ${list.length}장 준비됨 (첫 사진=표지, 마지막 장은 사진 없음) · 출처: `+list.map((x,i)=>`<a href="${esc(x.page)}" target="_blank" rel="noopener">${i?i+1:"표지"}</a>`).join(" ")+
     `<div style="display:flex;gap:6px;margin-top:8px">${list.map(x=>`<img src="${esc(x.file)}" alt="" style="width:54px;height:68px;object-fit:cover;border-radius:6px">`).join("")}</div>`;
 }
 async function bgPhotos(){
   if(cardPhotos.length)return cardPhotos;
   if(!$("#cAutoOn").checked||!autoBg||!BG||!BG.items)return[];
-  const list=BG.items[autoBg]||BG.items.fallback||[];
+  /* slot 1 = 표지, 2~5 = 내용 카드 (vlog/backgrounds.py) */
+  const list=[...(BG.items[autoBg]||BG.items.fallback||[])].sort((a,b)=>(a.slot||0)-(b.slot||0));
   if(autoFor===autoBg&&autoPhotos.length)return autoPhotos;
   const got=[];
   for(const x of list){
@@ -1080,7 +1081,7 @@ $("#cPhoto").addEventListener("change",async e=>{
   for(const f of fs){try{got.push(await createImageBitmap(f))}catch(err){bad++}}
   cardPhotos=got;
   if(!got.length){$("#cPhotoName").textContent="이 사진은 읽지 못했습니다. 다른 사진으로 올려 주세요.";return}
-  $("#cPhotoName").textContent=`사진 ${got.length}장 넣음`+(bad?` (${bad}장은 읽지 못했습니다)`:"")+(got.length>1?" · 장마다 돌아가며 깔립니다":" · 모든 장에 깔립니다");
+  $("#cPhotoName").textContent=`사진 ${got.length}장 넣음`+(bad?` (${bad}장은 읽지 못했습니다)`:"")+(got.length>1?" · 첫 사진은 표지, 나머지는 내용 카드에 깔립니다(마지막 장은 사진 없음)":" · 마지막 장 빼고 모두 깔립니다");
   $("#cPhotoClear").classList.remove("hide");
 });
 $("#cPhotoClear").addEventListener("click",()=>{
@@ -1337,12 +1338,14 @@ $("#cMake").addEventListener("click",async()=>{
   const T=body.length+2;                       /* 표지 + 내용 + 마무리 */
   const badge=autoFill.badge||"보험 정보";
   const usePh=await bgPhotos();
-  const ph=i=>usePh.length?usePh[i%usePh.length]:null;   /* 장마다 돌아가며 */
+  /* 2026-12-14 지점장님 지시: 사진은 마지막 장 빼고. 첫 사진은 표지 전용(주제와 가장 맞는 장면),
+     나머지는 내용 카드에 차례로. 사진이 한 장뿐이면 그 한 장을 같이 쓴다. */
+  const ph=i=>!usePh.length?null:i===0?usePh[0]:usePh.length===1?usePh[0]:usePh[1+((i-1)%(usePh.length-1))];
   const list=[cardCanvas("cover",{hook:$("#cHook").value.trim(),t:title,s:$("#cSub").value.trim(),sign,photo:ph(0),badge},0,T)];
   body.forEach((c,i)=>list.push(cardCanvas("body",
     {h:c.h.trim(),b:c.b.trim(),sign,photo:ph(i+1),of:body.length},i,T)));
   list.push(cardCanvas("end",{sign,promo:promoText(),contact:contactText(),
-    photo:ph(T-1),branch:BRANCH.name,branchLines:BRANCH.lines},0,T));
+    photo:null,branch:BRANCH.name,branchLines:BRANCH.lines},0,T));
   cMaking=true;cardImgs=[];cardCanvases=list;
   $("#cVidSec").classList.remove("hide");$("#cVidOut").classList.add("hide");$("#cVidSave").classList.add("hide");$("#cVidStatus").textContent="";
   $("#cOut").innerHTML="";
