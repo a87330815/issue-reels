@@ -314,7 +314,11 @@ body.locked-out{overflow:hidden}
       <h2><i>＋</i>릴스 영상으로도 만들기</h2>
       <p class="step-note">배경음악 없이 카드별 대본을 읽고, 낭독이 끝나면 다음 장으로 자동 전환합니다.</p>
       <label class="f" for="cVoiceSel">음성 선택</label>
-      <select id="cVoiceSel"><option value="">음성 설정을 불러오는 중…</option></select>
+      <select id="cVoiceSel">
+        <option value="iWLjl1zCuqXRkW6494ve">기본 여자 음성</option>
+        <option value="Eoy5HdTKE6FvmPdFQzHN">기본 남자 음성</option>
+        <option value="custom">음성 ID 직접 입력</option>
+      </select>
       <details style="margin-top:8px"><summary class="note" style="cursor:pointer">직접 키·음성 ID 입력하기</summary>
         <label class="f" for="cTtsKey">일레븐랩스 API 키</label>
         <input class="t" id="cTtsKey" type="password" autocomplete="off" spellcheck="false" placeholder="한 번 넣으면 이 기기에 기억됩니다">
@@ -1177,24 +1181,37 @@ document.addEventListener("keydown",e=>{
 
 /* ── 카드뉴스 → 릴스 영상 (배경음악 포함) ── */
 let cardCanvases=[],cVidBlob=null,cMaking=false,remakeT=0;
-let voiceCfg=null;
+const DEFAULT_VOICES=[
+  {label:"기본 여자 음성",id:"iWLjl1zCuqXRkW6494ve"},
+  {label:"기본 남자 음성",id:"Eoy5HdTKE6FvmPdFQzHN"}
+];
+let voiceCfg={key:"",voices:DEFAULT_VOICES};
 const TTS_KEY="vlog.ttsKey",TTS_VOICE="vlog.ttsVoice";
 try{$("#cTtsKey").value=localStorage.getItem(TTS_KEY)||""}catch(e){}
-fetch("voice.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
-  const sel=$("#cVoiceSel");
-  const voices=d&&Array.isArray(d.voices)?d.voices.filter(v=>v&&v.id):[];
-  voiceCfg=d?{...d,voices}:{voices:[]};
-  sel.innerHTML=voices.map((v,i)=>`<option value="${i}">${esc(v.label)} (기본 설정)</option>`).join("")
-    +'<option value="">직접 입력</option>';
+function voiceMenu(voices){
+  const sel=$("#cVoiceSel"),current=sel.value;
+  sel.innerHTML=voices.map(v=>`<option value="${esc(v.id)}">${esc(v.label)}</option>`).join("")
+    +'<option value="custom">음성 ID 직접 입력</option>';
   let saved=null;try{saved=localStorage.getItem(TTS_VOICE)}catch(e){}
-  if(saved!==null&&[...sel.options].some(o=>o.value===saved))sel.value=saved;
-  /* 공용 키가 없으면 직접 입력 칸을 펼쳐 둔다 */
-  if(!(d&&d.key)&&!$("#cTtsKey").value)$("#cTtsKey").closest("details").open=true;
-  if(sel.value==="")$("#cVoice").closest("details").open=true;
-}).catch(()=>{$("#cVoiceSel").innerHTML='<option value="">직접 입력</option>';$("#cTtsKey").closest("details").open=true});
+  /* 예전 저장값(0=여자, 1=남자, 빈값=직접입력)도 새 방식으로 바꾼다. */
+  if(saved==="0")saved=voices[0]&&voices[0].id;
+  else if(saved==="1")saved=voices[1]&&voices[1].id;
+  else if(saved==="")saved="custom";
+  const wanted=saved||current;
+  if(wanted&&[...sel.options].some(o=>o.value===wanted))sel.value=wanted;
+  else sel.value=voices[0]&&voices[0].id||"custom";
+  $("#cVoice").closest("details").open=sel.value==="custom";
+}
+voiceMenu(DEFAULT_VOICES);
+fetch("voice.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
+  const voices=d&&Array.isArray(d.voices)?d.voices.filter(v=>v&&v.id):DEFAULT_VOICES;
+  voiceCfg={key:d&&d.key||"",voices};
+  voiceMenu(voices);
+  if(!voiceCfg.key&&!$("#cTtsKey").value)$("#cTtsKey").closest("details").open=true;
+}).catch(()=>{voiceCfg={key:"",voices:DEFAULT_VOICES};voiceMenu(DEFAULT_VOICES)});
 $("#cVoiceSel").addEventListener("change",e=>{
   try{localStorage.setItem(TTS_VOICE,e.target.value)}catch(err){}
-  if(e.target.value==="")$("#cVoice").closest("details").open=true;
+  $("#cVoice").closest("details").open=e.target.value==="custom";
 });
 $("#cTtsKey").addEventListener("change",e=>{
   try{const v=e.target.value.trim();v?localStorage.setItem(TTS_KEY,v):localStorage.removeItem(TTS_KEY)}catch(err){}
@@ -1251,12 +1268,15 @@ $("#cVidMake").addEventListener("click",async()=>{
   const type=pickType(),status=$("#cVidStatus");
   if(!type){status.textContent="이 브라우저는 영상 저장을 지원하지 않습니다.";return}
   let key=$("#cTtsKey").value.trim();
-  let voice=$("#cVoice").value.trim();
-  const selIdx=$("#cVoiceSel").value;
+  const voiceMode=$("#cVoiceSel").value;
+  const voice=voiceMode==="custom"?$("#cVoice").value.trim():voiceMode;
   if(!key&&voiceCfg&&voiceCfg.key)key=voiceCfg.key;
-  if(!voice&&selIdx!==""&&voiceCfg&&voiceCfg.voices[+selIdx])voice=voiceCfg.voices[+selIdx].id;
   if(!key){status.textContent="일레븐랩스 API 키를 ‘직접 키·음성 ID 입력하기’에 넣어 주세요.";$("#cTtsKey").closest("details").open=true;$("#cTtsKey").focus();return}
-  if(!/^[A-Za-z0-9_-]{10,100}$/.test(voice)){status.textContent="음성을 선택하거나 음성 ID를 입력해 주세요.";$("#cVoice").closest("details").open=true;return}
+  if(!/^[A-Za-z0-9_-]{10,100}$/.test(voice)){
+    status.textContent=voiceMode==="custom"?"직접 사용할 음성 ID를 입력해 주세요.":"기본 음성을 다시 선택해 주세요.";
+    if(voiceMode==="custom"){$("#cVoice").closest("details").open=true;$("#cVoice").focus()}
+    return;
+  }
   const images=[...cardCanvases],scripts=$("#cScript").value.trim().split(/\n\s*\n/).map(t=>t.trim()).filter(Boolean);
   if(scripts.length!==images.length){status.textContent="빈 줄로 구분한 대본 문단을 카드 "+images.length+"장과 같은 개수로 작성해 주세요.";$("#cScript").focus();return}
   if(scripts.some(t=>t.length>4000)){status.textContent="한 카드의 대본은 4,000자 이내로 줄여 주세요.";return}
