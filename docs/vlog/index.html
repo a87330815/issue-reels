@@ -314,14 +314,15 @@ body.locked-out{overflow:hidden}
       <h2><i>＋</i>릴스 영상으로도 만들기</h2>
       <p class="step-note">배경음악 없이 카드별 대본을 읽고, 낭독이 끝나면 다음 장으로 자동 전환합니다.</p>
       <label class="f" for="cVoiceSel">음성 선택</label>
-      <select id="cVoiceSel"><option value="">음성 설정을 불러오는 중…</option></select>
-      <details style="margin-top:8px"><summary class="note" style="cursor:pointer">직접 키·음성 ID 입력하기</summary>
+      <select id="cVoiceSel"><option value="">음성을 불러오는 중…</option></select>
+      <p class="note" id="cTtsMode">미리 만들어진 음성을 사용합니다.</p>
+      <details style="margin-top:8px"><summary class="note" style="cursor:pointer">직접 키·음성 ID 입력하기 (고급)</summary>
         <label class="f" for="cTtsKey">일레븐랩스 API 키</label>
-        <input class="t" id="cTtsKey" type="password" autocomplete="off" spellcheck="false" placeholder="비워 두면 기본 키 사용">
+        <input class="t" id="cTtsKey" type="password" autocomplete="off" spellcheck="false" placeholder="비워 두면 미리 만든 음성 사용">
         <label class="f" for="cVoice">일레븐랩스 음성 ID</label>
         <input class="t" id="cVoice" autocomplete="off" spellcheck="false" placeholder="비워 두면 위 메뉴에서 선택한 음성 사용">
+        <p class="note">직접 입력하면 대본이 일레븐랩스로 전송됩니다.</p>
       </details>
-      <p class="note">음성은 기본 설정(여자/남자)에서 고르거나, 직접 키와 음성 ID를 넣을 수 있습니다. 음성 생성 시 대본이 일레븐랩스로 전송됩니다.</p>
       <p class="note">아래 ‘카드별 읽을 대본’의 문단 하나가 카드 한 장입니다. 빈 줄로 구분해 주세요. 장면 길이는 실제 낭독 길이에 맞춰집니다.</p>
       <button class="btn" id="cVidMake" style="margin-top:12px">릴스 영상 만들기</button>
       <div class="bar hide" id="cVidProgBox"><b id="cVidProg"></b></div>
@@ -806,7 +807,7 @@ function applyTopic(t,newsTitle,stay){
   $("#cSub").value=t.sub;
   cards=t.cards.map(c=>({h:c.h,b:c.b}));
   cDraw();
-  autoFill={script:t.script,tags:t.tags,badge:t.badge||"보험 정보",from:newsTitle||t.name||""};
+  autoFill={script:t.script,tags:t.tags,badge:t.badge||"보험 정보",from:newsTitle||t.name||"",topicId:t.id||""};
   $("#cScript").value=t.script||"";
   $("#cStatus").textContent=newsTitle
     ? `「${newsTitle.slice(0,18)}…」에 맞는 초안을 채웠습니다. 읽어 보시고 고치실 데만 고치세요.`
@@ -821,7 +822,7 @@ function pickTopic(newsTitle){
   }
   return null;
 }
-let autoFill={script:"",tags:"",badge:"보험 정보",from:""};
+let autoFill={script:"",tags:"",badge:"보험 정보",from:"",topicId:""};
 fetch("library.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   if(!d)return;LIB=d;
   $("#libList").innerHTML=d.topics.map((t,i)=>`<button class="chip" data-l="${i}">${esc(t.name)}</button>`).join("");
@@ -1161,14 +1162,19 @@ document.addEventListener("keydown",e=>{
 
 /* ── 카드뉴스 → 릴스 영상 (배경음악 포함) ── */
 let cardCanvases=[],cVidBlob=null,cMaking=false,remakeT=0;
-let voiceCfg=null;
-fetch("voice.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
-  if(!d)return;voiceCfg=d;
+let voiceCfg=null,ttsIndex=null;
+fetch("tts/index.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
+  ttsIndex=d||{};
+  const voices=new Set();
+  Object.values(ttsIndex).forEach(e=>{if(e.voice)voices.add(e.voice)});
   const sel=$("#cVoiceSel");
-  if(!d.voices||!d.voices.length||!d.key){sel.innerHTML='<option value="">지점장님이 음성 설정을 아직 넣지 않았습니다</option>';return}
-  sel.innerHTML=d.voices.map((v,i)=>`<option value="${i}">${esc(v.label)}</option>`).join("")
-    +'<option value="">직접 입력</option>';
-}).catch(()=>{$("#cVoiceSel").innerHTML='<option value="">음성 설정 파일을 불러오지 못했습니다</option>'});
+  if(!voices.size){sel.innerHTML='<option value="">음성이 아직 준비되지 않았습니다</option>';$("#cTtsMode").textContent="음성이 아직 생성되지 않았습니다. 지점장님이 GitHub Secrets를 설정하고 워크플로를 실행하면 자동으로 준비됩니다.";return}
+  const labels={female:"여자",male:"남자"};
+  sel.innerHTML=[...voices].map(v=>`<option value="${v}">${esc(labels[v]||v)}</option>`).join("");
+  $("#cTtsMode").textContent="미리 만들어진 음성을 사용합니다. 대본이 외부로 전송되지 않습니다.";
+}).catch(()=>{$("#cVoiceSel").innerHTML='<option value="">음성 목록을 불러오지 못했습니다</option>'});
+/* voice.json fallback for manual key entry */
+fetch("voice.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(d)voiceCfg=d}).catch(()=>{});
 /* 색·글씨체를 바꾸면 다시 만든다. 만드는 중이면 끝난 뒤에 한 번만. */
 function remake(){
   if(cardRecording)return;
@@ -1196,9 +1202,7 @@ function vidFrame(g,images,i,progress){
   const z=1+0.035*Math.min(1,Math.max(0,progress)),w=1080*z,h=1350*z;
   g.drawImage(cv,(1080-w)/2,(1920-h)/2,w,h);
 }
-async function cardSpeech(ac,text,key,voice){
-  const id=JSON.stringify([voice,text]);
-  if(speechCache.has(id))return speechCache.get(id);
+async function cardSpeechApi(ac,text,key,voice){
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),90000);
   try{
     const r=await fetch("https://api.elevenlabs.io/v1/text-to-speech/"+encodeURIComponent(voice)+"?output_format=mp3_44100_128",{
@@ -1208,13 +1212,34 @@ async function cardSpeech(ac,text,key,voice){
     if(!r.ok)throw new Error(({401:"API 키가 올바르지 않습니다.",403:"음성 생성 권한이나 음성 ID를 확인해 주세요.",429:"일레븐랩스 사용량 또는 요청 한도를 확인해 주세요."})[r.status]||"일레븐랩스 생성 실패 (HTTP "+r.status+")");
     const buffer=await ac.decodeAudioData(await r.arrayBuffer());
     if(!buffer.duration)throw new Error("빈 음성이 반환됐습니다.");
-    if(speechCache.size>=16)speechCache.delete(speechCache.keys().next().value);
-    speechCache.set(id,buffer);return buffer;
+    return buffer;
   }catch(e){
     if(e.name==="AbortError")throw new Error("음성 생성 시간이 초과됐습니다. 다시 시도해 주세요.");
     if(e instanceof TypeError)throw new Error("일레븐랩스에 연결할 수 없습니다. 인터넷 연결을 확인해 주세요.");
     throw e;
   }finally{clearTimeout(timer)}
+}
+async function cardSpeechPremade(ac,topicId,voiceName,cardIdx){
+  const url="tts/"+encodeURIComponent(topicId+"_"+voiceName+"_"+cardIdx)+".mp3";
+  const r=await fetch(url,{cache:"default"});
+  if(!r.ok)return null;
+  const buffer=await ac.decodeAudioData(await r.arrayBuffer());
+  if(!buffer.duration)return null;
+  return buffer;
+}
+async function cardSpeech(ac,text,key,voice,topicId,voiceName,cardIdx){
+  const id=JSON.stringify([voice||voiceName,text,cardIdx]);
+  if(speechCache.has(id))return speechCache.get(id);
+  let buffer=null;
+  if(topicId&&voiceName!=null&&ttsIndex&&ttsIndex[topicId+"_"+voiceName+"_"+cardIdx]){
+    buffer=await cardSpeechPremade(ac,topicId,voiceName,cardIdx);
+  }
+  if(!buffer&&key&&voice){
+    buffer=await cardSpeechApi(ac,text,key,voice);
+  }
+  if(!buffer)throw new Error("미리 만든 음성을 찾을 수 없습니다. 대본을 수정했다면 GitHub에서 워크플로를 다시 실행해 주세요.");
+  if(speechCache.size>=16)speechCache.delete(speechCache.keys().next().value);
+  speechCache.set(id,buffer);return buffer;
 }
 $("#cVidMake").addEventListener("click",async()=>{
   if(!cardCanvases.length||cardRecording||cMaking)return;
@@ -1222,11 +1247,13 @@ $("#cVidMake").addEventListener("click",async()=>{
   if(!type){status.textContent="이 브라우저는 영상 저장을 지원하지 않습니다.";return}
   let key=$("#cTtsKey").value.trim();
   let voice=$("#cVoice").value.trim();
-  const selIdx=$("#cVoiceSel").value;
+  const voiceName=$("#cVoiceSel").value;
+  const topicId=autoFill.topicId||"";
   if(!key&&voiceCfg&&voiceCfg.key)key=voiceCfg.key;
-  if(!voice&&selIdx!==""&&voiceCfg&&voiceCfg.voices[+selIdx])voice=voiceCfg.voices[+selIdx].id;
-  if(!key){status.textContent="일레븐랩스 API 키가 없습니다. 지점장님께 문의하시거나 직접 입력해 주세요.";return}
-  if(!/^[A-Za-z0-9_-]{10,100}$/.test(voice)){status.textContent="음성을 선택해 주세요.";return}
+  if(!voice&&voiceName&&voiceCfg&&voiceCfg.voices){const v=voiceCfg.voices.find(x=>x.label==={female:"여자",male:"남자"}[voiceName]);if(v)voice=v.id}
+  const hasPremade=topicId&&voiceName&&ttsIndex&&ttsIndex[topicId+"_"+voiceName];
+  if(!hasPremade&&!key){status.textContent="미리 만든 음성이 없습니다. GitHub에서 워크플로를 실행하거나 API 키를 직접 입력해 주세요.";return}
+  if(!hasPremade&&!/^[A-Za-z0-9_-]{10,100}$/.test(voice)){status.textContent="음성을 선택해 주세요.";return}
   const images=[...cardCanvases],scripts=$("#cScript").value.trim().split(/\n\s*\n/).map(t=>t.trim()).filter(Boolean);
   if(scripts.length!==images.length){status.textContent="빈 줄로 구분한 대본 문단을 카드 "+images.length+"장과 같은 개수로 작성해 주세요.";$("#cScript").focus();return}
   if(scripts.some(t=>t.length>4000)){status.textContent="한 카드의 대본은 4,000자 이내로 줄여 주세요.";return}
@@ -1241,7 +1268,7 @@ $("#cVidMake").addEventListener("click",async()=>{
     const buffers=[];
     for(let i=0;i<scripts.length;i++){
       status.textContent="일레븐랩스 음성 생성 중… "+(i+1)+"/"+scripts.length+"장";
-      buffers.push(await cardSpeech(ac,scripts[i],key,voice));
+      buffers.push(await cardSpeech(ac,scripts[i],key,voice,topicId,voiceName,i));
     }
     key="";
     if(document.hidden||hidden)throw new Error("화면이 숨겨져 제작을 멈췄습니다. 화면을 켜 두고 다시 눌러 주세요.");
