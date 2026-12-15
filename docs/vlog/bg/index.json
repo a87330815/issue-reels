@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 16:26",
+ "updated": "2026-12-16 00:41",
  "note": "주제별 자동 배경 사진입니다. slot 1=표지, 2~5=내용 카드, 마지막 장은 사진 없음. 사진별 원문 링크와 이용조건을 게시 전에 확인하세요.",
  "items": {
   "silson-claim": [
@@ -74,8 +74,8 @@
     "file": "bg/yearend-tax_4.jpg",
     "q": "12월 달력",
     "source": "네이버",
-    "title": "달력에 있는 병희님의 핀 | 플래너, 12월 달력, 달력",
-    "page": "https://i.pinimg.com/originals/27/05/92/2705928e055f5ed0f40e9005c063212c.jpg"
+    "title": "12월 달력 화이트 겨울 배경화면 아이폰 고화질 - 2020 | 겨울 배경화면, 배경화면, 달력",
+    "page": "https://i.pinimg.com/originals/46/d8/cd/46d8cddc57c7b9a17859147dbbcd2a71.png"
    },
    {
     "slot": 5,
@@ -125,7 +125,7 @@
     "q": "노부부 대화 계획",
     "source": "네이버",
     "title": "바 카운터에 앉아 있는 노부부 사진 – Unsplash의 대화 이미지 Unsplash에 있는 Getty Images의 사진",
-    "page": "https://plus.unsplash.com/premium_photo-1682436679867-93d640003019?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDM2fHx8ZW58MHx8fHx8"
+    "page": "https://plus.unsplash.com/premium_photo-1723248014830-8dd5f050e08a?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDMxfHx8ZW58MHx8fHx8"
    }
   ],
   "checkup": [
@@ -208,8 +208,8 @@
     "file": "bg/denied_5.jpg",
     "q": "서류 검토 상담",
     "source": "네이버",
-    "title": "서류 검토 : Panda - 네이버 OGQ마켓",
-    "page": "https://storep-phinf.pstatic.net/ogq-5c84f80672b5c/img/pesors04.jpg?type=o720_mask"
+    "title": "모든 법률상담, 계약검토, 행정기관 서류작성등,내용증명 / 박균환 - 숨고, 숨은고수 모든 법률상담, 계약검토, 행정기관 서류작성등,내용증명",
+    "page": "https://static.cdn.soomgo.com/upload/portfolio/a489c893-cf67-4ac5-abc3-7b7feccb22e7.png?webp=1"
    }
   ],
   "car": [
@@ -227,23 +227,23 @@
     "q": "도로 갓길 안전 삼각대",
     "source": "네이버",
     "title": "차량용 접이식 안전 삼각대 비상용 고속도로 갓길 야간운전 트렁크 필수품 사고대비 튼튼한 : 담아보세오",
-    "page": "http://shop1.phinf.naver.net/20260707_245/17834345864599dKES_PNG/53942623594923210_1477794021.png"
+    "page": "http://shop1.phinf.naver.net/20260707_218/17834345862548jw5j_PNG/53942623382315551_1727793276.png"
    },
    {
     "slot": 3,
     "file": "bg/car_3.jpg",
     "q": "차량 파손 사진 촬영",
     "source": "네이버",
-    "title": "■ 10. 차량 파손에 대처하는 사례 모음 - 엽기사진실 - 이종격투기 ■ 10. 차량 파손에 대처하는 사례 모음",
-    "page": "https://t1.daumcdn.net/cafeattach/Uzlo/dea92150c2ea0558f7b27769c3ca21427fb0643e"
+    "title": "파손된 차량 ",
+    "page": "http://imgnews.naver.net/image/421/2018/07/11/0003476889_001_20180711162148106.jpg"
    },
    {
     "slot": 4,
     "file": "bg/car_4.jpg",
     "q": "운전자 전화 통화",
     "source": "네이버",
-    "title": "차를 운전하면서 전화로 통화하는 남자 사진 – Unsplash의 무료 자동차 이미지 Unsplash에 있는 Vitaly Gariev의 사진",
-    "page": "https://images.unsplash.com/photo-1758521961602-74b39c624e6d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDF8fHxlbnwwfHx8fHw%3D"
+    "title": "\"당신이 뭔데\"…'전화 통화 운전자'의 적반하장",
+    "page": "http://imgnews.naver.net/image/057/2021/09/07/0001605865_001_20210907172508639.jpg"
    },
    {
     "slot": 5,
@@ -268,8 +268,8 @@
     "file": "bg/health-fee_2.jpg",
     "q": "직장인 사무실 책상",
     "source": "네이버",
-    "title": "책상정리 사무실 학원 직장인 데스크 정리 부착식 서랍 : 조아난",
-    "page": "https://shop-phinf.pstatic.net/20260911_228/17891027266655S0Xl_JPEG/15688095773576831_1345971995.jpg"
+    "title": "사무실에서 살아남는 내 데스크테리어 유형은?  하루의 대부분을 회사에서 보내는 직장인들! 그래서 책상 꾸미기도 은근 중요한 포인트죠  업무... ",
+    "page": "https://pup-post-phinf.pstatic.net/MjAyNjA0MTBfNjQg/MDAxNzc1Nzk2ODU2NDIw.jGBcimM0sSluQMW-20vLm5808KilJf1OJfWL--F-Qjkg.fKF_VslmZkjGiMo720btmbNmxgRIA9Iuvzp715YIl1Ag.JPEG/7B064372-8FA7-4F3A-8FE9-AFD603511EBF.jpg"
    },
    {
     "slot": 3,
@@ -293,7 +293,7 @@
     "q": "가족 거실 대화",
     "source": "네이버",
     "title": "로망 중 하나, 거실은 티비 없이  가족들 다같이 모여서 대화할 수 있는 공간으로",
-    "page": "https://pup-post-phinf.pstatic.net/MjAyNTA5MjZfMjcz/MDAxNzU4ODk2MTA4MzEx.TMM6-ARDHylV8vpGHHSkTDtIl4tSHr5kS1OszZ63cIQg.0THKKJ3feLz4iueDPGTfzF-a10LOxbglr7ipZekJk7Eg.JPEG/9ABDA3B4-FBB9-4476-BD86-C63F5BEE8238.jpg"
+    "page": "https://pup-post-phinf.pstatic.net/MjAyNTA5MjZfMjI4/MDAxNzU4ODk2MTA4Njc3.RI9FwOLTcIjE5Qbeu_WFZdTVqlrfD8BLKJti2i84b_sg.8yC2347jPIKQtRIQXqXdN5ZUuITSgSAfQYyVQ5M6zQsg.JPEG/C7CC2A3F-6B12-42D7-86C4-91CED2524BA5.jpg"
    }
   ],
   "cancel": [
@@ -334,8 +334,8 @@
     "file": "bg/cancel_5.jpg",
     "q": "서류 파일 정리",
     "source": "네이버",
-    "title": "🔎스토어에서 제품명을 검색해 주세요👇 🏷️ 파일상자 _  #서류정리 #살림꿀팁 #파일상자 #클립챌린저 #클커왕 #클커왕리빙 #오늘클립챌린지",
-    "page": "https://pup-post-phinf.pstatic.net/MjAyNjA0MjlfNTYg/MDAxNzc3NDA5ODY0MzM4.tFAZunF0L78FWfZ-7sYrxObYOqOwedQMAIAzz9UzG0og.5CgJIKkHvB65hO9NlhlcHpwP5UhqFJK79c4jw2YtAZMg.JPEG/680A3E68-FDBA-44E0-BEEE-B1A1AAEBF190.jpg"
+    "title": "아코디언파일 A4케이스 클리어 화일 꽂이 서류 보관 정리 : 모셀러",
+    "page": "http://shop1.phinf.naver.net/20221004_27/1664853326277VBa28_PNG/65989222002975685_958687757.png"
    }
   ],
   "choose-advisor": [
