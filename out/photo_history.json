@@ -1,53 +1,5 @@
 [
   {
-    "time": "2026-12-02T01:58:36Z",
-    "stem": "20261202_05_비교분석",
-    "slot": "cover",
-    "query": "person looking at phone with disappointed expression indoor",
-    "url": "https://images.unsplash.com/photo-1730734639846-adb906b4550b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cGVyc29uJTIwbG9va2luZyUyMGF0JTIwcGhvbmUlMjB3aXRoJTIwZGlzYXBwb2ludGVkJTIwZXhwcmVzc2lvbiUyMGluZG9vcnxlbnwxfDF8fHwxNzk2MTc2NzE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-man-in-a-tank-top-looking-at-his-cell-phone-VymcpJJbV6Q"
-  },
-  {
-    "time": "2026-12-02T01:58:38Z",
-    "stem": "20261202_05_비교분석",
-    "slot": "scene1",
-    "query": "korean won bills stacked declining value",
-    "url": "https://images.unsplash.com/photo-1593672715438-d88a70629abe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTJ8fGtvcmVhbiUyMHdvbiUyMGJpbGxzJTIwc3RhY2tlZCUyMGRlY2xpbmluZyUyMHZhbHVlfGVufDF8MXx8fDE3OTYxNzY3MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/close-up-of-stacked-hundred-dollar-bills-WyxqQpyFNk8"
-  },
-  {
-    "time": "2026-12-02T01:58:41Z",
-    "stem": "20261202_05_비교분석",
-    "slot": "scene2",
-    "query": "piggy bank coins falling slow motion",
-    "url": "https://images.unsplash.com/photo-1561837581-abd854e0ee22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8cGlnZ3klMjBiYW5rJTIwY29pbnMlMjBmYWxsaW5nJTIwc2xvdyUyMG1vdGlvbnxlbnwxfDF8fHwxNzk2MTc2NzE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/coin-bank-5f1RsK-pyZQ"
-  },
-  {
-    "time": "2026-12-02T01:58:44Z",
-    "stem": "20261202_05_비교분석",
-    "slot": "scene3",
-    "query": "notebook with investment plan handwritten checklist",
-    "url": "https://images.unsplash.com/photo-1541140911322-98afe66ea6da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTF8fG5vdGVib29rJTIwd2l0aCUyMGludmVzdG1lbnQlMjBwbGFuJTIwaGFuZHdyaXR0ZW4lMjBjaGVja2xpc3R8ZW58MXwxfHx8MTc5NjE3NjcyMnww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/white-and-black-yearly-planner-notebook-mexeVPlTB6k"
-  },
-  {
-    "time": "2026-12-02T01:58:46Z",
-    "stem": "20261202_05_비교분석",
-    "slot": "scene4",
-    "query": "hands holding smartphone showing stock chart app",
-    "url": "https://images.unsplash.com/photo-1620207284057-e6c6b3d1b4c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTB8fGhhbmRzJTIwaG9sZGluZyUyMHNtYXJ0cGhvbmUlMjBzaG93aW5nJTIwc3RvY2slMjBjaGFydCUyMGFwcHxlbnwxfDF8fHwxNzk2MTc2NzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/person-holding-silver-samsung-android-smartphone-QM5nEjJBIME"
-  },
-  {
-    "time": "2026-12-02T01:58:48Z",
-    "stem": "20261202_05_비교분석",
-    "slot": "scene5",
-    "query": "desk with laptop financial spreadsheet documents pen",
-    "url": "https://images.unsplash.com/photo-1629481317071-5d4868def949?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8ZGVzayUyMHdpdGglMjBsYXB0b3AlMjBmaW5hbmNpYWwlMjBzcHJlYWRzaGVldCUyMGRvY3VtZW50cyUyMHBlbnxlbnwxfDF8fHwxNzk2MTc2NzI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/black-and-silver-laptop-computer-beside-black-pen-1aczhAYtUA0"
-  },
-  {
     "time": "2026-12-03T07:23:40Z",
     "stem": "20261202_04_숫자훅",
     "slot": "cover",
@@ -1278,5 +1230,53 @@
     "query": "woman checking monthly expenses",
     "url": "https://images.unsplash.com/photo-1598966474753-01a61599ddad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8d29tYW4lMjBjaGVja2luZyUyMG1vbnRobHklMjBleHBlbnNlc3xlbnwxfDF8fHwxNzk3MzUxNDg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/woman-in-blue-denim-jacket-holding-white-paper-SwObqQUc_vk"
+  },
+  {
+    "time": "2026-12-15T22:13:33Z",
+    "stem": "0000_fallback_pension",
+    "slot": "cover",
+    "query": "older couple planning retirement",
+    "url": "https://images.unsplash.com/flagged/photo-1571691054106-e7f0653f738b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8b2xkZXIlMjBjb3VwbGUlMjBwbGFubmluZyUyMHJldGlyZW1lbnR8ZW58MXwxfHx8MTc5NzM3MjgxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/man-and-woman-sitting-on-gray-wooden-bench-viewing-blue-sea-during-daytime-yRmmm3t1oX8"
+  },
+  {
+    "time": "2026-12-15T22:13:35Z",
+    "stem": "0000_fallback_pension",
+    "slot": "scene1",
+    "query": "person checking pension statement",
+    "url": "https://images.unsplash.com/photo-1683725978515-7b179833c56e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cGVyc29uJTIwY2hlY2tpbmclMjBwZW5zaW9uJTIwc3RhdGVtZW50fGVufDF8MXx8fDE3OTczNzI4MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-person-writing-down-blood-glucose-results-4eacZiKDZvA"
+  },
+  {
+    "time": "2026-12-15T22:13:37Z",
+    "stem": "0000_fallback_pension",
+    "slot": "scene2",
+    "query": "desk with retirement calendar",
+    "url": "https://images.unsplash.com/photo-1507831228884-93d43e81a99d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8ZGVzayUyMHdpdGglMjByZXRpcmVtZW50JTIwY2FsZW5kYXJ8ZW58MXwxfHx8MTc5NzM3MjgxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/books-and-calendar-on-white-table-zv5QSKaP8G8"
+  },
+  {
+    "time": "2026-12-15T22:13:42Z",
+    "stem": "0000_fallback_pension",
+    "slot": "scene3",
+    "query": "hands reviewing financial agreement",
+    "url": "https://images.unsplash.com/photo-1763730512449-f1a505f432a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OHx8aGFuZHMlMjByZXZpZXdpbmclMjBmaW5hbmNpYWwlMjBhZ3JlZW1lbnR8ZW58MXwxfHx8MTc5NzM3MjgxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hand-writing-in-notebook-with-calculator-and-cash-leLj_06wjJQ"
+  },
+  {
+    "time": "2026-12-15T22:13:44Z",
+    "stem": "0000_fallback_pension",
+    "slot": "scene4",
+    "query": "family household expense discussion",
+    "url": "https://images.unsplash.com/photo-1627662166825-a860471632e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8ZmFtaWx5JTIwaG91c2Vob2xkJTIwZXhwZW5zZSUyMGRpc2N1c3Npb258ZW58MXwxfHx8MTc5NzM3MjgyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/family-eating-dinner-at-home-gorbBYbo6KM"
+  },
+  {
+    "time": "2026-12-15T22:13:46Z",
+    "stem": "0000_fallback_pension",
+    "slot": "scene5",
+    "query": "notebook and glasses at home",
+    "url": "https://images.unsplash.com/photo-1523634645904-9ca9171f4820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bm90ZWJvb2slMjBhbmQlMjBnbGFzc2VzJTIwYXQlMjBob21lfGVufDF8MXx8fDE3OTczNzI4MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/eyeglasses-with-black-frames-on-black-notebook-ly7wMDnM0D0"
   }
 ]

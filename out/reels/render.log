@@ -1,75 +1,78 @@
-run 49587122161 2026-12-15T16:17:53Z
+run 49660399028 2026-12-15T22:13:31Z
 
-=== 0000_fallback_subscription ===
-  [cover] '자동결제 새는 돈 확인' → "person reviewing bank statement"  (네이버: "자동결제 새는 돈 확인 자동결제 새는 돈 확인")
+=== 0000_fallback_pension ===
+  [cover] '노후 준비 연금 확인법' → "older couple planning retirement"  (네이버: "노후 준비 연금 확인법 노후 준비 연금 확인법")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 7/42건
+    Unsplash 적합도 통과 4/42건
     ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '정기 결제는 쓰지 않는 서비스부터' → "phone subscription settings"  (네이버: "자동결제 새는 돈 확인 정기 결제는 쓰지 않는 서비스부터")
+  [scene1] '노후 준비를 점검할 때는 예상 소득과' → "person checking pension statement"  (네이버: "노후 준비 연금 확인법 노후 준비를 점검할 때는 예상 소득과")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 11/42건
+    Unsplash 적합도 통과 6/42건
     ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '카드 이용내역에서 반복 결제되는 서비스를' → "unused streaming remote"  (네이버: "자동결제 새는 돈 확인 카드 이용내역에서 반복 결제되는 서비스를")
+  [scene2] '가입한 연금의 종류와 예상 수령 시기를' → "desk with retirement calendar"  (네이버: "노후 준비 연금 확인법 가입한 연금의 종류와 예상 수령 시기를")
     [naver] 30건 후보
-    [unsplash] 11건 후보 (부적합 1건 제외)
-    Unsplash 적합도 통과 10/41건
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 8/42건
     ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '최근 실제로 이용한 서비스인지 구분해' → "calendar payment reminder"  (네이버: "자동결제 새는 돈 확인 최근 실제로 이용한 서비스인지 구분해")
-    [naver] 24건 후보
+  [scene3] '수령 방식과 중도 인출 조건도 계약별로' → "hands reviewing financial agreement"  (네이버: "노후 준비 연금 확인법 수령 방식과 중도 인출 조건도 계약별로")
+    [naver] 7건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 12/36건
-    ✓ scene3 ← Naver (editorial)
-  [scene4] '해지 전에 남은 기간과 환불 조건도' → "household budget notebook"  (네이버: "자동결제 새는 돈 확인 해지 전에 남은 기간과 환불 조건도")
+    [openverse] 0건 후보
+    [wikimedia] 10건 후보 (부적합 1건 제외)
+    적합도 통과 0/10건 (Openverse/Wikimedia)
+    Unsplash 적합도 통과 7/19건
+    ✓ scene3 ← Unsplash (Unsplash License)
+  [scene4] '생활비와 의료비 등 예상 지출을 구분해' → "family household expense discussion"  (네이버: "노후 준비 연금 확인법 생활비와 의료비 등 예상 지출을 구분해")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 9/42건
+    Unsplash 적합도 통과 3/42건
     ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '결제일을 기록하고 다음 달 지출 내역과' → "woman checking monthly expenses"  (네이버: "자동결제 새는 돈 확인 결제일을 기록하고 다음 달 지출 내역과")
-    [naver] 25건 후보
+  [scene5] '현재 준비 상황에서 부족한 정보가' → "notebook and glasses at home"  (네이버: "노후 준비 연금 확인법 현재 준비 상황에서 부족한 정보가")
+    [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 5/37건
+    Unsplash 적합도 통과 8/42건
     ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/0000_fallback_subscription/photos.json
+  → 6/6장 저장, 매니페스트: out/photos/0000_fallback_pension/photos.json
 
 총 6/6장 수집
   사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_0000_fallback_subscription
-대본: out/scripts/0000_fallback_subscription.json
-카드: out/cards_0000_fallback_subscription (7장)
+카드뉴스 7장 생성 → out/cards_0000_fallback_pension
+대본: out/scripts/0000_fallback_pension.json
+카드: out/cards_0000_fallback_pension (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용 (남성 Eoy5HdTKE6FvmPdFQzHN / 여성 iWLjl1zCuqXRkW6494ve)
-  TTS [1/6] [EL남·이슈남] 1.7초  자동결제 새는 돈 확인...
-  TTS [2/6] [EL남·이슈남] 5.9초  정기 결제는 쓰지 않는 서비스부터 확인하면 지출을 ...
-  TTS [3/6] [EL남·이슈남] 3.6초  카드 이용내역에서 반복 결제되는 서비스를 찾아보세요...
-  TTS [4/6] [EL남·이슈남] 3.0초  최근 실제로 이용한 서비스인지 구분해 보세요....
-  TTS [5/6] [EL남·이슈남] 3.1초  해지 전에 남은 기간과 환불 조건도 확인하세요....
-  TTS [6/6] [EL남·이슈남] 3.7초  결제일을 기록하고 다음 달 지출 내역과 비교해 보세...
+  TTS [1/6] [EL남·이슈남] 1.8초  노후 준비 연금 확인법...
+  TTS [2/6] [EL남·이슈남] 5.2초  노후 준비를 점검할 때는 예상 소득과 예상 지출을 ...
+  TTS [3/6] [EL남·이슈남] 3.8초  가입한 연금의 종류와 예상 수령 시기를 정리해 보세...
+  TTS [4/6] [EL남·이슈남] 3.7초  수령 방식과 중도 인출 조건도 계약별로 확인하세요....
+  TTS [5/6] [EL남·이슈남] 3.7초  생활비와 의료비 등 예상 지출을 구분해 보세요....
+  TTS [6/6] [EL남·이슈남] 4.0초  현재 준비 상황에서 부족한 정보가 무엇인지 기록해 ...
 
 2) 영상 합성
   세그먼트 [1/7] 2.5초
-  세그먼트 [2/7] 6.4초
-  세그먼트 [3/7] 4.1초
-  세그먼트 [4/7] 3.5초
-  세그먼트 [5/7] 3.6초
-  세그먼트 [6/7] 4.2초
+  세그먼트 [2/7] 5.7초
+  세그먼트 [3/7] 4.3초
+  세그먼트 [4/7] 4.2초
+  세그먼트 [5/7] 4.2초
+  세그먼트 [6/7] 4.5초
   세그먼트 [7/7] 2.0초
-  ♪ BGM 믹싱 완료: ambient_news_02.mp3
+  ♪ BGM 믹싱 완료: soft_electronic_03.mp3
 
-  ✓ 릴스 완성: out/reels/0000_fallback_subscription.mp4
-    길이: 24.8초  /  크기: 5.7MB
+  ✓ 릴스 완성: out/reels/0000_fallback_pension.mp4
+    길이: 26.0초  /  크기: 6.5MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/0000_fallback_subscription.jpg
--rw-r--r-- 1 runner runner 5.8M Dec 15 16:19 out/reels/0000_fallback_subscription.mp4
+  ✓ 첫 장면 사진 커버: out/reels/0000_fallback_pension.jpg
+-rw-r--r-- 1 runner runner 6.6M Dec 15 22:14 out/reels/0000_fallback_pension.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=24.766341
+duration=26.033008
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -78,8 +81,8 @@ duration=24.766341
 설정 완료
 
 업로드 1건 (태그 reels-2026-12-15):
-  0000_fallback_subscription.mp4  5.7MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-15/0000_fallback_subscription.mp4
-  0000_fallback_subscription.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-15/0000_fallback_subscription.jpg
+  0000_fallback_pension.mp4  6.5MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-15/0000_fallback_pension.mp4
+  0000_fallback_pension.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-15/0000_fallback_pension.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -91,14 +94,14 @@ duration=24.766341
 남은 발행 가능: 99건
 발행 대상: 1건
 
-── 1/1  0000_fallback_subscription
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-15/0000_fallback_subscription.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-15/0000_fallback_subscription.jpg
-  캡션: 자동결제 새는 돈 확인
-  컨테이너: 17985116375973700
+── 1/1  0000_fallback_pension
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-15/0000_fallback_pension.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-15/0000_fallback_pension.jpg
+  캡션: 노후 준비 연금 확인법
+  컨테이너: 17985158663973700
       0초  IN_PROGRESS
-     31초  FINISHED
-  발행 완료: 18121587883826416
+     50초  FINISHED
+  발행 완료: 18662161021055035
   ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
      → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
 
@@ -109,8 +112,8 @@ duration=24.766341
 페이스북 릴스 발행 접수 완료
 {
   "success": true,
-  "video_id": "1542463501137826",
-  "post_id": "122130502221484991",
+  "video_id": "1968299037910304",
+  "post_id": "122130545913484991",
   "page_id": "1277209758815845"
 }
 [오류] ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})
