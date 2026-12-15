@@ -1,19 +1,19 @@
 # AI 콘텐츠 자동화 회사 일일 성과보고
 
-- 기준시각: 2026-12-14 14:47 KST
+- 기준시각: 2026-12-15 21:06 KST
 - 분석 우선순위: 조회수 → 저장 → 공유 → 팔로워 증가 → 우수 주제/형식
 
 | 계정 | 상태 | 평균 조회수 | 참여율 | 팔로워 증감 | 최고 시간(KST) |
 |---|---:|---:|---:|---:|---|
-| 쫌봐봐 | active | 143 | 1.57% | +0 | 18, 1, 11 |
+| 쫌봐봐 | active | 352 | 0.50% | +0 | 18, 15, 21 |
 | 굿리치 리치업지점 | waiting | 0 | 0.00% | +0 | 수집 중 |
 
 ## 계정별 성과가 좋은 콘텐츠 유형
 
 ### 쫌봐봐
-- 우수 주제: {'name': '연예', 'count': 5, 'avg_views': 1063, 'save_rate': 0.0, 'share_rate': 0.12}, {'name': '경제상식', 'count': 1, 'avg_views': 301, 'save_rate': 0, 'share_rate': 0}, {'name': '국내 정치', 'count': 1, 'avg_views': 148, 'save_rate': 0.0, 'share_rate': 0.0}
-- 우수 형식: {'name': '돈습관', 'count': 1, 'avg_views': 161, 'save_rate': 0, 'share_rate': 0}, {'name': '숫자훅', 'count': 47, 'avg_views': 159, 'save_rate': 0.36, 'share_rate': 0.1}, {'name': '미분류', 'count': 1, 'avg_views': 145, 'save_rate': 0.0, 'share_rate': 0.0}
-- 상위 콘텐츠: 원현주 남편 불륜설 26일 만에 SNS 복귀  · 26일 만에 SNS 복 / 200조 자산가가 맥도날드에서 3달러 아침식사한 이유  · 200조 자산 / 증시 폭락할 때 정부가 쓰는 비상카드  · 증안펀드란 증권시장안정펀드 ·
+- 우수 주제: {'name': '연예', 'count': 3, 'avg_views': 1646, 'save_rate': 0.0, 'share_rate': 0.13}, {'name': '재테크', 'count': 46, 'avg_views': 311, 'save_rate': 0.2, 'share_rate': 0.03}, {'name': '경제상식', 'count': 1, 'avg_views': 301, 'save_rate': 0.0, 'share_rate': 0.0}
+- 우수 형식: {'name': '숫자훅', 'count': 45, 'avg_views': 407, 'save_rate': 0.13, 'share_rate': 0.06}, {'name': '오해정정', 'count': 4, 'avg_views': 257, 'save_rate': 0.43, 'share_rate': 0.0}, {'name': '체크리스트', 'count': 3, 'avg_views': 199, 'save_rate': 0.74, 'share_rate': 0.0}
+- 상위 콘텐츠: 원현주 남편 불륜설 26일 만에 SNS 복귀  · 26일 만에 SNS 복 / 비트코인 반토막 났을 때 사람들이 한 실수  · 급등할 때 사고 급락할  / AI 버블 꺼지니 구리값 16% 추락…당신의 포트폴리오는?  · AI 투
 
 ### 굿리치 리치업지점
 - 첫 분석 데이터 수집 대기
