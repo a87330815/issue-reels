@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:53:45.869356+00:00",
+  "generated_at": "2026-12-15T12:11:58.286441+00:00",
   "data_sources": [
     "insights.csv",
     "youtube_insights.json"
@@ -16,6 +16,14 @@
     },
     {
       "source": "instagram",
+      "title": "버핏의 60년 투자 기록, 핵심은 무엇일까  · 1965~2024 연평균 19.9% · 원칙 1: 이해하는 ",
+      "views": 813,
+      "saves": 10,
+      "shares": 2,
+      "followers": 0
+    },
+    {
+      "source": "instagram",
       "title": "환승연애3 이종은, 이민수 PD와 깜짝 결혼…의사 배우·연출가 부부 탄생  · 환승연애3 출연자 이종은 결혼",
       "views": 207,
       "saves": 0,
@@ -24,26 +32,18 @@
     },
     {
       "source": "instagram",
-      "title": "내새연3 임혁필 딸 임혜인, 연예계 2세 인형 비주얼 화제  · 내새연3에서 화제의 2세 등장 · 임혁필 딸",
-      "views": 552,
-      "saves": 0,
+      "title": "비트코인 반토막 났을 때 사람들이 한 실수  · 급등할 때 사고 급락할 때 판다 · 손실은 가격 하락이 아니",
+      "views": 1377,
+      "saves": 1,
       "shares": 1,
       "followers": 0
     },
     {
       "source": "instagram",
-      "title": "버핏의 60년 투자 기록, 핵심은 무엇일까  · 1965~2024 연평균 19.9% · 원칙 1: 이해하는 ",
-      "views": 0,
-      "saves": 10,
-      "shares": 0,
-      "followers": 0
-    },
-    {
-      "source": "instagram",
-      "title": "200조 자산가가 맥도날드에서 3달러 아침식사한 이유  · 200조 자산가의 일상 습관 · 공포 속에서 원칙",
-      "views": 364,
-      "saves": 2,
-      "shares": 0,
+      "title": "내년 금리 3.5%면 적금이 뜬다…근데 환율은?  · 금리 3.5% vs 환율 1280원 · 적금금리 2% ",
+      "views": 1146,
+      "saves": 1,
+      "shares": 1,
       "followers": 0
     }
   ],
