@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-14 18:49",
+  "updated": "2026-12-16 00:54",
   "note": "소재를 고르는 용도입니다. 기사 제목과 문장을 그대로 옮겨 쓰지 않습니다.",
   "groups": [
     {
       "label": "보험",
       "items": [
         {
-          "title": "보험료 얼마 내고 해지하면 얼마 돌려받나 : 내년 4월부터 상품설명서 ...",
+          "title": "[김덕용의 바른 보험] 간병인 일당 구조개편, 소비자에게 득일까 독일까",
           "query": "실손보험",
-          "link": "https://www.huffingtonpost.kr/article/262914",
-          "date": "2026-12-14"
+          "link": "https://m.skyedaily.com/news_view.html?ID=316223",
+          "date": "2026-12-16"
         },
         {
-          "title": "내년 4월부터 보험 상품설명서 첫 장에 보험료·보장 내용 한눈에",
+          "title": "[스카이 View] 실손보험 절판 마케팅이 남긴 청구서",
           "query": "실손보험",
-          "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094274",
-          "date": "2026-12-14"
+          "link": "https://m.skyedaily.com/news_view.html?ID=316159",
+          "date": "2026-12-16"
         },
         {
-          "title": "현대해상 정경선·이석현 나란히 사장 승진… '3세 승계' 속도",
+          "title": "[단독] 물 샌 김에 집수리까지…줄줄 새는 보험금, 4년 새 2배 이상 늘었...",
           "query": "실손보험",
-          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513934",
-          "date": "2026-12-14"
+          "link": "https://www.hankyung.com/article/2026121518271",
+          "date": "2026-12-15"
         },
         {
-          "title": "보험료·해약환급금 '첫 장에 큰 글씨로' 알기 쉽게… 금감원, 보험 상품...",
+          "title": "금감원, 보험사기 제보 155건 접수…포상금 15억8000만원",
           "query": "실손보험",
-          "link": "https://www.m-i.kr/news/articleView.html?idxno=2030917",
-          "date": "2026-12-14"
+          "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199017",
+          "date": "2026-12-15"
         },
         {
-          "title": "실손보험금 청구 미뤘다면…3년 소멸시효 지나기 전 살펴야",
+          "title": "[종목이 보영] KB금융, 이익 감소 가능성에도 주주환원 늘린다",
           "query": "실손보험",
-          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636106",
-          "date": "2026-12-14"
+          "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317721",
+          "date": "2026-12-15"
         },
         {
-          "title": "언제 다 읽나…글자 '빼곡' 보험 설명서 바뀐다",
+          "title": "실손보험 사기 제보 절반은 병원 내부자…포상금 15억8000만원",
           "query": "실손보험",
-          "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140142&t=NN",
-          "date": "2026-12-14"
+          "link": "https://www.dailian.co.kr/news/view/1727734/?sc=Naver",
+          "date": "2026-12-15"
         },
         {
-          "title": "내년 4월부터 보험 상품설명서 개편첫 장에 핵심정보 요약",
+          "title": "[심윤희칼럼] 내 AI 비서가 민폐를 끼치기 시작했다",
           "query": "실손보험",
-          "link": "https://www.mediapen.com/news/view/1144620",
-          "date": "2026-12-14"
+          "link": "https://www.mk.co.kr/article/12234836",
+          "date": "2026-12-15"
         },
         {
-          "title": "수십 장 넘겨야 알던 내 보험…핵심정보 첫 장에 담는다",
+          "title": "클레온 “텍스트·음성 넘어 영상으로… AI 인터페이스의 미래 연다” ...",
           "query": "실손보험",
-          "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131656",
-          "date": "2026-12-14"
+          "link": "https://it.donga.com/110142/",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -59,52 +59,52 @@
       "label": "생활경제",
       "items": [
         {
-          "title": "[모두의 AI] 정신아 카카오 대표 \"부르면 언제든 답하는 5천만 일상의 기...",
-          "query": "연말정산",
-          "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306767",
-          "date": "2026-12-14"
+          "title": "단독주택 공시가 껑충…재산세·건보료 줄인상 예고",
+          "query": "건강보험료",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894666&plink=ORI&cooper=NAVER",
+          "date": "2026-12-16"
         },
         {
-          "title": "챗GPT·제미나이에 도전장 낸 무료 '모두의 AI'…15일부터 뭘 할 수 있나",
-          "query": "연말정산",
-          "link": "https://www.kpinews.kr/newsView/1065598332272452",
-          "date": "2026-12-14"
+          "title": "서울 주택 공시가 5.5% 오른다…가장 비싼 집 이명희 327억",
+          "query": "건강보험료",
+          "link": "https://www.joongang.co.kr/article/25487828",
+          "date": "2026-12-16"
         },
         {
-          "title": "11번가, '연말정산'으로 쇼핑 결산…최대 5만 포인트 지급",
-          "query": "연말정산",
-          "link": "https://www.joongangenews.com/news/articleView.html?idxno=571034",
-          "date": "2026-12-14"
+          "title": "저출생·사별… ‘나혼자 산다’ 60대가 청년보다 많아졌다",
+          "query": "국민연금",
+          "link": "https://www.chosun.com/economy/economy_general/2026/12/16/I6D7DJO4MNB3HNTIRGT5RNOK6Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "date": "2026-12-16"
         },
         {
-          "title": "[모두의 AI] 카카오 컨소시엄, AI '톡톡박사' 공개",
-          "query": "연말정산",
-          "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669958",
-          "date": "2026-12-14"
+          "title": "[조민근의 경제를 묻다] “반도체 잭팟, 왜 현 세대만 나눠 쓰려 하나”",
+          "query": "국민연금",
+          "link": "https://www.joongang.co.kr/article/25487880",
+          "date": "2026-12-16"
         },
         {
-          "title": "대신 전화해주고 청약 자격 알려주고···공개된 SKT·KT·카카오 '모두...",
-          "query": "연말정산",
-          "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425780",
-          "date": "2026-12-14"
+          "title": "[사설] 70세 넘어서도 일터로 내몰리는 강원도 노인들",
+          "query": "국민연금",
+          "link": "https://www.kwnews.co.kr/article/20261215501787",
+          "date": "2026-12-16"
         },
         {
-          "title": "취업 준비부터 청약 자격 확인까지… 전 국민 무료 '모두의 AI' 15일 출격",
+          "title": "천수복지회 박동욱 회장 취임 대규모 나눔 실천",
           "query": "연말정산",
-          "link": "https://www.hankookilbo.com/news/article/A2026121416500004208?did=NA",
-          "date": "2026-12-14"
+          "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589131",
+          "date": "2026-12-15"
         },
         {
-          "title": "카카오, 5000만 카톡 이용자 기반 '톡톡박사' 공개…대국민 AI 경쟁 가세",
+          "title": "오오극장, 20일까지 '대구독립영화 연말정산'",
           "query": "연말정산",
-          "link": "https://www.joongangenews.com/news/articleView.html?idxno=570929",
-          "date": "2026-12-14"
+          "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568508",
+          "date": "2026-12-15"
         },
         {
-          "title": "AI가 내 일을 대신하는 시대…SKT·KT·카카오 생활형 AI 출격",
+          "title": "인천공항 보안 자회사 랜섬웨어 감염…임직원 개인정보 유출 우려",
           "query": "연말정산",
-          "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103198",
-          "date": "2026-12-14"
+          "link": "https://www.edaily.co.kr/News/Read?newsId=04788806645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -112,52 +112,52 @@
       "label": "건강·의료",
       "items": [
         {
-          "title": "영유아 건강검진 남아 월령별 '정밀평가' 비율 높아",
+          "title": "아산시의회 전준범 의원, 예산 산출근거 명확화 주문",
           "query": "건강검진",
-          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199448",
-          "date": "2026-12-14"
+          "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419547",
+          "date": "2026-12-16"
         },
         {
-          "title": "서원대-청주엔도내과, 학생·교직원 건강증진 업무협약 체결",
+          "title": "[띠별] 2026년 12월16일 종합운세",
           "query": "건강검진",
-          "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117556",
-          "date": "2026-12-14"
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636351",
+          "date": "2026-12-16"
         },
         {
-          "title": "트램 교통대책부터 교육청 조직개편까지…울산시의회, 보완 주문",
-          "query": "건강검진",
-          "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071667",
-          "date": "2026-12-14"
+          "title": "쏟아지는 스토킹·교제폭력… 피해자 지원 1년새 3배",
+          "query": "의료비",
+          "link": "https://www.kado.net/news/articleView.html?idxno=2091730",
+          "date": "2026-12-16"
         },
         {
-          "title": "한국관광공사, 카자흐스탄 에너지협회와 방한 의료관광 협약",
-          "query": "건강검진",
-          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781640",
-          "date": "2026-12-14"
+          "title": "은행권 취약계층 전방위 지원",
+          "query": "의료비",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087068",
+          "date": "2026-12-16"
         },
         {
-          "title": "건협 서울서부, 해외 결연아동 축구대회 '호프컵' 후원",
-          "query": "건강검진",
-          "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018859",
-          "date": "2026-12-14"
+          "title": "'스시자로' 원정에 日 정부 칼 뺐다...대마도 대량 배송 병원 5곳 조사",
+          "query": "병원 진료",
+          "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68714?feed=na",
+          "date": "2026-12-16"
         },
         {
-          "title": "울진소방서, 구급대원 감염관리 강화 나서",
-          "query": "건강검진",
-          "link": "https://www.hidomin.com/news/articleView.html?idxno=733810",
-          "date": "2026-12-14"
+          "title": "권역심뇌혈관질환센터 '15→17곳' 확대 추진…강릉아산병원 지정 여부 ...",
+          "query": "병원 진료",
+          "link": "https://www.kado.net/news/articleView.html?idxno=2091746",
+          "date": "2026-12-16"
         },
         {
-          "title": "2030 청년층 위협하는 암·만성질환, 건강검진으로 조기 진단에 힘써야",
-          "query": "건강검진",
-          "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88762",
-          "date": "2026-12-14"
+          "title": "원주의료원 응급의료기관 평가 A등급… 100.5점 기록 전국 3위·도내 1위...",
+          "query": "병원 진료",
+          "link": "https://www.kado.net/news/articleView.html?idxno=2091708",
+          "date": "2026-12-16"
         },
         {
-          "title": "전북은행, 자립준비청년의 안정적인 사회 정착 지원 앞장",
-          "query": "건강검진",
-          "link": "https://www.domin.co.kr/news/articleView.html?idxno=1578857",
-          "date": "2026-12-14"
+          "title": "의료현장 숨은 주역…주민 일상 지킨 '헌신' 빛났다",
+          "query": "병원 진료",
+          "link": "https://www.kado.net/news/articleView.html?idxno=2091646",
+          "date": "2026-12-16"
         }
       ]
     }
