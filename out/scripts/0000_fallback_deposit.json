@@ -1,0 +1,59 @@
+{
+  "title": "예금 금리 이자 비교법",
+  "cover": {
+    "image": null,
+    "lines": [
+      "예금 금리",
+      "<r>이자 비교법</r>"
+    ],
+    "summary": "예금 상품을 비교할 때 표시 금리만 보면 조건을 놓칠 수 있습니다.",
+    "badge": "투자",
+    "photo_query": "person reading savings leaflet"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "예금 상품을 비교할 때 표시 금리만 보면 조건을 놓칠 수 있습니다.",
+      "subtitle": "예금 상품을 비교할 때 표시 금리만 보면",
+      "photo_query": "bank counter customer"
+    },
+    {
+      "image": null,
+      "narration": "기본 금리와 우대 금리를 따로 확인하세요.",
+      "subtitle": "기본 금리와 우대 금리를 따로 확인하세요",
+      "photo_query": "calculator on interest document"
+    },
+    {
+      "image": null,
+      "narration": "우대 조건을 실제로 충족할 수 있는지 살펴보세요.",
+      "subtitle": "우대 조건을 실제로 충족할 수 있는지",
+      "photo_query": "hands reading account terms"
+    },
+    {
+      "image": null,
+      "narration": "만기 전 해지할 경우의 적용 금리도 확인하세요.",
+      "subtitle": "만기 전 해지할 경우의 적용 금리도",
+      "photo_query": "calendar beside savings book"
+    },
+    {
+      "image": null,
+      "narration": "세후 이자와 자금 사용 계획까지 함께 비교해 보세요.",
+      "subtitle": "세후 이자와 자금 사용 계획까지 함께",
+      "photo_query": "family reviewing bank accounts"
+    }
+  ],
+  "meta": {
+    "format": "체크리스트",
+    "source": "editorial_reserve",
+    "category": "저축·투자",
+    "attribution": "자체 제작 · 금융 기초 확인 가이드",
+    "fallback_id": "deposit",
+    "generated_at": "2026-12-15T16:02:15.394358+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
