@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T07:14:36+00:00",
-  "avg_views": 352,
-  "avg_engagement_rate": 0.49,
+  "generated_at": "2026-12-16T22:26:59+00:00",
+  "avg_views": 345,
+  "avg_engagement_rate": 0.48,
   "best_hours_kst": [
     18,
     15,
@@ -38,8 +38,8 @@
     },
     {
       "name": "경제상식",
-      "count": 1,
-      "avg_views": 301,
+      "count": 2,
+      "avg_views": 212,
       "save_rate": 0.0,
       "share_rate": 0.0
     }
