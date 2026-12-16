@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:25:09.769583+09:00",
+  "generated_at": "2026-12-17T07:42:28.682339+09:00",
   "analysis_priority": [
     "views",
     "saves",
@@ -14,8 +14,8 @@
       "name": "쫌봐봐",
       "repository": "a87330815/issue-reels",
       "status": "active",
-      "avg_views": 352,
-      "avg_engagement_rate": 0.49,
+      "avg_views": 345,
+      "avg_engagement_rate": 0.48,
       "followers_growth": 0,
       "best_hours_kst": [
         18,
@@ -39,8 +39,8 @@
         },
         {
           "name": "경제상식",
-          "count": 1,
-          "avg_views": 301,
+          "count": 2,
+          "avg_views": 212,
           "save_rate": 0.0,
           "share_rate": 0.0
         }
@@ -74,7 +74,7 @@
         "AI 버블 꺼지니 구리값 16% 추락…당신의 포트폴리오는?  · AI 투"
       ],
       "snapshot_available": false,
-      "generated_at": "2026-12-16T07:14:36+00:00"
+      "generated_at": "2026-12-16T22:26:59+00:00"
     },
     {
       "id": "richup",
