@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:15:53.971522+00:00",
+  "updated_at": "2026-12-16T10:02:48.059275+00:00",
   "items": [
     {
       "name": "20261028_01_숫자훅",
@@ -1321,6 +1321,27 @@
         "status": "api_verified",
         "checked_at": "2026-12-15T22:15:53.822208+00:00",
         "permalink": "https://www.instagram.com/reel/Dg_E_PNiW9G/",
+        "public_visibility": "unverified"
+      }
+    },
+    {
+      "name": "0000_fallback_insurance",
+      "media_id": "18122567662969195",
+      "published_at": "2026-12-16T10:02:47.246671+00:00",
+      "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-16/0000_fallback_insurance.mp4",
+      "ig_id": "17841459210979722",
+      "category": "보험·연금",
+      "insights": {
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "total_interactions": 0
+      },
+      "verification": {
+        "status": "api_verified",
+        "checked_at": "2026-12-16T10:02:47.781520+00:00",
+        "permalink": "https://www.instagram.com/reel/DhAV4a-h5KF/",
         "public_visibility": "unverified"
       }
     }

@@ -1,78 +1,89 @@
-run 49660399028 2026-12-15T22:13:31Z
+run 49769772618 2026-12-16T10:00:04Z
 
-=== 0000_fallback_pension ===
-  [cover] '노후 준비 연금 확인법' → "older couple planning retirement"  (네이버: "노후 준비 연금 확인법 노후 준비 연금 확인법")
+=== 0000_fallback_insurance ===
+  [cover] '보험 점검 계약 확인법' → "family reviewing insurance documents"  (네이버: "보험 점검 계약 확인법 보험 점검 계약 확인법")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 7/42건
+    ✓ cover ← Naver (editorial)
+  [scene1] '보험을 점검할 때는 납입액뿐 아니라 보장' → "insurance policy folder desk"  (네이버: "보험 점검 계약 확인법 보험을 점검할 때는 납입액뿐 아니라 보장")
     [naver] 30건 후보
     [unsplash] 12건 후보
     Unsplash 적합도 통과 4/42건
-    ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '노후 준비를 점검할 때는 예상 소득과' → "person checking pension statement"  (네이버: "노후 준비 연금 확인법 노후 준비를 점검할 때는 예상 소득과")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 6/42건
     ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '가입한 연금의 종류와 예상 수령 시기를' → "desk with retirement calendar"  (네이버: "노후 준비 연금 확인법 가입한 연금의 종류와 예상 수령 시기를")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 8/42건
-    ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '수령 방식과 중도 인출 조건도 계약별로' → "hands reviewing financial agreement"  (네이버: "노후 준비 연금 확인법 수령 방식과 중도 인출 조건도 계약별로")
-    [naver] 7건 후보
-    [unsplash] 12건 후보
-    [openverse] 0건 후보
-    [wikimedia] 10건 후보 (부적합 1건 제외)
-    적합도 통과 0/10건 (Openverse/Wikimedia)
-    Unsplash 적합도 통과 7/19건
-    ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] '생활비와 의료비 등 예상 지출을 구분해' → "family household expense discussion"  (네이버: "노후 준비 연금 확인법 생활비와 의료비 등 예상 지출을 구분해")
+  [scene2] '가입한 계약의 보험기간과 납입기간을' → "hand marking contract terms"  (네이버: "보험 점검 계약 확인법 가입한 계약의 보험기간과 납입기간을")
     [naver] 30건 후보
     [unsplash] 12건 후보
     Unsplash 적합도 통과 3/42건
-    ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '현재 준비 상황에서 부족한 정보가' → "notebook and glasses at home"  (네이버: "노후 준비 연금 확인법 현재 준비 상황에서 부족한 정보가")
+    ✓ scene2 ← Unsplash (Unsplash License)
+  [scene3] '보장받는 상황과 보장 제외 조건을' → "appointment calendar closeup"  (네이버: "보험 점검 계약 확인법 보장받는 상황과 보장 제외 조건을")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 8/42건
-    ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/0000_fallback_pension/photos.json
+    Unsplash 적합도 통과 12/42건
+    ✓ scene3 ← Unsplash (Unsplash License)
+  [scene4] '갱신형인지와 갱신 시 납입 조건을' → "advisor explaining policy"  (네이버: "보험 점검 계약 확인법 갱신형인지와 갱신 시 납입 조건을")
+    [naver] 30건 후보
+    [unsplash] 11건 후보 (부적합 1건 제외)
+    Unsplash 적합도 통과 0/41건
+    ✗ 적합한 후보 없음 — 사진 없이 진행
+    ↻ 카테고리 대체 검색: "retirement pension insurance document"
+    [unsplash] 12건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 2/12건
+    ✓ scene4 ← Unsplash (Unsplash License)
+  [scene5] '기존 계약 변경은 불이익 여부를 확인한' → "person organizing document folders"  (네이버: "보험 점검 계약 확인법 기존 계약 변경은 불이익 여부를 확인한")
+    [naver] 27건 후보
+    [unsplash] 1건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 0/28건
+    ✗ 적합한 후보 없음 — 사진 없이 진행
+    ↻ 카테고리 대체 검색: "retirement pension insurance document"
+    [unsplash] 12건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 2/12건
+    ✗ scene5: 대체 검색까지 후보 없음
+  → 5/6장 저장, 매니페스트: out/photos/0000_fallback_insurance/photos.json
 
-총 6/6장 수집
-  사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_0000_fallback_pension
-대본: out/scripts/0000_fallback_pension.json
-카드: out/cards_0000_fallback_pension (7장)
+총 5/6장 수집
+  사진 5장 적용: cover, scene1, scene2, scene3, scene4
+카드뉴스 7장 생성 → out/cards_0000_fallback_insurance
+대본: out/scripts/0000_fallback_insurance.json
+카드: out/cards_0000_fallback_insurance (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용 (남성 Eoy5HdTKE6FvmPdFQzHN / 여성 iWLjl1zCuqXRkW6494ve)
-  TTS [1/6] [EL남·이슈남] 1.8초  노후 준비 연금 확인법...
-  TTS [2/6] [EL남·이슈남] 5.2초  노후 준비를 점검할 때는 예상 소득과 예상 지출을 ...
-  TTS [3/6] [EL남·이슈남] 3.8초  가입한 연금의 종류와 예상 수령 시기를 정리해 보세...
-  TTS [4/6] [EL남·이슈남] 3.7초  수령 방식과 중도 인출 조건도 계약별로 확인하세요....
-  TTS [5/6] [EL남·이슈남] 3.7초  생활비와 의료비 등 예상 지출을 구분해 보세요....
-  TTS [6/6] [EL남·이슈남] 4.0초  현재 준비 상황에서 부족한 정보가 무엇인지 기록해 ...
+  TTS [1/6] [EL남·이슈남] 1.9초  보험 점검 계약 확인법...
+  TTS [2/6] [EL남·이슈남] 5.1초  보험을 점검할 때는 납입액뿐 아니라 보장 조건도 살...
+  TTS [3/6] [EL남·이슈남] 3.3초  가입한 계약의 보험기간과 납입기간을 확인하세요....
+  TTS [4/6] [EL남·이슈남] 2.9초  보장받는 상황과 보장 제외 조건을 구분하세요....
+  TTS [5/6] [EL남·이슈남] 3.6초  갱신형인지와 갱신 시 납입 조건을 살펴보세요....
+  TTS [6/6] [EL남·이슈남] 3.9초  기존 계약 변경은 불이익 여부를 확인한 뒤 판단하세...
 
 2) 영상 합성
   세그먼트 [1/7] 2.5초
-  세그먼트 [2/7] 5.7초
-  세그먼트 [3/7] 4.3초
-  세그먼트 [4/7] 4.2초
-  세그먼트 [5/7] 4.2초
-  세그먼트 [6/7] 4.5초
+  세그먼트 [2/7] 5.6초
+  세그먼트 [3/7] 3.8초
+  세그먼트 [4/7] 3.4초
+  세그먼트 [5/7] 4.1초
+  세그먼트 [6/7] 4.4초
   세그먼트 [7/7] 2.0초
-  ♪ BGM 믹싱 완료: soft_electronic_03.mp3
+  ♪ BGM 믹싱 완료: lofi_chill_01.mp3
 
-  ✓ 릴스 완성: out/reels/0000_fallback_pension.mp4
-    길이: 26.0초  /  크기: 6.5MB
+  ✓ 릴스 완성: out/reels/0000_fallback_insurance.mp4
+    길이: 24.6초  /  크기: 6.1MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/0000_fallback_pension.jpg
--rw-r--r-- 1 runner runner 6.6M Dec 15 22:14 out/reels/0000_fallback_pension.mp4
+  ✓ 첫 장면 사진 커버: out/reels/0000_fallback_insurance.jpg
+-rw-r--r-- 1 runner runner 6.1M Dec 16 10:01 out/reels/0000_fallback_insurance.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=26.033008
+duration=24.566341
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -80,9 +91,9 @@ duration=26.033008
 
 설정 완료
 
-업로드 1건 (태그 reels-2026-12-15):
-  0000_fallback_pension.mp4  6.5MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-15/0000_fallback_pension.mp4
-  0000_fallback_pension.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-15/0000_fallback_pension.jpg
+업로드 1건 (태그 reels-2026-12-16):
+  0000_fallback_insurance.mp4  6.1MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-16/0000_fallback_insurance.mp4
+  0000_fallback_insurance.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-16/0000_fallback_insurance.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -91,17 +102,17 @@ duration=26.033008
 매니페스트: /home/runner/work/issue-reels/issue-reels/out/uploaded.json
 
 완료: 성공 1건 / 실패 0건
-남은 발행 가능: 99건
+남은 발행 가능: 98건
 발행 대상: 1건
 
-── 1/1  0000_fallback_pension
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-15/0000_fallback_pension.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-15/0000_fallback_pension.jpg
-  캡션: 노후 준비 연금 확인법
-  컨테이너: 17985158663973700
+── 1/1  0000_fallback_insurance
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-16/0000_fallback_insurance.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-16/0000_fallback_insurance.jpg
+  캡션: 보험 점검 계약 확인법
+  컨테이너: 17985235682973700
       0초  IN_PROGRESS
-     50초  FINISHED
-  발행 완료: 18662161021055035
+     41초  FINISHED
+  발행 완료: 18122567662969195
   ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
      → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
 
@@ -112,8 +123,8 @@ duration=26.033008
 페이스북 릴스 발행 접수 완료
 {
   "success": true,
-  "video_id": "1968299037910304",
-  "post_id": "122130545913484991",
+  "video_id": "1870465544150876",
+  "post_id": "122130621699484991",
   "page_id": "1277209758815845"
 }
 [오류] ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})

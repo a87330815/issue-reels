@@ -1,45 +1,5 @@
 [
   {
-    "time": "2026-12-03T07:23:40Z",
-    "stem": "20261202_04_숫자훅",
-    "slot": "cover",
-    "query": "elderly investor studying financial documents desk",
-    "url": "https://images.unsplash.com/photo-1792488954259-3f886ed03cab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTJ8fGVsZGVybHklMjBpbnZlc3RvciUyMHN0dWR5aW5nJTIwZmluYW5jaWFsJTIwZG9jdW1lbnRzJTIwZGVza3xlbnwxfDF8fHwxNzk2MjgyNjIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/man-signing-document-at-desk-EBN6Ac-3LUc"
-  },
-  {
-    "time": "2026-12-03T07:23:43Z",
-    "stem": "20261202_04_숫자훅",
-    "slot": "scene1",
-    "query": "long term investment annual report financial chart",
-    "url": "https://images.unsplash.com/photo-1737442528819-5526652236e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8bG9uZyUyMHRlcm0lMjBpbnZlc3RtZW50JTIwYW5udWFsJTIwcmVwb3J0JTIwZmluYW5jaWFsJTIwY2hhcnR8ZW58MXwxfHx8MTc5NjI4MjYyMnww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-person-pointing-at-a-chart-on-a-laptop-dLZbAuSA_EI"
-  },
-  {
-    "time": "2026-12-03T07:23:47Z",
-    "stem": "20261202_04_숫자훅",
-    "slot": "scene2",
-    "query": "businessperson analyzing company annual report",
-    "url": "https://images.unsplash.com/photo-1570323085210-cc920ab3f50f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8bW9uZXklMjBzYXZpbmdzJTIwaW52ZXN0bWVudCUyMHBsYW5uaW5nJTIwZGVza3xlbnwxfDF8fHwxNzk2MjgyNTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/assorted-color-pens-on-top-of-table-uJjUP1WgWRw"
-  },
-  {
-    "time": "2026-12-03T07:23:49Z",
-    "stem": "20261202_04_숫자훅",
-    "slot": "scene3",
-    "query": "investor reviewing long term portfolio strategy",
-    "url": "https://images.unsplash.com/photo-1570323085312-ecfa0d75926c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8bW9uZXklMjBzYXZpbmdzJTIwaW52ZXN0bWVudCUyMHBsYW5uaW5nJTIwZGVza3xlbnwxfDF8fHwxNzk2MjgyNTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/yellow-frame-sunglasses-CXOMYKUE3_Y"
-  },
-  {
-    "time": "2026-12-03T07:23:51Z",
-    "stem": "20261202_04_숫자훅",
-    "slot": "scene4",
-    "query": "calm investor checking market during volatility",
-    "url": "https://images.unsplash.com/photo-1767424412548-1a1ac7f4b9bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8Y2FsbSUyMGludmVzdG9yJTIwY2hlY2tpbmclMjBtYXJrZXQlMjBkdXJpbmclMjB2b2xhdGlsaXR5fGVufDF8MXx8fDE3OTYyODI2MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/trading-charts-displayed-on-multiple-screens-and-tablet-vKNRKjSNbTo"
-  },
-  {
     "time": "2026-12-03T07:23:53Z",
     "stem": "20261202_04_숫자훅",
     "slot": "scene5",
@@ -1278,5 +1238,45 @@
     "query": "notebook and glasses at home",
     "url": "https://images.unsplash.com/photo-1523634645904-9ca9171f4820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bm90ZWJvb2slMjBhbmQlMjBnbGFzc2VzJTIwYXQlMjBob21lfGVufDF8MXx8fDE3OTczNzI4MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/eyeglasses-with-black-frames-on-black-notebook-ly7wMDnM0D0"
+  },
+  {
+    "time": "2026-12-16T10:00:09Z",
+    "stem": "0000_fallback_insurance",
+    "slot": "cover",
+    "query": "family reviewing insurance documents",
+    "url": "https://yimgf-thinkzon.yesform.com/docimgs/public/1/68/67147/67146538.png",
+    "page": "https://yimgf-thinkzon.yesform.com/docimgs/public/1/68/67147/67146538.png"
+  },
+  {
+    "time": "2026-12-16T10:00:12Z",
+    "stem": "0000_fallback_insurance",
+    "slot": "scene1",
+    "query": "insurance policy folder desk",
+    "url": "https://images.unsplash.com/photo-1704655295066-681e61ecca6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8aW5zdXJhbmNlJTIwcG9saWN5JTIwZm9sZGVyJTIwZGVza3xlbnwxfDF8fHwxNzk3NDE1MjEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-desk-with-a-chair-and-a-vase-of-flowers-3HP6_D9hxFY"
+  },
+  {
+    "time": "2026-12-16T10:00:14Z",
+    "stem": "0000_fallback_insurance",
+    "slot": "scene2",
+    "query": "hand marking contract terms",
+    "url": "https://images.unsplash.com/photo-1573146179771-d58c297104a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8N3x8aGFuZCUyMG1hcmtpbmclMjBjb250cmFjdCUyMHRlcm1zfGVufDF8MXx8fDE3OTc0MTUyMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/persons-hand-on-two-stack-of-paper-a7bBJZmdqK4"
+  },
+  {
+    "time": "2026-12-16T10:00:17Z",
+    "stem": "0000_fallback_insurance",
+    "slot": "scene3",
+    "query": "appointment calendar closeup",
+    "url": "https://images.unsplash.com/photo-1589009602600-678c2c90cf0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8YXBwb2ludG1lbnQlMjBjYWxlbmRhciUyMGNsb3NldXB8ZW58MXwxfHx8MTc5NzQxNTIxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/white-and-blue-calendar-on-blue-wall-tfN7Ba3gQVE"
+  },
+  {
+    "time": "2026-12-16T10:00:21Z",
+    "stem": "0000_fallback_insurance",
+    "slot": "scene4",
+    "query": "advisor explaining policy",
+    "url": "https://images.unsplash.com/photo-1785140629289-907350b7e3bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8cmV0aXJlbWVudCUyMHBlbnNpb24lMjBpbnN1cmFuY2UlMjBkb2N1bWVudHxlbnwxfDF8fHwxNzk3NDE1MjE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hands-pointing-at-data-charts-in-a-document-F_2Q9G7MovY"
   }
 ]
