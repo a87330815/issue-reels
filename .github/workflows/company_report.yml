@@ -6,8 +6,9 @@ on:
       - "company/**"
       - "company_report.py"
       - ".github/workflows/company_report.yml"
-  schedule:
-    - cron: "30 15 * * *" # 매일 00:30 KST
+  # [자동 실행 중지 2026-12-17 지점장님 지시] 다시 켜려면 아래 주석을 해제한다.
+  # schedule:
+  #   - cron: "30 15 * * *" # 매일 00:30 KST
   workflow_dispatch:
 
 permissions:
