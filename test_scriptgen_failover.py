@@ -10,6 +10,12 @@ import sys
 import scriptgen
 
 
+def fresh_reserve_script(td):
+    """발행 기록과 무관하게 예비 대본 하나를 만든다(예비 주제를 다 써도 테스트가 깨지지 않게)."""
+    with patch.object(scriptgen, "SCRIPT_DIR", td), patch.object(scriptgen, "ROOT", td):
+        return scriptgen.emergency_scripts(1, td)[0]
+
+
 class ScriptgenFailoverTest(unittest.TestCase):
     def test_provider_order_and_model_isolation(self):
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "fake-a", "OPENAI_API_KEY": "fake-o",
@@ -19,7 +25,7 @@ class ScriptgenFailoverTest(unittest.TestCase):
 
     def test_billing_failure_uses_openai(self):
         with tempfile.TemporaryDirectory() as td:
-            sample = scriptgen.emergency_scripts(1, td)[0]
+            sample = fresh_reserve_script(td)
             providers = [("anthropic", "fake-a", "claude-test"), ("openai", "fake-o", "gpt-4o-mini")]
             disabled = set()
             with patch.object(scriptgen, "llm_generate", side_effect=[RuntimeError("400 credit balance"), sample]) as gen:
@@ -30,7 +36,7 @@ class ScriptgenFailoverTest(unittest.TestCase):
 
     def test_bad_scene_count_uses_other_provider(self):
         with tempfile.TemporaryDirectory() as td:
-            good = scriptgen.emergency_scripts(1, td)[0]
+            good = fresh_reserve_script(td)
             bad = dict(good, scenes=good["scenes"][:3])
             with patch.object(scriptgen, "llm_generate", side_effect=[bad, good]):
                 result = scriptgen.generate_with_failover({}, [
