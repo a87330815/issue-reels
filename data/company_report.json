@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:42:28.682339+09:00",
+  "generated_at": "2026-12-18T04:52:11.811172+09:00",
   "analysis_priority": [
     "views",
     "saves",
@@ -14,22 +14,15 @@
       "name": "쫌봐봐",
       "repository": "a87330815/issue-reels",
       "status": "active",
-      "avg_views": 345,
-      "avg_engagement_rate": 0.48,
+      "avg_views": 276,
+      "avg_engagement_rate": 0.58,
       "followers_growth": 0,
       "best_hours_kst": [
-        18,
         15,
-        21
+        21,
+        16
       ],
       "best_categories": [
-        {
-          "name": "연예",
-          "count": 2,
-          "avg_views": 2401,
-          "save_rate": 0.0,
-          "share_rate": 0.14
-        },
         {
           "name": "재테크",
           "count": 46,
@@ -43,20 +36,27 @@
           "avg_views": 212,
           "save_rate": 0.0,
           "share_rate": 0.0
+        },
+        {
+          "name": "보험·연금",
+          "count": 5,
+          "avg_views": 162,
+          "save_rate": 0.41,
+          "share_rate": 0.0
         }
       ],
       "best_formats": [
         {
           "name": "숫자훅",
-          "count": 43,
-          "avg_views": 419,
-          "save_rate": 0.13,
-          "share_rate": 0.06
+          "count": 41,
+          "avg_views": 322,
+          "save_rate": 0.17,
+          "share_rate": 0.03
         },
         {
           "name": "오해정정",
           "count": 4,
-          "avg_views": 257,
+          "avg_views": 258,
           "save_rate": 0.43,
           "share_rate": 0.0
         },
@@ -69,12 +69,12 @@
         }
       ],
       "top_captions": [
-        "원현주 남편 불륜설 26일 만에 SNS 복귀  · 26일 만에 SNS 복",
         "비트코인 반토막 났을 때 사람들이 한 실수  · 급등할 때 사고 급락할 ",
-        "AI 버블 꺼지니 구리값 16% 추락…당신의 포트폴리오는?  · AI 투"
+        "AI 버블 꺼지니 구리값 16% 추락…당신의 포트폴리오는?  · AI 투",
+        "내년 금리 3.5%면 적금이 뜬다…근데 환율은?  · 금리 3.5% vs"
       ],
       "snapshot_available": false,
-      "generated_at": "2026-12-16T22:26:59+00:00"
+      "generated_at": "2026-12-17T19:34:15+00:00"
     },
     {
       "id": "richup",
