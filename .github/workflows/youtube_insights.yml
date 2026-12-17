@@ -5,9 +5,8 @@ on:
     paths:
       - "youtube_insights.py"
       - ".github/workflows/youtube_insights.yml"
-  # [자동 실행 중지 2026-12-17 지점장님 지시] 다시 켜려면 아래 주석을 해제한다.
-  # schedule:
-  #   - cron: "20 15 * * *" # 매일 00:20 KST
+  schedule:
+    - cron: "20 15 * * *" # 매일 00:20 KST
   workflow_dispatch:
 
 permissions:
