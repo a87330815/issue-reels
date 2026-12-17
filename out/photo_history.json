@@ -1,53 +1,5 @@
 [
   {
-    "time": "2026-12-03T21:57:17Z",
-    "stem": "20261203_04_숫자훅",
-    "slot": "scene5",
-    "query": "smartphone online shopping app return policy screen",
-    "url": "https://images.unsplash.com/photo-1726066012801-14d892021339?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8c21hcnRwaG9uZSUyMG9ubGluZSUyMHNob3BwaW5nJTIwYXBwJTIwcmV0dXJuJTIwcG9saWN5JTIwc2NyZWVufGVufDF8MXx8fDE3OTYzMzUwMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-person-holding-a-cell-phone-in-their-hand-z6NLKuIFkqE"
-  },
-  {
-    "time": "2026-12-04T03:39:03Z",
-    "stem": "20261204_02_숫자훅",
-    "slot": "cover",
-    "query": "medical bills receipts insurance card korean healthcare",
-    "url": "https://scs-phinf.pstatic.net/MjAyNjA3MjhfMTg5/MDAxNzg1MjIyNzI1MDQ0.7NIKpIfh8zu2yDOfV7l1UKSQHsIXLz-HQlpOl-lYY70g.M8NG6vxmog7HwvEO__N3YdpKapDVTSgM_jrf0wgMoEgg.JPEG/Information_comparison_chart_Korean_202607281610.jpeg?type=w800",
-    "page": "https://scs-phinf.pstatic.net/MjAyNjA3MjhfMTg5/MDAxNzg1MjIyNzI1MDQ0.7NIKpIfh8zu2yDOfV7l1UKSQHsIXLz-HQlpOl-lYY70g.M8NG6vxmog7HwvEO__N3YdpKapDVTSgM_jrf0wgMoEgg.JPEG/Information_comparison_chart_Korean_202607281610.jpeg?type=w800"
-  },
-  {
-    "time": "2026-12-04T03:39:05Z",
-    "stem": "20261204_02_숫자훅",
-    "slot": "scene1",
-    "query": "calendar timeline generations age groups",
-    "url": "https://images.unsplash.com/photo-1560420025-9453f02b4751?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8Y2FsZW5kYXIlMjB0aW1lbGluZSUyMGdlbmVyYXRpb25zJTIwYWdlJTIwZ3JvdXBzfGVufDF8MXx8fDE3OTYzNTU1NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/june-calendar-2_l3lUpn4vE"
-  },
-  {
-    "time": "2026-12-04T03:39:07Z",
-    "stem": "20261204_02_숫자훅",
-    "slot": "scene2",
-    "query": "piggy bank savings money korean won bills stacked",
-    "url": "https://images.unsplash.com/photo-1789640408292-b95484e8fed5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cGlnZ3klMjBiYW5rJTIwc2F2aW5ncyUyMG1vbmV5JTIwa29yZWFuJTIwd29uJTIwYmlsbHMlMjBzdGFja2VkfGVufDF8MXx8fDE3OTYzNTU1NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/piggy-bank-and-safe-with-coins-v6sJ17rJ2lo"
-  },
-  {
-    "time": "2026-12-04T03:39:12Z",
-    "stem": "20261204_02_숫자훅",
-    "slot": "scene3",
-    "query": "healthcare technology digital innovation modern clinic",
-    "url": "https://images.unsplash.com/photo-1763729805496-b5dbf7f00c79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cmV0aXJlbWVudCUyMHBlbnNpb24lMjBpbnN1cmFuY2UlMjBkb2N1bWVudHxlbnwxfDF8fHwxNzk2MzU1NTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/man-signing-a-document-with-a-pen-QI6NLgN5XnM"
-  },
-  {
-    "time": "2026-12-04T03:39:14Z",
-    "stem": "20261204_02_숫자훅",
-    "slot": "scene4",
-    "query": "smartphone insurance app comparison contract review",
-    "url": "https://images.unsplash.com/photo-1603015269169-225cb700e29a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8c21hcnRwaG9uZSUyMGluc3VyYW5jZSUyMGFwcCUyMGNvbXBhcmlzb24lMjBjb250cmFjdCUyMHJldmlld3xlbnwxfDF8fHwxNzk2MzU1NTU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/black-samsung-android-smartphone-on-white-table-2-a9wDBS1KE"
-  },
-  {
     "time": "2026-12-04T03:39:16Z",
     "stem": "20261204_02_숫자훅",
     "slot": "scene5",
@@ -1278,5 +1230,53 @@
     "query": "passport and wallet on table",
     "url": "https://images.unsplash.com/photo-1721138942121-a26751b520b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8cGFzc3BvcnQlMjBhbmQlMjB3YWxsZXQlMjBvbiUyMHRhYmxlfGVufDF8MXx8fDE3OTc0Mjg4MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/a-purple-passport-sitting-on-top-of-a-wooden-table-onJaKyF1IaE"
+  },
+  {
+    "time": "2026-12-17T02:54:37Z",
+    "stem": "0000_fallback_fund_fee",
+    "slot": "cover",
+    "query": "investor reading fund prospectus",
+    "url": "https://images.unsplash.com/photo-1787532378776-2ace7a3e9901?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8aW52ZXN0b3IlMjByZWFkaW5nJTIwZnVuZCUyMHByb3NwZWN0dXN8ZW58MXwxfHx8MTc5NzQ3NjA3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/colleagues-reviewing-brochure-in-workspace-PtHd4uWLXvI"
+  },
+  {
+    "time": "2026-12-17T02:54:39Z",
+    "stem": "0000_fallback_fund_fee",
+    "slot": "scene1",
+    "query": "financial brochure on table",
+    "url": "https://images.unsplash.com/photo-1784217066842-508f135591ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8ZmluYW5jaWFsJTIwYnJvY2h1cmUlMjBvbiUyMHRhYmxlfGVufDF8MXx8fDE3OTc0NzYwNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/brochure-reforma-tributaria-2020-on-a-dark-table-JhyFdSsZBPY"
+  },
+  {
+    "time": "2026-12-17T02:54:41Z",
+    "stem": "0000_fallback_fund_fee",
+    "slot": "scene2",
+    "query": "calculator and fee statement",
+    "url": "https://images.unsplash.com/photo-1668930185267-1f3c19851b5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8Y2FsY3VsYXRvciUyMGFuZCUyMGZlZSUyMHN0YXRlbWVudHxlbnwxfDF8fHwxNzk3NDc2MDgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-calculator-on-a-table-wBKWM-DLhzg"
+  },
+  {
+    "time": "2026-12-17T02:54:43Z",
+    "stem": "0000_fallback_fund_fee",
+    "slot": "scene3",
+    "query": "person comparing investment documents",
+    "url": "https://images.unsplash.com/photo-1785140629216-05fd3249b101?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8cGVyc29uJTIwY29tcGFyaW5nJTIwaW52ZXN0bWVudCUyMGRvY3VtZW50c3xlbnwxfDF8fHwxNzk3NDc2MDgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hand-holding-invest-document-and-pencil-booEn-6qD84"
+  },
+  {
+    "time": "2026-12-17T02:54:45Z",
+    "stem": "0000_fallback_fund_fee",
+    "slot": "scene4",
+    "query": "analyst reviewing market screen",
+    "url": "https://images.unsplash.com/photo-1767424412548-1a1ac7f4b9bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8YW5hbHlzdCUyMHJldmlld2luZyUyMG1hcmtldCUyMHNjcmVlbnxlbnwxfDF8fHwxNzk3NDc2MDg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/trading-charts-displayed-on-multiple-screens-and-tablet-vKNRKjSNbTo"
+  },
+  {
+    "time": "2026-12-17T02:54:48Z",
+    "stem": "0000_fallback_fund_fee",
+    "slot": "scene5",
+    "query": "hands organizing research papers",
+    "url": "https://images.unsplash.com/photo-1761628332000-9da4f810183e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8aGFuZHMlMjBvcmdhbml6aW5nJTIwcmVzZWFyY2glMjBwYXBlcnN8ZW58MXwxfHx8MTc5NzQ3NjA4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hands-drawing-with-pens-and-markers-on-paper-OkrJYRDxhdU"
   }
 ]

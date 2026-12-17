@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:48:53.886266+00:00",
+  "updated_at": "2026-12-17T02:56:54.210303+00:00",
   "items": [
     {
       "name": "20261028_01_숫자훅",
@@ -1363,6 +1363,27 @@
         "status": "api_verified",
         "checked_at": "2026-12-16T13:48:53.634319+00:00",
         "permalink": "https://www.instagram.com/reel/DhAvwHiBqmV/",
+        "public_visibility": "unverified"
+      }
+    },
+    {
+      "name": "0000_fallback_fund_fee",
+      "media_id": "18058678382805643",
+      "published_at": "2026-12-17T02:56:51.870637+00:00",
+      "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-17/0000_fallback_fund_fee.mp4",
+      "ig_id": "17841459210979722",
+      "category": "재테크",
+      "insights": {
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "total_interactions": 0
+      },
+      "verification": {
+        "status": "api_verified",
+        "checked_at": "2026-12-17T02:56:52.999433+00:00",
+        "permalink": "https://www.instagram.com/reel/DhCJ7_7iuZV/",
         "public_visibility": "unverified"
       }
     }
