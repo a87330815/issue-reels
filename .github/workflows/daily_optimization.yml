@@ -1,9 +1,8 @@
 name: 매일 콘텐츠 최적화
 
 on:
-  # [자동 실행 중지 2026-12-17 지점장님 지시] 다시 켜려면 아래 주석을 해제한다.
-  # schedule:
-  #   - cron: "40 15 * * *"
+  schedule:
+    - cron: "40 15 * * *"
   workflow_dispatch:
 
 permissions:
