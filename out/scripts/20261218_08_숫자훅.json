@@ -1,0 +1,60 @@
+{
+  "title": "1조 회수한 F&F가 선택한 것",
+  "cover": {
+    "image": null,
+    "lines": [
+      "1조원 받고",
+      "<r>인수 안</r> 한 이유"
+    ],
+    "summary": "",
+    "badge": "12/18",
+    "photo_query": "businessman holding contract refusing handshake deal"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "F&F가 센트로이드 투자에서 1조원을 회수했습니다. 그런데 테일러메이드를 인수하지 않기로 했습니다. 왜 1조원을 받고 더 큰 사업을 거절했을까요.",
+      "subtitle": "1조 회수, 인수는 거절한 F&F의 선택",
+      "photo_query": "korean businessman reviewing financial documents at desk"
+    },
+    {
+      "image": null,
+      "narration": "돈을 받으면 보통 더 큰 것을 사려고 합니다. 하지만 F&F는 다르게 생각했습니다.",
+      "subtitle": "더 큰 사업 대신 뭘 택했을까?",
+      "photo_query": "business strategy planning with multiple options flowchart"
+    },
+    {
+      "image": null,
+      "narration": "첫째, 주주환원입니다. 받은 돈을 주주들에게 돌려줍니다. 둘째, 신사업 실탄 확보입니다. 미래를 위해 현금을 남겨둡니다.",
+      "subtitle": "주주환원 vs 신사업 실탄",
+      "photo_query": "cash money stack korean won bills divided into"
+    },
+    {
+      "image": null,
+      "narration": "이것이 중요한 이유는 당신의 투자 선택과 같기 때문입니다. 큰 수익률을 쫓을지, 안정성을 택할지. 모두 받은 자산을 어떻게 나눌지의 문제입니다. 이 선택이 10년 뒤 자산을 결정합니다.",
+      "subtitle": "탐욕 vs 현명함, 10년 뒤 차이",
+      "photo_query": "investor looking at two paths future decision diverging"
+    },
+    {
+      "image": null,
+      "narration": "당신은 지금 주어진 돈으로 뭘 하고 있습니까. 한 번에 쏟아붓고 있습니까, 아니면 미래를 위해 남겨두고 있습니까. 그 선택이 바로 부자가 되는 습관입니다.",
+      "subtitle": "지금의 선택이 미래를 만든다",
+      "photo_query": "person at crossroads looking at piggy bank and"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12237771",
+    "chart": null,
+    "generated_at": "2026-12-18T10:38:33.702992+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

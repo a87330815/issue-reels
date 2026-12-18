@@ -1,0 +1,61 @@
+{
+  "title": "자사주 1.6조 소각, 주가는 왜 올랐을까",
+  "cover": {
+    "image": null,
+    "lines": [
+      "1.6조 자사주",
+      "<r>소각</r>하면",
+      "주가가 오른다?"
+    ],
+    "summary": "",
+    "badge": "12월 18일",
+    "photo_query": "businessman holding torn stock certificate shredding paper"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난 18일 현대모비스 주가가 5.6% 올랐습니다. 이유는 1.6조 규모의 자사주 소각 소식 때문입니다. 근데 왜 주식을 없애는데 주가가 오를까요.",
+      "subtitle": "자사주 소각 소식에 주가 5.6% 상승",
+      "photo_query": "korean stock market price increase green arrow upward"
+    },
+    {
+      "image": null,
+      "narration": "자사주 소각은 쉽게 말해 회사가 자기 주식을 사들였다가 불태우는 겁니다. 전체 주식이 줄어든다는 뜻이죠.",
+      "subtitle": "회사가 자기 주식을 사서 없애는 행위",
+      "photo_query": "company stock buyback financial operation diagram"
+    },
+    {
+      "image": null,
+      "narration": "이때 중요한 건 주당 순이익입니다. 회사 순이익은 같은데 주식 수가 줄면, 한 주당 벌어들이는 돈이 늘어납니다. 주당순이익이 커진다는 뜻입니다.",
+      "subtitle": "주식 수 감소 → 주당순이익 증가",
+      "photo_query": "earnings per share EPS calculation chart formula"
+    },
+    {
+      "image": null,
+      "narration": "주당순이익이 커지면 같은 이익을 내도 각 주주가 더 큰 가치를 갖게 되는 겁니다. 이걸 '주가 부양'이라고 부르는데, 투자자들이 이걸 사고팔며 주가가 오르는 거죠.",
+      "subtitle": "주당순이익 증가 = 주주 가치 상승",
+      "photo_query": "investor analyzing shareholder value stock performance laptop"
+    },
+    {
+      "image": null,
+      "narration": "다만 한 가지 주의할 점이 있습니다. 자사주 소각은 단기 주가 부양일 뿐, 회사의 실제 사업 실적이 좋아진 건 아닙니다. 재무제표와 사업 실적을 꼭 확인해서 투자하세요.",
+      "subtitle": "주가 부양 ≠ 사업 실적 개선",
+      "photo_query": "financial statement balance sheet business performance analysis"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/business/12238072",
+    "chart": null,
+    "generated_at": "2026-12-18T10:37:33.472337+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

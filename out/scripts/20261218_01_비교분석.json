@@ -1,0 +1,61 @@
+{
+  "title": "증권사 파킹통장이 적금을 꺾은 이유",
+  "cover": {
+    "image": null,
+    "lines": [
+      "적금은 묶이고",
+      "파킹통장은",
+      "<r>자유롭다</r>"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "hand holding smartphone banking app mobile money"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 은행 적금에 돈을 넣고 계신가요. 그 돈은 중도에 꺼낼 수 없습니다. 하지만 증권사 파킹통장은 다릅니다.",
+      "subtitle": "적금의 불편한 진실",
+      "photo_query": "piggy bank locked chain restriction"
+    },
+    {
+      "image": null,
+      "narration": "파킹통장은 중도해지수수료가 없습니다. 필요할 때 언제든지 전액을 출금할 수 있습니다.",
+      "subtitle": "언제든 빼낼 수 있다",
+      "photo_query": "korean won cash withdrawal atm machine"
+    },
+    {
+      "image": null,
+      "narration": "여유자금이 생길 때마다 재예치도 가능합니다. 적금처럼 한 번 계약하면 끝이 아니라, 필요에 따라 계속 조정할 수 있다는 뜻입니다. 이 조건만 기억해두세요.",
+      "subtitle": "유연한 자산관리의 비결",
+      "photo_query": "notebook pen calculator budgeting financial planning"
+    },
+    {
+      "image": null,
+      "narration": "파킹형 ETF는 국채, CD, 기업어음 같은 안정적인 자산으로 운용됩니다. 적금보다 위험도가 낮으면서도 더 나은 수익을 목표로 합니다.",
+      "subtitle": "안전한 자산으로 운용",
+      "photo_query": "government bonds certificates financial documents paperwork"
+    },
+    {
+      "image": null,
+      "narration": "결국 차이는 이것입니다. 적금은 금리는 정해져 있지만 돈이 묶입니다. 파킹통장은 돈의 자유도가 높으면서 더 나은 수익을 노립니다. 본인의 여유자금이 얼마나 자주 필요한지에 따라 선택하세요.",
+      "subtitle": "언제 필요할지 모르는 돈이라면",
+      "photo_query": "woman thinking decision making two choices comparison"
+    }
+  ],
+  "meta": {
+    "format": "비교분석",
+    "source": "네이버 뉴스",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261218.99099006227",
+    "chart": null,
+    "generated_at": "2026-12-18T10:37:24.340735+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

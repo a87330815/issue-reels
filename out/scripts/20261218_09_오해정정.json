@@ -1,0 +1,61 @@
+{
+  "title": "환율 오르면 적금이 <r>반토막</r>난다",
+  "cover": {
+    "image": null,
+    "lines": [
+      "환율 오르면",
+      "적금이",
+      "<r>반토막</r>난다"
+    ],
+    "summary": "",
+    "badge": "경제",
+    "photo_query": "worried person looking at mobile banking app currency"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 금리 인상 기조에서 적금이 뜨고 있습니다. 하지만 금리만으로는 절반도 모릅니다. 환율 변동이 당신의 실제 수익을 결정합니다.",
+      "subtitle": "금리 인상 = 적금 수익 증가?",
+      "photo_query": "bank passbook interest rate rising graph upward arrow"
+    },
+    {
+      "image": null,
+      "narration": "일본 중앙은행 총재가 최근 기자회견에서 명확히 했습니다. 환율 움직임이 과거보다 물가에 훨씬 더 큰 영향을 미친다는 것입니다.",
+      "subtitle": "환율 = 물가에 큰 영향",
+      "photo_query": "korean won japanese yen exchange rate chart comparison"
+    },
+    {
+      "image": null,
+      "narration": "원화가 약해지면 어떻게 될까요. 수입품 가격이 올라갑니다. 물가가 오르면 당신이 적금으로 번 금리는 사라집니다. 금리 3%도, 물가 5% 오르면 실질 수익은 마이너스입니다. 이 조건 까먹기 전에 저장해두세요.",
+      "subtitle": "원약 → 물가↑ → 실질수익↓",
+      "photo_query": "inflation rising prices grocery store shopping receipt"
+    },
+    {
+      "image": null,
+      "narration": "지금 중동 정세, AI 수요, 환율까지 불확실성이 많습니다. 금리 인상 속도도 정해지지 않았습니다. 매달 경제 상황에 따라 움직입니다.",
+      "subtitle": "금리 인상 속도 = 미정",
+      "photo_query": "newspaper business news economic data headlines"
+    },
+    {
+      "image": null,
+      "narration": "그래서 지금 당신이 할 일은 적금만 붙잡는 게 아닙니다. 환율 흐름을 모니터링하고, 금리와 물가의 역학관계를 계속 확인해야 합니다. 나중에 써먹을 거니까 저장부터 하세요. 모르는 사람이 많으니 주변에도 꼭 공유해주세요.",
+      "subtitle": "금리+환율+물가 = 실질수익",
+      "photo_query": "person taking notes financial planning notebook pen desk"
+    }
+  ],
+  "meta": {
+    "format": "오해정정",
+    "source": "네이버 뉴스",
+    "category": "경제상식",
+    "attribution": "",
+    "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450379",
+    "chart": null,
+    "generated_at": "2026-12-18T10:38:43.306637+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

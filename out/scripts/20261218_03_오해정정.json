@@ -1,0 +1,62 @@
+{
+  "title": "당신 연금이 테슬라에 반대표를 던졌다",
+  "cover": {
+    "image": null,
+    "lines": [
+      "국민연금이",
+      "테슬라 경영진에",
+      "<r>반대</r> 의결한",
+      "이유"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "person holding voting ballot box decision"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난 10월 국민연금이 테슬라 주총에서 이사 재선임 안건에 반대 의결권을 행사했습니다. 당신의 연금이 직접 거기 있었던 것입니다.",
+      "subtitle": "국민연금의 테슬라 반대 의결",
+      "photo_query": "tesla shareholder meeting corporate governance"
+    },
+    {
+      "image": null,
+      "narration": "국민연금은 매년 미국 주요 기업 주총에서 이사 선임·보수 안건을 꼼꼼히 검토합니다. 반대표를 던지는 이유는 한 가지입니다.",
+      "subtitle": "주주 가치를 지키기 위한 감시",
+      "photo_query": "document review checklist corporate governance"
+    },
+    {
+      "image": null,
+      "narration": "이사회 의장이 경영 성과와 무관하게 보수를 받거나, 독립성이 부족하면 주주 이익이 훼손됩니다. 국민연금은 이런 위험에 반대표를 던집니다.",
+      "subtitle": "경영진 감시 = 주주 보호",
+      "photo_query": "executive compensation board oversight structure"
+    },
+    {
+      "image": null,
+      "narration": "당신이 가입한 국민연금은 미국 500대 기업에만 약 70조원을 투자하고 있습니다. 이런 거대 자금이 보호받을 때 연금도 커집니다. 이 원칙 저장해두세요.",
+      "subtitle": "7년간 국민연금 테슬라 보유로 얻는 성과",
+      "photo_query": "investment portfolio growth chart upward"
+    },
+    {
+      "image": null,
+      "narration": "연금 기금이 커질수록 당신 노후가 안전해집니다. 국민연금이 반대표를 던지는 이유를 알면, 연금 개혁 논의도 똑똑하게 판단할 수 있습니다.",
+      "subtitle": "연금 기금 성장 = 당신의 노후",
+      "photo_query": "retirement savings security planning future"
+    }
+  ],
+  "meta": {
+    "format": "오해정정",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12238029",
+    "chart": null,
+    "generated_at": "2026-12-18T10:37:42.166456+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

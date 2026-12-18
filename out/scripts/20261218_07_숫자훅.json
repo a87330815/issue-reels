@@ -1,0 +1,62 @@
+{
+  "title": "초고수는 오후에 샀다, 당신은 아침에 팔았다",
+  "cover": {
+    "image": null,
+    "lines": [
+      "초고수 1%는",
+      "오후에 사고",
+      "당신은 아침에",
+      "<r>팔았다</r>"
+    ],
+    "summary": "",
+    "badge": "12월 18일",
+    "photo_query": "trader hands phone stock market buying selling moment"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난 18일 오후. 투자 수익률 상위 1% 초고수들은 삼성전자를 가장 많이 사들였습니다. 같은 종목을 아침에 판 개인투자자들과는 정반대 선택이었습니다.",
+      "subtitle": "초고수는 오후 삼성전자 순매수 1위",
+      "photo_query": "stock trading timeline morning afternoon decision"
+    },
+    {
+      "image": null,
+      "narration": "초고수들의 매수 종목은 삼성전기, 코미코, 에이피알이었습니다. 반대로 삼성SDS, 미코, HD현대일렉트릭은 팔아치웠습니다.",
+      "subtitle": "순매수: 삼성전기·코미코·에이피알 /",
+      "photo_query": "stock comparison chart multiple companies analysis"
+    },
+    {
+      "image": null,
+      "narration": "같은 뉴스, 같은 종목을 보고도 초고수와 일반인의 선택이 반대인 이유는 무엇일까요. 그것이 연 수익률 1%의 초고수와 평균 투자자의 격차입니다. 이 패턴을 저장해두세요.",
+      "subtitle": "같은 정보, 반대 선택 = 1%의 차이",
+      "photo_query": "notebook pen financial notes personal research writing"
+    },
+    {
+      "image": null,
+      "narration": "초고수들은 한 가지를 더 봅니다. 그날의 뉴스가 아니라 그 뒤에 올 움직임을 읽습니다. 아침 하락이 매도 신호가 아니라 오후 반등의 기회로 본 것입니다.",
+      "subtitle": "아침 하락 = 매도 신호 vs. 오후",
+      "photo_query": "candlestick chart pattern analysis morning decline recovery"
+    },
+    {
+      "image": null,
+      "narration": "당신의 포트폴리오는 어떤가요. 아침 뉴스에 흔들려 오후 기회를 놓치고 있지는 않습니까. 하루 차트가 아닌 주간 차트를 보는 연습이 초고수의 첫걸음입니다. 이 관점 저장해두고 다음 매매 때 꼭 써먹으세요.",
+      "subtitle": "당신은 아침 차트만 보고 있나요",
+      "photo_query": "investor reviewing weekly monthly chart long term strategy"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12237792",
+    "chart": null,
+    "generated_at": "2026-12-18T10:38:24.430950+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

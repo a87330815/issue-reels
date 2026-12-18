@@ -1,0 +1,61 @@
+{
+  "title": "실적 좋아도 주가 폭락…반도체 투자자들이 놓친 신호",
+  "cover": {
+    "image": null,
+    "lines": [
+      "실적은 <r>호실적</r>",
+      "주가는 <r>급락</r>",
+      "뭐가 문제일까"
+    ],
+    "summary": "",
+    "badge": "2026.12.18",
+    "photo_query": "worried investor watching phone stock market loss"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 안 하면 10년 뒤에 후회한다. 실적이 좋으면 주가가 오른다고 믿는 사람 많습니다. 하지만 마이크론테크놀로지는 호실적을 기록했는데 주가가 오히려 급락했습니다.",
+      "subtitle": "실적 ≠ 주가 상승",
+      "photo_query": "financial data chart green red divergence"
+    },
+    {
+      "image": null,
+      "narration": "투자자들이 본 것은 '지금의 실적'이 아니라 '앞으로의 전망'입니다. AI 버블이 꺼지자 반도체 수요 감소를 걱정한 겁니다.",
+      "subtitle": "현재가 아닌 미래를 본다",
+      "photo_query": "crystal ball future prediction concept illustration"
+    },
+    {
+      "image": null,
+      "narration": "미국 증시 약세, AI 투심 약화, 메모리 반도체 과잉 공급. 이 조건들이 겹치면서 코스피도 함께 흔들렸습니다. 한국 반도체주를 가진 사람이라면 이 신호를 놓치면 안 됩니다.",
+      "subtitle": "한국 반도체주에 미치는 영향",
+      "photo_query": "korean stock market downturn news headline"
+    },
+    {
+      "image": null,
+      "narration": "1단계: 당신이 가진 주식이 반도체 관련인지 확인하세요. 2단계: 보유 종목의 실적만 보지 말고 산업 전망을 봅시다. 3단계: 미국 증시와 AI 트렌드 변화를 함께 추적합니다.",
+      "subtitle": "지금 확인해야 할 3가지",
+      "photo_query": "notebook checklist pen financial planning desk"
+    },
+    {
+      "image": null,
+      "narration": "실적 발표 뒤 주가가 오를지 내릴지는 투자자들의 기대치와 산업 사이클로 결정됩니다. 개별 종목 호실적만으로는 판단할 수 없습니다. 이 원칙 저장해두고 다음번 실적 발표 때 써먹으세요.",
+      "subtitle": "실적과 주가는 별개다",
+      "photo_query": "investor analyzing market trends computer screen"
+    }
+  ],
+  "meta": {
+    "format": "오해정정",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12238026",
+    "chart": null,
+    "generated_at": "2026-12-18T10:37:52.417753+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
