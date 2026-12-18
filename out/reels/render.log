@@ -1,75 +1,93 @@
-run 49963065085 2026-12-17T02:54:34Z
+run 50249500814 2026-12-18T07:38:30Z
 
-=== 0000_fallback_fund_fee ===
-  [cover] '펀드 비용 수익률 외에' → "investor reading fund prospectus"  (네이버: "펀드 비용 수익률 외에 펀드 비용 수익률 외에")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 3/42건
+=== 20261218_04_숫자훅 ===
+  [cover] '3100억 모인 고배당펀드, 왜 자꾸 문을 닫을까' → "bank consultation Korean customer person looking at phone investment app frustrated"  (네이버: "3100억 모인 고배당펀드, 왜 자꾸 문을 닫을까 3100억 모인 고배당펀드, 왜 자꾸 문을 닫을까")
+    [naver] 2건 후보
+    [unsplash] 9건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 2/11건
     ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '펀드를 비교할 때 수익률과 함께 비용' → "financial brochure on table"  (네이버: "펀드 비용 수익률 외에 펀드를 비교할 때 수익률과 함께 비용")
+  [scene1] '3100억 모인 펀드, 또 판매 중단' → "korean won bills stacked investment document"  (네이버: "3100억 모인 고배당펀드, 왜 자꾸 문을 닫을까 3100억 모인 펀드, 또 판매 중단")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 6/42건
+    Unsplash 적합도 통과 2/42건
     ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '투자설명서에서 보수와 수수료 항목을' → "calculator and fee statement"  (네이버: "펀드 비용 수익률 외에 투자설명서에서 보수와 수수료 항목을")
-    [naver] 30건 후보
-    [unsplash] 11건 후보 (부적합 1건 제외)
-    Unsplash 적합도 통과 8/41건
-    ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '가입하거나 환매할 때 적용되는 비용이' → "person comparing investment documents"  (네이버: "펀드 비용 수익률 외에 가입하거나 환매할 때 적용되는 비용이")
+  [scene2] '운용 규모 초과 = 수익률 하락' → "overflowing piggy bank money overflow"  (네이버: "3100억 모인 고배당펀드, 왜 자꾸 문을 닫을까 운용 규모 초과 = 수익률 하락")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 8/42건
-    ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] '과거 수익률이 앞으로의 성과를 보장하지는' → "analyst reviewing market screen"  (네이버: "펀드 비용 수익률 외에 과거 수익률이 앞으로의 성과를 보장하지는")
+    Unsplash 적합도 통과 10/42건
+    ✓ scene2 ← Unsplash (Unsplash License)
+  [scene3] '돈이 많으면 → 나쁜 주식 담음 → 수익' → "portfolio allocation pie chart breakdown"  (네이버: "3100억 모인 고배당펀드, 왜 자꾸 문을 닫을까 돈이 많으면 → 나쁜 주식 담음 → 수익")
     [naver] 30건 후보
     [unsplash] 6건 후보
-    Unsplash 적합도 통과 5/36건
-    ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '투자 대상과 위험 수준까지 함께 확인해' → "hands organizing research papers"  (네이버: "펀드 비용 수익률 외에 투자 대상과 위험 수준까지 함께 확인해")
-    [naver] 30건 후보
+    Unsplash 적합도 통과 0/36건
+    ✗ 적합한 후보 없음 — 사진 없이 진행
+    ↻ 카테고리 대체 검색: "money savings investment planning desk"
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 12/42건
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 8/12건
+    ✓ scene3 ← Unsplash (Unsplash License)
+  [scene4] '대신 다른 고배당펀드 비교하기' → "comparing documents side by side investment options"  (네이버: "3100억 모인 고배당펀드, 왜 자꾸 문을 닫을까 대신 다른 고배당펀드 비교하기")
+    [naver] 0건 후보
+    [unsplash] 12건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 3/12건
+    ✓ scene4 ← Unsplash (Unsplash License)
+  [scene5] '인기펀드 ≠ 최고수익률' → "notebook pen financial planning workspace"  (네이버: "3100억 모인 고배당펀드, 왜 자꾸 문을 닫을까 인기펀드 ≠ 최고수익률")
+    [naver] 30건 후보
+    [unsplash] 1건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 0/31건
+    ✗ 적합한 후보 없음 — 사진 없이 진행
+    ↻ 카테고리 대체 검색: "money savings investment planning desk"
+    [unsplash] 12건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 8/12건
     ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/0000_fallback_fund_fee/photos.json
+  → 6/6장 저장, 매니페스트: out/photos/20261218_04_숫자훅/photos.json
 
 총 6/6장 수집
   사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_0000_fallback_fund_fee
-대본: out/scripts/0000_fallback_fund_fee.json
-카드: out/cards_0000_fallback_fund_fee (7장)
+카드뉴스 7장 생성 → out/cards_20261218_04_숫자훅
+대본: out/scripts/20261218_04_숫자훅.json
+카드: out/cards_20261218_04_숫자훅 (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
-[TTS] ElevenLabs 엔진 사용 (남성 Eoy5HdTKE6FvmPdFQzHN / 여성 iWLjl1zCuqXRkW6494ve)
-  TTS [1/6] [EL남·이슈남] 1.7초  펀드 비용 수익률 외에...
-  TTS [2/6] [EL남·이슈남] 4.5초  펀드를 비교할 때 수익률과 함께 비용 구조도 살펴봐...
-  TTS [3/6] [EL남·이슈남] 4.1초  투자설명서에서 보수와 수수료 항목을 구분해 확인하세...
-  TTS [4/6] [EL남·이슈남] 4.1초  가입하거나 환매할 때 적용되는 비용이 있는지 살펴보...
-  TTS [5/6] [EL남·이슈남] 3.4초  과거 수익률이 앞으로의 성과를 보장하지는 않습니다....
-  TTS [6/6] [EL남·이슈남] 3.3초  투자 대상과 위험 수준까지 함께 확인해 보세요....
+[TTS] ElevenLabs 엔진 사용
+  TTS [1/6] [EL·이슈남] 3.2초  3100억 모인 고배당펀드가 신규판매 또 중단했다...
+  TTS [2/6] [EL·이슈남] 11.6초  지난 1년간 3100억원이 몰려든 대신주주환원고배당...
+  TTS [3/6] [EL·이슈남] 8.2초  이유는 간단합니다. 너무 많은 돈이 몰려서입니다. ...
+  TTS [4/6] [EL·이슈남] 12.8초  고배당펀드는 배당금을 많이 주는 주식에 투자합니다....
+  TTS [5/6] [EL·이슈남] 10.2초  지금 고배당펀드에 들어가려면 판매 재개를 기다려야 ...
+  TTS [6/6] [EL·이슈남] 16.6초  고배당펀드가 반복해서 판매를 멈춘다는 건, 그만큼 ...
 
 2) 영상 합성
-  세그먼트 [1/7] 2.5초
-  세그먼트 [2/7] 5.0초
-  세그먼트 [3/7] 4.6초
-  세그먼트 [4/7] 4.6초
-  세그먼트 [5/7] 3.9초
-  세그먼트 [6/7] 3.8초
+  세그먼트 [1/7] 3.7초
+  세그먼트 [2/7] 12.1초
+  세그먼트 [3/7] 8.7초
+  세그먼트 [4/7] 13.3초
+  세그먼트 [5/7] 10.7초
+  세그먼트 [6/7] 17.1초
   세그먼트 [7/7] 2.0초
   ♪ BGM 믹싱 완료: soft_electronic_03.mp3
 
-  ✓ 릴스 완성: out/reels/0000_fallback_fund_fee.mp4
-    길이: 24.8초  /  크기: 5.8MB
+  ✓ 릴스 완성: out/reels/20261218_04_숫자훅.mp4
+    길이: 66.5초  /  크기: 12.2MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/0000_fallback_fund_fee.jpg
--rw-r--r-- 1 runner runner 5.9M Dec 17 02:55 out/reels/0000_fallback_fund_fee.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261218_04_숫자훅.jpg
+-rw-r--r-- 1 runner runner 13M Dec 18 07:40 out/reels/20261218_04_숫자훅.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=24.833008
+duration=66.499675
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -77,9 +95,9 @@ duration=24.833008
 
 설정 완료
 
-업로드 1건 (태그 reels-2026-12-17):
-  0000_fallback_fund_fee.mp4  5.8MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-17/0000_fallback_fund_fee.mp4
-  0000_fallback_fund_fee.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-17/0000_fallback_fund_fee.jpg
+업로드 1건 (태그 reels-2026-12-18):
+  20261218_04_숫자훅.mp4  10.8MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-18/20261218_04.mp4
+  20261218_04_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-18/20261218_04.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -88,29 +106,3 @@ duration=24.833008
 매니페스트: /home/runner/work/issue-reels/issue-reels/out/uploaded.json
 
 완료: 성공 1건 / 실패 0건
-남은 발행 가능: 98건
-발행 대상: 1건
-
-── 1/1  0000_fallback_fund_fee
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-17/0000_fallback_fund_fee.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-17/0000_fallback_fund_fee.jpg
-  캡션: 펀드 비용 수익률 외에
-  컨테이너: 17985372314973700
-      0초  IN_PROGRESS
-     32초  FINISHED
-  발행 완료: 18058678382805643
-  ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
-     → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
-
-
-발행 기록: /home/runner/work/issue-reels/issue-reels/out/published.json
-완료: 발행 1건 / 실패 0건
-페이지 토큰 확인: 쫌봐봐
-페이스북 릴스 발행 접수 완료
-{
-  "success": true,
-  "video_id": "1632487551525130",
-  "post_id": "122130756885484991",
-  "page_id": "1277209758815845"
-}
-[오류] ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})
