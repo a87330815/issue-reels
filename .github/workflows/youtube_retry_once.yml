@@ -1,57 +1,60 @@
 name: YouTube 실패 영상 수동 재게시
 
+# 2026-12-12~12-17 YouTube 토큰 만료(invalid_grant)로 YouTube에만 게시되지 못한
+# 쫌봐봐 릴스를 YouTube Shorts에 공개로 재게시한다. Instagram·Facebook에는 이미 게시됨.
+# YouTube 업로드 할당량(하루 약 6건)에 걸리면 거기서 멈추고, 다음 실행 때
+# 이미 성공한 항목은 건너뛴다(out/youtube_backfill_20261218.json 기준).
 on:
   workflow_dispatch:
+    inputs:
+      only:
+        description: "쉼표로 구분한 stem만 재게시 (비우면 전체 중 미완료)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
 
+concurrency:
+  group: youtube-backfill
+  cancel-in-progress: false
+
 jobs:
   youtube-retry:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    env:
-      STEM: 20261204_02_숫자훅
-      VIDEO_URL: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_02.mp4
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - name: 준비
-        run: |
-          pip install -q google-api-python-client google-auth google-auth-oauthlib
-          mkdir -p out/reels out/scripts
-          curl -fL --retry 3 "$VIDEO_URL" -o "out/reels/$STEM.mp4"
-          python - <<'PY'
-          import json, os
-          stem = os.environ["STEM"]
-          data = {
-            "title": "실손보험 세대별 의료비 차이",
-            "scenes": [
-              {"subtitle": "실손보험은 세대마다 보장 구조가 다릅니다"},
-              {"subtitle": "병원비 부담도 가입 시기에 따라 달라집니다"},
-              {"subtitle": "내 실손이 몇 세대인지 먼저 확인하세요"}
-            ],
-            "meta": {"category": "보험정보"}
-          }
-          with open(f"out/scripts/{stem}.json", "w", encoding="utf-8") as f:
-              json.dump(data, f, ensure_ascii=False, indent=2)
-          PY
-      - name: 유튜브 쇼츠 공개 게시
+        run: pip install -q google-api-python-client google-auth google-auth-oauthlib
+      - name: 유튜브 쇼츠 공개 재게시
         env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ONLY: ${{ inputs.only }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-        run: |
-          python -u publish_youtube.py             --video "out/reels/$STEM.mp4"             --script "out/scripts/$STEM.json"             --privacy public
+        run: python -u scripts/youtube_backfill.py
+      - name: 결과 업로드
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube-backfill-result
+          path: out/youtube_backfill_20261218.json
+          if-no-files-found: ignore
       - name: 발행 기록 저장
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f out/published_youtube.json 2>/dev/null || true
+          git add -f out/youtube_backfill_20261218.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
-          git commit -m "YouTube 실패 영상 수동 재게시 기록"
-          git pull --rebase --autostash origin main
-          git push origin main
+          git commit -m "YouTube 실패 영상 재게시 기록 [skip ci]"
+          BR="${GITHUB_REF_NAME}"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin "$BR" && git push origin "HEAD:$BR" && break
+            sleep 5
+          done
