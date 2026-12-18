@@ -1,19 +1,100 @@
 {
-  "generated_at": "2026-12-10T05:49:46.469095+00:00",
+  "generated_at": "2026-12-18T19:50:24.636874+00:00",
   "channel": {
     "channel_id": "UCLtQFtfFE1KE7Ed5pVCbscQ",
     "title": "쫌봐봐",
-    "subscribers": 10,
-    "videos": 27,
-    "views": 12329
+    "subscribers": 12,
+    "videos": 36,
+    "views": 14587
   },
   "recent_videos": [
+    {
+      "video_id": "s3FKaaP66c4",
+      "title": "금리 올렸는데 왜 통장은 안 올랐지",
+      "published_at": "2026-12-18T08:59:36Z",
+      "privacy": "public",
+      "views": 3,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "9rdKkkLsl0E",
+      "title": "초고수는 오후에 샀다",
+      "published_at": "2026-12-18T08:18:38Z",
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "h56UglLKh-c",
+      "title": "재테크 강의 200원짜리가 1억원? 한국인도 같은 함정 빠진다",
+      "published_at": "2026-12-18T06:41:10Z",
+      "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "81qkuRHoWcs",
+      "title": "AI 버블 꺼지자 코스피 3% 급락…당신의 포트폴리오는 안녕합니까",
+      "published_at": "2026-12-18T06:41:05Z",
+      "privacy": "public",
+      "views": 3,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "R1ZUV8z5pys",
+      "title": "57세인데 퇴직연금 포기했다면 손해",
+      "published_at": "2026-12-18T06:40:29Z",
+      "privacy": "public",
+      "views": 6,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "mPRNFrbPxXE",
+      "title": "주식 거래량 연중 최저…당신의 자산은 안전합니까",
+      "published_at": "2026-12-18T06:40:25Z",
+      "privacy": "public",
+      "views": 13,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "xyP3OnC2p9A",
+      "title": "57세, 퇴직금 운용 방법 모르면 노후자금 반 토막",
+      "published_at": "2026-12-18T06:40:15Z",
+      "privacy": "public",
+      "views": 3,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "6Fcj-thmjkw",
+      "title": "美증시 23시간 거래…한국 투자자의 기회와 함정",
+      "published_at": "2026-12-10T17:26:05Z",
+      "privacy": "public",
+      "views": 1024,
+      "likes": 2,
+      "comments": 0
+    },
+    {
+      "video_id": "BoMyPU--deI",
+      "title": "50대 임금 삭감 후 주가 폭락, 노후 자산관리 전략",
+      "published_at": "2026-12-10T10:57:16Z",
+      "privacy": "public",
+      "views": 1118,
+      "likes": 2,
+      "comments": 0
+    },
     {
       "video_id": "rztS9Uyolqc",
       "title": "레버리지 ETF에 8조 몰린 이유, 손해 보는 개미들",
       "published_at": "2026-12-09T15:45:55Z",
       "privacy": "public",
-      "views": 751,
+      "views": 741,
       "likes": 0,
       "comments": 0
     },
@@ -22,7 +103,7 @@
       "title": "미국 증시 23시간 열린다…한국 투자자가 놓치는 것",
       "published_at": "2026-12-09T07:20:31Z",
       "privacy": "public",
-      "views": 371,
+      "views": 410,
       "likes": 1,
       "comments": 0
     },
@@ -103,7 +184,7 @@
       "title": "실손보험 세대별 의료비 차이",
       "published_at": "2026-12-04T06:17:10Z",
       "privacy": "public",
-      "views": 31,
+      "views": 33,
       "likes": 2,
       "comments": 0
     },
@@ -184,7 +265,7 @@
       "title": "1년 만에 48% 오른 ETF, 지금이 사실 매수 타이밍",
       "published_at": "2026-11-27T11:34:01Z",
       "privacy": "public",
-      "views": 894,
+      "views": 895,
       "likes": 2,
       "comments": 0
     },
@@ -202,7 +283,7 @@
       "title": "금리 올렸는데 은행주가 떨어지는 진짜 이유",
       "published_at": "2026-11-26T18:47:54Z",
       "privacy": "public",
-      "views": 1210,
+      "views": 1213,
       "likes": 5,
       "comments": 0
     },
@@ -229,7 +310,7 @@
       "title": "적금 vs 채권, 연 4% 이상이면 채권이 답",
       "published_at": "2026-11-25T05:11:11Z",
       "privacy": "public",
-      "views": 81,
+      "views": 85,
       "likes": 1,
       "comments": 0
     },
@@ -247,7 +328,7 @@
       "title": "당신의 랩어카운트, 손실 만회하려고 위험 종목에 몰아주고 있진 않습니까",
       "published_at": "2026-11-24T19:52:44Z",
       "privacy": "public",
-      "views": 286,
+      "views": 295,
       "likes": 2,
       "comments": 0
     },
