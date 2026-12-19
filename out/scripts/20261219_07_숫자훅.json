@@ -1,0 +1,62 @@
+{
+  "title": "내년 금리 또 올린다는데",
+  "cover": {
+    "image": null,
+    "lines": [
+      "내년 금리",
+      "또 올라간다고",
+      "<r>당신의 적금은</r>",
+      "준비됐나요"
+    ],
+    "summary": "",
+    "badge": "12월 19일",
+    "photo_query": "worried person looking at bank statement indoor"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 당신이 넣은 적금. 내년에 금리가 또 올라가면 오히려 손해 본다는 거 알고 있습니까. 왜냐하면 지금 금리로 고정되기 때문입니다.",
+      "subtitle": "금리 인상 시기에 적금은 손해",
+      "photo_query": "bank passbook declining interest rate chart"
+    },
+    {
+      "image": null,
+      "narration": "미국 연준이 내년 추가 금리 인상을 시사했습니다. 경제학자들이 물가가 여전히 높다며 더 올릴 가능성을 말한 겁니다.",
+      "subtitle": "미 연준, 내년 추가 인상 신호",
+      "photo_query": "federal reserve building washington dc"
+    },
+    {
+      "image": null,
+      "narration": "한국은행도 미국을 따라갈 가능성이 높습니다. 지금 6개월짜리 적금에 가입하면 3개월 뒤 금리가 오를 때 계약금리 그대로 묵혀있게 되죠. 이 조건을 먼저 확인하고 가입하세요.",
+      "subtitle": "한국은행도 추종 가능성 높음",
+      "photo_query": "bank of korea building seoul"
+    },
+    {
+      "image": null,
+      "narration": "그럼 지금 뭘 해야 할까요. 첫째, 1개월물 적금으로 짧게 가져가기. 둘째, 채권형 펀드처럼 금리 인상에 대응할 수 있는 상품 비율 높이기.",
+      "subtitle": "1단계: 적금 기간 짧게 2단계: 채권형",
+      "photo_query": "financial advisor consulting with client paperwork"
+    },
+    {
+      "image": null,
+      "narration": "지금 당신이 가진 적금과 펀드 비율. 금리 인상 사이클에 맞게 다시 짜여 있습니까. 본인 포트폴리오가 맞는지 확인한 뒤 조정이 필요하면 댓글로 말씀해주세요. 저장해두고 나중에 반드시 확인하세요.",
+      "subtitle": "지금 적금·펀드 비중 점검하세요",
+      "photo_query": "person using calculator with savings notebook planning"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "네이버 뉴스",
+    "category": "경제상식",
+    "attribution": "",
+    "source_url": "https://www.bntnews.co.kr/article/view/bnt202612190075",
+    "chart": null,
+    "generated_at": "2026-12-19T01:21:53.907432+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

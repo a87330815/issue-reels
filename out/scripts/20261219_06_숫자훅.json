@@ -1,0 +1,61 @@
+{
+  "title": "삼성생명 지분 46% 담보, 당신의 주식은 안전한가",
+  "cover": {
+    "image": null,
+    "lines": [
+      "큰 기업도",
+      "지분을 <r>담보</r>로",
+      "쓴다는 뜻"
+    ],
+    "summary": "",
+    "badge": "12월 18일",
+    "photo_query": "businessman worried at desk with documents"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난 18일, 이마트가 영구채를 발행했습니다. 그런데 삼성생명이 보유한 신세계 지분 46%가 담보가 되었습니다. 이게 무슨 의미일까요.",
+      "subtitle": "삼성생명 지분 46% 담보제공",
+      "photo_query": "loan agreement document signing pen"
+    },
+    {
+      "image": null,
+      "narration": "담보란 돈을 빌릴 때 대출기관에 맡기는 것입니다. 만약 갚지 못하면 그 담보를 압류당합니다.",
+      "subtitle": "담보 = 못 갚으면 빼앗기는 자산",
+      "photo_query": "collateral pledge financial document"
+    },
+    {
+      "image": null,
+      "narration": "이는 신세계가 경영난을 겪고 있다는 신호입니다. 큰 기업도 자산을 담보로 돈을 빌려야 할 정도라는 뜻입니다.",
+      "subtitle": "대형 기업도 담보가 필요할 정도",
+      "photo_query": "department store retail business"
+    },
+    {
+      "image": null,
+      "narration": "당신이 신세계나 삼성생명 주식을 가지고 있다면 더 주의해야 합니다. 기업 신용 위험이 높아지고 있기 때문입니다. 이 소식 저장해두고 보유 주식 뉴스를 더 자세히 살펴보세요.",
+      "subtitle": "주식 보유자는 뉴스 체크 필수",
+      "photo_query": "smartphone stock app chart monitoring"
+    },
+    {
+      "image": null,
+      "narration": "담보 제공은 기업이 현금이 부족하다는 직접적인 증거입니다. 당신이 소유한 주식의 기업도 최근 3개월 뉴스에서 담보나 유증자배 얘기가 나오지는 않는지 확인해보세요.",
+      "subtitle": "당신의 주식은 담보 뉴스는 없나요",
+      "photo_query": "investor checking portfolio on computer"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12237837",
+    "chart": null,
+    "generated_at": "2026-12-19T01:21:44.174743+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

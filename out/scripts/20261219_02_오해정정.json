@@ -1,0 +1,61 @@
+{
+  "title": "원화강세·저유가인데 왜 안 사나",
+  "cover": {
+    "image": null,
+    "lines": [
+      "실적 쌀수록",
+      "주가는",
+      "<r>안 오른다</r>"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "investor hesitating stock trading screen worried face"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 투자자들이 사는 이유를 아십니까. 실적이 좋아서도, 주가가 싸서도 아닙니다. 이미 그 모든 걸 계산하고도 사지 않는다면, 당신이 모르는 다른 조건이 있다는 뜻입니다.",
+      "subtitle": "싼 주가만으로는 부족하다",
+      "photo_query": "financial analyst reading earnings report serious expression"
+    },
+    {
+      "image": null,
+      "narration": "2026년 원화가 강해지고 유가가 내려간다고 합니다. 삼성전자, SK하이닉스처럼 원화강세와 저유가 수혜 종목들이 있습니다.",
+      "subtitle": "원화강세·저유가 수혜 종목들",
+      "photo_query": "korean won currency bills stacked strength gaining"
+    },
+    {
+      "image": null,
+      "narration": "그런데 여기서 중요한 조건이 하나 더 있습니다. '그럼에도 불구하고' 투자자들이 쉽게 매수 버튼을 누르지 않는다는 것입니다. 싼 주가는 먹거리고, 실제로는 더 큰 불안감이 있다는 뜻입니다.",
+      "subtitle": "싼 주가 ≠ 사야 할 이유",
+      "photo_query": "portfolio performance chart declining trend red arrows"
+    },
+    {
+      "image": null,
+      "narration": "투자자가 사야 할 조건은 세 가지입니다. 첫째, 실적이 나아지는 모멘텀. 둘째, 단기 하락 리스크가 제한적일 것. 셋째, 주식이 아닌 다른 자산과의 균형입니다.",
+      "subtitle": "매수의 진짜 조건들",
+      "photo_query": "diverse portfolio allocation stocks bonds real estate icons"
+    },
+    {
+      "image": null,
+      "narration": "당신의 포트폴리오에 이미 같은 종목이 있다면, 더 사는 게 아니라 비중을 점검하세요. 같은 수혜 조건의 종목만 모아두면, 그 조건이 깨질 때 함께 떨어집니다. 저장해두고 나중에 꼭 확인해보세요.",
+      "subtitle": "비중 집중 위험 체크하기",
+      "photo_query": "balanced portfolio pie chart allocation diversification visual"
+    }
+  ],
+  "meta": {
+    "format": "오해정정",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/business/12237859",
+    "chart": null,
+    "generated_at": "2026-12-19T01:21:07.756492+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

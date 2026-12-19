@@ -1,0 +1,61 @@
+{
+  "title": "국민연금이 테슬라 반대한 이유, 당신의 연금에 미치는 영향",
+  "cover": {
+    "image": null,
+    "lines": [
+      "국민연금이",
+      "테슬라 경영진",
+      "<r>반대</r>한 까닭"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "worried investor checking phone portfolio loss"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난달 테슬라 주주총회에서 국민연금이 이사회 의장 연임 안건에 반대 의결권을 행사했습니다. 당신의 연금이 왜 이런 결정을 했는지 아십니까.",
+      "subtitle": "국민연금의 테슬라 반대 의결권",
+      "photo_query": "shareholder meeting voting hands raised"
+    },
+    {
+      "image": null,
+      "narration": "국민연금은 미국 주요 기업 주총마다 이사 선임에 반대하고 있습니다. 이것은 경영진 독주를 견제하고 주주 보호를 위한 행동입니다.",
+      "subtitle": "주요 기업 주총에서 연속 반대",
+      "photo_query": "board of directors meeting room discussion"
+    },
+    {
+      "image": null,
+      "narration": "왜냐하면 경영 투명성이 떨어지면 주가가 떨어지고, 결국 당신의 국민연금 수익률도 함께 떨어지기 때문입니다. 이건 당신 돈의 문제입니다.",
+      "subtitle": "경영진 견제 = 나의 연금 수익률 보호",
+      "photo_query": "stock market chart declining trend red"
+    },
+    {
+      "image": null,
+      "narration": "국민연금은 미국 거대 기업들에 수십조 원을 투자하고 있습니다. 이사 선임에 반대한다는 것은 '이 경영진으로는 우리 돈을 못 맡긴다'는 신호입니다.",
+      "subtitle": "수십조 투자의 가치 보호",
+      "photo_query": "korean investor analyzing US market data"
+    },
+    {
+      "image": null,
+      "narration": "결국 국민연금의 반대 의결은 당신의 미래 연금을 지키는 행동입니다. 여러분이 받을 국민연금 수익률은 이런 경영 감시에서 나옵니다. 이 사실 꼭 기억해두세요.",
+      "subtitle": "당신의 연금을 지키는 행동",
+      "photo_query": "retirement planning documents calculator savings"
+    }
+  ],
+  "meta": {
+    "format": "오해정정",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12238029",
+    "chart": null,
+    "generated_at": "2026-12-19T01:21:26.581665+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
