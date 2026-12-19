@@ -1,0 +1,61 @@
+{
+  "title": "국민연금이 테슬라 경영진 반대한 이유",
+  "cover": {
+    "image": null,
+    "lines": [
+      "국민연금이",
+      "테슬라 경영진",
+      "<r>반대</r>한 까닭"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "worried investor checking portfolio on phone"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난달 테슬라 주총에서 국민연금이 이사회 의장 연임 안건에 반대 의결권을 행사했습니다. 당신이 테슬라 주식을 가지고 있다면 이 소식이 왜 중요한지 아십니까.",
+      "subtitle": "국민연금의 반대 의결권",
+      "photo_query": "tesla shareholder meeting corporate governance"
+    },
+    {
+      "image": null,
+      "narration": "국민연금은 미국 주요 기업 주총에서 경영진 선임에 자주 반대합니다. 이유는 단순합니다. 경영진 감시 역할이 약하다고 판단했기 때문입니다.",
+      "subtitle": "경영진 감시 체계 점검",
+      "photo_query": "board meeting directors discussion table"
+    },
+    {
+      "image": null,
+      "narration": "국민연금은 국내 뿐 아니라 보유한 미국 상장사 주식도 의결권을 행사합니다. 당신의 연금이 세계 곳곳의 기업 경영을 감시하고 있다는 뜻입니다.",
+      "subtitle": "연금이 기업을 감시한다",
+      "photo_query": "global business network world map connection"
+    },
+    {
+      "image": null,
+      "narration": "문제는 경영진이 자기 맘대로만 움직이면 주가가 떨어진다는 점입니다. 국민연금의 반대는 주가 보호 움직임이기도 합니다.",
+      "subtitle": "주가 보호의 신호",
+      "photo_query": "stock chart declining graph downtrend"
+    },
+    {
+      "image": null,
+      "narration": "당신이 테슬라는 아니어도, 국내 연금 펀드나 해외 주식 보유 중이라면 이런 움직임을 체크해야 합니다. 큰 기관 투자자의 반대는 경영 위험 신호입니다. 당신의 포트폴리오에 불안한 신호가 보이면 저장해두고 나중에 그 기업 뉴스를 더 살펴보세요.",
+      "subtitle": "기관 반대 = 경영 위험 신호",
+      "photo_query": "notebook pen financial planning checklist"
+    }
+  ],
+  "meta": {
+    "format": "오해정정",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12238029",
+    "chart": null,
+    "generated_at": "2026-12-19T10:07:32.074610+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

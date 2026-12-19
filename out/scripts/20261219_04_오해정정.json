@@ -1,46 +1,47 @@
 {
-  "title": "국민연금이 테슬라 반대한 이유, 당신의 연금에 미치는 영향",
+  "title": "원화강세·저유가인데 왜 안 사는가",
   "cover": {
     "image": null,
     "lines": [
-      "국민연금이",
-      "테슬라 경영진",
-      "<r>반대</r>한 까닭"
+      "좋은 종목이",
+      "싸다고",
+      "<r>다 사는</r>",
+      "건 아닙니다"
     ],
     "summary": "",
     "badge": "재테크",
-    "photo_query": "worried investor checking phone portfolio loss"
+    "photo_query": "investor hesitating at laptop screen uncertain expression"
   },
   "scenes": [
     {
       "image": null,
-      "narration": "지난달 테슬라 주주총회에서 국민연금이 이사회 의장 연임 안건에 반대 의결권을 행사했습니다. 당신의 연금이 왜 이런 결정을 했는지 아십니까.",
-      "subtitle": "국민연금의 테슬라 반대 의결권",
-      "photo_query": "shareholder meeting voting hands raised"
+      "narration": "지난 주 금융가에서는 이렇게 얘기했습니다. 내년 원화가 강해질 거고, 유가도 떨어질 거고, 그러면 삼성전자·SK하이닉스 같은 수출 대기업들이 큰 수혜를 본다고 말입니다.",
+      "subtitle": "원화강세·저유가 수혜주\n4종목 추천",
+      "photo_query": "korean won currency notes strengthening upward arrow"
     },
     {
       "image": null,
-      "narration": "국민연금은 미국 주요 기업 주총마다 이사 선임에 반대하고 있습니다. 이것은 경영진 독주를 견제하고 주주 보호를 위한 행동입니다.",
-      "subtitle": "주요 기업 주총에서 연속 반대",
-      "photo_query": "board of directors meeting room discussion"
+      "narration": "그런데 투자자들은 여전히 매수 버튼을 누르지 않습니다. 왜일까요. 주가가 싸다는 것만으로는 부족하다는 뜻입니다.",
+      "subtitle": "주가 싼 것 ≠ 사야 할 이유",
+      "photo_query": "trader hands above keyboard deciding not to click"
     },
     {
       "image": null,
-      "narration": "왜냐하면 경영 투명성이 떨어지면 주가가 떨어지고, 결국 당신의 국민연금 수익률도 함께 떨어지기 때문입니다. 이건 당신 돈의 문제입니다.",
-      "subtitle": "경영진 견제 = 나의 연금 수익률 보호",
-      "photo_query": "stock market chart declining trend red"
+      "narration": "실제로 삼성전자와 SK하이닉스의 주가수익비율(PER)은 역사적으로 낮은 수준입니다. 하지만 투자자들이 보는 것은 다릅니다. 실적 개선이 정말 올 것인가, 올다면 언제인가, 하는 불확실성입니다.",
+      "subtitle": "PER 낮음 ≠ 실적 회복 보장",
+      "photo_query": "financial chart with question mark uncertainty semiconductor industry"
     },
     {
       "image": null,
-      "narration": "국민연금은 미국 거대 기업들에 수십조 원을 투자하고 있습니다. 이사 선임에 반대한다는 것은 '이 경영진으로는 우리 돈을 못 맡긴다'는 신호입니다.",
-      "subtitle": "수십조 투자의 가치 보호",
-      "photo_query": "korean investor analyzing US market data"
+      "narration": "좋은 조건(원화강세, 저유가)이 주가를 올린다는 보장은 없습니다. 조건이 현실화되는 시간, 그 동안의 금리 변화, 글로벌 경기 판단 등이 모두 겹쳐야 합니다.",
+      "subtitle": "조건만으로는 주가를 못 판단 시간 ·",
+      "photo_query": "calendar timeline multiple factors intersecting variables"
     },
     {
       "image": null,
-      "narration": "결국 국민연금의 반대 의결은 당신의 미래 연금을 지키는 행동입니다. 여러분이 받을 국민연금 수익률은 이런 경영 감시에서 나옵니다. 이 사실 꼭 기억해두세요.",
-      "subtitle": "당신의 연금을 지키는 행동",
-      "photo_query": "retirement planning documents calculator savings"
+      "narration": "지금 당신이 잡아야 할 것은 '싼 종목'이 아니라 '싼 종목이 왜 싼지'를 아는 것입니다. 그 이유를 설명할 수 없다면 버튼을 누르지 않는 게 정답입니다.",
+      "subtitle": "싼 이유를 모르면\n사기 전에 저장하세요",
+      "photo_query": "notebook pen financial notes research analysis studying"
     }
   ],
   "meta": {
@@ -48,9 +49,9 @@
     "source": "매경 재테크",
     "category": "재테크",
     "attribution": "",
-    "source_url": "https://www.mk.co.kr/news/stock/12238029",
+    "source_url": "https://www.mk.co.kr/news/business/12237859",
     "chart": null,
-    "generated_at": "2026-12-19T01:21:26.581665+00:00",
+    "generated_at": "2026-12-19T10:07:12.673919+00:00",
     "dialect_applied": true,
     "dialect_policy": "standard_korean_only",
     "dialect_count": 0,

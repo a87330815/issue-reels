@@ -1,0 +1,61 @@
+{
+  "title": "자사주 1.6조 소각, 주가 5.6% 올랐다…당신 지분은?",
+  "cover": {
+    "image": null,
+    "lines": [
+      "1.6조 자사주",
+      "<r>소각</r>하니",
+      "주가 5.6% 급등"
+    ],
+    "summary": "",
+    "badge": "12월 18일",
+    "photo_query": "businessman holding stock certificate korean won"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난 18일 현대모비스 주가가 5.6% 올랐습니다. 이유는 1.6조 규모 자사주 소각 소식이었습니다. 같은 주인이 가진 주식을 없애는데 왜 주가가 올랐을까요.",
+      "subtitle": "자사주 소각 발표 → 주가 5.6% 상승",
+      "photo_query": "stock market graph rising arrow uptrend"
+    },
+    {
+      "image": null,
+      "narration": "자사주 소각은 이렇게 작동합니다. 현대모비스가 보유한 자신들의 주식을 시장에서 사들여 없애버리는 겁니다.",
+      "subtitle": "1단계: 발행 주식 수 줄기",
+      "photo_query": "eraser removing element from list board"
+    },
+    {
+      "image": null,
+      "narration": "주식 수가 줄면 같은 이익을 더 적은 주식으로 나누게 됩니다. 주당 이익이 올라가는 겁니다. 이걸 EPS 상승이라 부릅니다.",
+      "subtitle": "2단계: 주당 이익(EPS) 올라감",
+      "photo_query": "pie chart dividing smaller pieces increase"
+    },
+    {
+      "image": null,
+      "narration": "주당 이익이 올라가면 주식이 더 매력적으로 보입니다. 투자자들이 사들이고 주가가 오르는 거죠. 1.6조를 썼을 때 주가 5.6% 상승은 약 8조의 주주 자산 증가입니다.",
+      "subtitle": "3단계: 투자자 매수 욕구 ↑",
+      "photo_query": "investors meeting discussing stock portfolio hands"
+    },
+    {
+      "image": null,
+      "narration": "다만 주의할 점이 있습니다. 현대모비스 주가가 올랐다고 해서 당신 계좌의 돈이 늘어난 건 아닙니다. 현대모비스를 이미 소유하고 있었다면 평가액은 올랐지만, 팔지 않으면 돈이 아닙니다. 또한 자사주 소각으로 주가가 오르는 건 단기 현상입니다. 회사의 실제 사업 실적이 나아지지 않으면 나중에 떨어질 수 있습니다.",
+      "subtitle": "평가액 ≠ 실제 돈",
+      "photo_query": "person checking smartphone stock app concerned expression"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/business/12238072",
+    "chart": null,
+    "generated_at": "2026-12-19T10:07:23.075056+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
