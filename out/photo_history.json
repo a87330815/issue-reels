@@ -1,45 +1,5 @@
 [
   {
-    "time": "2026-12-04T11:39:49Z",
-    "stem": "20261204_05_숫자훅",
-    "slot": "scene5",
-    "query": "mobile phone financial app alarm notification alert",
-    "url": "https://images.unsplash.com/photo-1621761119692-595bf443cbc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8bW9iaWxlJTIwcGhvbmUlMjBmaW5hbmNpYWwlMjBhcHAlMjBhbGFybSUyMG5vdGlmaWNhdGlvbiUyMGFsZXJ0fGVufDF8MXx8fDE3OTYzODQzODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/black-android-smartphone-on-brown-wooden-table-lmCajireIn8"
-  },
-  {
-    "time": "2026-12-05T03:55:07Z",
-    "stem": "20261205_06_돈습관",
-    "slot": "cover",
-    "query": "bank consultation Korean customer person thinking confused about money decision notebook",
-    "url": "https://images.unsplash.com/photo-1724789241287-9de541f87abe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8YmFuayUyMGNvbnN1bHRhdGlvbiUyMEtvcmVhbiUyMGN1c3RvbWVyJTIwcGVyc29uJTIwdGhpbmtpbmclMjBjb25mdXNlZCUyMGFib3V0JTIwbW9uZXklMjBkZWNpc2lvbiUyMG5vdGVib29rfGVufDF8MXx8fDE3OTY0NDI5MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-person-holding-a-pen-and-a-sticky-note-fHlNShWvfvk"
-  },
-  {
-    "time": "2026-12-05T03:55:09Z",
-    "stem": "20261205_06_돈습관",
-    "slot": "scene1",
-    "query": "person reading financial book studying economics",
-    "url": "https://images.unsplash.com/photo-1633632969713-ddd63af75adf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8cGVyc29uJTIwcmVhZGluZyUyMGZpbmFuY2lhbCUyMGJvb2slMjBzdHVkeWluZyUyMGVjb25vbWljc3xlbnwxfDF8fHwxNzk2NDQyOTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-person-sitting-on-a-bed-reading-a-book-QENWRBCeQh8"
-  },
-  {
-    "time": "2026-12-05T03:55:11Z",
-    "stem": "20261205_06_돈습관",
-    "slot": "scene2",
-    "query": "smartphone screen financial news app multiple notifications",
-    "url": "https://images.unsplash.com/photo-1643845892686-30c241c3938c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8c21hcnRwaG9uZSUyMHNjcmVlbiUyMGZpbmFuY2lhbCUyMG5ld3MlMjBhcHAlMjBtdWx0aXBsZSUyMG5vdGlmaWNhdGlvbnN8ZW58MXwxfHx8MTc5NjQ0MjkxMXww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-various-app-icons-X8ejw0g0C_g"
-  },
-  {
-    "time": "2026-12-05T03:55:14Z",
-    "stem": "20261205_06_돈습관",
-    "slot": "scene3",
-    "query": "calendar with different investment types written scattered notes",
-    "url": "https://kin-phinf.pstatic.net/20200623_237/15928929209605ff0E_JPEG/231685483.jpg?type=w750",
-    "page": "https://kin-phinf.pstatic.net/20200623_237/15928929209605ff0E_JPEG/231685483.jpg?type=w750"
-  },
-  {
     "time": "2026-12-05T03:55:16Z",
     "stem": "20261205_06_돈습관",
     "slot": "scene4",
@@ -1278,5 +1238,45 @@
     "query": "person writing notes with calculator financial planning paper",
     "url": "https://images.unsplash.com/photo-1764231467848-dc20e066cde2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8cGVyc29uJTIwd3JpdGluZyUyMG5vdGVzJTIwd2l0aCUyMGNhbGN1bGF0b3IlMjBmaW5hbmNpYWwlMjBwbGFubmluZyUyMHBhcGVyfGVufDF8MXx8fDE3OTc1ODQxNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/hand-writing-on-paper-with-euro-banknotes-and-dollar-bills-VBFvthpCovw"
+  },
+  {
+    "time": "2026-12-19T01:44:17Z",
+    "stem": "20261219_07_숫자훅",
+    "slot": "cover",
+    "query": "worried person looking at bank statement indoor",
+    "url": "https://images.unsplash.com/photo-1602650837784-f44f64250e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8d29ycmllZCUyMHBlcnNvbiUyMGxvb2tpbmclMjBhdCUyMGJhbmslMjBzdGF0ZW1lbnQlMjBpbmRvb3J8ZW58MXwxfHx8MTc5NzY0NDY1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/woman-in-gray-sweater-sitting-on-chair-zvTvOWt3LEQ"
+  },
+  {
+    "time": "2026-12-19T01:44:21Z",
+    "stem": "20261219_07_숫자훅",
+    "slot": "scene1",
+    "query": "bank passbook declining interest rate chart",
+    "url": "https://images.unsplash.com/photo-1565102598088-c27307f4420c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTF8fFNvdXRoJTIwS29yZWElMjBmaW5hbmNpYWwlMjBuZXdzJTIwU2VvdWwlMjBlY29ub215fGVufDF8MXx8fDE3OTc2NDQ2NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/assorted-color-signages-4y8ODG96RFw"
+  },
+  {
+    "time": "2026-12-19T01:44:26Z",
+    "stem": "20261219_07_숫자훅",
+    "slot": "scene2",
+    "query": "federal reserve building washington dc",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/The_Federal_Reserve_Building_-_Washington_D.C..jpg/1920px-The_Federal_Reserve_Building_-_Washington_D.C..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Federal_Reserve_Building_-_Washington_D.C..jpg"
+  },
+  {
+    "time": "2026-12-19T01:44:30Z",
+    "stem": "20261219_07_숫자훅",
+    "slot": "scene3",
+    "query": "bank of korea building seoul",
+    "url": "https://live.staticflickr.com/4052/5157457932_b530dd6a50_b.jpg",
+    "page": "https://www.flickr.com/photos/49503165485@N01/5157457932"
+  },
+  {
+    "time": "2026-12-19T01:44:37Z",
+    "stem": "20261219_07_숫자훅",
+    "slot": "scene5",
+    "query": "person using calculator with savings notebook planning",
+    "url": "https://images.unsplash.com/photo-1763729948735-df50fc3540df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8cGVyc29uJTIwdXNpbmclMjBjYWxjdWxhdG9yJTIwd2l0aCUyMHNhdmluZ3MlMjBub3RlYm9vayUyMHBsYW5uaW5nfGVufDF8MXx8fDE3OTc2NDQ2NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hands-holding-money-and-using-calculator-on-phone-9JxJ3QdsA-I"
   }
 ]

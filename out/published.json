@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:58:49.731107+00:00",
+  "updated_at": "2026-12-19T01:47:39.379445+00:00",
   "items": [
     {
       "name": "20261028_01_숫자훅",
@@ -1426,6 +1426,27 @@
         "status": "api_verified",
         "checked_at": "2026-12-18T08:58:49.443343+00:00",
         "permalink": "https://www.instagram.com/reel/DhFYG9ABZCb/",
+        "public_visibility": "unverified"
+      }
+    },
+    {
+      "name": "20261219_07_숫자훅",
+      "media_id": "18137197879836993",
+      "published_at": "2026-12-19T01:47:38.442374+00:00",
+      "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-19/20261219_07.mp4",
+      "ig_id": "17841459210979722",
+      "category": "경제상식",
+      "insights": {
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "total_interactions": 0
+      },
+      "verification": {
+        "status": "api_verified",
+        "checked_at": "2026-12-19T01:47:39.035373+00:00",
+        "permalink": "https://www.instagram.com/reel/DhHLk18hcNP/",
         "public_visibility": "unverified"
       }
     }
