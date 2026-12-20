@@ -1,45 +1,5 @@
 [
   {
-    "time": "2026-12-05T11:14:25Z",
-    "stem": "20261205_04_오해정정",
-    "slot": "scene4",
-    "query": "small modest house exterior simple architecture",
-    "url": "https://images.unsplash.com/photo-1693359052825-e5e1c4f852d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8c21hbGwlMjBtb2Rlc3QlMjBob3VzZSUyMGV4dGVyaW9yJTIwc2ltcGxlJTIwYXJjaGl0ZWN0dXJlfGVufDF8MXx8fDE3OTY0NjkyNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-couple-of-houses-that-are-next-to-each-other-_dJ649F1tUY"
-  },
-  {
-    "time": "2026-12-05T11:14:28Z",
-    "stem": "20261205_04_오해정정",
-    "slot": "scene5",
-    "query": "notebook pen financial planning calculation desk",
-    "url": "https://images.unsplash.com/photo-1620275765334-4ed948bb4502?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bm90ZWJvb2slMjBwZW4lMjBmaW5hbmNpYWwlMjBwbGFubmluZyUyMGNhbGN1bGF0aW9uJTIwZGVza3xlbnwxfDF8fHwxNzk2NDY5MjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/black-pen-on-white-notebook-Hx-4TbpsoIw"
-  },
-  {
-    "time": "2026-12-06T03:35:01Z",
-    "stem": "20261206_07_숫자훅",
-    "slot": "cover",
-    "query": "businessman worried face laptop screen security alert",
-    "url": "https://images.unsplash.com/photo-1773091258432-da61c63abe41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8YnVzaW5lc3NtYW4lMjB3b3JyaWVkJTIwZmFjZSUyMGxhcHRvcCUyMHNjcmVlbiUyMHNlY3VyaXR5JTIwYWxlcnR8ZW58MXwxfHx8MTc5NjUyODEwMXww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/person-with-hands-over-face-at-laptop-S32ulDfL5ZA"
-  },
-  {
-    "time": "2026-12-06T03:35:03Z",
-    "stem": "20261206_07_숫자훅",
-    "slot": "scene1",
-    "query": "hacker typing code dark room cybersecurity threat",
-    "url": "https://images.unsplash.com/photo-1760199789463-b523db55dd8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8aGFja2VyJTIwdHlwaW5nJTIwY29kZSUyMGRhcmslMjByb29tJTIwY3liZXJzZWN1cml0eSUyMHRocmVhdHxlbnwxfDF8fHwxNzk2NTI4MTAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/person-in-hoodie-typing-code-on-computer-screen-d4Kco3u0dDI"
-  },
-  {
-    "time": "2026-12-06T03:35:06Z",
-    "stem": "20261206_07_숫자훅",
-    "slot": "scene2",
-    "query": "red downward arrow graph loss financial report",
-    "url": "https://d2v80xjmx68n4w.cloudfront.net/members/portfolios/3xodi1794565026.jpg",
-    "page": "https://d2v80xjmx68n4w.cloudfront.net/members/portfolios/3xodi1794565026.jpg"
-  },
-  {
     "time": "2026-12-06T03:35:08Z",
     "stem": "20261206_07_숫자훅",
     "slot": "scene3",
@@ -1278,5 +1238,45 @@
     "query": "hands holding investment portfolio document reviewing",
     "url": "https://images.unsplash.com/photo-1764231467854-db276777da58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTF8fGhhbmRzJTIwaG9sZGluZyUyMGludmVzdG1lbnQlMjBwb3J0Zm9saW8lMjBkb2N1bWVudCUyMHJldmlld2luZ3xlbnwxfDF8fHwxNzk3NjY5NzQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/hands-holding-cash-over-desk-with-papers-Z2hxBMJ3G4U"
+  },
+  {
+    "time": "2026-12-20T01:29:55Z",
+    "stem": "20261220_05_경제상식",
+    "slot": "scene1",
+    "query": "interest rate monetary policy decision chart",
+    "url": "https://images.unsplash.com/photo-1617871772974-26b107fc4c88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8aW50ZXJlc3QlMjByYXRlJTIwbW9uZXRhcnklMjBwb2xpY3klMjBkZWNpc2lvbiUyMGNoYXJ0fGVufDF8MXx8fDE3OTc3MzAxOTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/white-printer-paper-with-green-line-pKHWFu0BqYU"
+  },
+  {
+    "time": "2026-12-20T01:29:57Z",
+    "stem": "20261220_05_경제상식",
+    "slot": "scene2",
+    "query": "united states federal reserve buildings map",
+    "url": "https://images.unsplash.com/photo-1622449589142-7757caf37fb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8dW5pdGVkJTIwc3RhdGVzJTIwZmVkZXJhbCUyMHJlc2VydmUlMjBidWlsZGluZ3MlMjBtYXB8ZW58MXwxfHx8MTc5NzczMDE5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/blue-white-and-brown-map-hAJhORQHk94"
+  },
+  {
+    "time": "2026-12-20T01:29:59Z",
+    "stem": "20261220_05_경제상식",
+    "slot": "scene3",
+    "query": "economists analyzing economic data reports",
+    "url": "https://images.unsplash.com/photo-1767424196045-030bbde122a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8ZWNvbm9taXN0cyUyMGFuYWx5emluZyUyMGVjb25vbWljJTIwZGF0YSUyMHJlcG9ydHN8ZW58MXwxfHx8MTc5NzczMDE5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/hand-holding-tablet-showing-stock-market-candlestick-chart-h_H1KtjNOAk"
+  },
+  {
+    "time": "2026-12-20T01:30:01Z",
+    "stem": "20261220_05_경제상식",
+    "slot": "scene4",
+    "query": "korean won bills and financial documents",
+    "url": "https://images.unsplash.com/photo-1766503634881-6a01d341b1dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8a29yZWFuJTIwd29uJTIwYmlsbHMlMjBhbmQlMjBmaW5hbmNpYWwlMjBkb2N1bWVudHN8ZW58MXwxfHx8MTc5NzczMDIwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/polish-currency-on-a-notebook-with-pen-and-calculator-pmezPkvaCRY"
+  },
+  {
+    "time": "2026-12-20T01:30:03Z",
+    "stem": "20261220_05_경제상식",
+    "slot": "scene5",
+    "query": "person checking bank account mobile phone financial app",
+    "url": "https://images.unsplash.com/photo-1651573090587-750163a41ce1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8cGVyc29uJTIwY2hlY2tpbmclMjBiYW5rJTIwYWNjb3VudCUyMG1vYmlsZSUyMHBob25lJTIwZmluYW5jaWFsJTIwYXBwfGVufDF8MXx8fDE3OTc3MzAyMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-person-holding-a-phone-Mfs0iqUyjs4"
   }
 ]
