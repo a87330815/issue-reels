@@ -1,0 +1,61 @@
+{
+  "title": "삼전 목표주가 60만원 vs 23만원…투자자들이 뭘 놓치고 있나",
+  "cover": {
+    "image": null,
+    "lines": [
+      "목표주가",
+      "<r>60만원 vs 23만원</r>",
+      "극과극 이유"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "confused investor looking at stock price difference"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 삼성전자 목표주가가 증권사마다 2배 이상 차이 납니다. 같은 회사인데 왜 이런 일이 일어날까요.",
+      "subtitle": "목표주가 60만원 vs 23만원",
+      "photo_query": "financial analysts disagreeing discussion"
+    },
+    {
+      "image": null,
+      "narration": "낙관론 측은 2028년까지 AI 투자가 계속 늘어나서 메모리 반도체 공급이 부족할 거라고 봅니다. 계속 오를 거라는 뜻입니다.",
+      "subtitle": "AI 투자 확대 → 공급 부족 → 가격",
+      "photo_query": "AI server farm data center lights"
+    },
+    {
+      "image": null,
+      "narration": "신중론 측은 삼성과 SK하이닉스가 생산시설을 계속 늘리고 있어서, 2027년부터 메모리 가격이 하락할 수 있다고 경고합니다.",
+      "subtitle": "생산시설 증설 → 공급 과잉 → 가격",
+      "photo_query": "semiconductor factory production line"
+    },
+    {
+      "image": null,
+      "narration": "결국 AI 호황이 얼마나 오래 가는가가 핵심입니다. 2028년까지 계속되면 반도체 가격은 오르고, 2027년에 꺾이면 떨어집니다.",
+      "subtitle": "AI 슈퍼사이클 지속 기간이 판가름",
+      "photo_query": "timeline chart 2026 2027 2028 future"
+    },
+    {
+      "image": null,
+      "narration": "반도체 관련 주식이나 펀드를 보유하고 계신가요. 단기 변동성이 클 거니까 본인의 투자 목표와 기간을 먼저 명확히 하고, 전문가의 의견에 쉽게 흔들리지 마세요.",
+      "subtitle": "AI 호황 기간 판단이 수익률 결정",
+      "photo_query": "investor reviewing portfolio long-term strategy"
+    }
+  ],
+  "meta": {
+    "format": "비교분석",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12238221",
+    "chart": null,
+    "generated_at": "2026-12-20T01:01:25.687057+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

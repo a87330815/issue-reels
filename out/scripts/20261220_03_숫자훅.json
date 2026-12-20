@@ -1,0 +1,61 @@
+{
+  "title": "폰카 손떨림 잡는 부품사, 로봇 붐에 2028년 영업익 2배",
+  "cover": {
+    "image": null,
+    "lines": [
+      "80% 떨어진 종목이",
+      "<r>30% 반등</r>한",
+      "진짜 이유"
+    ],
+    "summary": "",
+    "badge": "2026.12.19",
+    "photo_query": "smartphone camera stabilization gimbal close-up technology"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난 해 고점에서 80% 떨어졌던 자화전자가 최근 30% 급반등했습니다. 뭐가 바뀌었을까요.",
+      "subtitle": "80% 폭락 종목의 반등 신호",
+      "photo_query": "stock chart recovery rebound bounce arrow up"
+    },
+    {
+      "image": null,
+      "narration": "이 회사는 스마트폰 카메라의 손떨림을 잡는 부품을 만듭니다. 그런데 이제 그것보다 더 큰 시장이 열렸습니다.",
+      "subtitle": "스마트폰 부품 → 로봇 부품",
+      "photo_query": "humanoid robot hand gripper close-up technology"
+    },
+    {
+      "image": null,
+      "narration": "테슬라, 보스턴 다이나믹스, 피규어 같은 글로벌 휴머노이드 로봇 3사가 자화전자의 공급망에 진입할 것으로 예상됩니다. 이 조건 까먹기 전에 저장해두세요.",
+      "subtitle": "테슬라·보스턴·피규어와 거래 기대",
+      "photo_query": "robot arm precision actuator control mechanism"
+    },
+    {
+      "image": null,
+      "narration": "증권사 분석에 따르면 2028년 자화전자의 영업익이 현재의 2배까지 증가할 수 있다고 봅니다.",
+      "subtitle": "2028년 영업익 목표 2배 증가",
+      "photo_query": "financial projection graph forecast increase growth chart"
+    },
+    {
+      "image": null,
+      "narration": "지금 중요한 건 이겁니다. 로봇 산업이 정말 성장할지, 자화전자가 그 공급망의 핵심 플레이어가 될지는 아직 확실하지 않다는 것입니다. 현재 주가 오름세가 그 기대감을 반영하고 있습니다. 본인의 포트폴리오와 위험도에 맞는지 판단 후 움직이세요.",
+      "subtitle": "기대감 vs 실제 성과 간극 주의",
+      "photo_query": "investor analysis research decision making at desk"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12238335",
+    "chart": null,
+    "generated_at": "2026-12-20T01:01:16.891661+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

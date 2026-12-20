@@ -1,0 +1,61 @@
+{
+  "title": "AI 투자 무조건 아니라는데…내 포트폴리오는 뭘 담아야 할까",
+  "cover": {
+    "image": null,
+    "lines": [
+      "AI 싼데",
+      "무조건 사면",
+      "<r>손해</r>본다"
+    ],
+    "summary": "",
+    "badge": "2026.12.20",
+    "photo_query": "confused investor looking at smartphone trading app"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 한국 투자자들이 가장 많이 하는 실수가 있습니다. AI 관련주만 무작정 사는 것입니다. 삼성전자, 하이닉스처럼 가격은 싸 보이지만, 내년 수익률은 하락한다는 경고가 나왔습니다.",
+      "subtitle": "무조건 AI 투자는 위험",
+      "photo_query": "korean investor analyzing stock chart on laptop"
+    },
+    {
+      "image": null,
+      "narration": "맥쿼리증권 분석에 따르면 이익 전망은 올랐어도 수익률은 내려간다고 합니다. 반도체 가격이 계속 떨어질 수 있기 때문입니다.",
+      "subtitle": "이익 전망 올↑ 수익률 내↓",
+      "photo_query": "semiconductor chip manufacturing factory floor"
+    },
+    {
+      "image": null,
+      "narration": "그렇다면 뭘 해야 할까요. 첫째, AI 수요가 정말 지속될지 확인하세요. 둘째, 단순히 싼 주가만 보지 말고 실제 수익성을 비교하세요. 이 두 가지 확인해야 손실을 줄일 수 있습니다.",
+      "subtitle": "1단계: AI 지속성 확인 2단계:",
+      "photo_query": "checklist notepad pen with investment keywords"
+    },
+    {
+      "image": null,
+      "narration": "투자자들이 자주 놓치는 부분입니다. 가격이 싸다고 해서 수익률이 높은 게 아니라는 겁니다. 가치주와 성장주를 섞어서 선별적으로 접근해야 합니다.",
+      "subtitle": "싼 가격 ≠ 높은 수익률",
+      "photo_query": "value vs growth comparison chart on paper"
+    },
+    {
+      "image": null,
+      "narration": "내년 한국 증시는 AI 버블 정리 시기입니다. 무조건적인 투자보다는 기업별, 섹터별로 선별해서 사야 손해를 피할 수 있습니다. 이 기준을 저장해두고 포트폴리오를 점검해보세요.",
+      "subtitle": "AI 무조건 사는 시대는 끝",
+      "photo_query": "investor reviewing portfolio documents with highlighter pen"
+    }
+  ],
+  "meta": {
+    "format": "오해정정",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12238482",
+    "chart": null,
+    "generated_at": "2026-12-20T01:00:46.210369+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
