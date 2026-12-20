@@ -1,0 +1,62 @@
+{
+  "title": "증권거래소 이사장이 바뀌면 주식 투자자 수수료가 달라질까",
+  "cover": {
+    "image": null,
+    "lines": [
+      "17년 만에",
+      "민간 출신",
+      "<r>이사장</r>이",
+      "당신의 수수료를"
+    ],
+    "summary": "",
+    "badge": "2026.12.20",
+    "photo_query": "businessman holding stock certificate korean exchange"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "증권거래소 이사장이 2월에 바뀝니다. 17년 만에 공직자가 아닌 민간인이 될 가능성이 커지고 있는데, 왜 중요할까요. 이사장이 바뀌면 거래소 정책이 바뀌고, 그게 당신의 거래 수수료와 시스템에 직접 영향을 미치기 때문입니다.",
+      "subtitle": "17년 만에 민간 이사장 탄생 가능성",
+      "photo_query": "korean won stock market trading floor"
+    },
+    {
+      "image": null,
+      "narration": "지금까지 거래소 이사장은 공무원 출신, 정부 추천 인물이 맡았습니다. 정은보 현 이사장도 공직 경력자. 하지만 이번엔 증권업계 경험자, 즉 금융 민간인을 추천하려는 움직임이 있습니다.",
+      "subtitle": "지난 17년간 모두 공직자 출신",
+      "photo_query": "government building korean architecture official desk"
+    },
+    {
+      "image": null,
+      "narration": "민간 출신이 이사장이 되면 무엇이 달라질까요. 거래소의 수익 구조, 수수료 정책, 거래 시스템 개선 방향이 바뀔 수 있습니다. 증권사 편의성을 높이거나, 개인 투자자 비용을 줄이는 정책이 나올 수도 있고, 그 반대일 수도 있습니다.",
+      "subtitle": "수수료·거래 시스템 정책이 바뀔 수 있음",
+      "photo_query": "notebook with financial charts and calculator"
+    },
+    {
+      "image": null,
+      "narration": "지금 당신이 주식 거래할 때 내는 수수료는 거래소에서 정한 기준에 따릅니다. 이사장 교체가 그 기준을 조정하거나 새로운 거래 방식을 도입할 여지를 열어줍니다. 내년 2월 14일 이후의 정책을 주시해야 하는 이유입니다.",
+      "subtitle": "내년 2월 14일 이후 정책 주시",
+      "photo_query": "smartphone app showing stock trading interface"
+    },
+    {
+      "image": null,
+      "narration": "거래소 이사장이 누구든 당신의 주식 포트폴리오 자체가 바뀌진 않습니다. 하지만 거래 환경, 수수료, 시스템 편의성은 달라질 수 있습니다. 증권사에서 보내오는 정책 안내와 거래소 공지를 더 자세히 읽어두세요. 이사장 교체 후 3개월까지 거래 조건이 개편될 수 있습니다.",
+      "subtitle": "2월 이후 거래소 공지 주시해야",
+      "photo_query": "person reading financial news on tablet seriously"
+    }
+  ],
+  "meta": {
+    "format": "인물화제",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12238639",
+    "chart": null,
+    "generated_at": "2026-12-20T10:12:45.764040+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

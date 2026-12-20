@@ -1,0 +1,61 @@
+{
+  "title": "엔저에 갇힌 일본…한국 투자자는 뭘 놓쳤나",
+  "cover": {
+    "image": null,
+    "lines": [
+      "금리 1.5%인데",
+      "<r>161엔</r>에서",
+      "못 벗어나는 나라"
+    ],
+    "summary": "",
+    "badge": "경제",
+    "photo_query": "japanese yen currency notes person worried looking at"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 안 하면 10년 뒤에 후회한다. 일본은 금리를 1.5%까지 올렸는데도 엔화는 161엔 선에 갇혀 있습니다. 환율이 안 올라간다는 건 수출 경쟁력이 죽는다는 뜻입니다.",
+      "subtitle": "금리 올려도 환율 못 올린 일본",
+      "photo_query": "bank interest rate chart declining trend line"
+    },
+    {
+      "image": null,
+      "narration": "문제는 금리만 아닙니다. 금리를 올렸으니 물가도, 기업 부채도 함께 올라갔습니다. 성장은 못 하면서 비용만 증가한 거죠.",
+      "subtitle": "금리↑ 물가↑ 성장↓",
+      "photo_query": "inflation rising prices grocery store shopping receipt"
+    },
+    {
+      "image": null,
+      "narration": "한국 투자자 중에 일본 엔 환율에 베팅한 사람들이 있습니다. 환율이 올라갈 거라고 믿고요. 하지만 지금 추세면 그 베팅은 길어질 가능성이 높습니다. 이 조건 까먹기 전에 저장해두세요.",
+      "subtitle": "엔저 베팅, 얼마나 기다려야 할까",
+      "photo_query": "currency exchange board japanese yen korean won"
+    },
+    {
+      "image": null,
+      "narration": "반대로 한국은 어떨까요. 금리를 올렸을 때 적금이나 채권 수익률은 올라갔지만, 환율은 약세를 면치 못했습니다. 같은 상황이 반복될 수 있다는 뜻입니다.",
+      "subtitle": "한국도 비슷한 함정에 빠졌나",
+      "photo_query": "currency exchange rate fluctuation graph analysis"
+    },
+    {
+      "image": null,
+      "narration": "결론은 간단합니다. 금리만 보고 투자하면 환율 변동에 손해 봅니다. 금리, 환율, 성장률을 함께 봐야 진짜 수익이 나는지 알 수 있습니다. 지금 당신의 포트폴리오는 환율 변동을 감안했습니까.",
+      "subtitle": "금리+환율+성장 함께 봐야 한다",
+      "photo_query": "portfolio review notepad pen financial planning"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "네이버 뉴스",
+    "category": "경제상식",
+    "attribution": "",
+    "source_url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592528984338",
+    "chart": null,
+    "generated_at": "2026-12-20T10:13:05.001078+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "title": "연금통장에 반도체만 넣은 사람들, 지금 후회 중",
+  "cover": {
+    "image": null,
+    "lines": [
+      "연금계좌에",
+      "반도체 쏠림",
+      "<r>위험신호</r>"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "person looking at phone screen worried investment loss"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난 상반기 삼성전자와 SK하이닉스 주가가 올랐습니다. 그걸 본 연금 투자자들이 연금계좌에 반도체 ETF를 대거 담았습니다. 문제는 지금입니다.",
+      "subtitle": "상반기 반도체 상승세에 연금계좌 쏠림",
+      "photo_query": "samsung sk hynix chip semiconductor factory"
+    },
+    {
+      "image": null,
+      "narration": "한 종목, 한 산업에만 돈을 몰면 주가가 떨어졌을 때 손실이 집중됩니다.",
+      "subtitle": "집중 투자 = 큰 손실 위험",
+      "photo_query": "portfolio diversification coins spreading different directions"
+    },
+    {
+      "image": null,
+      "narration": "연금계좌는 40년을 함께할 돈입니다. 올해는 반도체가 떴지만, 내년은 다를 수 있습니다. 이 체크 항목을 꼭 확인해두세요.",
+      "subtitle": "지금 바로 점검할 것",
+      "photo_query": "checklist notepad pen planning financial goals"
+    },
+    {
+      "image": null,
+      "narration": "첫째, 연금통장에 한 종목 비중이 30% 이상이면 절반은 줄여야 합니다. 둘째, 채권과 주식의 비율을 나이에 맞게 다시 짜세요. 셋째, 반도체만 쏟지 말고 에너지·금융·방어주까지 섞으세요.",
+      "subtitle": "1. 한 종목 30% 이상이면 조정 2.",
+      "photo_query": "korean won bills and coins arranged organized piggy"
+    },
+    {
+      "image": null,
+      "narration": "연금계좌는 단기 수익이 아니라 장기 안정이 목표입니다. 한 번 쌓은 포트폴리오를 올해처럼 쫓아다니면 결국 손해 봅니다.",
+      "subtitle": "연금은 장기 안정, 단기 쫓아가기 금지",
+      "photo_query": "retirement planning calendar years timeline retirement age"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12238640",
+    "chart": null,
+    "generated_at": "2026-12-20T10:12:34.318486+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

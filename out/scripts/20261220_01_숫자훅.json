@@ -1,0 +1,61 @@
+{
+  "title": "20대 투자로만 모으면 안 되는 이유",
+  "cover": {
+    "image": null,
+    "lines": [
+      "투자만으로",
+      "독립자금·결혼자금",
+      "<r>못 모은다</r>"
+    ],
+    "summary": "",
+    "badge": "재테크",
+    "photo_query": "young man worried about phone stock market loss"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "26세 2년차 직장인 A씨는 대학 때부터 모은 돈을 죄다 주식과 ISA에 넣었습니다. 부모님도 '20대는 공격적으로 투자해야 한다'고 했습니다. 그런데 최근 하락장에서 손실을 보니 독립자금과 결혼자금 계획이 흔들리고 있습니다.",
+      "subtitle": "20대, 투자만으로 모을 수 있을까",
+      "photo_query": "young couple looking worried at laptop together"
+    },
+    {
+      "image": null,
+      "narration": "문제는 여기입니다. 투자는 수익률이 높지만, 변동성도 큽니다. 내년에 금리가 오르거나 경기가 악화되면 손실은 더 커질 수 있습니다.",
+      "subtitle": "변동성이 큰 투자의 위험",
+      "photo_query": "downward trending stock chart red candlestick"
+    },
+    {
+      "image": null,
+      "narration": "그래서 20대도 전략이 필요합니다. 첫째, 반드시 필요한 자금은 적금이나 정기예금에 넣으세요. 둘째, 여유 자금만 투자하세요. 셋째, 투자 비중을 정해서 고수하세요. 이 세 가지를 무시하면 나중에 필요할 때 돈이 없습니다.",
+      "subtitle": "20대 투자 전략 3가지",
+      "photo_query": "notebook with handwritten financial plan checklist"
+    },
+    {
+      "image": null,
+      "narration": "A씨처럼 하락장에서 흔들리는 사람들이 많습니다. 하지만 계획이 있으면 달라집니다. 독립과 결혼은 계획된 목표입니다. 그 자금은 투자가 아니라 저축으로 모아야 합니다.",
+      "subtitle": "목표에 따라 투자와 저축을 나누기",
+      "photo_query": "man taking notes with calculator and savings account"
+    },
+    {
+      "image": null,
+      "narration": "지금 바로 확인해보세요. 당신의 투자 자금 중에 독립자금이나 결혼자금이 섞여 있지는 않습니까. 그렇다면 지금이라도 일부를 안전한 상품으로 옮겨야 합니다. 나중에 필요할 때 손실을 볼 수 없기 때문입니다.",
+      "subtitle": "당신의 투자금, 정말 여유 자금입니까",
+      "photo_query": "hands holding wallet checking savings balance on phone"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "네이버 뉴스",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.fnnews.com/news/202612201825301931",
+    "chart": null,
+    "generated_at": "2026-12-20T10:11:54.156968+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
