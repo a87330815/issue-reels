@@ -1,85 +1,92 @@
-run 50603633833 2026-12-20T08:47:44Z
+run 50708504652 2026-12-21T01:37:05Z
 
-=== 20261220_04_비교분석 ===
-  [cover] '삼전 목표주가 60만원 vs 23만원…투자자들이 뭘 놓치고 있나' → "confused investor looking at stock price difference"  (네이버: "삼전 목표주가 60만원 vs 23만원…투자자들이 뭘 놓치고 있나 삼전 목표주가 60만원 vs 23만원…투자자들이 뭘 놓치고 있나")
+=== 20261221_06_체크리스트 ===
+  [cover] '내년 보험료 수입 감소…당신의 저축성보험은?' → "insurance document calculator desk worried face"  (네이버: "내년 보험료 수입 감소…당신의 저축성보험은? 내년 보험료 수입 감소…당신의 저축성보험은?")
     [naver] 30건 후보
-    [unsplash] 10건 후보 (부적합 2건 제외)
-    Unsplash 적합도 통과 1/40건
+    [unsplash] 11건 후보 (부적합 1건 제외)
+    Unsplash 적합도 통과 8/41건
     ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '목표주가 60만원 vs 23만원' → "financial analysts disagreeing discussion"  (네이버: "삼전 목표주가 60만원 vs 23만원…투자자들이 뭘 놓치고 있나 목표주가 60만원 vs 23만원")
+  [scene1] '내년 보험료 수입 감소 예상' → "life insurance policy document papers"  (네이버: "내년 보험료 수입 감소…당신의 저축성보험은? 내년 보험료 수입 감소 예상")
     [naver] 30건 후보
-    [unsplash] 10건 후보 (부적합 2건 제외)
-    Unsplash 적합도 통과 1/40건
-    ⚠ 최근 사용 사진만 검색됨 — 재사용하지 않고 대체 검색
-    ↻ 카테고리 대체 검색: "money savings investment planning desk"
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 11/42건
+    ✓ scene1 ← Unsplash (Unsplash License)
+  [scene2] '1단계: 저축성보험 예정이율 확인' → "insurance policy terms conditions reading document"  (네이버: "내년 보험료 수입 감소…당신의 저축성보험은? 1단계: 저축성보험 예정이율 확인")
+    [naver] 8건 후보
     [unsplash] 12건 후보
     [openverse] 0건 후보
-    [wikimedia] 0건 후보
-    Unsplash 적합도 통과 8/12건
-    ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] 'AI 투자 확대 → 공급 부족 → 가격' → "AI server farm data center lights"  (네이버: "삼전 목표주가 60만원 vs 23만원…투자자들이 뭘 놓치고 있나 AI 투자 확대 → 공급 부족 → 가격")
-    [naver] 14건 후보
-    [unsplash] 9건 후보
-    [openverse] 0건 후보
-    [wikimedia] 0건 후보
-    Unsplash 적합도 통과 5/23건
+    [wikimedia] 4건 후보
+    적합도 통과 0/4건 (Openverse/Wikimedia)
+    Unsplash 적합도 통과 4/20건
     ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '생산시설 증설 → 공급 과잉 → 가격' → "semiconductor factory production line"  (네이버: "삼전 목표주가 60만원 vs 23만원…투자자들이 뭘 놓치고 있나 생산시설 증설 → 공급 과잉 → 가격")
-    [naver] 22건 후보
-    [unsplash] 10건 후보 (부적합 2건 제외)
+  [scene3] '2단계: 변액보험 수수료·보장 체크' → "variable insurance portfolio performance chart graph"  (네이버: "내년 보험료 수입 감소…당신의 저축성보험은? 2단계: 변액보험 수수료·보장 체크")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 9/42건
+    ✓ scene3 ← Naver (editorial)
+  [scene4] '3단계: 퇴직연금 운용 상품 비교' → "retirement account passbook savings choosing options"  (네이버: "내년 보험료 수입 감소…당신의 저축성보험은? 3단계: 퇴직연금 운용 상품 비교")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 1/42건
+    ⚠ 최근 사용 사진만 검색됨 — 재사용하지 않고 대체 검색
+    ↻ 카테고리 대체 검색: "retirement pension insurance document"
+    [unsplash] 12건 후보
     [openverse] 0건 후보
-    [wikimedia] 0건 후보
-    Unsplash 적합도 통과 3/32건
-    ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] 'AI 슈퍼사이클 지속 기간이 판가름' → "timeline chart 2026 2027 2028 future"  (네이버: "삼전 목표주가 60만원 vs 23만원…투자자들이 뭘 놓치고 있나 AI 슈퍼사이클 지속 기간이 판가름")
+    [wikimedia] 1건 후보
+    적합도 통과 0/1건 (Openverse/Wikimedia)
+    Unsplash 적합도 통과 3/12건
+    ✓ scene4 ← Unsplash (Unsplash License)
+  [scene5] '현재 보험 필요성·보장 재검토' → "insurance documents reviewing comparing different policies"  (네이버: "내년 보험료 수입 감소…당신의 저축성보험은? 현재 보험 필요성·보장 재검토")
     [naver] 30건 후보
     [unsplash] 10건 후보 (부적합 2건 제외)
     Unsplash 적합도 통과 2/40건
-    ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] 'AI 호황 기간 판단이 수익률 결정' → "investor reviewing portfolio long-term strategy"  (네이버: "삼전 목표주가 60만원 vs 23만원…투자자들이 뭘 놓치고 있나 AI 호황 기간 판단이 수익률 결정")
-    [naver] 30건 후보
+    ⚠ 최근 사용 사진만 검색됨 — 재사용하지 않고 대체 검색
+    ↻ 카테고리 대체 검색: "retirement pension insurance document"
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 2/42건
-    ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/20261220_04_비교분석/photos.json
+    [openverse] 0건 후보
+    [wikimedia] 1건 후보
+    적합도 통과 0/1건 (Openverse/Wikimedia)
+    Unsplash 적합도 통과 3/12건
+    ✗ scene5: 대체 검색까지 후보 없음
+  → 5/6장 저장, 매니페스트: out/photos/20261221_06_체크리스트/photos.json
 
-총 6/6장 수집
-  사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_20261220_04_비교분석
-대본: out/scripts/20261220_04_비교분석.json
-카드: out/cards_20261220_04_비교분석 (7장)
+총 5/6장 수집
+  사진 5장 적용: cover, scene1, scene2, scene3, scene4
+카드뉴스 7장 생성 → out/cards_20261221_06_체크리스트
+대본: out/scripts/20261221_06_체크리스트.json
+카드: out/cards_20261221_06_체크리스트 (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 3.2초  목표주가 60만원 vs 23만원 극과극 이유...
-  TTS [2/6] [EL·이슈남] 6.6초  지금 삼성전자 목표주가가 증권사마다 2배 이상 차이...
-  TTS [3/6] [EL·이슈남] 8.8초  낙관론 측은 2028년까지 AI 투자가 계속 늘어나...
-  TTS [4/6] [EL·이슈남] 8.7초  신중론 측은 삼성과 SK하이닉스가 생산시설을 계속 ...
-  TTS [5/6] [EL·이슈남] 9.4초  결국 AI 호황이 얼마나 오래 가는가가 핵심입니다....
-  TTS [6/6] [EL·이슈남] 10.6초  반도체 관련 주식이나 펀드를 보유하고 계신가요. 단...
+  TTS [1/6] [EL·이슈남] 3.3초  저축성보험·변액보험 내년 보험료 감소 신호...
+  TTS [2/6] [EL·이슈남] 11.5초  보험업계가 내년을 준비하면서 저축성보험, 변액보험,...
+  TTS [3/6] [EL·이슈남] 9.4초  첫째, 저축성보험을 확인하세요. 금리가 오르는 시대...
+  TTS [4/6] [EL·이슈남] 13.9초  둘째, 변액보험을 점검하세요. 주식형 투자 상품인 ...
+  TTS [5/6] [EL·이슈남] 11.9초  셋째, 퇴직연금 보험을 검토하세요. 보험 대신 펀드...
+  TTS [6/6] [EL·이슈남] 13.5초  지금 내가 가입한 보험은 정말 보장이 필요한가, 아...
 
 2) 영상 합성
-  세그먼트 [1/7] 3.7초
-  세그먼트 [2/7] 7.1초
-  세그먼트 [3/7] 9.3초
-  세그먼트 [4/7] 9.2초
-  세그먼트 [5/7] 9.9초
-  세그먼트 [6/7] 11.1초
+  세그먼트 [1/7] 3.8초
+  세그먼트 [2/7] 12.0초
+  세그먼트 [3/7] 9.9초
+  세그먼트 [4/7] 14.4초
+  세그먼트 [5/7] 12.4초
+  세그먼트 [6/7] 14.0초
   세그먼트 [7/7] 2.0초
-  ♪ BGM 믹싱 완료: soft_electronic_03.mp3
+  ♪ BGM 믹싱 완료: lofi_chill_01.mp3
 
-  ✓ 릴스 완성: out/reels/20261220_04_비교분석.mp4
-    길이: 51.2초  /  크기: 11.9MB
+  ✓ 릴스 완성: out/reels/20261221_06_체크리스트.mp4
+    길이: 67.4초  /  크기: 12.0MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261220_04_비교분석.jpg
--rw-r--r-- 1 runner runner 12M Dec 20 08:49 out/reels/20261220_04_비교분석.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261221_06_체크리스트.jpg
+-rw-r--r-- 1 runner runner 12M Dec 21 01:38 out/reels/20261221_06_체크리스트.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=51.199675
+duration=67.366341
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -87,9 +94,9 @@ duration=51.199675
 
 설정 완료
 
-업로드 1건 (태그 reels-2026-12-20):
-  20261220_04_비교분석.mp4  11.9MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-20/20261220_04.mp4
-  20261220_04_비교분석.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-20/20261220_04.jpg
+업로드 1건 (태그 reels-2026-12-21):
+  20261221_06_체크리스트.mp4  10.7MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_06.mp4
+  20261221_06_체크리스트.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_06.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -101,14 +108,14 @@ duration=51.199675
 남은 발행 가능: 99건
 발행 대상: 1건
 
-── 1/1  20261220_04_비교분석
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-20/20261220_04.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-20/20261220_04.jpg
-  캡션: 삼전 목표주가 60만원 vs 23만원…투자자들이 뭘 놓치고 있나
-  컨테이너: 17986090712973700
+── 1/1  20261221_06_체크리스트
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_06.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_06.jpg
+  캡션: 내년 보험료 수입 감소…당신의 저축성보험은?
+  컨테이너: 17986222715973700
       0초  IN_PROGRESS
      52초  FINISHED
-  발행 완료: 18476494477142264
+  발행 완료: 18125414803962417
   ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
      → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
 
@@ -119,13 +126,13 @@ duration=51.199675
 페이스북 릴스 발행 접수 완료
 {
   "success": true,
-  "video_id": "2407990310016421",
-  "post_id": "122131460907484991",
+  "video_id": "1156721496989710",
+  "post_id": "122131591257484991",
   "page_id": "1277209758815845"
 }
 {
-  "video_id": "Gr2QQfyepQU",
-  "url": "https://youtu.be/Gr2QQfyepQU",
+  "video_id": "Ver0js1AYpo",
+  "url": "https://youtu.be/Ver0js1AYpo",
   "privacy": "public",
-  "title": "삼전 목표주가 60만원 vs 23만원…투자자들이 뭘 놓치고 있나"
+  "title": "내년 보험료 수입 감소…당신의 저축성보험은?"
 }

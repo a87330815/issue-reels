@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:51:13.805737+00:00",
+  "updated_at": "2026-12-21T01:40:18.796813+00:00",
   "items": [
     {
       "name": "20261028_01_숫자훅",
@@ -1510,6 +1510,27 @@
         "status": "api_verified",
         "checked_at": "2026-12-20T08:51:13.595146+00:00",
         "permalink": "https://www.instagram.com/reel/DhKg1RsCIZw/",
+        "public_visibility": "unverified"
+      }
+    },
+    {
+      "name": "20261221_06_체크리스트",
+      "media_id": "18125414803962417",
+      "published_at": "2026-12-21T01:40:18.178749+00:00",
+      "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_06.mp4",
+      "ig_id": "17841459210979722",
+      "category": "보험·연금",
+      "insights": {
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "total_interactions": 0
+      },
+      "verification": {
+        "status": "api_verified",
+        "checked_at": "2026-12-21T01:40:18.548199+00:00",
+        "permalink": "https://www.instagram.com/reel/DhMUTqOBhnH/",
         "public_visibility": "unverified"
       }
     }

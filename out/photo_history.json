@@ -1,45 +1,5 @@
 [
   {
-    "time": "2026-12-06T10:56:32Z",
-    "stem": "20261205_05_숫자훅",
-    "slot": "scene3",
-    "query": "notebook pen financial planning calculation budget",
-    "url": "https://images.unsplash.com/photo-1761546571631-a4d61b55cd2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8bm90ZWJvb2slMjBwZW4lMjBmaW5hbmNpYWwlMjBwbGFubmluZyUyMGNhbGN1bGF0aW9uJTIwYnVkZ2V0fGVufDF8MXx8fDE3OTY1NTQ1OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/desk-with-calculator-pens-and-study-papers-xY83U6AHXP4"
-  },
-  {
-    "time": "2026-12-06T10:56:34Z",
-    "stem": "20261205_05_숫자훅",
-    "slot": "scene4",
-    "query": "news notification alert on smartphone screen",
-    "url": "https://images.unsplash.com/photo-1781606424465-d4009fe9d469?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8bmV3cyUyMG5vdGlmaWNhdGlvbiUyMGFsZXJ0JTIwb24lMjBzbWFydHBob25lJTIwc2NyZWVufGVufDF8MXx8fDE3OTY1NTQ1OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/womans-hands-holding-a-smartphone-displaying-a-tech-article-GGMUJ2n-0yU"
-  },
-  {
-    "time": "2026-12-06T10:56:36Z",
-    "stem": "20261205_05_숫자훅",
-    "slot": "scene5",
-    "query": "wallet empty hands financial loss concern",
-    "url": "https://images.unsplash.com/photo-1764408124461-6655df296f10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OXx8d2FsbGV0JTIwZW1wdHklMjBoYW5kcyUyMGZpbmFuY2lhbCUyMGxvc3MlMjBjb25jZXJufGVufDF8MXx8fDE3OTY1NTQ1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/hands-counting-money-from-a-wallet-over-papers-Xw8E0u5TP6I"
-  },
-  {
-    "time": "2026-12-07T03:51:18Z",
-    "stem": "20261206_05_숫자훅",
-    "slot": "cover",
-    "query": "worried person looking at mobile phone banking app",
-    "url": "https://images.unsplash.com/photo-1659937445438-cf03ff5a58a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8d29ycmllZCUyMHBlcnNvbiUyMGxvb2tpbmclMjBhdCUyMG1vYmlsZSUyMHBob25lJTIwYmFua2luZyUyMGFwcHxlbnwxfDF8fHwxNzk2NjE1NDc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-person-holding-a-phone-664eGz6v0sg"
-  },
-  {
-    "time": "2026-12-07T03:51:20Z",
-    "stem": "20261206_05_숫자훅",
-    "slot": "scene1",
-    "query": "calendar july august months on desk",
-    "url": "https://images.unsplash.com/photo-1631972756622-b2d9164c0e53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8Y2FsZW5kYXIlMjBqdWx5JTIwYXVndXN0JTIwbW9udGhzJTIwb24lMjBkZXNrfGVufDF8MXx8fDE3OTY2MTU0Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-desk-calendar-sitting-on-top-of-a-wooden-table-1RAcSEKpVRw"
-  },
-  {
     "time": "2026-12-07T03:51:22Z",
     "stem": "20261206_05_숫자훅",
     "slot": "scene2",
@@ -1278,5 +1238,45 @@
     "query": "investor reviewing portfolio long-term strategy",
     "url": "https://images.unsplash.com/photo-1768055105681-7d2096c5165f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8aW52ZXN0b3IlMjByZXZpZXdpbmclMjBwb3J0Zm9saW8lMjBsb25nLXRlcm0lMjBzdHJhdGVneXxlbnwxfDF8fHwxNzk3NzU2NDgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/trader-analyzing-stock-market-charts-on-multiple-screens-j_hho1mE47s"
+  },
+  {
+    "time": "2026-12-21T01:37:07Z",
+    "stem": "20261221_06_체크리스트",
+    "slot": "cover",
+    "query": "insurance document calculator desk worried face",
+    "url": "https://images.unsplash.com/photo-1589318577086-eaf0fadffcd1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8aW5zdXJhbmNlJTIwZG9jdW1lbnQlMjBjYWxjdWxhdG9yJTIwZGVzayUyMHdvcnJpZWQlMjBmYWNlfGVufDF8MXx8fDE3OTc4MTcwMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/silver-and-black-calculator-on-white-printer-paper-HCUO3S2sPyA"
+  },
+  {
+    "time": "2026-12-21T01:37:09Z",
+    "stem": "20261221_06_체크리스트",
+    "slot": "scene1",
+    "query": "life insurance policy document papers",
+    "url": "https://images.unsplash.com/photo-1765880588287-aeddc0743594?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OXx8bGlmZSUyMGluc3VyYW5jZSUyMHBvbGljeSUyMGRvY3VtZW50JTIwcGFwZXJzfGVufDF8MXx8fDE3OTc4MTcwMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/new-york-life-insurance-company-sign-on-building-y21FKf-Wx9g"
+  },
+  {
+    "time": "2026-12-21T01:37:12Z",
+    "stem": "20261221_06_체크리스트",
+    "slot": "scene2",
+    "query": "insurance policy terms conditions reading document",
+    "url": "https://images.unsplash.com/photo-1763729805496-b5dbf7f00c79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8aW5zdXJhbmNlJTIwcG9saWN5JTIwdGVybXMlMjBjb25kaXRpb25zJTIwcmVhZGluZyUyMGRvY3VtZW50fGVufDF8MXx8fDE3OTc4MTcwMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/man-signing-a-document-with-a-pen-QI6NLgN5XnM"
+  },
+  {
+    "time": "2026-12-21T01:37:15Z",
+    "stem": "20261221_06_체크리스트",
+    "slot": "scene3",
+    "query": "variable insurance portfolio performance chart graph",
+    "url": "https://static.cdn.soomgo.com/upload/portfolio/979551c3-b4bc-4ab0-999c-0b8ac646d8aa.png?h=630&w=1200&webp=1",
+    "page": "https://static.cdn.soomgo.com/upload/portfolio/979551c3-b4bc-4ab0-999c-0b8ac646d8aa.png?h=630&w=1200&webp=1"
+  },
+  {
+    "time": "2026-12-21T01:37:19Z",
+    "stem": "20261221_06_체크리스트",
+    "slot": "scene4",
+    "query": "retirement account passbook savings choosing options",
+    "url": "https://images.unsplash.com/photo-1797416160577-d4ef139e6f9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8cmV0aXJlbWVudCUyMHBlbnNpb24lMjBpbnN1cmFuY2UlMjBkb2N1bWVudHxlbnwxfDF8fHwxNzk3ODE3MDM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/vintage-russian-whale-passport-document-AO9Xrjq-C9s"
   }
 ]
