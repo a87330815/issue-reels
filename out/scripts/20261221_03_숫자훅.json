@@ -1,46 +1,46 @@
 {
-  "title": "16.86% 올랐는데 놓친 사람들",
+  "title": "25년 연속 미국 주식을 샀는데, 당신은 왜 못 샀을까",
   "cover": {
     "image": null,
     "lines": [
-      "추천 후",
-      "<r>16.86%</r> 올랐다",
-      "당신은 언제 샀나"
+      "25년 쉬지 않고",
+      "미국 주식을 샀다",
+      "<r>당신은?</r>"
     ],
     "summary": "",
-    "badge": "12.21",
-    "photo_query": "person looking at phone screen regret missed opportunity"
+    "badge": "재테크",
+    "photo_query": "korean investor analyzing stock chart on laptop at"
   },
   "scenes": [
     {
       "image": null,
-      "narration": "12월 21일 하나마이크론이 추천받은 후 16.86% 급등했습니다. 이미 올라버린 주식을 보면서 후회하는 사람들이 많습니다.",
-      "subtitle": "추천 후 16.86% 상승",
-      "photo_query": "smartphone stock trading app notification alert"
+      "narration": "2002년부터 올해까지 25년 동안 한국 투자자들은 미국 주식을 단 하루도 쉬지 않고 샀습니다. 금융위기도, 팬데믹도 멈추지 못했습니다.",
+      "subtitle": "25년 연속 미국 주식 순매수",
+      "photo_query": "calendar wall marking 25 years passing time"
     },
     {
       "image": null,
-      "narration": "패키징 외주 확대와 호실적이 나왔을 때는 왜 아무도 안 샀을까요. 좋은 뉴스가 나온 직후에 주가가 오르는 게 아니라, 뉴스를 아는 사람들이 먼저 사서 올리는 겁니다.",
-      "subtitle": "뉴스 나올 때는 이미 늦음",
-      "photo_query": "newspaper business news announcement printed media"
+      "narration": "지금 한국인이 보유한 미국 주식만 1천조원입니다. 한국 국내총생산의 절반 이상을 미국 주식에 넣어뒀다는 뜻입니다.",
+      "subtitle": "보유 규모: 1천조원",
+      "photo_query": "korean won bills stacked high growing tower"
     },
     {
       "image": null,
-      "narration": "지금부터 샀다면 이미 16.86%의 수익을 놓친 겁니다. 급등한 주식을 쫓아가다가는 고점에서 사고 떨어질 때 판다는 악순환에 빠집니다. 이 패턴 까먹지 말고 저장해두세요.",
-      "subtitle": "고점에서 사는 악순환",
-      "photo_query": "hand writing notes checklist reminder notebook pen"
+      "narration": "같은 기간 국내 주식은 어땠을까요? 한국 투자자들은 코스피를 순매도했습니다. 오히려 돈을 빼냈다는 뜻입니다.",
+      "subtitle": "국내 주식은 계속 순매도",
+      "photo_query": "downward trending line graph chart declining"
     },
     {
       "image": null,
-      "narration": "투자의 핵심은 남들이 모를 때 사는 겁니다. 뉴스 헤드라인이 보일 때는 대부분 기관과 전문가들이 이미 충분히 샀다는 뜻입니다.",
-      "subtitle": "정보가 늦을 때의 선택",
-      "photo_query": "business people meeting discussion around table"
+      "narration": "미국 주식의 평균 연 수익률은 약 10% 수준입니다. 국내 주식은 2~3%대에 머물렀습니다. 같은 기간 선택이 얼마나 달랐는지 보이시나요?",
+      "subtitle": "미국 10% vs 국내 2~3%",
+      "photo_query": "two different upward lines on comparison chart competing"
     },
     {
       "image": null,
-      "narration": "당신이 사는 주식도 마찬가지입니다. 지금 올라가는 종목을 보고 있다면, 그건 이미 오른 주가일 가능성이 높습니다. 차라리 떨어진 종목의 기초를 먼저 살피는 습관이 훨씬 나은 수익을 줍니다. 이 원칙 저장해두고 꼭 써먹으세요.",
-      "subtitle": "오른 후가 아닌 내려갈 때 선택",
-      "photo_query": "downward trending graph chart decline decrease"
+      "narration": "지금 당신의 자산 구성을 점검해보세요. 미국 주식이 얼마나 들어 있나요? 국내 주식만 들고 있다면, 이 25년 흐름에서 놓친 게 뭔지 알 차례입니다.",
+      "subtitle": "당신의 포트폴리오는 미국?",
+      "photo_query": "person at desk reviewing financial statements and documents"
     }
   ],
   "meta": {
@@ -48,9 +48,9 @@
     "source": "매경 재테크",
     "category": "재테크",
     "attribution": "",
-    "source_url": "https://www.mk.co.kr/news/stock/12239002",
+    "source_url": "https://www.mk.co.kr/news/stock/12239591",
     "chart": null,
-    "generated_at": "2026-12-21T01:19:15.787906+00:00",
+    "generated_at": "2026-12-21T11:54:36.378135+00:00",
     "dialect_applied": true,
     "dialect_policy": "standard_korean_only",
     "dialect_count": 0,
