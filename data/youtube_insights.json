@@ -1,19 +1,37 @@
 {
-  "generated_at": "2026-12-20T19:24:36.887405+00:00",
+  "generated_at": "2026-12-21T22:40:14.328913+00:00",
   "channel": {
     "channel_id": "UCLtQFtfFE1KE7Ed5pVCbscQ",
     "title": "쫌봐봐",
     "subscribers": 14,
-    "videos": 40,
-    "views": 14997
+    "videos": 42,
+    "views": 16113
   },
   "recent_videos": [
+    {
+      "video_id": "PqdM3XpYcTg",
+      "title": "실손보험금 청구 24시간 완성…당신은 여전히 종이로?",
+      "published_at": "2026-12-21T09:52:28Z",
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "Ver0js1AYpo",
+      "title": "내년 보험료 수입 감소…당신의 저축성보험은?",
+      "published_at": "2026-12-21T01:40:54Z",
+      "privacy": "public",
+      "views": 5,
+      "likes": 0,
+      "comments": 0
+    },
     {
       "video_id": "Gr2QQfyepQU",
       "title": "삼전 목표주가 60만원 vs 23만원…투자자들이 뭘 놓치고 있나",
       "published_at": "2026-12-20T08:51:46Z",
       "privacy": "public",
-      "views": 1068,
+      "views": 1085,
       "likes": 2,
       "comments": 0
     },
@@ -22,7 +40,7 @@
       "title": "한국은행이 지방 이전되면 금리는 누가 정할까",
       "published_at": "2026-12-20T01:33:53Z",
       "privacy": "public",
-      "views": 357,
+      "views": 366,
       "likes": 0,
       "comments": 3
     },
@@ -31,7 +49,7 @@
       "title": "호실적인데 주가는 왜 급락했나",
       "published_at": "2026-12-19T08:46:17Z",
       "privacy": "public",
-      "views": 34,
+      "views": 35,
       "likes": 0,
       "comments": 0
     },
@@ -40,7 +58,7 @@
       "title": "내년 금리 또 올린다는데",
       "published_at": "2026-12-19T01:48:22Z",
       "privacy": "public",
-      "views": 8,
+      "views": 13,
       "likes": 0,
       "comments": 0
     },
@@ -103,7 +121,7 @@
       "title": "57세, 퇴직금 운용 방법 모르면 노후자금 반 토막",
       "published_at": "2026-12-18T06:40:15Z",
       "privacy": "public",
-      "views": 4,
+      "views": 6,
       "likes": 0,
       "comments": 0
     },
@@ -364,7 +382,7 @@
       "title": "당신의 랩어카운트, 손실 만회하려고 위험 종목에 몰아주고 있진 않습니까",
       "published_at": "2026-11-24T19:52:44Z",
       "privacy": "public",
-      "views": 295,
+      "views": 301,
       "likes": 2,
       "comments": 0
     },
