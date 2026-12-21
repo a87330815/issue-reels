@@ -1,92 +1,81 @@
-run 50708504652 2026-12-21T01:37:05Z
+run 50773359371 2026-12-21T09:48:03Z
 
-=== 20261221_06_체크리스트 ===
-  [cover] '내년 보험료 수입 감소…당신의 저축성보험은?' → "insurance document calculator desk worried face"  (네이버: "내년 보험료 수입 감소…당신의 저축성보험은? 내년 보험료 수입 감소…당신의 저축성보험은?")
+=== 20261221_05_체크리스트 ===
+  [cover] '실손보험금 청구 24시간 완성…당신은 여전히 종이로?' → "person holding smartphone insurance document claim"  (네이버: "실손보험금 청구 24시간 완성…당신은 여전히 종이로? 실손보험금 청구 24시간 완성…당신은 여전히 종이로?")
     [naver] 30건 후보
-    [unsplash] 11건 후보 (부적합 1건 제외)
-    Unsplash 적합도 통과 8/41건
+    [unsplash] 9건 후보 (부적합 3건 제외)
+    Unsplash 적합도 통과 9/39건
     ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '내년 보험료 수입 감소 예상' → "life insurance policy document papers"  (네이버: "내년 보험료 수입 감소…당신의 저축성보험은? 내년 보험료 수입 감소 예상")
+  [scene1] '실손24 서비스 출시
+24시간 내 완료' → "mobile banking app insurance claim process"  (네이버: "실손보험금 청구 24시간 완성…당신은 여전히 종이로? 실손24 서비스 출시
+24시간 내 완료")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 11/42건
+    Unsplash 적합도 통과 5/42건
     ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '1단계: 저축성보험 예정이율 확인' → "insurance policy terms conditions reading document"  (네이버: "내년 보험료 수입 감소…당신의 저축성보험은? 1단계: 저축성보험 예정이율 확인")
-    [naver] 8건 후보
-    [unsplash] 12건 후보
-    [openverse] 0건 후보
-    [wikimedia] 4건 후보
-    적합도 통과 0/4건 (Openverse/Wikimedia)
-    Unsplash 적합도 통과 4/20건
-    ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '2단계: 변액보험 수수료·보장 체크' → "variable insurance portfolio performance chart graph"  (네이버: "내년 보험료 수입 감소…당신의 저축성보험은? 2단계: 변액보험 수수료·보장 체크")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 9/42건
-    ✓ scene3 ← Naver (editorial)
-  [scene4] '3단계: 퇴직연금 운용 상품 비교' → "retirement account passbook savings choosing options"  (네이버: "내년 보험료 수입 감소…당신의 저축성보험은? 3단계: 퇴직연금 운용 상품 비교")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 1/42건
-    ⚠ 최근 사용 사진만 검색됨 — 재사용하지 않고 대체 검색
-    ↻ 카테고리 대체 검색: "retirement pension insurance document"
-    [unsplash] 12건 후보
-    [openverse] 0건 후보
-    [wikimedia] 1건 후보
-    적합도 통과 0/1건 (Openverse/Wikimedia)
-    Unsplash 적합도 통과 3/12건
-    ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '현재 보험 필요성·보장 재검토' → "insurance documents reviewing comparing different policies"  (네이버: "내년 보험료 수입 감소…당신의 저축성보험은? 현재 보험 필요성·보장 재검토")
+  [scene2] '1단계: 영수증 사진 촬영
+앱에 업로드' → "smartphone camera receipt hospital bill"  (네이버: "실손보험금 청구 24시간 완성…당신은 여전히 종이로? 1단계: 영수증 사진 촬영
+앱에 업로드")
     [naver] 30건 후보
     [unsplash] 10건 후보 (부적합 2건 제외)
-    Unsplash 적합도 통과 2/40건
-    ⚠ 최근 사용 사진만 검색됨 — 재사용하지 않고 대체 검색
-    ↻ 카테고리 대체 검색: "retirement pension insurance document"
+    Unsplash 적합도 통과 3/40건
+    ✓ scene2 ← Unsplash (Unsplash License)
+  [scene3] '2단계: AI 자동 분석
+청구액 계산' → "artificial intelligence data analysis computer screen"  (네이버: "실손보험금 청구 24시간 완성…당신은 여전히 종이로? 2단계: AI 자동 분석
+청구액 계산")
+    [naver] 30건 후보
+    [unsplash] 10건 후보 (부적합 2건 제외)
+    Unsplash 적합도 통과 9/40건
+    ✓ scene3 ← Unsplash (Unsplash License)
+  [scene4] '3단계: 실시간 추가서류 요청 앱으로' → "notification smartphone alert message banking"  (네이버: "실손보험금 청구 24시간 완성…당신은 여전히 종이로? 3단계: 실시간 추가서류 요청 앱으로")
+    [naver] 30건 후보
     [unsplash] 12건 후보
-    [openverse] 0건 후보
-    [wikimedia] 1건 후보
-    적합도 통과 0/1건 (Openverse/Wikimedia)
-    Unsplash 적합도 통과 3/12건
-    ✗ scene5: 대체 검색까지 후보 없음
-  → 5/6장 저장, 매니페스트: out/photos/20261221_06_체크리스트/photos.json
+    Unsplash 적합도 통과 6/42건
+    ✓ scene4 ← Unsplash (Unsplash License)
+  [scene5] '기존: 3~5일 소요 신규: 24시간' → "calendar clock time management schedule"  (네이버: "실손보험금 청구 24시간 완성…당신은 여전히 종이로? 기존: 3~5일 소요 신규: 24시간")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 10/42건
+    ✓ scene5 ← Unsplash (Unsplash License)
+  → 6/6장 저장, 매니페스트: out/photos/20261221_05_체크리스트/photos.json
 
-총 5/6장 수집
-  사진 5장 적용: cover, scene1, scene2, scene3, scene4
-카드뉴스 7장 생성 → out/cards_20261221_06_체크리스트
-대본: out/scripts/20261221_06_체크리스트.json
-카드: out/cards_20261221_06_체크리스트 (7장)
+총 6/6장 수집
+  사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
+카드뉴스 7장 생성 → out/cards_20261221_05_체크리스트
+대본: out/scripts/20261221_05_체크리스트.json
+카드: out/cards_20261221_05_체크리스트 (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 3.3초  저축성보험·변액보험 내년 보험료 감소 신호...
-  TTS [2/6] [EL·이슈남] 11.5초  보험업계가 내년을 준비하면서 저축성보험, 변액보험,...
-  TTS [3/6] [EL·이슈남] 9.4초  첫째, 저축성보험을 확인하세요. 금리가 오르는 시대...
-  TTS [4/6] [EL·이슈남] 13.9초  둘째, 변액보험을 점검하세요. 주식형 투자 상품인 ...
-  TTS [5/6] [EL·이슈남] 11.9초  셋째, 퇴직연금 보험을 검토하세요. 보험 대신 펀드...
-  TTS [6/6] [EL·이슈남] 13.5초  지금 내가 가입한 보험은 정말 보장이 필요한가, 아...
+  TTS [1/6] [EL·이슈남] 2.4초  실손보험금 24시간 만에 완성되는데...
+  TTS [2/6] [EL·이슈남] 10.0초  지난 10월 경남은행이 지방은행 최초로 모바일뱅킹에...
+  TTS [3/6] [EL·이슈남] 6.9초  첫째, 병원 영수증을 앱에 사진으로 업로드하면 됩니...
+  TTS [4/6] [EL·이슈남] 7.3초  둘째, AI가 자동으로 영수증을 분석해 청구액을 계...
+  TTS [5/6] [EL·이슈남] 10.1초  셋째, 서류 보완이 필요하면 앱에서 바로 요청이 옵...
+  TTS [6/6] [EL·이슈남] 11.8초  지금까지 실손보험금 청구는 평균 3~5일이 걸렸습니...
 
 2) 영상 합성
-  세그먼트 [1/7] 3.8초
-  세그먼트 [2/7] 12.0초
-  세그먼트 [3/7] 9.9초
-  세그먼트 [4/7] 14.4초
-  세그먼트 [5/7] 12.4초
-  세그먼트 [6/7] 14.0초
+  세그먼트 [1/7] 2.9초
+  세그먼트 [2/7] 10.5초
+  세그먼트 [3/7] 7.4초
+  세그먼트 [4/7] 7.8초
+  세그먼트 [5/7] 10.6초
+  세그먼트 [6/7] 12.3초
   세그먼트 [7/7] 2.0초
-  ♪ BGM 믹싱 완료: lofi_chill_01.mp3
+  ♪ BGM 믹싱 완료: ambient_news_02.mp3
 
-  ✓ 릴스 완성: out/reels/20261221_06_체크리스트.mp4
-    길이: 67.4초  /  크기: 12.0MB
+  ✓ 릴스 완성: out/reels/20261221_05_체크리스트.mp4
+    길이: 52.3초  /  크기: 9.8MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261221_06_체크리스트.jpg
--rw-r--r-- 1 runner runner 12M Dec 21 01:38 out/reels/20261221_06_체크리스트.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261221_05_체크리스트.jpg
+-rw-r--r-- 1 runner runner 9.9M Dec 21 09:49 out/reels/20261221_05_체크리스트.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=67.366341
+duration=52.299675
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -95,8 +84,8 @@ duration=67.366341
 설정 완료
 
 업로드 1건 (태그 reels-2026-12-21):
-  20261221_06_체크리스트.mp4  10.7MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_06.mp4
-  20261221_06_체크리스트.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_06.jpg
+  20261221_05_체크리스트.mp4  9.8MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_05.mp4
+  20261221_05_체크리스트.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_05.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -108,14 +97,14 @@ duration=67.366341
 남은 발행 가능: 99건
 발행 대상: 1건
 
-── 1/1  20261221_06_체크리스트
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_06.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_06.jpg
-  캡션: 내년 보험료 수입 감소…당신의 저축성보험은?
-  컨테이너: 17986222715973700
+── 1/1  20261221_05_체크리스트
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_05.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_05.jpg
+  캡션: 실손보험금 청구 24시간 완성…당신은 여전히 종이로?
+  컨테이너: 17986311506973700
       0초  IN_PROGRESS
-     52초  FINISHED
-  발행 완료: 18125414803962417
+     83초  FINISHED
+  발행 완료: 17918220672478848
   ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
      → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
 
@@ -126,13 +115,13 @@ duration=67.366341
 페이스북 릴스 발행 접수 완료
 {
   "success": true,
-  "video_id": "1156721496989710",
-  "post_id": "122131591257484991",
+  "video_id": "29542295178798822",
+  "post_id": "122131668975484991",
   "page_id": "1277209758815845"
 }
 {
-  "video_id": "Ver0js1AYpo",
-  "url": "https://youtu.be/Ver0js1AYpo",
+  "video_id": "PqdM3XpYcTg",
+  "url": "https://youtu.be/PqdM3XpYcTg",
   "privacy": "public",
-  "title": "내년 보험료 수입 감소…당신의 저축성보험은?"
+  "title": "실손보험금 청구 24시간 완성…당신은 여전히 종이로?"
 }
