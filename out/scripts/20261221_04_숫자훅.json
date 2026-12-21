@@ -1,0 +1,61 @@
+{
+  "title": "현대모비스 목표가 3만원 올랐는데 당신이 모르는 이유",
+  "cover": {
+    "image": null,
+    "lines": [
+      "목표가 55만→",
+      "<r>58만원</r>",
+      "3만원 오른 주식"
+    ],
+    "summary": "",
+    "badge": "2026.12.21",
+    "photo_query": "businessman checking phone stock price alarm notification"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 안 하면 10년 뒤에 후회한다. 흥국증권이 현대모비스 목표가를 55만원에서 58만원으로 올렸습니다. 휴머노이드 부품 양산이 확정됐기 때문입니다.",
+      "subtitle": "목표가 55만→58만원 상향",
+      "photo_query": "humanoid robot assembly parts manufacturing"
+    },
+    {
+      "image": null,
+      "narration": "첫째, 현대모비스가 램프(LAMP) 사업을 6000억원에 매각했습니다. 현금이 들어왔다는 뜻입니다.",
+      "subtitle": "1단계: 램프사업 6000억원 매각",
+      "photo_query": "cash money korean won transaction deal"
+    },
+    {
+      "image": null,
+      "narration": "둘째, 아틀라스 같은 휴머노이드 로봇의 부품 양산을 본격 시작합니다. 테슬라의 로봇 혁명에 한국 기업도 탑승한다는 신호입니다.",
+      "subtitle": "2단계: 휴머노이드 부품 양산 확정",
+      "photo_query": "tesla humanoid robot atlas boston dynamics walking"
+    },
+    {
+      "image": null,
+      "narration": "2년 주주환원율이 40%에 육박합니다. 배당금이 늘어난다는 뜻입니다. 이 조건 까먹기 전에 저장해두세요.",
+      "subtitle": "3단계: 2년 주주환원율 40% 육박",
+      "photo_query": "dividend payment check korean investor celebration"
+    },
+    {
+      "image": null,
+      "narration": "지금 현대모비스를 가진 사람은 맞췄고, 모르고 넘어간 사람은 3만원 올라간 차이를 아쉬워할 겁니다. 미래 기업에 투자한다는 게 이런 겁니다.",
+      "subtitle": "목표가 상향 = 기업의 미래 사업 확인",
+      "photo_query": "investor analyzing stock chart upward trend"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12238954",
+    "chart": null,
+    "generated_at": "2026-12-21T01:19:25.165047+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

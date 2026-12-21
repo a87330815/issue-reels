@@ -1,0 +1,61 @@
+{
+  "title": "실손보험금 청구 24시간 완성…당신은 여전히 종이로?",
+  "cover": {
+    "image": null,
+    "lines": [
+      "실손보험금",
+      "24시간 만에",
+      "<r>완성</r>되는데"
+    ],
+    "summary": "",
+    "badge": "2026년 10월",
+    "photo_query": "person holding smartphone insurance document claim"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난 10월 경남은행이 지방은행 최초로 모바일뱅킹에 '실손24' 서비스를 도입했습니다. 실손보험금 청구가 24시간 안에 완료된다는 뜻입니다.",
+      "subtitle": "실손24 서비스 출시\n24시간 내 완료",
+      "photo_query": "mobile banking app insurance claim process"
+    },
+    {
+      "image": null,
+      "narration": "첫째, 병원 영수증을 앱에 사진으로 업로드하면 됩니다. 직접 방문하거나 우편으로 보낼 필요가 없습니다.",
+      "subtitle": "1단계: 영수증 사진 촬영\n앱에 업로드",
+      "photo_query": "smartphone camera receipt hospital bill"
+    },
+    {
+      "image": null,
+      "narration": "둘째, AI가 자동으로 영수증을 분석해 청구액을 계산합니다. 종이에 손으로 쓰는 번거로움이 사라집니다.",
+      "subtitle": "2단계: AI 자동 분석\n청구액 계산",
+      "photo_query": "artificial intelligence data analysis computer screen"
+    },
+    {
+      "image": null,
+      "narration": "셋째, 서류 보완이 필요하면 앱에서 바로 요청이 옵니다. 보험사 전화를 기다릴 필요가 없습니다. 이 단계까지 보통 며칠 걸리던 일을 하루로 줄였습니다.",
+      "subtitle": "3단계: 실시간 추가서류 요청 앱으로",
+      "photo_query": "notification smartphone alert message banking"
+    },
+    {
+      "image": null,
+      "narration": "지금까지 실손보험금 청구는 평균 3~5일이 걸렸습니다. 24시간은 그 절반입니다. 긴급으로 돈이 필요한 상황에서 큰 차이입니다. 이 조건을 저장해두고 나중에 써먹으세요.",
+      "subtitle": "기존: 3~5일 소요 신규: 24시간",
+      "photo_query": "calendar clock time management schedule"
+    }
+  ],
+  "meta": {
+    "format": "체크리스트",
+    "source": "네이버 뉴스",
+    "category": "보험·연금",
+    "attribution": "",
+    "source_url": "https://www.fntimes.com/html/view.php?ud=20261220214841457b4a7c6999c_18",
+    "chart": null,
+    "generated_at": "2026-12-21T01:19:47.728414+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

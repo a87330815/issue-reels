@@ -1,0 +1,61 @@
+{
+  "title": "16.86% 올랐는데 놓친 사람들",
+  "cover": {
+    "image": null,
+    "lines": [
+      "추천 후",
+      "<r>16.86%</r> 올랐다",
+      "당신은 언제 샀나"
+    ],
+    "summary": "",
+    "badge": "12.21",
+    "photo_query": "person looking at phone screen regret missed opportunity"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "12월 21일 하나마이크론이 추천받은 후 16.86% 급등했습니다. 이미 올라버린 주식을 보면서 후회하는 사람들이 많습니다.",
+      "subtitle": "추천 후 16.86% 상승",
+      "photo_query": "smartphone stock trading app notification alert"
+    },
+    {
+      "image": null,
+      "narration": "패키징 외주 확대와 호실적이 나왔을 때는 왜 아무도 안 샀을까요. 좋은 뉴스가 나온 직후에 주가가 오르는 게 아니라, 뉴스를 아는 사람들이 먼저 사서 올리는 겁니다.",
+      "subtitle": "뉴스 나올 때는 이미 늦음",
+      "photo_query": "newspaper business news announcement printed media"
+    },
+    {
+      "image": null,
+      "narration": "지금부터 샀다면 이미 16.86%의 수익을 놓친 겁니다. 급등한 주식을 쫓아가다가는 고점에서 사고 떨어질 때 판다는 악순환에 빠집니다. 이 패턴 까먹지 말고 저장해두세요.",
+      "subtitle": "고점에서 사는 악순환",
+      "photo_query": "hand writing notes checklist reminder notebook pen"
+    },
+    {
+      "image": null,
+      "narration": "투자의 핵심은 남들이 모를 때 사는 겁니다. 뉴스 헤드라인이 보일 때는 대부분 기관과 전문가들이 이미 충분히 샀다는 뜻입니다.",
+      "subtitle": "정보가 늦을 때의 선택",
+      "photo_query": "business people meeting discussion around table"
+    },
+    {
+      "image": null,
+      "narration": "당신이 사는 주식도 마찬가지입니다. 지금 올라가는 종목을 보고 있다면, 그건 이미 오른 주가일 가능성이 높습니다. 차라리 떨어진 종목의 기초를 먼저 살피는 습관이 훨씬 나은 수익을 줍니다. 이 원칙 저장해두고 꼭 써먹으세요.",
+      "subtitle": "오른 후가 아닌 내려갈 때 선택",
+      "photo_query": "downward trending graph chart decline decrease"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12239002",
+    "chart": null,
+    "generated_at": "2026-12-21T01:19:15.787906+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

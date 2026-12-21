@@ -1,0 +1,61 @@
+{
+  "title": "내년 보험료 수입 감소…당신의 저축성보험은?",
+  "cover": {
+    "image": null,
+    "lines": [
+      "저축성보험·변액보험",
+      "내년 <r>보험료</r>",
+      "<y>감소</y> 신호"
+    ],
+    "summary": "",
+    "badge": "2026 보험업계 전망",
+    "photo_query": "insurance document calculator desk worried face"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "보험업계가 내년을 준비하면서 저축성보험, 변액보험, 퇴직연금의 보험료 수입이 감소할 것으로 예상했습니다. 지금 가입한 보험이 정말 필요한지 점검할 시간입니다.",
+      "subtitle": "내년 보험료 수입 감소 예상",
+      "photo_query": "life insurance policy document papers"
+    },
+    {
+      "image": null,
+      "narration": "첫째, 저축성보험을 확인하세요. 금리가 오르는 시대에 저축성보험의 수익률은 떨어집니다. 지금 가입한 상품의 예정이율이 얼마인지 확인해야 합니다.",
+      "subtitle": "1단계: 저축성보험 예정이율 확인",
+      "photo_query": "insurance policy terms conditions reading document"
+    },
+    {
+      "image": null,
+      "narration": "둘째, 변액보험을 점검하세요. 주식형 투자 상품인 변액보험은 시장 변동성에 민감합니다. 보험료를 내면서 보장도 받고 있는지, 수수료는 얼마인지 확인하세요. 이 조건 까먹기 전에 저장해두세요.",
+      "subtitle": "2단계: 변액보험 수수료·보장 체크",
+      "photo_query": "variable insurance portfolio performance chart graph"
+    },
+    {
+      "image": null,
+      "narration": "셋째, 퇴직연금 보험을 검토하세요. 보험 대신 펀드나 정기예금으로 바꿀 수 있습니다. 연 1~2%대의 수익률만 맞는다면 고비용 보험 상품보다는 단순한 상품이 낫습니다.",
+      "subtitle": "3단계: 퇴직연금 운용 상품 비교",
+      "photo_query": "retirement account passbook savings choosing options"
+    },
+    {
+      "image": null,
+      "narration": "지금 내가 가입한 보험은 정말 보장이 필요한가, 아니면 저축 목표로 과하게 든 건 아닌가를 점검하세요. 보험은 보장이 목표이고, 저축은 별개입니다. 이 방법을 저장해두고 내년에 꼭 보험을 재검토하세요.",
+      "subtitle": "현재 보험 필요성·보장 재검토",
+      "photo_query": "insurance documents reviewing comparing different policies"
+    }
+  ],
+  "meta": {
+    "format": "체크리스트",
+    "source": "네이버 뉴스",
+    "category": "보험·연금",
+    "attribution": "",
+    "source_url": "https://www.asiatime.co.kr/article/20261218500232",
+    "chart": null,
+    "generated_at": "2026-12-21T01:19:57.448391+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
