@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 00:41",
+ "updated": "2026-12-22 11:55",
  "note": "주제별 자동 배경 사진입니다. slot 1=표지, 2~5=내용 카드, 마지막 장은 사진 없음. 사진별 원문 링크와 이용조건을 게시 전에 확인하세요.",
  "items": {
   "silson-claim": [
@@ -50,8 +50,8 @@
     "file": "bg/yearend-tax_1.jpg",
     "q": "연말정산 계산기 서류",
     "source": "네이버",
-    "title": "연말정산, 세금공제 (금융), 국세청, 계산 (움직이는활동), 계산기, 돈자루 (가방), 화이트칼라 (전문직), 영수증 (서류) 이미지 (jv12498146)... ",
-    "page": "https://preview.gettyimagesbank.com/94/2021/11/98/146/jv12498146.jpg?s=1024"
+    "title": "삼쩜삼, ‘13월의 월급’ 연말정산 계산기 오픈",
+    "page": "http://imgnews.naver.net/image/5373/2024/12/17/0000031259_001_20241217094214465.jpg"
    },
    {
     "slot": 2,
@@ -74,8 +74,8 @@
     "file": "bg/yearend-tax_4.jpg",
     "q": "12월 달력",
     "source": "네이버",
-    "title": "12월 달력 화이트 겨울 배경화면 아이폰 고화질 - 2020 | 겨울 배경화면, 배경화면, 달력",
-    "page": "https://i.pinimg.com/originals/46/d8/cd/46d8cddc57c7b9a17859147dbbcd2a71.png"
+    "title": "2026년 12월 달력. 일요일 시작과 함께 스톡 벡터(로열티 프리) 2734668497 | Shutterstock",
+    "page": "https://www.shutterstock.com/shutterstock/photos/2734668497/display_1500/stock-vector--december-calendar-english-monthly-vector-page-with-sunday-start-2734668497.jpg"
    },
    {
     "slot": 5,
@@ -142,8 +142,8 @@
     "file": "bg/checkup_2.jpg",
     "q": "신혼부부 아기",
     "source": "네이버",
-    "title": "베어그릇 ( 3p 세트 ) 이유식 접시 아기 돌선물 이사 신혼부부 집들이 선물 : 빛내는 사람들",
-    "page": "https://shop-phinf.pstatic.net/20240702_170/1719914699764lvhsN_JPEG/1240997583983458_965153827.jpeg"
+    "title": "버스에서 사는 신혼부부(feat.아기)",
+    "page": "https://i.pinimg.com/736x/04/85/2e/04852ec81631be90fdbe48087f575061.jpg"
    },
    {
     "slot": 3,
@@ -166,8 +166,8 @@
     "file": "bg/checkup_5.jpg",
     "q": "가계부 고지서 계산",
     "source": "네이버",
-    "title": "2027 자동 계산 가계부 엑셀 - 애기 고양이 - 크몽",
-    "page": "https://static.cdn.kmong.com/gigs/SQif31796355670.jpg"
+    "title": "N잡러 프리랜서 가계부 만년형 엑셀 3.3 세금계산 - 크몽",
+    "page": "https://static.cdn.kmong.com/gigs/Lc7Vk1794570820.jpg"
    }
   ],
   "denied": [
@@ -208,8 +208,8 @@
     "file": "bg/denied_5.jpg",
     "q": "서류 검토 상담",
     "source": "네이버",
-    "title": "모든 법률상담, 계약검토, 행정기관 서류작성등,내용증명 / 박균환 - 숨고, 숨은고수 모든 법률상담, 계약검토, 행정기관 서류작성등,내용증명",
-    "page": "https://static.cdn.soomgo.com/upload/portfolio/a489c893-cf67-4ac5-abc3-7b7feccb22e7.png?webp=1"
+    "title": "서류 검토 : Panda - 네이버 OGQ마켓",
+    "page": "https://storep-phinf.pstatic.net/ogq-5c84f80672b5c/img/pesors04.jpg?type=o720_mask"
    }
   ],
   "car": [
@@ -227,15 +227,15 @@
     "q": "도로 갓길 안전 삼각대",
     "source": "네이버",
     "title": "차량용 접이식 안전 삼각대 비상용 고속도로 갓길 야간운전 트렁크 필수품 사고대비 튼튼한 : 담아보세오",
-    "page": "http://shop1.phinf.naver.net/20260707_218/17834345862548jw5j_PNG/53942623382315551_1727793276.png"
+    "page": "http://shop1.phinf.naver.net/20260707_297/1783434585167NHFtq_PNG/53942622297892453_1786908821.png"
    },
    {
     "slot": 3,
     "file": "bg/car_3.jpg",
     "q": "차량 파손 사진 촬영",
     "source": "네이버",
-    "title": "파손된 차량 ",
-    "page": "http://imgnews.naver.net/image/421/2018/07/11/0003476889_001_20180711162148106.jpg"
+    "title": "■ 10. 차량 파손에 대처하는 사례 모음 - 엽기사진실 - 이종격투기 ■ 10. 차량 파손에 대처하는 사례 모음",
+    "page": "https://t1.daumcdn.net/cafeattach/Uzlo/dea92150c2ea0558f7b27769c3ca21427fb0643e"
    },
    {
     "slot": 4,
@@ -268,8 +268,8 @@
     "file": "bg/health-fee_2.jpg",
     "q": "직장인 사무실 책상",
     "source": "네이버",
-    "title": "사무실에서 살아남는 내 데스크테리어 유형은?  하루의 대부분을 회사에서 보내는 직장인들! 그래서 책상 꾸미기도 은근 중요한 포인트죠  업무... ",
-    "page": "https://pup-post-phinf.pstatic.net/MjAyNjA0MTBfNjQg/MDAxNzc1Nzk2ODU2NDIw.jGBcimM0sSluQMW-20vLm5808KilJf1OJfWL--F-Qjkg.fKF_VslmZkjGiMo720btmbNmxgRIA9Iuvzp715YIl1Ag.JPEG/7B064372-8FA7-4F3A-8FE9-AFD603511EBF.jpg"
+    "title": "책상정리 사무실 학원 직장인 데스크 정리 부착식 서랍 : 조아난",
+    "page": "https://shop-phinf.pstatic.net/20260911_228/17891027266655S0Xl_JPEG/15688095773576831_1345971995.jpg"
    },
    {
     "slot": 3,
@@ -284,8 +284,8 @@
     "file": "bg/health-fee_4.jpg",
     "q": "계산기 가계부",
     "source": "네이버",
-    "title": "귀여운 예쁜 파스텔 카페 계산기 인테리어 가계부 용동계산 키보드식 자판 동그란 버튼 : 주식회사 오피스허브",
-    "page": "http://shop1.phinf.naver.net/20250331_283/1743408699457mmFwQ_JPEG/31302195543707116_535191642.jpg"
+    "title": "POOM | 델리 모던 컬러 계산기 사무용품 가계부 학생 계산기 델리 모던 컬러 계산기 사무용품 가계부 학생 계산기",
+    "page": "https://image.artbox.co.kr/upload/C00001/goods/800_800/072/220809002724072.jpg?s=/goods/org/072/220809002724072.jpg"
    },
    {
     "slot": 5,
@@ -302,8 +302,8 @@
     "file": "bg/cancel_1.jpg",
     "q": "스마트폰 버튼 누르는 손가락",
     "source": "네이버",
-    "title": "모바일 게임 트리거 스마트폰 화면 조작 버튼 손가락 보조 컨트롤러 휴대용 : 너의 PICK",
-    "page": "https://shop-phinf.pstatic.net/20261210_7/17969063412698aFfO_JPEG/131039282383724074_1526290957.jpg"
+    "title": "스마트폰에서 절대 누르면 안되는 버튼",
+    "page": "http://img.ezmember.co.kr/cache/board/2014/06/16/8e2fcded92aa5d9585a1c61b4c7c2f19.jpg"
    },
    {
     "slot": 2,
@@ -334,8 +334,8 @@
     "file": "bg/cancel_5.jpg",
     "q": "서류 파일 정리",
     "source": "네이버",
-    "title": "아코디언파일 A4케이스 클리어 화일 꽂이 서류 보관 정리 : 모셀러",
-    "page": "http://shop1.phinf.naver.net/20221004_27/1664853326277VBa28_PNG/65989222002975685_958687757.png"
+    "title": "🔎스토어에서 제품명을 검색해 주세요👇 🏷️ 파일상자 _  #서류정리 #살림꿀팁 #파일상자 #클립챌린저 #클커왕 #클커왕리빙 #오늘클립챌린지",
+    "page": "https://pup-post-phinf.pstatic.net/MjAyNjA0MjlfNTYg/MDAxNzc3NDA5ODY0MzM4.tFAZunF0L78FWfZ-7sYrxObYOqOwedQMAIAzz9UzG0og.5CgJIKkHvB65hO9NlhlcHpwP5UhqFJK79c4jw2YtAZMg.JPEG/680A3E68-FDBA-44E0-BEEE-B1A1AAEBF190.jpg"
    }
   ],
   "choose-advisor": [
@@ -344,8 +344,8 @@
     "file": "bg/choose-advisor_1.jpg",
     "q": "보험 상담 고객 대화",
     "source": "네이버",
-    "title": "“상담 끝에 특약만 잔뜩”…박람회 ‘보험 권유’에 피해 안 당하려면 | 서울신문 “상담 끝에 특약만 잔뜩”…박람회 ‘보험 권유’에 피해 안... ",
-    "page": "https://img.seoul.co.kr/img/upload/2025/08/26/SSC_20250826152338_O2.png.webp"
+    "title": "보험설계사 고객 상담 핵심 가이드 3종 PDF - 크몽",
+    "page": "https://static.cdn.kmong.com/gigs/514O31796889253.jpg"
    },
    {
     "slot": 2,
@@ -418,8 +418,8 @@
     "file": "bg/young_5.jpg",
     "q": "부모님 자녀 대화",
     "source": "네이버",
-    "title": "부모와 자녀를 이어주는 [부모 자녀 마음 대화 질문 카드] | 텀블벅 - 크리에이터를 위한 크라우드펀딩 부모와 자녀를 이어주는 [부모 자녀 마음... ",
-    "page": "https://img.tumblbug.com/eyJidWNrZXQiOiJ0dW1ibGJ1Zy1pbWctcHJvZCIsImtleSI6ImNvdmVyLzYyMGRjMGNiLWFkNTgtNDM5OS1iNjc0LTYyYzIwNTMyMmUzMC84YmU5MjJjOS03NzcxLTQ4ZDMtYWI2OS1kMDMxZmE5Nzc3OTAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMDAwLCJoZWlnaHQiOjEwMDAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwiZml0IjpudWxsfSwicm91bmRDcm9wIjpmYWxzZSwicm90YXRlIjpudWxsfX0="
+    "title": "디자인연 부모 자녀 마음 대화 질문 카드",
+    "page": "http://shopping.phinf.naver.net/main_2676053/26760530618.20260727071441.jpg"
    }
   ],
   "health-exam": [
@@ -460,8 +460,8 @@
     "file": "bg/health-exam_5.jpg",
     "q": "가족 건강 산책",
     "source": "네이버",
-    "title": "‘살아남은 자’ 태양 “가족과의 시간 행복, 조화로울 때 정신 건강해”",
-    "page": "http://imgnews.naver.net/image/144/2023/10/28/0000921492_002_20231028175601353.jpg"
+    "title": "10 페이지 | 가족 산책 벡터 - Freepik에서 무료 고품질 벡터를 다운로드하세요 | Freepik",
+    "page": "https://img.freepik.com/premium-vector/family-togetherness-parenthood-vector-illustration_1253044-37548.jpg?semt=ais_hybrid&w=740&q=80"
    }
   ]
  }
