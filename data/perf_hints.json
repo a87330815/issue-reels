@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T22:25:35+00:00",
-  "avg_views": 280,
-  "avg_engagement_rate": 0.54,
+  "generated_at": "2026-12-22T20:43:32+00:00",
+  "avg_views": 277,
+  "avg_engagement_rate": 0.53,
   "best_hours_kst": [
     15,
     21,
@@ -16,54 +16,54 @@
     "available": true,
     "username": "jjombwabwa",
     "start_followers": 1212,
-    "end_followers": 1203,
-    "net_followers": -9,
-    "growth_rate": -0.74,
+    "end_followers": 1204,
+    "net_followers": -8,
+    "growth_rate": -0.66,
     "snapshot_count": 7
   },
   "best_categories": [
     {
       "name": "재테크",
-      "count": 45,
-      "avg_views": 320,
+      "count": 46,
+      "avg_views": 317,
       "save_rate": 0.2,
       "share_rate": 0.03
     },
     {
       "name": "경제상식",
-      "count": 5,
-      "avg_views": 217,
+      "count": 6,
+      "avg_views": 210,
       "save_rate": 0.0,
       "share_rate": 0.0
     },
     {
-      "name": "경제·돈",
-      "count": 1,
-      "avg_views": 162,
-      "save_rate": 0.0,
+      "name": "보험·연금",
+      "count": 6,
+      "avg_views": 164,
+      "save_rate": 0.22,
       "share_rate": 0.0
     }
   ],
   "best_formats": [
     {
       "name": "숫자훅",
-      "count": 40,
-      "avg_views": 334,
+      "count": 42,
+      "avg_views": 327,
       "save_rate": 0.17,
       "share_rate": 0.03
     },
     {
       "name": "오해정정",
       "count": 5,
-      "avg_views": 243,
+      "avg_views": 244,
       "save_rate": 0.36,
       "share_rate": 0.0
     },
     {
       "name": "체크리스트",
       "count": 4,
-      "avg_views": 189,
-      "save_rate": 0.43,
+      "avg_views": 194,
+      "save_rate": 0.42,
       "share_rate": 0.0
     }
   ]
