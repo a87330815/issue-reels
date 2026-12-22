@@ -1,81 +1,83 @@
-run 50773359371 2026-12-21T09:48:03Z
+run 50964192577 2026-12-22T03:34:52Z
 
-=== 20261221_05_체크리스트 ===
-  [cover] '실손보험금 청구 24시간 완성…당신은 여전히 종이로?' → "person holding smartphone insurance document claim"  (네이버: "실손보험금 청구 24시간 완성…당신은 여전히 종이로? 실손보험금 청구 24시간 완성…당신은 여전히 종이로?")
+=== 20261222_06_숫자훅 ===
+  [cover] '기준금리 3.25% 올랐는데 적금만 2%…당신의 돈이 손해 보는 이유' → "person looking at bank statement disappointed"  (네이버: "기준금리 3.25% 올랐는데 적금만 2%…당신의 돈이 손해 보는 이유 기준금리 3.25% 올랐는데 적금만 2%…당신의 돈이 손해 보는 이유")
     [naver] 30건 후보
-    [unsplash] 9건 후보 (부적합 3건 제외)
-    Unsplash 적합도 통과 9/39건
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 4/42건
     ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '실손24 서비스 출시
-24시간 내 완료' → "mobile banking app insurance claim process"  (네이버: "실손보험금 청구 24시간 완성…당신은 여전히 종이로? 실손24 서비스 출시
-24시간 내 완료")
+  [scene1] '기준금리 3.25% vs 적금금리 2%' → "korean won bills stacked comparison"  (네이버: "기준금리 3.25% 올랐는데 적금만 2%…당신의 돈이 손해 보는 이유 기준금리 3.25% vs 적금금리 2%")
     [naver] 30건 후보
     [unsplash] 12건 후보
     Unsplash 적합도 통과 5/42건
     ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '1단계: 영수증 사진 촬영
-앱에 업로드' → "smartphone camera receipt hospital bill"  (네이버: "실손보험금 청구 24시간 완성…당신은 여전히 종이로? 1단계: 영수증 사진 촬영
-앱에 업로드")
+  [scene2] '1천만원 1년 운용 차이: 10만원' → "calculator money savings notebook planning"  (네이버: "기준금리 3.25% 올랐는데 적금만 2%…당신의 돈이 손해 보는 이유 1천만원 1년 운용 차이: 10만원")
     [naver] 30건 후보
-    [unsplash] 10건 후보 (부적합 2건 제외)
-    Unsplash 적합도 통과 3/40건
+    [unsplash] 11건 후보 (부적합 1건 제외)
+    Unsplash 적합도 통과 6/41건
     ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '2단계: AI 자동 분석
-청구액 계산' → "artificial intelligence data analysis computer screen"  (네이버: "실손보험금 청구 24시간 완성…당신은 여전히 종이로? 2단계: AI 자동 분석
-청구액 계산")
+  [scene3] '기준금리 3.5% 가능성 남아있음' → "upward arrow chart line graph increase"  (네이버: "기준금리 3.25% 올랐는데 적금만 2%…당신의 돈이 손해 보는 이유 기준금리 3.5% 가능성 남아있음")
     [naver] 30건 후보
-    [unsplash] 10건 후보 (부적합 2건 제외)
-    Unsplash 적합도 통과 9/40건
+    [unsplash] 7건 후보
+    Unsplash 적합도 통과 4/37건
     ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] '3단계: 실시간 추가서류 요청 앱으로' → "notification smartphone alert message banking"  (네이버: "실손보험금 청구 24시간 완성…당신은 여전히 종이로? 3단계: 실시간 추가서류 요청 앱으로")
+  [scene4] '1. 변동금리 적금 2. 채권펀드 3.' → "smartphone banking app comparing rates"  (네이버: "기준금리 3.25% 올랐는데 적금만 2%…당신의 돈이 손해 보는 이유 1. 변동금리 적금 2. 채권펀드 3.")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 6/42건
+    Unsplash 적합도 통과 8/42건
     ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '기존: 3~5일 소요 신규: 24시간' → "calendar clock time management schedule"  (네이버: "실손보험금 청구 24시간 완성…당신은 여전히 종이로? 기존: 3~5일 소요 신규: 24시간")
+  [scene5] '지금 바꾸면 연 10만원 아낄 수 있음' → "hands holding wallet coins savings piggy bank"  (네이버: "기준금리 3.25% 올랐는데 적금만 2%…당신의 돈이 손해 보는 이유 지금 바꾸면 연 10만원 아낄 수 있음")
     [naver] 30건 후보
+    [unsplash] 1건 후보
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 1/31건
+    ⚠ 최근 사용 사진만 검색됨 — 재사용하지 않고 대체 검색
+    ↻ 카테고리 대체 검색: "South Korea financial news Seoul economy"
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 10/42건
-    ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/20261221_05_체크리스트/photos.json
+    [openverse] 0건 후보
+    [wikimedia] 0건 후보
+    Unsplash 적합도 통과 3/12건
+    ✗ scene5: 대체 검색까지 후보 없음
+  → 5/6장 저장, 매니페스트: out/photos/20261222_06_숫자훅/photos.json
 
-총 6/6장 수집
-  사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_20261221_05_체크리스트
-대본: out/scripts/20261221_05_체크리스트.json
-카드: out/cards_20261221_05_체크리스트 (7장)
+총 5/6장 수집
+  사진 5장 적용: cover, scene1, scene2, scene3, scene4
+카드뉴스 7장 생성 → out/cards_20261222_06_숫자훅
+대본: out/scripts/20261222_06_숫자훅.json
+카드: out/cards_20261222_06_숫자훅 (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 2.4초  실손보험금 24시간 만에 완성되는데...
-  TTS [2/6] [EL·이슈남] 10.0초  지난 10월 경남은행이 지방은행 최초로 모바일뱅킹에...
-  TTS [3/6] [EL·이슈남] 6.9초  첫째, 병원 영수증을 앱에 사진으로 업로드하면 됩니...
-  TTS [4/6] [EL·이슈남] 7.3초  둘째, AI가 자동으로 영수증을 분석해 청구액을 계...
-  TTS [5/6] [EL·이슈남] 10.1초  셋째, 서류 보완이 필요하면 앱에서 바로 요청이 옵...
-  TTS [6/6] [EL·이슈남] 11.8초  지금까지 실손보험금 청구는 평균 3~5일이 걸렸습니...
+  TTS [1/6] [EL·이슈남] 3.6초  기준금리 3.25%인데 적금은 2% 그 차이는...
+  TTS [2/6] [EL·이슈남] 10.9초  지금 안 하면 10년 뒤에 후회한다. 한국은행이 1...
+  TTS [3/6] [EL·이슈남] 9.6초  1,000만원을 1년 보관한다면 어떻게 될까요. 적...
+  TTS [4/6] [EL·이슈남] 13.1초  문제는 여기서 끝나지 않습니다. 한국은행은 추가 금...
+  TTS [5/6] [EL·이슈남] 12.9초  지금 선택할 수 있는 것들이 있습니다. 첫째, 정기...
+  TTS [6/6] [EL·이슈남] 9.9초  1년에 10만원이 아깝지 않습니까. 모르는 사람 많...
 
 2) 영상 합성
-  세그먼트 [1/7] 2.9초
-  세그먼트 [2/7] 10.5초
-  세그먼트 [3/7] 7.4초
-  세그먼트 [4/7] 7.8초
-  세그먼트 [5/7] 10.6초
-  세그먼트 [6/7] 12.3초
+  세그먼트 [1/7] 4.1초
+  세그먼트 [2/7] 11.4초
+  세그먼트 [3/7] 10.1초
+  세그먼트 [4/7] 13.6초
+  세그먼트 [5/7] 13.4초
+  세그먼트 [6/7] 10.4초
   세그먼트 [7/7] 2.0초
-  ♪ BGM 믹싱 완료: ambient_news_02.mp3
+  ♪ BGM 믹싱 완료: lofi_chill_01.mp3
 
-  ✓ 릴스 완성: out/reels/20261221_05_체크리스트.mp4
-    길이: 52.3초  /  크기: 9.8MB
+  ✓ 릴스 완성: out/reels/20261222_06_숫자훅.mp4
+    길이: 63.7초  /  크기: 14.1MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261221_05_체크리스트.jpg
--rw-r--r-- 1 runner runner 9.9M Dec 21 09:49 out/reels/20261221_05_체크리스트.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261222_06_숫자훅.jpg
+-rw-r--r-- 1 runner runner 15M Dec 22 03:36 out/reels/20261222_06_숫자훅.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=52.299675
+duration=63.733008
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -83,9 +85,9 @@ duration=52.299675
 
 설정 완료
 
-업로드 1건 (태그 reels-2026-12-21):
-  20261221_05_체크리스트.mp4  9.8MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_05.mp4
-  20261221_05_체크리스트.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_05.jpg
+업로드 1건 (태그 reels-2026-12-22):
+  20261222_06_숫자훅.mp4  13.3MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-22/20261222_06.mp4
+  20261222_06_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-22/20261222_06.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -97,14 +99,14 @@ duration=52.299675
 남은 발행 가능: 99건
 발행 대상: 1건
 
-── 1/1  20261221_05_체크리스트
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_05.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-21/20261221_05.jpg
-  캡션: 실손보험금 청구 24시간 완성…당신은 여전히 종이로?
-  컨테이너: 17986311506973700
+── 1/1  20261222_06_숫자훅
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-22/20261222_06.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-22/20261222_06.jpg
+  캡션: 기준금리 3.25% 올랐는데 적금만 2%…당신의 돈이 손해 보는 이유
+  컨테이너: 17986450721973700
       0초  IN_PROGRESS
-     83초  FINISHED
-  발행 완료: 17918220672478848
+     42초  FINISHED
+  발행 완료: 18104454764559621
   ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
      → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
 
@@ -115,13 +117,13 @@ duration=52.299675
 페이스북 릴스 발행 접수 완료
 {
   "success": true,
-  "video_id": "29542295178798822",
-  "post_id": "122131668975484991",
+  "video_id": "1149349304540440",
+  "post_id": "122131831671484991",
   "page_id": "1277209758815845"
 }
 {
-  "video_id": "PqdM3XpYcTg",
-  "url": "https://youtu.be/PqdM3XpYcTg",
+  "video_id": "cnlFuLrat74",
+  "url": "https://youtu.be/cnlFuLrat74",
   "privacy": "public",
-  "title": "실손보험금 청구 24시간 완성…당신은 여전히 종이로?"
+  "title": "기준금리 3.25% 올랐는데 적금만 2%…당신의 돈이 손해 보는 이유"
 }
