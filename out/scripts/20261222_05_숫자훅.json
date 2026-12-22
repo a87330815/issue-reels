@@ -1,0 +1,61 @@
+{
+  "title": "주식 팔았는데 28일까지 못 찾으면 내년 돈",
+  "cover": {
+    "image": null,
+    "lines": [
+      "주식 팔고도",
+      "돈을 못 뺀다?",
+      "<r>28일까지</r> 놓치면"
+    ],
+    "summary": "",
+    "badge": "12/22",
+    "photo_query": "person looking worried at phone with calendar december"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금부터 주의하세요. 올해 안에 현금이 필요해서 주식을 팔았다고 해도, 증권사마다 IRP 입금 마감 시각이 다릅니다. 28일을 넘기면 내년으로 밀려갑니다.",
+      "subtitle": "28일까지만 올해 돈",
+      "photo_query": "calendar circled date december 28 urgent marking"
+    },
+    {
+      "image": null,
+      "narration": "문제는 증권사마다 마감 시각이 오후 3시부터 오후 5시까지 최대 2시간 차이가 난다는 겁니다. 같은 시간에 팔았는데도 받는 시각이 달라진다는 뜻입니다.",
+      "subtitle": "증권사마다 최대 2시간 차이",
+      "photo_query": "clock showing time difference afternoon 3pm to 5pm"
+    },
+    {
+      "image": null,
+      "narration": "올해 안에 받으려면 먼저 본인이 쓰는 증권사의 정확한 IRP 마감 시각을 확인해야 합니다. 그 시각 전에 주식을 반드시 매도해야 합니다. 이 시간 까먹기 전에 저장해두세요.",
+      "subtitle": "증권사 IRP 마감시각 먼저 확인",
+      "photo_query": "hand holding phone checking securities app account details"
+    },
+    {
+      "image": null,
+      "narration": "예를 들어 A 증권사는 오후 3시, B 증권사는 오후 5시가 마감이라면, A사를 쓰는 사람은 3시 전에, B사 사람은 5시 전에 팔아야 합니다. 한 발 늦으면 2시간 차이로 내년으로 넘어갑니다.",
+      "subtitle": "1월 1일 이후 받으면 세금 처리도",
+      "photo_query": "computer screen showing securities transaction history settled date"
+    },
+    {
+      "image": null,
+      "narration": "본인 증권사 고객센터에 \"28일 IRP 입금 마감 시각이 몇 시인가요\"라고 물어보세요. 그 시각 5분 전까지만 매도를 완료해야 올해 안에 돈을 받을 수 있습니다.",
+      "subtitle": "지금 바로 증권사 고객센터에 확인",
+      "photo_query": "person calling customer service phone with notepad writing"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12239937",
+    "chart": null,
+    "generated_at": "2026-12-22T03:23:28.275907+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "title": "우주항공주 하루밤에 14% 올랐는데, 당신이 놓친 이유",
+  "cover": {
+    "image": null,
+    "lines": [
+      "하루밤에",
+      "<r>14%</r> 뛴 주식",
+      "당신은 왜 못 샀을까"
+    ],
+    "summary": "",
+    "badge": "2026.12.22",
+    "photo_query": "person looking at phone screen surprised expression morning"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 이 순간도 우주항공 관련주들이 올라가고 있습니다. AP위성은 어제보다 1550원이 올랐고, 다른 관련주들도 줄줄이 강세입니다. 글로벌 우주항공업 투자 확대 뉴스 하나로 말입니다.",
+      "subtitle": "AP위성 전일 대비 14.89% 상승",
+      "photo_query": "stock market chart green candlesticks rising upward"
+    },
+    {
+      "image": null,
+      "narration": "문제는 이런 움직임은 뉴스가 나온 후 이미 늦다는 겁니다. 대형 기관과 외국인들은 뉴스 나오기 전부터 샀고, 개인투자자들은 뉴스 보고 사려다 이미 올라간 가격을 샀습니다.",
+      "subtitle": "기관·외국인 먼저 움직임",
+      "photo_query": "traders dealing room multiple screens financial data"
+    },
+    {
+      "image": null,
+      "narration": "그럼 이제 사야 할까요? 위험합니다. 급등한 종목은 익일 조정받을 확률이 높습니다. 어제 14% 오른 주식이 오늘 5~10% 내려가는 일은 흔합니다. 이 조건을 꼭 저장해두세요.",
+      "subtitle": "급등 후 익일 조정 패턴 주의",
+      "photo_query": "notebook pen financial planning writing checklist"
+    },
+    {
+      "image": null,
+      "narration": "정말 우주항공업이 뜬다면, 개별주 아닌 테마형 ETF나 우주산업 펀드를 천천히 담는 게 낫습니다. 한두 종목에 올인했다가 조정장에서 손해 보는 사람이 대부분입니다.",
+      "subtitle": "개별주 올인 vs 분산 투자",
+      "photo_query": "diverse investment portfolio allocation chart breakdown"
+    },
+    {
+      "image": null,
+      "narration": "당신의 포트폴리오에 우주항공이 한 종목도 없나요? 그건 괜찮습니다. 하지만 뉴스 보고 무조건 사는 습관이 있다면 위험합니다. 오늘 사야 할 주식과 절대 안 사야 할 주식을 구분하는 힘을 기르세요. 이 판단력이 없으면 급등주를 사도 떨어집니다.",
+      "subtitle": "뉴스 반응 vs 장기 투자 선택",
+      "photo_query": "person at desk thinking decision making serious expression"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12240011",
+    "chart": null,
+    "generated_at": "2026-12-22T03:23:07.764317+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

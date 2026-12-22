@@ -1,0 +1,62 @@
+{
+  "title": "주식 추천 받고 29% 올랐는데, 당신이 놓친 것",
+  "cover": {
+    "image": null,
+    "lines": [
+      "추천받고",
+      "<r>29%</r> 올랐는데",
+      "당신은 왜",
+      "못 탔을까"
+    ],
+    "summary": "",
+    "badge": "12월 22일",
+    "photo_query": "person looking at phone screen regret missed opportunity"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지난주 인텔리안테크가 29.56% 올랐습니다. 추천을 받고 사람들은 돈을 벌었습니다. 근데 당신은 그 소식을 언제 알았습니까.",
+      "subtitle": "주가 29% 상승 후 뉴스로 아는 경우",
+      "photo_query": "smartphone notification financial news late alert"
+    },
+    {
+      "image": null,
+      "narration": "문제는 여기입니다. 주식 뉴스는 오를 때 나옵니다. 떨어질 때도 나옵니다. 다 오른 후에 말입니다.",
+      "subtitle": "상승 후 미디어에 보도 → 대중이 알게",
+      "photo_query": "newspaper business section financial headlines stack"
+    },
+    {
+      "image": null,
+      "narration": "전문가 추천을 따르려면 세 가지를 알아야 합니다. 첫째, 언제 추천했는지. 둘째, 지금 가격이 목표가에서 얼마나 떨어졌는지. 셋째, 추천 근거가 아직도 유효한지입니다.",
+      "subtitle": "추천 시점, 목표가와의 차이, 근거의",
+      "photo_query": "notebook pen checklist financial analysis planning"
+    },
+    {
+      "image": null,
+      "narration": "인텔리안테크도 마찬가지입니다. 저궤도 위성 안테나 수주, 실적 턴어라운드가 근거였다면 지금도 그게 진행 중입니까. 아니면 이미 주가에 다 반영됐습니까. 이 조건 체크하기 전에 저장해두세요.",
+      "subtitle": "오른 후 사는 것과 오르기 전 사는 것은",
+      "photo_query": "document contract business agreement signing"
+    },
+    {
+      "image": null,
+      "narration": "주식은 뉴스로 하는 게 아닙니다. 데이터와 타이밍으로 합니다. 당신이 아는 소식은 이미 늦은 소식일 확률이 높습니다. 이 원리 저장해두고 나중에 꼭 써먹으세요.",
+      "subtitle": "대중이 아는 순간, 기회는 이미 반 이상",
+      "photo_query": "calendar clock time urgency business schedule"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12239995",
+    "chart": null,
+    "generated_at": "2026-12-22T03:23:18.276992+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
