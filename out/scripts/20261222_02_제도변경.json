@@ -1,0 +1,61 @@
+{
+  "title": "보험료 3개월치 날린다",
+  "cover": {
+    "image": null,
+    "lines": [
+      "보험료 매달 나가는데",
+      "당신은",
+      "<r>중복</r>으로 내고 있나"
+    ],
+    "summary": "",
+    "badge": "2026년 본격 시행",
+    "photo_query": "insurance documents bills envelope family"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "정부가 국가재보험 제도를 본격 도입합니다. 쉽게 말해 보험사가 망가도 당신의 보험금은 보장하겠다는 얘기인데, 이건 당신의 보험료 구조를 바꾼다는 뜻입니다.",
+      "subtitle": "정부 보험 안전망 강화",
+      "photo_query": "korean government building official documents"
+    },
+    {
+      "image": null,
+      "narration": "지금 대부분의 직장인은 보험을 너무 많이 들어있습니다. 첫째, 회사 단체보험. 둘째, 개인보험. 셋째, 국민연금이나 건강보험까지 중복 보장받고 있습니다.",
+      "subtitle": "보험 중복 가입 패턴",
+      "photo_query": "insurance policies stack paperwork desk"
+    },
+    {
+      "image": null,
+      "narration": "문제는 이 중복 부분을 모르고 계속 보험료를 냅니다. 연간 보험료의 20~30%가 쓸데없는 중복 보장에 들어갑니다. 연 보험료가 300만원이면 60~90만원을 낭비하는 겁니다.",
+      "subtitle": "연 60~90만원 낭비",
+      "photo_query": "calendar money loss calculation notebook"
+    },
+    {
+      "image": null,
+      "narration": "국가재보험 도입으로 보험 체계가 정리되면, 이런 중복을 줄일 수 있는 길이 생깁니다. 보험사마다 보장 범위를 명확히 구분하기 시작하니까요. 이제 당신의 보험증서 3장을 꺼내보세요.",
+      "subtitle": "보험증서 점검이 필수",
+      "photo_query": "woman checking insurance documents at home"
+    },
+    {
+      "image": null,
+      "narration": "1순위는 질병, 2순위는 사망, 3순위는 장해. 이 순서대로 중복이 없는지 체크하세요. 같은 항목을 2개 보험에서 보장받고 있다면, 하나는 과감히 해지할 때입니다. 이 점검부터 저장해두세요.",
+      "subtitle": "질병·사망·장해 순 점검",
+      "photo_query": "insurance document checklist pen marker"
+    }
+  ],
+  "meta": {
+    "format": "제도변경",
+    "source": "Google 보험연금",
+    "category": "보험·연금",
+    "attribution": "",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DbjNlS1RpTXY0X2F5emw5ckFPWWd5RGRubjctQTZLLU1Lc3NqOUhjWFVvMTFKcEVvblFYQ014OXpsMzlfUHp1WVdhbEdQaGZtODk0Q3JiYUZka2dKYkotQ3R1WlcyUUJJ?oc=5",
+    "chart": null,
+    "generated_at": "2026-12-22T11:41:53.961468+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

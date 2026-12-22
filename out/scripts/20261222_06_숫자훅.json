@@ -1,56 +1,56 @@
 {
-  "title": "기준금리 3.25% 올랐는데 적금만 2%…당신의 돈이 손해 보는 이유",
+  "title": "내년 투자 판 뒤바뀐다",
   "cover": {
     "image": null,
     "lines": [
-      "기준금리 3.25%인데",
-      "적금은 <r>2%</r>",
-      "그 차이는"
+      "증권사들이",
+      "모험자본 <r>2배</r>",
+      "풀기 시작합니다"
     ],
     "summary": "",
-    "badge": "11월",
-    "photo_query": "person looking at bank statement disappointed"
+    "badge": "2026년",
+    "photo_query": "young investor laptop analyzing stocks portfolio"
   },
   "scenes": [
     {
       "image": null,
-      "narration": "지금 안 하면 10년 뒤에 후회한다. 한국은행이 11월 기준금리를 3.25%로 올렸습니다. 그런데 당신 통장의 적금 금리는 여전히 2% 안팎입니다.",
-      "subtitle": "기준금리 3.25% vs 적금금리 2%",
-      "photo_query": "korean won bills stacked comparison"
+      "narration": "지금 당신이 증권사 종합투자계좌나 펀드에 돈을 맡겨두셨다면, 내년부터 판이 달라집니다. 대형 증권사들의 모험자본 공급 의무비율이 올해보다 2배로 높아지기 때문입니다.",
+      "subtitle": "증권사 의무비율 2배 상향",
+      "photo_query": "financial advisor meeting client at desk"
     },
     {
       "image": null,
-      "narration": "1,000만원을 1년 보관한다면 어떻게 될까요. 적금으로 넣으면 약 20만원을 받습니다. 같은 돈을 금리 3% 이상의 상품에 넣으면 30만원입니다.",
-      "subtitle": "1천만원 1년 운용 차이: 10만원",
-      "photo_query": "calculator money savings notebook planning"
+      "narration": "모험자본은 뭘까요. 스타트업이나 성장 기업처럼 아직 안정적이지 않은 회사에 증권사가 직접 투자하는 돈을 말합니다. 수익률이 높을 수 있지만, 손실 위험도 크다는 뜻입니다.",
+      "subtitle": "스타트업·성장기업 직접투자",
+      "photo_query": "startup founder pitching business idea presentation"
     },
     {
       "image": null,
-      "narration": "문제는 여기서 끝나지 않습니다. 한국은행은 추가 금리 인상을 염두에 두고 있습니다. 기준금리가 3.5%까지 올라가면 그 간격은 더 벌어집니다. 이 조건 까먹기 전에 저장해두세요.",
-      "subtitle": "기준금리 3.5% 가능성 남아있음",
-      "photo_query": "upward arrow chart line graph increase"
+      "narration": "내년부터 의무비율이 2배가 되면서 증권사들은 더 많은 돈을 이런 고위험 투자에 돌려야 합니다. 한국투자증권 같은 대형사들도 이미 움직이고 있습니다. 현재 계좌 운용 방식에 변화가 생길 수 있다는 뜻입니다.",
+      "subtitle": "증권사들 운용 전략 조정 중",
+      "photo_query": "korean won bills stacked investment portfolio"
     },
     {
       "image": null,
-      "narration": "지금 선택할 수 있는 것들이 있습니다. 첫째, 정기적금 대신 변동금리 적금으로 바꾸기. 둘째, 초단기 채권이나 RP 펀드 살펴보기. 셋째, 은행마다 다른 금리를 비교하기.",
-      "subtitle": "1. 변동금리 적금 2. 채권펀드 3.",
-      "photo_query": "smartphone banking app comparing rates"
+      "narration": "당신이 확인해야 할 세 가지가 있습니다. 첫째, 현재 종합투자계좌나 펀드 운용 방침을 다시 읽어보세요. 둘째, 고위험 자산 비중이 얼마나 되는지 물어보세요. 셋째, 그 위험도가 본인의 투자 성향과 맞는지 점검하세요.",
+      "subtitle": "1. 운용 방침 확인 / 2. 고위험",
+      "photo_query": "investor checking smartphone trading app mobile"
     },
     {
       "image": null,
-      "narration": "1년에 10만원이 아깝지 않습니까. 모르는 사람 많습니다. 주변에 꼭 공유해주세요. 본인 상황에 맞는 금리 상품이 궁금하면 '상담' 댓글 남겨주세요.",
-      "subtitle": "지금 바꾸면 연 10만원 아낄 수 있음",
-      "photo_query": "hands holding wallet coins savings piggy bank"
+      "narration": "보수적 투자자라면 모험자본 비중이 높은 상품보다는 채권이나 안정형 펀드로 갈아타는 것을 고려해야 합니다. 공격적 투자자라면 이를 기회로 보고 추가 투자를 계획할 수 있습니다. 중요한 건 '흐름에 떠밀리는' 게 아니라 '자기 판단'입니다.",
+      "subtitle": "보수형은 채권·안정형 고려 / 공격형은",
+      "photo_query": "document contract pen signing financial agreement"
     }
   ],
   "meta": {
     "format": "숫자훅",
-    "source": "네이버 뉴스",
-    "category": "경제상식",
+    "source": "매경 재테크",
+    "category": "재테크",
     "attribution": "",
-    "source_url": "https://www.news2day.co.kr/article/20261222500040",
+    "source_url": "https://www.mk.co.kr/news/stock/12240619",
     "chart": null,
-    "generated_at": "2026-12-22T03:23:38.295249+00:00",
+    "generated_at": "2026-12-22T11:42:44.916785+00:00",
     "dialect_applied": true,
     "dialect_policy": "standard_korean_only",
     "dialect_count": 0,

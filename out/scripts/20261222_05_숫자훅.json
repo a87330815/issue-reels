@@ -1,46 +1,46 @@
 {
-  "title": "주식 팔았는데 28일까지 못 찾으면 내년 돈",
+  "title": "2022년부터 적자였던 기업이 내년 흑자 전환",
   "cover": {
     "image": null,
     "lines": [
-      "주식 팔고도",
-      "돈을 못 뺀다?",
-      "<r>28일까지</r> 놓치면"
+      "3년 적자에서",
+      "<r>내년 흑자</r>로",
+      "돌아선 기업"
     ],
     "summary": "",
-    "badge": "12/22",
-    "photo_query": "person looking worried at phone with calendar december"
+    "badge": "2026.12.22",
+    "photo_query": "businessman celebrating office good news financial recovery"
   },
   "scenes": [
     {
       "image": null,
-      "narration": "지금부터 주의하세요. 올해 안에 현금이 필요해서 주식을 팔았다고 해도, 증권사마다 IRP 입금 마감 시각이 다릅니다. 28일을 넘기면 내년으로 밀려갑니다.",
-      "subtitle": "28일까지만 올해 돈",
-      "photo_query": "calendar circled date december 28 urgent marking"
+      "narration": "지난 2022년부터 3년을 적자로 버틴 기업이 있습니다. 롯데케미칼입니다. 그런데 어제 갑자기 주가가 7.66% 올랐습니다.",
+      "subtitle": "3년 연속 적자 기업이 급등",
+      "photo_query": "korean stock market chart red green candlestick"
     },
     {
       "image": null,
-      "narration": "문제는 증권사마다 마감 시각이 오후 3시부터 오후 5시까지 최대 2시간 차이가 난다는 겁니다. 같은 시간에 팔았는데도 받는 시각이 달라진다는 뜻입니다.",
-      "subtitle": "증권사마다 최대 2시간 차이",
-      "photo_query": "clock showing time difference afternoon 3pm to 5pm"
+      "narration": "왜 갑자기 올랐을까요. 증권사 분석에서 '내년에 적자 탈출할 것'이라는 전망이 나왔기 때문입니다.",
+      "subtitle": "흑자 전환 예측으로 투자자 몰림",
+      "photo_query": "analyst team discussing financial forecast report"
     },
     {
       "image": null,
-      "narration": "올해 안에 받으려면 먼저 본인이 쓰는 증권사의 정확한 IRP 마감 시각을 확인해야 합니다. 그 시각 전에 주식을 반드시 매도해야 합니다. 이 시간 까먹기 전에 저장해두세요.",
-      "subtitle": "증권사 IRP 마감시각 먼저 확인",
-      "photo_query": "hand holding phone checking securities app account details"
+      "narration": "이것이 중요한 이유는 주가는 기업의 과거가 아니라 미래를 반영하기 때문입니다. 지금 사는 사람들은 내년의 수익성을 사고 있다는 뜻입니다.",
+      "subtitle": "주가는 미래 기대로 움직인다",
+      "photo_query": "investor analyzing forecast data tablet notebook"
     },
     {
       "image": null,
-      "narration": "예를 들어 A 증권사는 오후 3시, B 증권사는 오후 5시가 마감이라면, A사를 쓰는 사람은 3시 전에, B사 사람은 5시 전에 팔아야 합니다. 한 발 늦으면 2시간 차이로 내년으로 넘어갑니다.",
-      "subtitle": "1월 1일 이후 받으면 세금 처리도",
-      "photo_query": "computer screen showing securities transaction history settled date"
+      "narration": "그렇다면 당신은 어떻게 선택할까요. 이미 오른 주가를 사야 할까요, 아니면 더 오를 여지가 남아있다고 판단해야 할까요. 개별 종목은 본인의 위험 성향에 맞춰 판단해야 합니다.",
+      "subtitle": "지금 사?지금 말?",
+      "photo_query": "person thinking decision hand chin portfolio choices"
     },
     {
       "image": null,
-      "narration": "본인 증권사 고객센터에 \"28일 IRP 입금 마감 시각이 몇 시인가요\"라고 물어보세요. 그 시각 5분 전까지만 매도를 완료해야 올해 안에 돈을 받을 수 있습니다.",
-      "subtitle": "지금 바로 증권사 고객센터에 확인",
-      "photo_query": "person calling customer service phone with notepad writing"
+      "narration": "투자의 핵심은 기업의 미래를 얼마나 정확히 읽는가입니다. 과거 적자라는 사실만 보고 판단하면 큰 수익을 놓칩니다. 반대로 미래 전망만 보고 현재 가치를 무시하면 손해를 봅니다. 당신 포트폴리오에 적자를 겪던 기업이 있다면 내년 실적 발표일을 메모해두세요.",
+      "subtitle": "미래와 현재의 균형을 맞추세요",
+      "photo_query": "calendar pen business planning notepad desk"
     }
   ],
   "meta": {
@@ -48,9 +48,9 @@
     "source": "매경 재테크",
     "category": "재테크",
     "attribution": "",
-    "source_url": "https://www.mk.co.kr/news/stock/12239937",
+    "source_url": "https://www.mk.co.kr/news/stock/12240620",
     "chart": null,
-    "generated_at": "2026-12-22T03:23:28.275907+00:00",
+    "generated_at": "2026-12-22T11:42:34.184226+00:00",
     "dialect_applied": true,
     "dialect_policy": "standard_korean_only",
     "dialect_count": 0,
