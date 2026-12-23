@@ -1,81 +1,70 @@
-run 51347997001 2026-12-23T13:49:39Z
+run 51349084557 2026-12-23T13:55:34Z
 
-=== 20261223_07_숫자훅 ===
-  [cover] '기관 1조원 순매수했는데 당신은 뺐습니다' → "person looking at phone with worried expression worry"  (네이버: "기관 1조원 순매수했는데 당신은 뺐습니다 기관 1조원 순매수했는데 당신은 뺐습니다")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 10/42건
-    ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '코스피 0.97% 상승, 5200선 회복' → "korean stock market index number display board"  (네이버: "기관 1조원 순매수했는데 당신은 뺐습니다 코스피 0.97% 상승, 5200선 회복")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 5/42건
-    ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '기관: +1조원 순매수 / 개인:' → "buying selling arrow up down trading volume"  (네이버: "기관 1조원 순매수했는데 당신은 뺐습니다 기관: +1조원 순매수 / 개인:")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 1/42건
-    ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '기관 매수 = 가격 오를 신호 / 개인' → "institutional investors professional traders office"  (네이버: "기관 1조원 순매수했는데 당신은 뺐습니다 기관 매수 = 가격 오를 신호 / 개인")
+=== 20261223_08_돈습관 ===
+  [cover] '월 9,900원 구독 3개, 1년에 35만6천원' → "smartphone subscription payment bills"  (네이버: "월 9,900원 구독 3개, 1년에 35만6천원 월 9,900원 구독 3개, 1년에 35만6천원")
     [naver] 30건 후보
     [unsplash] 11건 후보 (부적합 1건 제외)
-    Unsplash 적합도 통과 1/41건
-    ⚠ 최근 사용 사진만 검색됨 — 재사용하지 않고 대체 검색
-    ↻ 카테고리 대체 검색: "money savings investment planning desk"
+    Unsplash 적합도 통과 5/41건
+    ✓ cover ← Unsplash (Unsplash License)
+  [scene1] '구독 3개 = 연 35만6천원' → "smartphone recurring subscription payments"  (네이버: "월 9,900원 구독 3개, 1년에 35만6천원 구독 3개 = 연 35만6천원")
+    [naver] 30건 후보
+    [unsplash] 11건 후보 (부적합 1건 제외)
+    Unsplash 적합도 통과 4/41건
+    ✓ scene1 ← Unsplash (Unsplash License)
+  [scene2] '정기결제만 따로 확인' → "credit card statement calculator desk"  (네이버: "월 9,900원 구독 3개, 1년에 35만6천원 정기결제만 따로 확인")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 7/42건
+    ✓ scene2 ← Unsplash (Unsplash License)
+  [scene3] '30일 미사용은 해지 후보' → "person cancelling app subscription phone"  (네이버: "월 9,900원 구독 3개, 1년에 35만6천원 30일 미사용은 해지 후보")
+    [naver] 14건 후보
     [unsplash] 12건 후보
     [openverse] 0건 후보
     [wikimedia] 0건 후보
-    Unsplash 적합도 통과 8/12건
+    Unsplash 적합도 통과 11/26건
     ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] '3개월 반복: 기관 매수 → 개인 매도' → "calendar timeline chart pattern repeat cycle"  (네이버: "기관 1조원 순매수했는데 당신은 뺐습니다 3개월 반복: 기관 매수 → 개인 매도")
+  [scene4] '지금 구독 몇 개입니까?' → "saving money jar monthly budget"  (네이버: "월 9,900원 구독 3개, 1년에 35만6천원 지금 구독 몇 개입니까?")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 6/42건
+    Unsplash 적합도 통과 12/42건
     ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '당신의 매매 타이밍은 기관과 반대입니까' → "person holding investment portfolio document reviewing"  (네이버: "기관 1조원 순매수했는데 당신은 뺐습니다 당신의 매매 타이밍은 기관과 반대입니까")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 10/42건
-    ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/20261223_07_숫자훅/photos.json
+  → 5/5장 저장, 매니페스트: out/photos/20261223_08_돈습관/photos.json
 
-총 6/6장 수집
-  사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_20261223_07_숫자훅
-대본: out/scripts/20261223_07_숫자훅.json
-카드: out/cards_20261223_07_숫자훅 (7장)
+총 5/5장 수집
+  사진 5장 적용: cover, scene1, scene2, scene3, scene4
+카드뉴스 6장 생성 → out/cards_20261223_08_돈습관
+대본: out/scripts/20261223_08_돈습관.json
+카드: out/cards_20261223_08_돈습관 (6장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 2.8초  기관 1조원 순매수하는 동안 당신은 뺐습니까...
-  TTS [2/6] [EL·이슈남] 7.4초  지난 23일 코스피가 0.97% 올라 5200선을 ...
-  TTS [3/6] [EL·이슈남] 5.6초  기관이 1조원을 넘게 순매수했습니다. 같은 기간 개...
-  TTS [4/6] [EL·이슈남] 5.9초  이게 무슨 의미일까요. 기관은 싸질 때 담고 있는데...
-  TTS [5/6] [EL·이슈남] 7.0초  지난 3개월간 이 패턴이 반복됐습니다. 기관이 모을...
-  TTS [6/6] [EL·이슈남] 14.4초  당신이 보유 중인 주식이나 펀드가 있다면, 지난 3...
+  TTS [1/5] [EL·이슈남] 1.7초  구독 세 개 연 35만원...
+  TTS [2/5] [EL·이슈남] 5.0초  월 9,900원 구독 세 개면 1년에 35만6천40...
+  TTS [3/5] [EL·이슈남] 3.3초  카드 명세서에서 정기결제 항목만 따로 모아보세요....
+  TTS [4/5] [EL·이슈남] 3.0초  30일 동안 한 번도 안 쓴 서비스는 해지 후보입니...
+  TTS [5/5] [EL·이슈남] 4.5초  세 개만 정리해도 연 35만원입니다. 지금 쓰는 구...
 
 2) 영상 합성
-  세그먼트 [1/7] 3.3초
-  세그먼트 [2/7] 7.9초
-  세그먼트 [3/7] 6.1초
-  세그먼트 [4/7] 6.4초
-  세그먼트 [5/7] 7.5초
-  세그먼트 [6/7] 14.9초
-  세그먼트 [7/7] 2.0초
+  세그먼트 [1/6] 2.5초
+  세그먼트 [2/6] 5.5초
+  세그먼트 [3/6] 3.8초
+  세그먼트 [4/6] 3.5초
+  세그먼트 [5/6] 5.0초
+  세그먼트 [6/6] 2.0초
   ♪ BGM 믹싱 완료: ambient_news_02.mp3
 
-  ✓ 릴스 완성: out/reels/20261223_07_숫자훅.mp4
-    길이: 46.9초  /  크기: 11.7MB
+  ✓ 릴스 완성: out/reels/20261223_08_돈습관.mp4
+    길이: 21.0초  /  크기: 5.3MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261223_07_숫자훅.jpg
--rw-r--r-- 1 runner runner 12M Dec 23 13:50 out/reels/20261223_07_숫자훅.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261223_08_돈습관.jpg
+-rw-r--r-- 1 runner runner 5.4M Dec 23 13:56 out/reels/20261223_08_돈습관.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=46.933008
+duration=20.999675
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -84,8 +73,8 @@ duration=46.933008
 설정 완료
 
 업로드 1건 (태그 reels-2026-12-23):
-  20261223_07_숫자훅.mp4  10.6MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_07.mp4
-  20261223_07_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_07.jpg
+  20261223_08_돈습관.mp4  5.2MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_08.mp4
+  20261223_08_돈습관.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_08.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
