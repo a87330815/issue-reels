@@ -1,0 +1,49 @@
+{
+  "title": "월 9,900원 구독 3개, 1년에 35만6천원",
+  "cover": {
+    "image": null,
+    "lines": [
+      "구독 3개",
+      "연 <r>35만원</r>"
+    ],
+    "summary": "",
+    "badge": "돈점검",
+    "photo_query": "smartphone subscription payment bills"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "월 9,900원 구독 세 개면 1년에 35만6천400원이 빠져나갑니다.",
+      "subtitle": "구독 3개 = 연 35만6천원",
+      "photo_query": "smartphone recurring subscription payments"
+    },
+    {
+      "image": null,
+      "narration": "카드 명세서에서 정기결제 항목만 따로 모아보세요.",
+      "subtitle": "정기결제만 따로 확인",
+      "photo_query": "credit card statement calculator desk"
+    },
+    {
+      "image": null,
+      "narration": "30일 동안 한 번도 안 쓴 서비스는 해지 후보입니다.",
+      "subtitle": "30일 미사용은 해지 후보",
+      "photo_query": "person cancelling app subscription phone"
+    },
+    {
+      "image": null,
+      "narration": "세 개만 정리해도 연 35만원입니다. 지금 쓰는 구독은 몇 개입니까?",
+      "subtitle": "지금 구독 몇 개입니까?",
+      "photo_query": "saving money jar monthly budget"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "자체 계산",
+    "category": "돈습관",
+    "attribution": "월 9,900원 × 3개 × 12개월 단순 계산",
+    "source_url": "",
+    "chart": null,
+    "generated_at": "2026-12-23T13:51:54.244Z",
+    "dialect_applied": false
+  }
+}
