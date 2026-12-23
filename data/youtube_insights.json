@@ -1,19 +1,37 @@
 {
-  "generated_at": "2026-12-22T20:53:21.257781+00:00",
+  "generated_at": "2026-12-23T20:46:07.506391+00:00",
   "channel": {
     "channel_id": "UCLtQFtfFE1KE7Ed5pVCbscQ",
     "title": "쫌봐봐",
     "subscribers": 14,
-    "videos": 44,
-    "views": 16120
+    "videos": 46,
+    "views": 16132
   },
   "recent_videos": [
+    {
+      "video_id": "gmNRSDWrAcU",
+      "title": "외국인 사고 있는데 나만 모르면",
+      "published_at": "2026-12-23T09:17:26Z",
+      "privacy": "public",
+      "views": 4,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "LTrt9UiSLSo",
+      "title": "LG전자 12% 올랐는데 당신이 못 탄 이유",
+      "published_at": "2026-12-23T03:02:58Z",
+      "privacy": "public",
+      "views": 19,
+      "likes": 0,
+      "comments": 0
+    },
     {
       "video_id": "Kg8f-oSRvMM",
       "title": "주식 팔았는데 28일까지 못 찾으면 내년 돈",
       "published_at": "2026-12-22T09:41:58Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0
     },
@@ -139,7 +157,7 @@
       "title": "57세, 퇴직금 운용 방법 모르면 노후자금 반 토막",
       "published_at": "2026-12-18T06:40:15Z",
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 0
     },
