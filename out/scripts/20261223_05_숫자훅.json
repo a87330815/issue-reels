@@ -1,0 +1,61 @@
+{
+  "title": "LG전자 12% 올랐는데 당신이 못 탄 이유",
+  "cover": {
+    "image": null,
+    "lines": [
+      "12% 올랐는데",
+      "당신은",
+      "<r>왜</r> 못 탔나"
+    ],
+    "summary": "",
+    "badge": "12.23",
+    "photo_query": "person looking at phone regret missed opportunity"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 이 순간, LG전자가 12% 올랐습니다. 개별 주식이 하루 12% 오르는 일은 흔하지 않습니다. 문제는 당신이 그 움직임을 보고도 못 탔다는 것입니다.",
+      "subtitle": "LG전자 12% 상승",
+      "photo_query": "stock market green chart increasing arrow"
+    },
+    {
+      "image": null,
+      "narration": "올라간 이유는 AI 데이터센터 냉각 솔루션과 로보틱스 신사업 모멘텀 때문입니다. 시장이 미리 반응한 것이죠. 그런데 뉴스로 본 건 이미 늦은 겁니다.",
+      "subtitle": "AI 냉각솔루션·로봇 신사업 부각",
+      "photo_query": "ai data center cooling technology industrial"
+    },
+    {
+      "image": null,
+      "narration": "개별 주식의 큰 움직임은 뉴스 나온 직후가 아닙니다. 뉴스 나오기 며칠 전부터 기관과 외국인이 조용히 사들입니다. 당신이 모르는 사이에요. 이 조건 까먹지 말고 저장해두세요.",
+      "subtitle": "뉴스 나온 후는 이미 늦음",
+      "photo_query": "notebook pen tracking stock research analysis"
+    },
+    {
+      "image": null,
+      "narration": "그럼 이제 뭘 할까요. LG전자가 계속 오를까, 떨어질까 맞추려고 하면 손해입니다. 대신 개별주를 넘어서서 'AI·로봇 같은 신사업'을 할 회사들을 미리 체크하는 습관을 들이세요.",
+      "subtitle": "이제 할 일: 신사업 추적 습관",
+      "photo_query": "investor writing notes research portfolio planning"
+    },
+    {
+      "image": null,
+      "narration": "당신의 포트폴리오에 AI나 로봇 관련 회사가 있나요. 없다면 왜 없는지 생각해보세요. '모르겠어서'라면 이 릴스를 저장해두고, 나중에라도 하나씩 공부해보세요. 이 습관이 다음 12% 기회를 잡게 합니다.",
+      "subtitle": "당신 포트폴리오 점검하기",
+      "photo_query": "hands laptop tablet multiple devices financial dashboard"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12240981",
+    "chart": null,
+    "generated_at": "2026-12-23T02:25:59.625780+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}

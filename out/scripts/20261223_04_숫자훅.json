@@ -1,0 +1,61 @@
+{
+  "title": "외국인 사고 있는데 나만 모르면",
+  "cover": {
+    "image": null,
+    "lines": [
+      "외국인·기관이",
+      "동시에 사고 있는",
+      "지금 이것"
+    ],
+    "summary": "",
+    "badge": "2026.12.23",
+    "photo_query": "person looking at phone screen with upward arrow"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "지금 한국 증시에서 외국인과 기관이 동반 순매수에 나섰습니다. 미국 증시가 내렸는데도 말입니다.",
+      "subtitle": "외국인·기관 동반 매수",
+      "photo_query": "buying signal graph stock market uptrend"
+    },
+    {
+      "image": null,
+      "narration": "이게 무슨 의미일까요. 전문가들이 사고 있다는 건 그들이 앞으로를 본다는 뜻입니다.",
+      "subtitle": "전문가 선행 신호",
+      "photo_query": "institutional investor analysis desk multiple screens"
+    },
+    {
+      "image": null,
+      "narration": "삼성전자, SK하이닉스 같은 반도체 주도주도 2% 이상 올랐습니다. 이 조건 까먹기 전에 저장해두세요.",
+      "subtitle": "반도체·주도주 2% 이상 상승",
+      "photo_query": "semiconductor company earnings growth positive"
+    },
+    {
+      "image": null,
+      "narration": "당신의 포트폴리오는 외국인 사는 주식을 가지고 있습니까. 아니면 개인 선호도만 따라 담아두셨습니까.",
+      "subtitle": "포트폴리오 점검",
+      "photo_query": "portfolio diversification coins stocks papers spread"
+    },
+    {
+      "image": null,
+      "narration": "지금 사는 게 맞는지, 기존 보유주는 유지할지 결정하는 첫 번째 신호는 '큰 손이 움직이는가'입니다. 외국인 순매수 추세를 주 1회는 확인해두세요.",
+      "subtitle": "큰 손 흐름 확인하기",
+      "photo_query": "mobile trading app checking foreign investor flow data"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12241005",
+    "chart": null,
+    "generated_at": "2026-12-23T02:25:49.469822+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
