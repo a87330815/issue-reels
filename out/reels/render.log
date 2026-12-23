@@ -1,4 +1,4 @@
-run 51349084557 2026-12-23T13:55:34Z
+run 51349895611 2026-12-23T14:03:25Z
 
 === 20261223_08_돈습관 ===
   [cover] '월 9,900원 구독 3개, 1년에 35만6천원' → "smartphone subscription payment bills"  (네이버: "월 9,900원 구독 3개, 1년에 35만6천원 월 9,900원 구독 3개, 1년에 35만6천원")
@@ -11,10 +11,10 @@ run 51349084557 2026-12-23T13:55:34Z
     [unsplash] 11건 후보 (부적합 1건 제외)
     Unsplash 적합도 통과 4/41건
     ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '정기결제만 따로 확인' → "credit card statement calculator desk"  (네이버: "월 9,900원 구독 3개, 1년에 35만6천원 정기결제만 따로 확인")
+  [scene2] '무료체험 자동결제 확인' → "credit card statement calculator desk"  (네이버: "월 9,900원 구독 3개, 1년에 35만6천원 무료체험 자동결제 확인")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 7/42건
+    Unsplash 적합도 통과 6/42건
     ✓ scene2 ← Unsplash (Unsplash License)
   [scene3] '30일 미사용은 해지 후보' → "person cancelling app subscription phone"  (네이버: "월 9,900원 구독 3개, 1년에 35만6천원 30일 미사용은 해지 후보")
     [naver] 14건 후보
@@ -39,32 +39,32 @@ run 51349084557 2026-12-23T13:55:34Z
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/5] [EL·이슈남] 1.7초  구독 세 개 연 35만원...
-  TTS [2/5] [EL·이슈남] 5.0초  월 9,900원 구독 세 개면 1년에 35만6천40...
-  TTS [3/5] [EL·이슈남] 3.3초  카드 명세서에서 정기결제 항목만 따로 모아보세요....
+  TTS [1/5] [EL·이슈남] 1.6초  구독 세 개 연 35만원...
+  TTS [2/5] [EL·이슈남] 5.1초  월 9,900원 구독 세 개면 1년에 35만6천40...
+  TTS [3/5] [EL·이슈남] 6.3초  카드 명세서에서 정기결제 항목만 따로 모아보세요. ...
   TTS [4/5] [EL·이슈남] 3.0초  30일 동안 한 번도 안 쓴 서비스는 해지 후보입니...
-  TTS [5/5] [EL·이슈남] 4.5초  세 개만 정리해도 연 35만원입니다. 지금 쓰는 구...
+  TTS [5/5] [EL·이슈남] 4.6초  세 개만 정리해도 연 35만원입니다. 지금 쓰는 구...
 
 2) 영상 합성
   세그먼트 [1/6] 2.5초
-  세그먼트 [2/6] 5.5초
-  세그먼트 [3/6] 3.8초
+  세그먼트 [2/6] 5.6초
+  세그먼트 [3/6] 6.8초
   세그먼트 [4/6] 3.5초
-  세그먼트 [5/6] 5.0초
+  세그먼트 [5/6] 5.1초
   세그먼트 [6/6] 2.0초
-  ♪ BGM 믹싱 완료: ambient_news_02.mp3
+  ♪ BGM 믹싱 완료: lofi_chill_01.mp3
 
   ✓ 릴스 완성: out/reels/20261223_08_돈습관.mp4
-    길이: 21.0초  /  크기: 5.3MB
+    길이: 24.2초  /  크기: 7.0MB
 
 3) 커버 썸네일 생성
   ✓ 첫 장면 사진 커버: out/reels/20261223_08_돈습관.jpg
--rw-r--r-- 1 runner runner 5.4M Dec 23 13:56 out/reels/20261223_08_돈습관.mp4
+-rw-r--r-- 1 runner runner 7.0M Dec 23 14:04 out/reels/20261223_08_돈습관.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=20.999675
+duration=24.166341
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -73,7 +73,7 @@ duration=20.999675
 설정 완료
 
 업로드 1건 (태그 reels-2026-12-23):
-  20261223_08_돈습관.mp4  5.2MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_08.mp4
+  20261223_08_돈습관.mp4  6.8MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_08.mp4
   20261223_08_돈습관.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_08.jpg
 
 공개 접근 확인:

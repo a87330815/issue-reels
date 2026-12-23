@@ -1,45 +1,5 @@
 [
   {
-    "time": "2026-12-10T10:53:53Z",
-    "stem": "20261206_01_오해정정",
-    "slot": "scene1",
-    "query": "downward arrow graph declining portfolio chart",
-    "url": "https://images.unsplash.com/photo-1738737271801-d404a575d870?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8N3x8ZG93bndhcmQlMjBhcnJvdyUyMGdyYXBoJTIwZGVjbGluaW5nJTIwcG9ydGZvbGlvJTIwY2hhcnR8ZW58MXwxfHx8MTc5NjkwMDAzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/hand-pointing-at-stock-market-chart-Pyd-_nId-cY"
-  },
-  {
-    "time": "2026-12-10T10:54:00Z",
-    "stem": "20261206_01_오해정정",
-    "slot": "scene3",
-    "query": "notebook pen calculator financial planning checklist",
-    "url": "https://images.unsplash.com/photo-1762427354566-2b6902a9fd06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8N3x8bm90ZWJvb2slMjBwZW4lMjBjYWxjdWxhdG9yJTIwZmluYW5jaWFsJTIwcGxhbm5pbmclMjBjaGVja2xpc3R8ZW58MXwxfHx8MTc5NjkwMDA0MHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/desk-with-calculator-pens-and-yellow-envelope-UuxwEGwkIgk"
-  },
-  {
-    "time": "2026-12-10T10:54:02Z",
-    "stem": "20261206_01_오해정정",
-    "slot": "scene4",
-    "query": "korean won bills and financial documents organized on",
-    "url": "https://images.unsplash.com/photo-1766503498598-494939f8d3b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8a29yZWFuJTIwd29uJTIwYmlsbHMlMjBhbmQlMjBmaW5hbmNpYWwlMjBkb2N1bWVudHMlMjBvcmdhbml6ZWQlMjBvbnxlbnwxfDF8fHwxNzk2OTAwMDQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/polish-currency-scattered-on-a-desk-with-office-supplies-48lue4r7-3o"
-  },
-  {
-    "time": "2026-12-10T17:21:08Z",
-    "stem": "20261205_04_숫자훅",
-    "slot": "cover",
-    "query": "person checking phone early morning bedroom window sunrise",
-    "url": "https://images.unsplash.com/photo-1584625868084-3e2dfa8d5d6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cGVyc29uJTIwY2hlY2tpbmclMjBwaG9uZSUyMGVhcmx5JTIwbW9ybmluZyUyMGJlZHJvb20lMjB3aW5kb3clMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY5MjMyNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/man-in-black-crew-neck-t-shirt-holding-black-smartphone-OAWBDIvXKKg"
-  },
-  {
-    "time": "2026-12-10T17:21:10Z",
-    "stem": "20261205_04_숫자훅",
-    "slot": "scene1",
-    "query": "calendar desk December date 6th circled",
-    "url": "https://images.unsplash.com/photo-1701406708142-2de174101f01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OXx8Y2FsZW5kYXIlMjBkZXNrJTIwRGVjZW1iZXIlMjBkYXRlJTIwNnRoJTIwY2lyY2xlZHxlbnwxfDF8fHwxNzk2OTIzMjcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-desk-calendar-with-the-word-dec-on-it-_1ok63FFlM4"
-  },
-  {
     "time": "2026-12-10T17:21:30Z",
     "stem": "20261205_04_숫자훅",
     "slot": "scene3",
@@ -1278,5 +1238,45 @@
     "query": "saving money jar monthly budget",
     "url": "https://images.unsplash.com/photo-1685390864505-2629253671a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8c2F2aW5nJTIwbW9uZXklMjBqYXIlMjBtb250aGx5JTIwYnVkZ2V0fGVufDF8MXx8fDE3OTgwMzQxNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/a-glass-filled-with-lots-of-money-sitting-on-top-of-a-table-jYkAs17X0eE"
+  },
+  {
+    "time": "2026-12-23T14:03:28Z",
+    "stem": "20261223_08_돈습관",
+    "slot": "cover",
+    "query": "smartphone subscription payment bills",
+    "url": "https://images.unsplash.com/photo-1584631041824-c858fc7802d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTF8fHNtYXJ0cGhvbmUlMjBzdWJzY3JpcHRpb24lMjBwYXltZW50JTIwYmlsbHN8ZW58MXwxfHx8MTc5ODAzNDYwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/white-samsung-android-smartphone-on-brown-table-eVidmmUbXVU"
+  },
+  {
+    "time": "2026-12-23T14:03:30Z",
+    "stem": "20261223_08_돈습관",
+    "slot": "scene1",
+    "query": "smartphone recurring subscription payments",
+    "url": "https://images.unsplash.com/photo-1556742031-c6961e8560b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8c21hcnRwaG9uZSUyMHJlY3VycmluZyUyMHN1YnNjcmlwdGlvbiUyMHBheW1lbnRzfGVufDF8MXx8fDE3OTgwMzQ2MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/person-paying-with-credit-card-tgquMvhNLc4"
+  },
+  {
+    "time": "2026-12-23T14:03:32Z",
+    "stem": "20261223_08_돈습관",
+    "slot": "scene2",
+    "query": "credit card statement calculator desk",
+    "url": "https://images.unsplash.com/photo-1648260295950-29435aa1678a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OHx8Y3JlZGl0JTIwY2FyZCUyMHN0YXRlbWVudCUyMGNhbGN1bGF0b3IlMjBkZXNrfGVufDF8MXx8fDE3OTgwMzQ2MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-calculator-and-a-cup-of-coffee-on-a-table-SZHAZ1Lcw5s"
+  },
+  {
+    "time": "2026-12-23T14:03:34Z",
+    "stem": "20261223_08_돈습관",
+    "slot": "scene3",
+    "query": "person cancelling app subscription phone",
+    "url": "https://images.unsplash.com/photo-1585692614093-62dab82e9d08?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8cGVyc29uJTIwY2FuY2VsbGluZyUyMGFwcCUyMHN1YnNjcmlwdGlvbiUyMHBob25lfGVufDF8MXx8fDE3OTgwMzQ2MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/person-holding-black-iphone-4-LYn1Dyqqukc"
+  },
+  {
+    "time": "2026-12-23T14:03:36Z",
+    "stem": "20261223_08_돈습관",
+    "slot": "scene4",
+    "query": "saving money jar monthly budget",
+    "url": "https://images.unsplash.com/photo-1537849244241-351b40016963?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8c2F2aW5nJTIwbW9uZXklMjBqYXIlMjBtb250aGx5JTIwYnVkZ2V0fGVufDF8MXx8fDE3OTgwMzQ2MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/man-holding-clear-glass-jar-76HIoI5Ni1E"
   }
 ]
