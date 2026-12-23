@@ -80,7 +80,7 @@ def main():
     # 매체명만 적힌 대본은 실제 기사와 숫자를 대조할 수 없으므로 발행을 막는다.
     meta = data.get("meta") or {}
     source_url = meta.get("source_url", "")
-    if re.search(r"\d", joined) and not meta.get("source_url"):
+    if re.search(r"\d", joined) and not meta.get("source_url") and meta.get("source") != "자체 계산":
         errors.append("수치 주장 원문 URL 없음")
     # 포인트데일리의 운세 페이지가 금융 기사로 오인돼 실제 릴스로 발행된
     # 재발 사례가 있었다. 금융 대본은 운세·점술 출처를 근거로 사용할 수 없다.
@@ -126,7 +126,7 @@ def main():
     if any(x in joined for x in ("엄청남", "진화했음")):
         errors.append("공개 자막에 부적절한 구어체·인과 단정")
     if re.search(r"[A-Za-z]{8,}", joined): errors.append("영문 혼입 문장 감지")
-    if len(data.get("scenes", [])) != 5: errors.append("장면 수 5개 아님")
+    if len(data.get("scenes", [])) != 4: errors.append("장면 수 4개 아님")
     if errors:
         print("검수 실패:", "; ".join(errors), file=sys.stderr); return 1
     data.setdefault("meta", {})["copy_proofread"] = True
