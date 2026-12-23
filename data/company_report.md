@@ -1,18 +1,18 @@
 # AI 콘텐츠 자동화 회사 일일 성과보고
 
-- 기준시각: 2026-12-23 05:56 KST
+- 기준시각: 2026-12-24 05:50 KST
 - 분석 우선순위: 조회수 → 저장 → 공유 → 팔로워 증가 → 우수 주제/형식
 
 | 계정 | 상태 | 평균 조회수 | 참여율 | 팔로워 증감 | 최고 시간(KST) |
 |---|---:|---:|---:|---:|---|
-| 쫌봐봐 | active | 277 | 0.53% | +0 | 15, 21, 16 |
+| 쫌봐봐 | active | 279 | 0.54% | +0 | 15, 21, 16 |
 | 굿리치 리치업지점 | waiting | 0 | 0.00% | +0 | 수집 중 |
 
 ## 계정별 성과가 좋은 콘텐츠 유형
 
 ### 쫌봐봐
-- 우수 주제: {'name': '재테크', 'count': 46, 'avg_views': 317, 'save_rate': 0.2, 'share_rate': 0.03}, {'name': '경제상식', 'count': 6, 'avg_views': 210, 'save_rate': 0.0, 'share_rate': 0.0}, {'name': '보험·연금', 'count': 6, 'avg_views': 164, 'save_rate': 0.22, 'share_rate': 0.0}
-- 우수 형식: {'name': '숫자훅', 'count': 42, 'avg_views': 327, 'save_rate': 0.17, 'share_rate': 0.03}, {'name': '오해정정', 'count': 5, 'avg_views': 244, 'save_rate': 0.36, 'share_rate': 0.0}, {'name': '체크리스트', 'count': 4, 'avg_views': 194, 'save_rate': 0.42, 'share_rate': 0.0}
+- 우수 주제: {'name': '재테크', 'count': 48, 'avg_views': 311, 'save_rate': 0.19, 'share_rate': 0.03}, {'name': '경제상식', 'count': 6, 'avg_views': 211, 'save_rate': 0.0, 'share_rate': 0.0}, {'name': '보험·연금', 'count': 5, 'avg_views': 171, 'save_rate': 0.26, 'share_rate': 0.0}
+- 우수 형식: {'name': '숫자훅', 'count': 44, 'avg_views': 320, 'save_rate': 0.16, 'share_rate': 0.03}, {'name': '오해정정', 'count': 5, 'avg_views': 245, 'save_rate': 0.36, 'share_rate': 0.0}, {'name': '체크리스트', 'count': 4, 'avg_views': 194, 'save_rate': 0.42, 'share_rate': 0.0}
 - 상위 콘텐츠: 비트코인 반토막 났을 때 사람들이 한 실수  · 급등할 때 사고 급락할  / AI 버블 꺼지니 구리값 16% 추락…당신의 포트폴리오는?  · AI 투 / 내년 금리 3.5%면 적금이 뜬다…근데 환율은?  · 금리 3.5% vs
 
 ### 굿리치 리치업지점
