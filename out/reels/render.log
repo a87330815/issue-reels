@@ -1,75 +1,75 @@
-run 51024055597 2026-12-22T09:38:02Z
+run 51232994032 2026-12-23T02:58:50Z
 
-=== 20261222_05_숫자훅 ===
-  [cover] '주식 팔았는데 28일까지 못 찾으면 내년 돈' → "person looking worried at phone with calendar december"  (네이버: "주식 팔았는데 28일까지 못 찾으면 내년 돈 주식 팔았는데 28일까지 못 찾으면 내년 돈")
-    [naver] 30건 후보
-    [unsplash] 7건 후보 (부적합 5건 제외)
-    Unsplash 적합도 통과 4/37건
-    ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '28일까지만 올해 돈' → "calendar circled date december 28 urgent marking"  (네이버: "주식 팔았는데 28일까지 못 찾으면 내년 돈 28일까지만 올해 돈")
+=== 20261223_05_숫자훅 ===
+  [cover] 'LG전자 12% 올랐는데 당신이 못 탄 이유' → "person looking at phone regret missed opportunity"  (네이버: "LG전자 12% 올랐는데 당신이 못 탄 이유 LG전자 12% 올랐는데 당신이 못 탄 이유")
     [naver] 30건 후보
     [unsplash] 12건 후보
     Unsplash 적합도 통과 12/42건
+    ✓ cover ← Unsplash (Unsplash License)
+  [scene1] 'LG전자 12% 상승' → "stock market green chart increasing arrow"  (네이버: "LG전자 12% 올랐는데 당신이 못 탄 이유 LG전자 12% 상승")
+    [naver] 30건 후보
+    [unsplash] 10건 후보 (부적합 2건 제외)
+    Unsplash 적합도 통과 5/40건
     ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '증권사마다 최대 2시간 차이' → "clock showing time difference afternoon 3pm to 5pm"  (네이버: "주식 팔았는데 28일까지 못 찾으면 내년 돈 증권사마다 최대 2시간 차이")
+  [scene2] 'AI 냉각솔루션·로봇 신사업 부각' → "ai data center cooling technology industrial"  (네이버: "LG전자 12% 올랐는데 당신이 못 탄 이유 AI 냉각솔루션·로봇 신사업 부각")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 3/42건
+    ✓ scene2 ← Unsplash (Unsplash License)
+  [scene3] '뉴스 나온 후는 이미 늦음' → "notebook pen tracking stock research analysis"  (네이버: "LG전자 12% 올랐는데 당신이 못 탄 이유 뉴스 나온 후는 이미 늦음")
+    [naver] 30건 후보
+    [unsplash] 11건 후보 (부적합 1건 제외)
+    Unsplash 적합도 통과 7/41건
+    ✓ scene3 ← Unsplash (Unsplash License)
+  [scene4] '이제 할 일: 신사업 추적 습관' → "investor writing notes research portfolio planning"  (네이버: "LG전자 12% 올랐는데 당신이 못 탄 이유 이제 할 일: 신사업 추적 습관")
+    [naver] 30건 후보
+    [unsplash] 11건 후보 (부적합 1건 제외)
+    Unsplash 적합도 통과 8/41건
+    ✓ scene4 ← Unsplash (Unsplash License)
+  [scene5] '당신 포트폴리오 점검하기' → "hands laptop tablet multiple devices financial dashboard"  (네이버: "LG전자 12% 올랐는데 당신이 못 탄 이유 당신 포트폴리오 점검하기")
     [naver] 30건 후보
     [unsplash] 12건 후보
     Unsplash 적합도 통과 11/42건
-    ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '증권사 IRP 마감시각 먼저 확인' → "hand holding phone checking securities app account details"  (네이버: "주식 팔았는데 28일까지 못 찾으면 내년 돈 증권사 IRP 마감시각 먼저 확인")
-    [naver] 30건 후보
-    [unsplash] 11건 후보 (부적합 1건 제외)
-    Unsplash 적합도 통과 10/41건
-    ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] '1월 1일 이후 받으면 세금 처리도' → "computer screen showing securities transaction history settled date"  (네이버: "주식 팔았는데 28일까지 못 찾으면 내년 돈 1월 1일 이후 받으면 세금 처리도")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 7/42건
-    ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '지금 바로 증권사 고객센터에 확인' → "person calling customer service phone with notepad writing"  (네이버: "주식 팔았는데 28일까지 못 찾으면 내년 돈 지금 바로 증권사 고객센터에 확인")
-    [naver] 30건 후보
-    [unsplash] 10건 후보 (부적합 2건 제외)
-    Unsplash 적합도 통과 9/40건
     ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/20261222_05_숫자훅/photos.json
+  → 6/6장 저장, 매니페스트: out/photos/20261223_05_숫자훅/photos.json
 
 총 6/6장 수집
   사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_20261222_05_숫자훅
-대본: out/scripts/20261222_05_숫자훅.json
-카드: out/cards_20261222_05_숫자훅 (7장)
+카드뉴스 7장 생성 → out/cards_20261223_05_숫자훅
+대본: out/scripts/20261223_05_숫자훅.json
+카드: out/cards_20261223_05_숫자훅 (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 3.5초  주식 팔고도 돈을 못 뺀다? 28일까지 놓치면...
-  TTS [2/6] [EL·이슈남] 10.4초  지금부터 주의하세요. 올해 안에 현금이 필요해서 주...
-  TTS [3/6] [EL·이슈남] 10.4초  문제는 증권사마다 마감 시각이 오후 3시부터 오후 ...
-  TTS [4/6] [EL·이슈남] 12.3초  올해 안에 받으려면 먼저 본인이 쓰는 증권사의 정확...
-  TTS [5/6] [EL·이슈남] 12.9초  예를 들어 A 증권사는 오후 3시, B 증권사는 오...
-  TTS [6/6] [EL·이슈남] 11.5초  본인 증권사 고객센터에 "28일 IRP 입금 마감 ...
+  TTS [1/6] [EL·이슈남] 2.4초  12% 올랐는데 당신은 왜 못 탔나...
+  TTS [2/6] [EL·이슈남] 10.9초  지금 이 순간, LG전자가 12% 올랐습니다. 개별...
+  TTS [3/6] [EL·이슈남] 9.9초  올라간 이유는 AI 데이터센터 냉각 솔루션과 로보틱...
+  TTS [4/6] [EL·이슈남] 12.0초  개별 주식의 큰 움직임은 뉴스 나온 직후가 아닙니다...
+  TTS [5/6] [EL·이슈남] 12.2초  그럼 이제 뭘 할까요. LG전자가 계속 오를까, 떨...
+  TTS [6/6] [EL·이슈남] 13.7초  당신의 포트폴리오에 AI나 로봇 관련 회사가 있나요...
 
 2) 영상 합성
-  세그먼트 [1/7] 4.0초
-  세그먼트 [2/7] 10.9초
-  세그먼트 [3/7] 10.9초
-  세그먼트 [4/7] 12.8초
-  세그먼트 [5/7] 13.4초
-  세그먼트 [6/7] 12.0초
+  세그먼트 [1/7] 2.9초
+  세그먼트 [2/7] 11.4초
+  세그먼트 [3/7] 10.4초
+  세그먼트 [4/7] 12.5초
+  세그먼트 [5/7] 12.7초
+  세그먼트 [6/7] 14.2초
   세그먼트 [7/7] 2.0초
   ♪ BGM 믹싱 완료: lofi_chill_01.mp3
 
-  ✓ 릴스 완성: out/reels/20261222_05_숫자훅.mp4
-    길이: 64.7초  /  크기: 10.5MB
+  ✓ 릴스 완성: out/reels/20261223_05_숫자훅.mp4
+    길이: 64.9초  /  크기: 12.3MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261222_05_숫자훅.jpg
--rw-r--r-- 1 runner runner 11M Dec 22 09:40 out/reels/20261222_05_숫자훅.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261223_05_숫자훅.jpg
+-rw-r--r-- 1 runner runner 13M Dec 23 03:00 out/reels/20261223_05_숫자훅.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=64.733008
+duration=64.899675
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -77,9 +77,9 @@ duration=64.733008
 
 설정 완료
 
-업로드 1건 (태그 reels-2026-12-22):
-  20261222_05_숫자훅.mp4  9.5MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-22/20261222_05.mp4
-  20261222_05_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-22/20261222_05.jpg
+업로드 1건 (태그 reels-2026-12-23):
+  20261223_05_숫자훅.mp4  11.3MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_05.mp4
+  20261223_05_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_05.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -91,14 +91,14 @@ duration=64.733008
 남은 발행 가능: 98건
 발행 대상: 1건
 
-── 1/1  20261222_05_숫자훅
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-22/20261222_05.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-22/20261222_05.jpg
-  캡션: 주식 팔았는데 28일까지 못 찾으면 내년 돈
-  컨테이너: 17986491800973700
+── 1/1  20261223_05_숫자훅
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_05.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_05.jpg
+  캡션: LG전자 12% 올랐는데 당신이 못 탄 이유
+  컨테이너: 17986637114973700
       0초  IN_PROGRESS
-     42초  FINISHED
-  발행 완료: 18151028716580185
+     52초  FINISHED
+  발행 완료: 18170320453531993
   ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
      → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
 
@@ -109,13 +109,13 @@ duration=64.733008
 페이스북 릴스 발행 접수 완료
 {
   "success": true,
-  "video_id": "1130149066685638",
-  "post_id": "122131885629484991",
+  "video_id": "2035634593771019",
+  "post_id": "122132029323484991",
   "page_id": "1277209758815845"
 }
 {
-  "video_id": "Kg8f-oSRvMM",
-  "url": "https://youtu.be/Kg8f-oSRvMM",
+  "video_id": "LTrt9UiSLSo",
+  "url": "https://youtu.be/LTrt9UiSLSo",
   "privacy": "public",
-  "title": "주식 팔았는데 28일까지 못 찾으면 내년 돈"
+  "title": "LG전자 12% 올랐는데 당신이 못 탄 이유"
 }
