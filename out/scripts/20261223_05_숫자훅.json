@@ -1,46 +1,46 @@
 {
-  "title": "LG전자 12% 올랐는데 당신이 못 탄 이유",
+  "title": "희토류株 급등, 내 포트폴리오에서 빠진 게 있나",
   "cover": {
     "image": null,
     "lines": [
-      "12% 올랐는데",
-      "당신은",
-      "<r>왜</r> 못 탔나"
+      "美·中 무역전쟁",
+      "희토류주",
+      "<r>일제히 급등</r>"
     ],
     "summary": "",
-    "badge": "12.23",
-    "photo_query": "person looking at phone regret missed opportunity"
+    "badge": "2026.12.23",
+    "photo_query": "worried investor checking phone portfolio loss"
   },
   "scenes": [
     {
       "image": null,
-      "narration": "지금 이 순간, LG전자가 12% 올랐습니다. 개별 주식이 하루 12% 오르는 일은 흔하지 않습니다. 문제는 당신이 그 움직임을 보고도 못 탔다는 것입니다.",
-      "subtitle": "LG전자 12% 상승",
-      "photo_query": "stock market green chart increasing arrow"
+      "narration": "미국이 중국 반도체 수출규제를 강화하면서 한미 증시의 희토류 관련주가 연쇄 급등했습니다. 중국의 보복 수출 제한이 불가피해 보이는데, 지금 이걸 모르면 투자 기회를 놓칠 수 있습니다.",
+      "subtitle": "미·중 갈등 고조로 희토류주 급등",
+      "photo_query": "rare earth elements mining industrial materials"
     },
     {
       "image": null,
-      "narration": "올라간 이유는 AI 데이터센터 냉각 솔루션과 로보틱스 신사업 모멘텀 때문입니다. 시장이 미리 반응한 것이죠. 그런데 뉴스로 본 건 이미 늦은 겁니다.",
-      "subtitle": "AI 냉각솔루션·로봇 신사업 부각",
-      "photo_query": "ai data center cooling technology industrial"
+      "narration": "희토류는 반도체·배터리·방위산업의 핵심 소재입니다. 첫째, 중국이 세계 희토류 공급량의 70%를 차지하고 있습니다.",
+      "subtitle": "첫째, 중국 희토류 공급 70% 차지",
+      "photo_query": "battery semiconductor manufacturing factory"
     },
     {
       "image": null,
-      "narration": "개별 주식의 큰 움직임은 뉴스 나온 직후가 아닙니다. 뉴스 나오기 며칠 전부터 기관과 외국인이 조용히 사들입니다. 당신이 모르는 사이에요. 이 조건 까먹지 말고 저장해두세요.",
-      "subtitle": "뉴스 나온 후는 이미 늦음",
-      "photo_query": "notebook pen tracking stock research analysis"
+      "narration": "둘째, 중국이 수출을 제한하면 대체 공급처가 필요해집니다. 한국의 희토류 가공 및 저장 기술이 주목받으면서 관련주들이 오르는 것입니다.",
+      "subtitle": "둘째, 한국 가공 기술 수혜 기대",
+      "photo_query": "korean semiconductor factory production line"
     },
     {
       "image": null,
-      "narration": "그럼 이제 뭘 할까요. LG전자가 계속 오를까, 떨어질까 맞추려고 하면 손해입니다. 대신 개별주를 넘어서서 'AI·로봇 같은 신사업'을 할 회사들을 미리 체크하는 습관을 들이세요.",
-      "subtitle": "이제 할 일: 신사업 추적 습관",
-      "photo_query": "investor writing notes research portfolio planning"
+      "narration": "다만 미·중 무역 갈등은 예측이 어렵습니다. 협상이 타결되면 급등한 주가가 급락할 수도 있습니다. 뉴스만 보고 무작정 사는 것은 위험합니다.",
+      "subtitle": "무역 협상 결과에 주가 급변 위험",
+      "photo_query": "stock market chart declining red candlestick"
     },
     {
       "image": null,
-      "narration": "당신의 포트폴리오에 AI나 로봇 관련 회사가 있나요. 없다면 왜 없는지 생각해보세요. '모르겠어서'라면 이 릴스를 저장해두고, 나중에라도 하나씩 공부해보세요. 이 습관이 다음 12% 기회를 잡게 합니다.",
-      "subtitle": "당신 포트폴리오 점검하기",
-      "photo_query": "hands laptop tablet multiple devices financial dashboard"
+      "narration": "지금 확인해야 할 것은 본인의 포트폴리오입니다. 희토류·반도체 관련주가 너무 집중되어 있으면 한쪽에 베팅한 위험한 상태입니다. 분산 투자를 다시 점검해보세요.",
+      "subtitle": "포트폴리오 집중도 점검하기",
+      "photo_query": "notebook pen portfolio planning financial document"
     }
   ],
   "meta": {
@@ -48,9 +48,9 @@
     "source": "매경 재테크",
     "category": "재테크",
     "attribution": "",
-    "source_url": "https://www.mk.co.kr/news/stock/12240981",
+    "source_url": "https://www.mk.co.kr/news/stock/12241537",
     "chart": null,
-    "generated_at": "2026-12-23T02:25:59.625780+00:00",
+    "generated_at": "2026-12-23T11:33:39.383096+00:00",
     "dialect_applied": true,
     "dialect_policy": "standard_korean_only",
     "dialect_count": 0,
