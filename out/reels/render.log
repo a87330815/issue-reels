@@ -1,27 +1,25 @@
-run 51294976087 2026-12-23T09:13:53Z
+run 51347997001 2026-12-23T13:49:39Z
 
-=== 20261223_04_숫자훅 ===
-  [cover] '외국인 사고 있는데 나만 모르면' → "person looking at phone screen with upward arrow"  (네이버: "외국인 사고 있는데 나만 모르면 외국인 사고 있는데 나만 모르면")
+=== 20261223_07_숫자훅 ===
+  [cover] '기관 1조원 순매수했는데 당신은 뺐습니다' → "person looking at phone with worried expression worry"  (네이버: "기관 1조원 순매수했는데 당신은 뺐습니다 기관 1조원 순매수했는데 당신은 뺐습니다")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 10/42건
+    ✓ cover ← Unsplash (Unsplash License)
+  [scene1] '코스피 0.97% 상승, 5200선 회복' → "korean stock market index number display board"  (네이버: "기관 1조원 순매수했는데 당신은 뺐습니다 코스피 0.97% 상승, 5200선 회복")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 5/42건
+    ✓ scene1 ← Unsplash (Unsplash License)
+  [scene2] '기관: +1조원 순매수 / 개인:' → "buying selling arrow up down trading volume"  (네이버: "기관 1조원 순매수했는데 당신은 뺐습니다 기관: +1조원 순매수 / 개인:")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 1/42건
+    ✓ scene2 ← Unsplash (Unsplash License)
+  [scene3] '기관 매수 = 가격 오를 신호 / 개인' → "institutional investors professional traders office"  (네이버: "기관 1조원 순매수했는데 당신은 뺐습니다 기관 매수 = 가격 오를 신호 / 개인")
     [naver] 30건 후보
     [unsplash] 11건 후보 (부적합 1건 제외)
-    Unsplash 적합도 통과 11/41건
-    ✓ cover ← Unsplash (Unsplash License)
-  [scene1] '외국인·기관 동반 매수' → "buying signal graph stock market uptrend"  (네이버: "외국인 사고 있는데 나만 모르면 외국인·기관 동반 매수")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 9/42건
-    ✓ scene1 ← Unsplash (Unsplash License)
-  [scene2] '전문가 선행 신호' → "institutional investor analysis desk multiple screens"  (네이버: "외국인 사고 있는데 나만 모르면 전문가 선행 신호")
-    [naver] 10건 후보
-    [unsplash] 12건 후보
-    [openverse] 0건 후보
-    [wikimedia] 0건 후보
-    Unsplash 적합도 통과 6/22건
-    ✓ scene2 ← Unsplash (Unsplash License)
-  [scene3] '반도체·주도주 2% 이상 상승' → "semiconductor company earnings growth positive"  (네이버: "외국인 사고 있는데 나만 모르면 반도체·주도주 2% 이상 상승")
-    [naver] 30건 후보
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 2/42건
+    Unsplash 적합도 통과 1/41건
     ⚠ 최근 사용 사진만 검색됨 — 재사용하지 않고 대체 검색
     ↻ 카테고리 대체 검색: "money savings investment planning desk"
     [unsplash] 12건 후보
@@ -29,55 +27,55 @@ run 51294976087 2026-12-23T09:13:53Z
     [wikimedia] 0건 후보
     Unsplash 적합도 통과 8/12건
     ✓ scene3 ← Unsplash (Unsplash License)
-  [scene4] '포트폴리오 점검' → "portfolio diversification coins stocks papers spread"  (네이버: "외국인 사고 있는데 나만 모르면 포트폴리오 점검")
-    [naver] 29건 후보 (부적합 1건 제외)
-    [unsplash] 12건 후보
-    Unsplash 적합도 통과 7/41건
-    ✓ scene4 ← Unsplash (Unsplash License)
-  [scene5] '큰 손 흐름 확인하기' → "mobile trading app checking foreign investor flow data"  (네이버: "외국인 사고 있는데 나만 모르면 큰 손 흐름 확인하기")
+  [scene4] '3개월 반복: 기관 매수 → 개인 매도' → "calendar timeline chart pattern repeat cycle"  (네이버: "기관 1조원 순매수했는데 당신은 뺐습니다 3개월 반복: 기관 매수 → 개인 매도")
     [naver] 30건 후보
     [unsplash] 12건 후보
-    Unsplash 적합도 통과 5/42건
+    Unsplash 적합도 통과 6/42건
+    ✓ scene4 ← Unsplash (Unsplash License)
+  [scene5] '당신의 매매 타이밍은 기관과 반대입니까' → "person holding investment portfolio document reviewing"  (네이버: "기관 1조원 순매수했는데 당신은 뺐습니다 당신의 매매 타이밍은 기관과 반대입니까")
+    [naver] 30건 후보
+    [unsplash] 12건 후보
+    Unsplash 적합도 통과 10/42건
     ✓ scene5 ← Unsplash (Unsplash License)
-  → 6/6장 저장, 매니페스트: out/photos/20261223_04_숫자훅/photos.json
+  → 6/6장 저장, 매니페스트: out/photos/20261223_07_숫자훅/photos.json
 
 총 6/6장 수집
   사진 6장 적용: cover, scene1, scene2, scene3, scene4, scene5
-카드뉴스 7장 생성 → out/cards_20261223_04_숫자훅
-대본: out/scripts/20261223_04_숫자훅.json
-카드: out/cards_20261223_04_숫자훅 (7장)
+카드뉴스 7장 생성 → out/cards_20261223_07_숫자훅
+대본: out/scripts/20261223_07_숫자훅.json
+카드: out/cards_20261223_07_숫자훅 (7장)
 음성: ko-KR-HyunsuMultilingualNeural (속도 +20%, 프리셋 이슈남)
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/6] [EL·이슈남] 2.5초  외국인·기관이 동시에 사고 있는 지금 이것...
-  TTS [2/6] [EL·이슈남] 6.7초  지금 한국 증시에서 외국인과 기관이 동반 순매수에 ...
-  TTS [3/6] [EL·이슈남] 4.7초  이게 무슨 의미일까요. 전문가들이 사고 있다는 건 ...
-  TTS [4/6] [EL·이슈남] 7.3초  삼성전자, SK하이닉스 같은 반도체 주도주도 2% ...
-  TTS [5/6] [EL·이슈남] 6.2초  당신의 포트폴리오는 외국인 사는 주식을 가지고 있습...
-  TTS [6/6] [EL·이슈남] 10.0초  지금 사는 게 맞는지, 기존 보유주는 유지할지 결정...
+  TTS [1/6] [EL·이슈남] 2.8초  기관 1조원 순매수하는 동안 당신은 뺐습니까...
+  TTS [2/6] [EL·이슈남] 7.4초  지난 23일 코스피가 0.97% 올라 5200선을 ...
+  TTS [3/6] [EL·이슈남] 5.6초  기관이 1조원을 넘게 순매수했습니다. 같은 기간 개...
+  TTS [4/6] [EL·이슈남] 5.9초  이게 무슨 의미일까요. 기관은 싸질 때 담고 있는데...
+  TTS [5/6] [EL·이슈남] 7.0초  지난 3개월간 이 패턴이 반복됐습니다. 기관이 모을...
+  TTS [6/6] [EL·이슈남] 14.4초  당신이 보유 중인 주식이나 펀드가 있다면, 지난 3...
 
 2) 영상 합성
-  세그먼트 [1/7] 3.0초
-  세그먼트 [2/7] 7.2초
-  세그먼트 [3/7] 5.2초
-  세그먼트 [4/7] 7.8초
-  세그먼트 [5/7] 6.7초
-  세그먼트 [6/7] 10.5초
+  세그먼트 [1/7] 3.3초
+  세그먼트 [2/7] 7.9초
+  세그먼트 [3/7] 6.1초
+  세그먼트 [4/7] 6.4초
+  세그먼트 [5/7] 7.5초
+  세그먼트 [6/7] 14.9초
   세그먼트 [7/7] 2.0초
-  ♪ BGM 믹싱 완료: soft_electronic_03.mp3
+  ♪ BGM 믹싱 완료: ambient_news_02.mp3
 
-  ✓ 릴스 완성: out/reels/20261223_04_숫자훅.mp4
-    길이: 41.2초  /  크기: 8.9MB
+  ✓ 릴스 완성: out/reels/20261223_07_숫자훅.mp4
+    길이: 46.9초  /  크기: 11.7MB
 
 3) 커버 썸네일 생성
-  ✓ 첫 장면 사진 커버: out/reels/20261223_04_숫자훅.jpg
--rw-r--r-- 1 runner runner 8.9M Dec 23 09:15 out/reels/20261223_04_숫자훅.mp4
+  ✓ 첫 장면 사진 커버: out/reels/20261223_07_숫자훅.jpg
+-rw-r--r-- 1 runner runner 12M Dec 23 13:50 out/reels/20261223_07_숫자훅.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=41.199675
+duration=46.933008
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -86,8 +84,8 @@ duration=41.199675
 설정 완료
 
 업로드 1건 (태그 reels-2026-12-23):
-  20261223_04_숫자훅.mp4  8.9MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_04.mp4
-  20261223_04_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_04.jpg
+  20261223_07_숫자훅.mp4  10.6MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_07.mp4
+  20261223_07_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_07.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -96,34 +94,3 @@ duration=41.199675
 매니페스트: /home/runner/work/issue-reels/issue-reels/out/uploaded.json
 
 완료: 성공 1건 / 실패 0건
-남은 발행 가능: 98건
-발행 대상: 1건
-
-── 1/1  20261223_04_숫자훅
-  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_04.mp4
-  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_04.jpg
-  캡션: 외국인 사고 있는데 나만 모르면
-  컨테이너: 17986681601973700
-      0초  IN_PROGRESS
-     61초  FINISHED
-  발행 완료: 17888029359533884
-  ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
-     → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
-
-
-발행 기록: /home/runner/work/issue-reels/issue-reels/out/published.json
-완료: 발행 1건 / 실패 0건
-페이지 토큰 확인: 쫌봐봐
-페이스북 릴스 발행 접수 완료
-{
-  "success": true,
-  "video_id": "1046445731151406",
-  "post_id": "122132074029484991",
-  "page_id": "1277209758815845"
-}
-{
-  "video_id": "gmNRSDWrAcU",
-  "url": "https://youtu.be/gmNRSDWrAcU",
-  "privacy": "public",
-  "title": "외국인 사고 있는데 나만 모르면"
-}
