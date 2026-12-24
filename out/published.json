@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:16:51.493834+00:00",
+  "updated_at": "2026-12-24T09:00:30.430940+00:00",
   "items": [
     {
       "name": "20261028_01_숫자훅",
@@ -1636,6 +1636,27 @@
         "status": "api_verified",
         "checked_at": "2026-12-23T09:16:51.303593+00:00",
         "permalink": "https://www.instagram.com/reel/DhSSMvGhD0p/",
+        "public_visibility": "unverified"
+      }
+    },
+    {
+      "name": "20261223_08_돈습관",
+      "media_id": "18138234700685831",
+      "published_at": "2026-12-24T09:00:29.809133+00:00",
+      "video_url": "https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-24/20261223_08.mp4",
+      "ig_id": "17841459210979722",
+      "category": "돈습관",
+      "insights": {
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "total_interactions": 0
+      },
+      "verification": {
+        "status": "api_verified",
+        "checked_at": "2026-12-24T09:00:30.208508+00:00",
+        "permalink": "https://www.instagram.com/reel/DhU1G_ONVnf/",
         "public_visibility": "unverified"
       }
     }

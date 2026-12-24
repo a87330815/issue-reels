@@ -1,11 +1,11 @@
-run 51349895611 2026-12-23T14:03:25Z
+run 51550358552 2026-12-24T08:58:17Z
 
 === 20261223_08_돈습관 ===
   [cover] '월 9,900원 구독 3개, 1년에 35만6천원' → "smartphone subscription payment bills"  (네이버: "월 9,900원 구독 3개, 1년에 35만6천원 월 9,900원 구독 3개, 1년에 35만6천원")
     [naver] 30건 후보
     [unsplash] 11건 후보 (부적합 1건 제외)
     Unsplash 적합도 통과 5/41건
-    ✓ cover ← Unsplash (Unsplash License)
+    ✗ cover: 다운로드 전부 실패
   [scene1] '구독 3개 = 연 35만6천원' → "smartphone recurring subscription payments"  (네이버: "월 9,900원 구독 3개, 1년에 35만6천원 구독 3개 = 연 35만6천원")
     [naver] 30건 후보
     [unsplash] 11건 후보 (부적합 1건 제외)
@@ -19,7 +19,7 @@ run 51349895611 2026-12-23T14:03:25Z
   [scene3] '30일 미사용은 해지 후보' → "person cancelling app subscription phone"  (네이버: "월 9,900원 구독 3개, 1년에 35만6천원 30일 미사용은 해지 후보")
     [naver] 14건 후보
     [unsplash] 12건 후보
-    [openverse] 0건 후보
+    [openverse] 실패: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=person+cancelling+app+subscription+phone&license=cc0%2Cpdm%2Cby&page_size=12&mature=false
     [wikimedia] 0건 후보
     Unsplash 적합도 통과 11/26건
     ✓ scene3 ← Unsplash (Unsplash License)
@@ -28,10 +28,10 @@ run 51349895611 2026-12-23T14:03:25Z
     [unsplash] 12건 후보
     Unsplash 적합도 통과 12/42건
     ✓ scene4 ← Unsplash (Unsplash License)
-  → 5/5장 저장, 매니페스트: out/photos/20261223_08_돈습관/photos.json
+  → 4/5장 저장, 매니페스트: out/photos/20261223_08_돈습관/photos.json
 
-총 5/5장 수집
-  사진 5장 적용: cover, scene1, scene2, scene3, scene4
+총 4/5장 수집
+  사진 4장 적용: scene1, scene2, scene3, scene4
 카드뉴스 6장 생성 → out/cards_20261223_08_돈습관
 대본: out/scripts/20261223_08_돈습관.json
 카드: out/cards_20261223_08_돈습관 (6장)
@@ -41,30 +41,30 @@ run 51349895611 2026-12-23T14:03:25Z
 [TTS] ElevenLabs 엔진 사용
   TTS [1/5] [EL·이슈남] 1.6초  구독 세 개 연 35만원...
   TTS [2/5] [EL·이슈남] 5.1초  월 9,900원 구독 세 개면 1년에 35만6천40...
-  TTS [3/5] [EL·이슈남] 6.3초  카드 명세서에서 정기결제 항목만 따로 모아보세요. ...
+  TTS [3/5] [EL·이슈남] 6.6초  카드 명세서에서 정기결제 항목만 따로 모아보세요. ...
   TTS [4/5] [EL·이슈남] 3.0초  30일 동안 한 번도 안 쓴 서비스는 해지 후보입니...
-  TTS [5/5] [EL·이슈남] 4.6초  세 개만 정리해도 연 35만원입니다. 지금 쓰는 구...
+  TTS [5/5] [EL·이슈남] 4.5초  세 개만 정리해도 연 35만원입니다. 지금 쓰는 구...
 
 2) 영상 합성
   세그먼트 [1/6] 2.5초
   세그먼트 [2/6] 5.6초
-  세그먼트 [3/6] 6.8초
+  세그먼트 [3/6] 7.1초
   세그먼트 [4/6] 3.5초
-  세그먼트 [5/6] 5.1초
+  세그먼트 [5/6] 5.0초
   세그먼트 [6/6] 2.0초
-  ♪ BGM 믹싱 완료: lofi_chill_01.mp3
+  ♪ BGM 믹싱 완료: soft_electronic_03.mp3
 
   ✓ 릴스 완성: out/reels/20261223_08_돈습관.mp4
-    길이: 24.2초  /  크기: 7.0MB
+    길이: 24.3초  /  크기: 5.1MB
 
 3) 커버 썸네일 생성
   ✓ 첫 장면 사진 커버: out/reels/20261223_08_돈습관.jpg
--rw-r--r-- 1 runner runner 7.0M Dec 23 14:04 out/reels/20261223_08_돈습관.mp4
+-rw-r--r-- 1 runner runner 5.1M Dec 24 08:59 out/reels/20261223_08_돈습관.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=24.166341
+duration=24.266341
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -72,9 +72,9 @@ duration=24.166341
 
 설정 완료
 
-업로드 1건 (태그 reels-2026-12-23):
-  20261223_08_돈습관.mp4  6.8MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_08.mp4
-  20261223_08_돈습관.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-23/20261223_08.jpg
+업로드 1건 (태그 reels-2026-12-24):
+  20261223_08_돈습관.mp4  5.0MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-24/20261223_08.mp4
+  20261223_08_돈습관.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-24/20261223_08.jpg
 
 공개 접근 확인:
   OK  video_url: 200 application/octet-stream
@@ -83,3 +83,34 @@ duration=24.166341
 매니페스트: /home/runner/work/issue-reels/issue-reels/out/uploaded.json
 
 완료: 성공 1건 / 실패 0건
+남은 발행 가능: 99건
+발행 대상: 1건
+
+── 1/1  20261223_08_돈습관
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-24/20261223_08.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-24/20261223_08.jpg
+  캡션: 월 9,900원 구독 3개, 1년에 35만6천원
+  컨테이너: 17986865255973700
+      0초  IN_PROGRESS
+     31초  FINISHED
+  발행 완료: 18138234700685831
+  ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
+     → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
+
+
+발행 기록: /home/runner/work/issue-reels/issue-reels/out/published.json
+완료: 발행 1건 / 실패 0건
+페이지 토큰 확인: 쫌봐봐
+페이스북 릴스 발행 접수 완료
+{
+  "success": true,
+  "video_id": "40897311519913495",
+  "post_id": "122132247879484991",
+  "page_id": "1277209758815845"
+}
+{
+  "video_id": "qErjigYfyKU",
+  "url": "https://youtu.be/qErjigYfyKU",
+  "privacy": "public",
+  "title": "월 9,900원 구독 3개, 1년에 35만6천원"
+}
