@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T20:29:08+00:00",
-  "avg_views": 279,
+  "generated_at": "2026-12-24T20:29:56+00:00",
+  "avg_views": 281,
   "avg_engagement_rate": 0.54,
   "best_hours_kst": [
     15,
     21,
-    16
+    19
   ],
   "top_captions": [
     "비트코인 반토막 났을 때 사람들이 한 실수  · 급등할 때 사고 급락할 ",
@@ -15,40 +15,40 @@
   "follower_growth": {
     "available": true,
     "username": "jjombwabwa",
-    "start_followers": 1211,
-    "end_followers": 1204,
-    "net_followers": -7,
-    "growth_rate": -0.58,
+    "start_followers": 1208,
+    "end_followers": 1203,
+    "net_followers": -5,
+    "growth_rate": -0.41,
     "snapshot_count": 7
   },
   "best_categories": [
     {
       "name": "재테크",
-      "count": 48,
-      "avg_views": 311,
+      "count": 46,
+      "avg_views": 315,
       "save_rate": 0.19,
       "share_rate": 0.03
     },
     {
       "name": "경제상식",
-      "count": 6,
-      "avg_views": 211,
+      "count": 5,
+      "avg_views": 228,
       "save_rate": 0.0,
       "share_rate": 0.0
     },
     {
       "name": "보험·연금",
-      "count": 5,
-      "avg_views": 171,
-      "save_rate": 0.26,
+      "count": 4,
+      "avg_views": 184,
+      "save_rate": 0.3,
       "share_rate": 0.0
     }
   ],
   "best_formats": [
     {
       "name": "숫자훅",
-      "count": 44,
-      "avg_views": 320,
+      "count": 42,
+      "avg_views": 324,
       "save_rate": 0.16,
       "share_rate": 0.03
     },
