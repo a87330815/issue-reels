@@ -369,7 +369,7 @@ TEMPLATES = {
             lambda a: ["지금 확인 안 하면", f"<r>{hook_fit(a.get('hook',''))}</r>"],
         ],
         "narration_pattern": "{opener} {summary}. 수치로 확인해보자.",
-        "scene_count": 4,
+        "scene_count": 5,
     },
     "시행일훅": {
         "cover_pattern": [
@@ -379,7 +379,7 @@ TEMPLATES = {
             lambda a: ["마감 임박", f"<r>{hook_fit(a.get('hook',''))}</r>"],
         ],
         "narration_pattern": "{opener} {summary}. 시행일 전에 꼭 확인해라.",
-        "scene_count": 4,
+        "scene_count": 5,
     },
     "오해정정": {
         "cover_pattern": [
@@ -389,7 +389,7 @@ TEMPLATES = {
             lambda a: ["다들 속고 있다", f"<y>{hook_fit(a.get('hook',''))}</y>"],
         ],
         "narration_pattern": "{opener} {summary} 다들 잘못 알고 있다. 사실은 이렇다.",
-        "scene_count": 4,
+        "scene_count": 5,
     },
     "체크리스트": {
         "cover_pattern": [
@@ -398,7 +398,7 @@ TEMPLATES = {
             lambda a: ["이거 다 확인했나", f"<r>{hook_fit(a.get('hook',''))}</r>"],
         ],
         "narration_pattern": "{opener} {summary} 꼭 체크해야 할 거 정리해봤다.",
-        "scene_count": 4,
+        "scene_count": 5,
     },
     "물가": {
         "cover_pattern": [
@@ -407,7 +407,7 @@ TEMPLATES = {
             lambda a: [f"<r>{hook_fit(a.get('hook',''))}</r>", "가격이 미쳤다"],
         ],
         "narration_pattern": "{opener} {summary}. 소비자원 참가격 조사 결과다.",
-        "scene_count": 4,
+        "scene_count": 5,
     },
     "지역한정": {
         "cover_pattern": [
@@ -418,7 +418,7 @@ TEMPLATES = {
             lambda a: [f"{hook_fit(a.get('hook',''))}", "<y>실거래가 공개</y>"],
         ],
         "narration_pattern": "{opener} {summary}. 국토부에 신고된 실거래 금액이다.",
-        "scene_count": 4,
+        "scene_count": 5,
     },
 }
 
