@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:46:33.334174+09:00",
+  "generated_at": "2026-12-26T05:44:24.314284+09:00",
   "analysis_priority": [
     "views",
     "saves",
@@ -14,26 +14,26 @@
       "name": "쫌봐봐",
       "repository": "a87330815/issue-reels",
       "status": "active",
-      "avg_views": 281,
-      "avg_engagement_rate": 0.54,
+      "avg_views": 266,
+      "avg_engagement_rate": 0.57,
       "followers_growth": 0,
       "best_hours_kst": [
         15,
-        21,
-        19
+        19,
+        16
       ],
       "best_categories": [
         {
           "name": "재테크",
-          "count": 46,
-          "avg_views": 315,
-          "save_rate": 0.19,
+          "count": 45,
+          "avg_views": 296,
+          "save_rate": 0.2,
           "share_rate": 0.03
         },
         {
           "name": "경제상식",
-          "count": 5,
-          "avg_views": 228,
+          "count": 4,
+          "avg_views": 210,
           "save_rate": 0.0,
           "share_rate": 0.0
         },
@@ -48,10 +48,10 @@
       "best_formats": [
         {
           "name": "숫자훅",
-          "count": 42,
-          "avg_views": 324,
-          "save_rate": 0.16,
-          "share_rate": 0.03
+          "count": 40,
+          "avg_views": 304,
+          "save_rate": 0.17,
+          "share_rate": 0.04
         },
         {
           "name": "오해정정",
@@ -70,11 +70,11 @@
       ],
       "top_captions": [
         "비트코인 반토막 났을 때 사람들이 한 실수  · 급등할 때 사고 급락할 ",
-        "AI 버블 꺼지니 구리값 16% 추락…당신의 포트폴리오는?  · AI 투",
-        "내년 금리 3.5%면 적금이 뜬다…근데 환율은?  · 금리 3.5% vs"
+        "내년 금리 3.5%면 적금이 뜬다…근데 환율은?  · 금리 3.5% vs",
+        "12월 증시 반등 신호, 지금 사야 할까 말아야 할까  · 12월 증시 "
       ],
       "snapshot_available": false,
-      "generated_at": "2026-12-24T20:29:56+00:00"
+      "generated_at": "2026-12-25T20:27:08+00:00"
     },
     {
       "id": "richup",
