@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-25 10:58",
+  "updated": "2026-12-26 10:54",
   "note": "소재를 고르는 용도입니다. 기사 제목과 문장을 그대로 옮겨 쓰지 않습니다.",
   "groups": [
     {
       "label": "보험",
       "items": [
         {
-          "title": "또 오르는 실손보험료, 5년 만에 최대 인상",
+          "title": "[실손보험 30년⑤] 다섯 세대를 지나 다시 기본으로…국민보험의 과제",
           "query": "실손보험",
-          "link": "https://h21.hani.co.kr/arti/economy/economy_general/60345.html",
-          "date": "2026-12-25"
+          "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131990",
+          "date": "2026-12-26"
         },
         {
-          "title": "[2026 리와인드] 금융(은행·보험·카드)업계 10대뉴스",
+          "title": "국가가 비급여 진료비를 정할 수 있을까",
           "query": "실손보험",
-          "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318317",
-          "date": "2026-12-25"
+          "link": "https://www.medigatenews.com/news/4000962765",
+          "date": "2026-12-26"
         },
         {
-          "title": "실손보험료 평균 인상률 추이",
+          "title": "내년 실손보험료 9.2% 오른다…월 3만원 내면 얼마나 더 낼까",
           "query": "실손보험",
-          "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70264",
-          "date": "2026-12-25"
+          "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098461",
+          "date": "2026-12-26"
         },
         {
-          "title": "실손보험료, 5년 만에 최대 인상···자동차보험은 인하 '가닥'",
+          "title": "[금융의 미래] '에이전트 AI'의 등장…판이 바뀐다",
           "query": "실손보험",
-          "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426021",
-          "date": "2026-12-25"
+          "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318565",
+          "date": "2026-12-26"
         },
         {
-          "title": "해킹 공포에 기업들 지갑 열었다… 사이버보안주 수혜 '모락모락'",
-          "query": "보험금 청구",
-          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517904",
-          "date": "2026-12-25"
+          "title": "내년 실손보험료 평균 9.2% 인상…5년만에 최대 폭",
+          "query": "실손보험",
+          "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315995",
+          "date": "2026-12-26"
         },
         {
-          "title": "[보험업계기상도]한화생명 ‘맑음’…DB·한화·KB손보 ‘구름 조금’",
-          "query": "보험금 청구",
-          "link": "https://www.nspna.com/news/?mode=view&newsid=842228",
-          "date": "2026-12-25"
+          "title": "실손보험료 내년 9.2% 인상…60대 1세대 가입자 연 18만원 더 낸다",
+          "query": "실손보험",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=333209",
+          "date": "2026-12-26"
         },
         {
-          "title": "\"오늘은 이 고객에게 연락하세요\"…보험설계사 '사수' 된 AI",
-          "query": "보험금 청구",
-          "link": "https://www.news1.kr/finance/insurance-card/6398182",
-          "date": "2026-12-25"
+          "title": "[아듀 2026] 실효성 논란 부른 실손 개혁… 소비자 편익 '글쎄'",
+          "query": "실손보험",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003001",
+          "date": "2026-12-26"
         },
         {
-          "title": "[심층] 동물병원 표준영수증 130곳…한국과 영국의 진료비 공개는",
-          "query": "보험금 청구",
-          "link": "https://www.vegannews.co.kr/news/article.html?no=429786",
-          "date": "2026-12-25"
+          "title": "암보험에 車보험까지 125만원 냈는데…연말정산 땐 '100만원'만 인정?",
+          "query": "실손보험",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517570",
+          "date": "2026-12-26"
         }
       ]
     },
@@ -59,52 +59,52 @@
       "label": "생활경제",
       "items": [
         {
-          "title": "오늘의뉴스 - 성탄절 한파·폭설에서 미중 무역 갈등까지",
+          "title": "오늘의뉴스 - 전국 최강 한파에서 연말정산 절세까지",
           "query": "연말정산",
-          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309138",
-          "date": "2026-12-25"
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309712",
+          "date": "2026-12-26"
         },
         {
-          "title": "AI 에이전트 8종, 나 대신 일 시켜봤더니…의외의 결과 [스프]",
+          "title": "4일 남았다...연금저축·IRP로 148만원 챙기는 법",
           "query": "연말정산",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908606&plink=ORI&cooper=NAVER",
-          "date": "2026-12-25"
+          "link": "https://theviewers.co.kr/View.aspx?No=4374782",
+          "date": "2026-12-26"
         },
         {
-          "title": "한국인 둔 외국인, 가족관계증명서 집에서 무료 발급…18일부터",
+          "title": "전주시, 27일까지 고향사랑기부자에 추가 혜택",
           "query": "연말정산",
-          "link": "https://www.jemin.com/news/articleView.html?idxno=855069",
-          "date": "2026-12-25"
+          "link": "http://www.jmbc.co.kr/news/view/70915",
+          "date": "2026-12-26"
         },
         {
-          "title": "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼...",
+          "title": "[TheTax] \"소득세 90% 감면, 나도?\"...청년 첫 연말정산 '꿀팁'",
           "query": "연말정산",
-          "link": "https://www.hankyung.com/article/2026122260726",
-          "date": "2026-12-25"
+          "link": "https://www.mt.co.kr/economy/2026/12/26/2026122509112557185",
+          "date": "2026-12-26"
         },
         {
-          "title": "\"아직 늦지 않았다\"…최대 198만원 돌려받는 연말정산 꿀팁[연말 절세 막...",
+          "title": "세무사회 \"올해 마지막 절세 기회…고향사랑기부 놓치지 마세요\"",
           "query": "연말정산",
-          "link": "https://www.newsis.com/view/NISX20261224_0003923632",
-          "date": "2026-12-25"
+          "link": "http://www.joseilbo.com/news/news_read.php?uid=582618&class=10&grp=",
+          "date": "2026-12-26"
         },
         {
-          "title": "넓어진 '13월의 월급' 혜택…2026 연말정산, 달라진 핵심 공제 4가지 총...",
+          "title": "[AI] 오늘의 띠별 운세...2026.12.26(토요일)",
           "query": "연말정산",
-          "link": "https://www.g-enews.com/view.php?ud=202612241612115064c5557f8da8_1",
-          "date": "2026-12-25"
+          "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70278",
+          "date": "2026-12-26"
         },
         {
-          "title": "[AI] 오늘의 띠별 운세...2026.12.25(금요일)",
-          "query": "연말정산",
-          "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70263",
-          "date": "2026-12-25"
+          "title": "은퇴하면 지출 줄어든다더니…의료비·건보료에 노후자금 '줄줄'",
+          "query": "건강보험료",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=01138166645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "date": "2026-12-26"
         },
         {
-          "title": "[X마스] \"크리스마스는 원래 하루가 아니다\"...중세부터 이어진 '크리스...",
-          "query": "연말정산",
-          "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196227",
-          "date": "2026-12-25"
+          "title": "[현지 보고] 스위스인 월급",
+          "query": "건강보험료",
+          "link": "http://www.breaknews.com/1264179",
+          "date": "2026-12-26"
         }
       ]
     },
@@ -112,52 +112,52 @@
       "label": "건강·의료",
       "items": [
         {
-          "title": "[양성일의 보건복지 행복정책 제언] 국가가 맡는 학생 건강검진, 이젠 ...",
+          "title": "건설업계, 불황에도 연말 나눔 이어가…소아암 환아 지원부터 연탄 배달...",
           "query": "건강검진",
-          "link": "https://www.k-health.com/news/articleView.html?idxno=103131",
-          "date": "2026-12-25"
+          "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945876",
+          "date": "2026-12-26"
         },
         {
-          "title": "[나눔] CJ, 이웃 사랑 성금 20억원 기탁 外",
+          "title": "\"나이 탓인 줄 알았는데…\" 계단 오를 때 숨 차면 'COPD' 의심해야",
           "query": "건강검진",
-          "link": "https://www.slist.kr/news/articleView.html?idxno=792475",
-          "date": "2026-12-25"
+          "link": "https://www.sportschosun.com/life/2026-12-26/202612260100149000011219",
+          "date": "2026-12-26"
         },
         {
-          "title": "HR그룹, 배송기사 수술비 지원… 배송 공백 걱정 없는 시스템 운영",
+          "title": "건강검진 결과지 ‘경계’를 경계하라",
           "query": "건강검진",
-          "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97386",
-          "date": "2026-12-25"
+          "link": "https://www.khan.co.kr/article/202612260900025",
+          "date": "2026-12-26"
         },
         {
-          "title": "“남에게는 실속 있게, 나에게는 아낌없이”…달라진 연말 선물 공식",
+          "title": "건강 챙기려 먹은 영양제가 오히려 몸에 독?[콕!건강]",
           "query": "건강검진",
-          "link": "https://www.seoul.co.kr/news/economy/distribution/2026/12/25/20261225500027?wlog_tag3=naver",
-          "date": "2026-12-25"
+          "link": "https://view.asiae.co.kr/article/2026122411055296478",
+          "date": "2026-12-26"
         },
         {
-          "title": "AI 에이전트, 인간의 통제가 필요한 문명의 선물 [지평 테크레이더]",
+          "title": "유럽 덮친 냉장고 해킹…국내 마트 냉장고는 안전할까",
           "query": "건강검진",
-          "link": "https://www.mk.co.kr/article/12242589",
-          "date": "2026-12-25"
+          "link": "https://www.dongascience.com/news/view/81518",
+          "date": "2026-12-26"
         },
         {
-          "title": "동물농장 이연복, 유기견 위한 한 끼",
+          "title": "전남광주시, ‘2026년 우수중소기업인상’ 5명 선정…수출·의료·안전 ...",
           "query": "건강검진",
-          "link": "https://www.bntnews.co.kr/article/view/bnt202612250091",
-          "date": "2026-12-25"
+          "link": "http://www.breaknews.com/1264172",
+          "date": "2026-12-26"
         },
         {
-          "title": "의협 \"비급여 통제 입법 강행 시 당연지정제 폐지 요구·헌법소원\"",
+          "title": "비급여 진료 초과액 환수 추진…의료계 강력 반발",
           "query": "건강검진",
-          "link": "https://www.medigatenews.com/news/1899700410",
-          "date": "2026-12-25"
+          "link": "https://www.dailymedi.com/news/news_view.php?wr_id=944062",
+          "date": "2026-12-26"
         },
         {
-          "title": "[기고] 교정청 독립, 더 안전한 대한민국을 위한 국가적 결단이다",
-          "query": "의료비",
-          "link": "https://www.eroun.net/news/articleView.html?idxno=100346",
-          "date": "2026-12-25"
+          "title": "80대 남성 90%가 겪는다…전립선은 왜 커질까? [안철우 교수의 호르몬 백...",
+          "query": "건강검진",
+          "link": "https://www.fnnews.com/news/202612111033594301",
+          "date": "2026-12-26"
         }
       ]
     }
