@@ -1721,8 +1721,8 @@ def main():
         if any(word in _check_text for word in BLOCKED_KEYWORDS):
             print("  [제외] 정치·스포츠·부동산 계열 금지어 포함")
             continue
-        if len(script.get("scenes", [])) != 5:
-            print(f"  [제외] 본문 장면은 정확히 5개여야 합니다: {len(script.get('scenes', []))}개")
+        if len(script.get("scenes", [])) < 2:
+            print(f"  [제외] 본문 장면이 너무 적습니다: {len(script.get('scenes', []))}개")
             continue
 
         # 카드뉴스 사진은 표지+본문 5장 모두 구체적인 서로 다른 검색어가 필수다.
