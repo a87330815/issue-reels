@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T20:27:08+00:00",
-  "avg_views": 266,
-  "avg_engagement_rate": 0.57,
+  "generated_at": "2026-12-26T19:19:32+00:00",
+  "avg_views": 267,
+  "avg_engagement_rate": 0.56,
   "best_hours_kst": [
     15,
     19,
@@ -15,17 +15,17 @@
   "follower_growth": {
     "available": true,
     "username": "jjombwabwa",
-    "start_followers": 1208,
-    "end_followers": 1199,
-    "net_followers": -9,
-    "growth_rate": -0.75,
+    "start_followers": 1207,
+    "end_followers": 1194,
+    "net_followers": -13,
+    "growth_rate": -1.08,
     "snapshot_count": 7
   },
   "best_categories": [
     {
       "name": "재테크",
-      "count": 45,
-      "avg_views": 296,
+      "count": 44,
+      "avg_views": 295,
       "save_rate": 0.2,
       "share_rate": 0.03
     },
@@ -47,9 +47,9 @@
   "best_formats": [
     {
       "name": "숫자훅",
-      "count": 40,
-      "avg_views": 304,
-      "save_rate": 0.17,
+      "count": 39,
+      "avg_views": 303,
+      "save_rate": 0.18,
       "share_rate": 0.04
     },
     {
