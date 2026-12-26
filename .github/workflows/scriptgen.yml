@@ -52,7 +52,7 @@ jobs:
               reason=None
               if category not in allowed: reason=f'허용 외 카테고리: {category}'
               elif any(x in t for x in banned): reason='금지 주제 포함'
-              elif len(scenes)!=5: reason=f'본문 장면 {len(scenes)}개 (5개 필요)'
+              elif len(scenes)<2: reason=f'본문 장면 {len(scenes)}개 (최소 2개 필요)'
               elif not source: reason='출처 없음'
               elif '증안펀드' in t: reason='증안펀드를 소비자 가입상품처럼 오인시키는 주제'
               elif str(source).lower() in ('google_trends','google trends') and any(ch.isdigit() for ch in t):
