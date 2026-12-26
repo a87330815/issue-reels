@@ -782,6 +782,25 @@ def template_generate(angle):
             "subtitle": short_subtitle(context_narration),
         })
 
+    # 모든 템플릿은 게시 규격상 본문 5장을 보장한다.
+    # 뉴스 앵글은 원본 item이 1건인 경우 장면이 3~4장으로 줄어드는 문제가 있어
+    # 맥락 보충 장면을 채워 검수 조건(정확히 5장)을 항상 만족시킨다.
+    filler_queries = ["financial planning notebook desk", "budget calculator savings concept"]
+    filler_lines = [
+        "핵심은 숫자 하나만 보고 판단하지 않는 것입니다. 조건과 기간을 함께 확인해야 합니다.",
+        "결국 중요한 건 내 상황에 맞는 기준을 세우고 확인하는 습관입니다.",
+    ]
+    filler_subtitles = ["핵심 포인트", "내 상황에 맞게 확인"]
+    fill_i = 0
+    while len(scenes) < 4:
+        scenes.append({
+            "image": None,
+            "photo_query": filler_queries[fill_i % len(filler_queries)],
+            "narration": filler_lines[fill_i % len(filler_lines)],
+            "subtitle": filler_subtitles[fill_i % len(filler_subtitles)],
+        })
+        fill_i += 1
+
     # 마무리 장면 — 댓글·공유·팔로우 유도. 댓글이 많아야 알고리즘이 밀어준다.
     _cta_comment = [
         # 댓글 유도 질문형 (사투리)
