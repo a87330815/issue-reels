@@ -44,6 +44,11 @@
     "source_url": "",
     "chart": null,
     "generated_at": "2026-12-23T13:51:54.244Z",
-    "dialect_applied": false
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
   }
 }
