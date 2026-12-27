@@ -1,19 +1,28 @@
 {
-  "generated_at": "2026-12-26T19:28:05.202447+00:00",
+  "generated_at": "2026-12-27T19:52:16.915773+00:00",
   "channel": {
     "channel_id": "UCLtQFtfFE1KE7Ed5pVCbscQ",
     "title": "쫌봐봐",
-    "subscribers": 14,
-    "videos": 47,
-    "views": 16163
+    "subscribers": 15,
+    "videos": 48,
+    "views": 16176
   },
   "recent_videos": [
+    {
+      "video_id": "n-BPALZ2iCA",
+      "title": "금 투자자들 올해 -24% 손실, 환율까지 겹쳤다",
+      "published_at": "2026-12-27T14:21:50Z",
+      "privacy": "public",
+      "views": 1069,
+      "likes": 5,
+      "comments": 0
+    },
     {
       "video_id": "qErjigYfyKU",
       "title": "월 9,900원 구독 3개, 1년에 35만6천원",
       "published_at": "2026-12-24T09:01:03Z",
       "privacy": "public",
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "comments": 0
     },
@@ -427,7 +436,7 @@
       "title": "당신의 랩어카운트, 손실 만회하려고 위험 종목에 몰아주고 있진 않습니까",
       "published_at": "2026-11-24T19:52:44Z",
       "privacy": "public",
-      "views": 302,
+      "views": 304,
       "likes": 2,
       "comments": 0
     },
