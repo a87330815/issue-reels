@@ -1,4 +1,4 @@
-run 52104158484 2026-12-27T11:51:19Z
+run 52121490105 2026-12-27T14:18:34Z
 
 === 20261227_01_숫자훅 ===
   [cover] '금 투자자들 올해 -24% 손실, 환율까지 겹쳤다' → "person looking disappointed at phone financial loss"  (네이버: "금 투자자들 올해 -24% 손실, 환율까지 겹쳤다 금 투자자들 올해 -24% 손실, 환율까지 겹쳤다")
@@ -37,32 +37,32 @@ run 52104158484 2026-12-27T11:51:19Z
 
 1) TTS 생성
 [TTS] ElevenLabs 엔진 사용
-  TTS [1/5] [EL·이슈남] 2.0초  금값 -24% 올해 최악...
-  TTS [2/5] [EL·이슈남] 5.4초  올해 금 투자자들이 24% 손실을 입었습니다. 10...
+  TTS [1/5] [EL·이슈남] 2.1초  금값 -24% 올해 최악...
+  TTS [2/5] [EL·이슈남] 5.5초  올해 금 투자자들이 24% 손실을 입었습니다. 10...
   TTS [3/5] [EL·이슈남] 6.3초  미국이 금리를 올리자 국제 금값이 내렸습니다. 여기...
-  TTS [4/5] [EL·이슈남] 5.1초  금리가 올라갈수록 금은 약해집니다. 금리 없는 금보...
-  TTS [5/5] [EL·이슈남] 4.3초  지금 금 보유 중이라면, 내년 금리 추이를 먼저 확...
+  TTS [4/5] [EL·이슈남] 5.4초  금리가 올라갈수록 금은 약해집니다. 금리 없는 금보...
+  TTS [5/5] [EL·이슈남] 4.2초  지금 금 보유 중이라면, 내년 금리 추이를 먼저 확...
 
 2) 영상 합성
-  세그먼트 [1/6] 2.5초
-  세그먼트 [2/6] 5.9초
+  세그먼트 [1/6] 2.6초
+  세그먼트 [2/6] 6.0초
   세그먼트 [3/6] 6.8초
-  세그먼트 [4/6] 5.6초
-  세그먼트 [5/6] 4.8초
+  세그먼트 [4/6] 5.9초
+  세그먼트 [5/6] 4.7초
   세그먼트 [6/6] 2.0초
-  ♪ BGM 믹싱 완료: lofi_chill_01.mp3
+  ♪ BGM 믹싱 완료: ambient_news_02.mp3
 
   ✓ 릴스 완성: out/reels/20261227_01_숫자훅.mp4
-    길이: 26.6초  /  크기: 7.4MB
+    길이: 27.1초  /  크기: 7.0MB
 
 3) 커버 썸네일 생성
   ✓ 첫 장면 사진 커버: out/reels/20261227_01_숫자훅.jpg
--rw-r--r-- 1 runner runner 7.4M Dec 27 11:52 out/reels/20261227_01_숫자훅.mp4
+-rw-r--r-- 1 runner runner 7.0M Dec 27 14:19 out/reels/20261227_01_숫자훅.mp4
 codec_name=h264
 width=1080
 height=1920
 codec_name=aac
-duration=26.566341
+duration=27.099675
 저장소 백엔드: GitHub Release
   미디어 저장소  a87330815/issue-reels
   토큰           설정됨
@@ -71,7 +71,7 @@ duration=26.566341
 설정 완료
 
 업로드 1건 (태그 reels-2026-12-27):
-  20261227_01_숫자훅.mp4  7.4MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-27/20261227_01.mp4
+  20261227_01_숫자훅.mp4  7.0MB  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-27/20261227_01.mp4
   20261227_01_숫자훅.jpg  →  https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-27/20261227_01.jpg
 
 공개 접근 확인:
@@ -81,3 +81,34 @@ duration=26.566341
 매니페스트: /home/runner/work/issue-reels/issue-reels/out/uploaded.json
 
 완료: 성공 1건 / 실패 0건
+남은 발행 가능: 100건
+발행 대상: 1건
+
+── 1/1  20261227_01_숫자훅
+  영상: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-27/20261227_01.mp4
+  커버: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-27/20261227_01.jpg
+  캡션: 금 투자자들 올해 -24% 손실, 환율까지 겹쳤다
+  컨테이너: 17987525966973700
+      0초  IN_PROGRESS
+     51초  FINISHED
+  발행 완료: 18237873268334853
+  ⚠️  ManyChat Free: 새 릴스에 '정보' 키워드 자동화를 수동 추가하세요
+     → https://manychat.com → Automation → 게시물 선택에 이 릴스 추가
+
+
+발행 기록: /home/runner/work/issue-reels/issue-reels/out/published.json
+완료: 발행 1건 / 실패 0건
+페이지 토큰 확인: 쫌봐봐
+페이스북 릴스 발행 접수 완료
+{
+  "success": true,
+  "video_id": "1782432133216317",
+  "post_id": "122132843619484991",
+  "page_id": "1277209758815845"
+}
+{
+  "video_id": "n-BPALZ2iCA",
+  "url": "https://youtu.be/n-BPALZ2iCA",
+  "privacy": "public",
+  "title": "금 투자자들 올해 -24% 손실, 환율까지 겹쳤다"
+}
