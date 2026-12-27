@@ -1,0 +1,55 @@
+{
+  "title": "금 투자자들 올해 -24% 손실, 환율까지 겹쳤다",
+  "cover": {
+    "image": null,
+    "lines": [
+      "금값",
+      "<r>-24%</r>",
+      "올해 최악"
+    ],
+    "summary": "",
+    "badge": "2026년",
+    "photo_query": "person looking disappointed at phone financial loss"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "올해 금 투자자들이 24% 손실을 입었습니다. 10년 만의 최악 성적입니다.",
+      "subtitle": "금값 -24% / 10년 최악",
+      "photo_query": "gold bullion bars declining chart downward"
+    },
+    {
+      "image": null,
+      "narration": "미국이 금리를 올리자 국제 금값이 내렸습니다. 여기에 원화까지 강해져 환차손까지 겹쳤습니다.",
+      "subtitle": "금리 인상 + 원화 강세 = 이중 타격",
+      "photo_query": "korean won currency exchange rate chart"
+    },
+    {
+      "image": null,
+      "narration": "금리가 올라갈수록 금은 약해집니다. 금리 없는 금보다 이자 붙는 예금이 나아지니까요.",
+      "subtitle": "금리 올라감 → 금 선호도 ↓",
+      "photo_query": "piggy bank savings account passbook interest"
+    },
+    {
+      "image": null,
+      "narration": "지금 금 보유 중이라면, 내년 금리 추이를 먼저 확인하고 판단하세요.",
+      "subtitle": "금리 흐름이 금값의 미래를 결정합니다",
+      "photo_query": "hand holding gold coin contemplating decision"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12243663",
+    "chart": null,
+    "generated_at": "2026-12-27T11:13:09.294192+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
