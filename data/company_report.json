@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:32:11.514677+09:00",
+  "generated_at": "2026-12-28T04:55:13.599660+09:00",
   "analysis_priority": [
     "views",
     "saves",
@@ -14,8 +14,8 @@
       "name": "쫌봐봐",
       "repository": "a87330815/issue-reels",
       "status": "active",
-      "avg_views": 267,
-      "avg_engagement_rate": 0.56,
+      "avg_views": 271,
+      "avg_engagement_rate": 0.54,
       "followers_growth": 0,
       "best_hours_kst": [
         15,
@@ -26,7 +26,7 @@
         {
           "name": "재테크",
           "count": 44,
-          "avg_views": 295,
+          "avg_views": 296,
           "save_rate": 0.2,
           "share_rate": 0.03
         },
@@ -49,7 +49,7 @@
         {
           "name": "숫자훅",
           "count": 39,
-          "avg_views": 303,
+          "avg_views": 305,
           "save_rate": 0.18,
           "share_rate": 0.04
         },
@@ -74,7 +74,7 @@
         "12월 증시 반등 신호, 지금 사야 할까 말아야 할까  · 12월 증시 "
       ],
       "snapshot_available": false,
-      "generated_at": "2026-12-26T19:19:32+00:00"
+      "generated_at": "2026-12-27T19:28:24+00:00"
     },
     {
       "id": "richup",
