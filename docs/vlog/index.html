@@ -638,7 +638,41 @@ function music(ac,dest,mood,len){
 }
 
 /* ── 조립: 녹화 ── */
-function pickType(){const c=["video/mp4;codecs=avc1.42E01F,mp4a.40.2","video/mp4;codecs=avc1,mp4a","video/mp4","video/webm;codecs=vp9,opus","video/webm"];return c.find(t=>window.MediaRecorder&&MediaRecorder.isTypeSupported(t))||""}
+/* 갤럭시 갤러리·인스타그램은 H.264+AAC mp4만 안정적으로 연다. 코덱을 적지 않은 "video/mp4"는 크롬이 VP9·Opus를 넣을 수 있어 H.264 후보를 먼저 찾는다 */
+function pickType(){const c=["video/mp4;codecs=avc1.42E01F,mp4a.40.2","video/mp4;codecs=avc1.42E028,mp4a.40.2","video/mp4;codecs=avc1,mp4a","video/mp4;codecs=avc1.42E028,opus","video/webm;codecs=h264,opus","video/mp4","video/webm;codecs=vp9,opus","video/webm"];return c.find(t=>window.MediaRecorder&&MediaRecorder.isTypeSupported(t))||""}
+/* ── 휴대폰용 mp4로 정리 ──
+   녹화 원본은 조각난 mp4(moof)나 webm이라 "지원하지 않는 형식"이 뜬다.
+   이미 H.264·AAC인 트랙은 그대로 옮겨 담고, 아닌 트랙만 휴대폰 안에서 변환한다. */
+let mp4Lib=null;
+function loadScript(src){return new Promise((ok,no)=>{const s=document.createElement("script");s.src=src;s.onload=ok;s.onerror=()=>{s.remove();no(new Error(src+" 불러오기 실패"))};document.head.appendChild(s)})}
+function loadMp4Lib(){
+  if(!mp4Lib)mp4Lib=loadScript("lib/mediabunny.min.js").then(()=>window.Mediabunny).catch(e=>{mp4Lib=null;throw e});
+  return mp4Lib;
+}
+async function phoneMp4(blob,onProgress){
+  const M=await loadMp4Lib(),input=new M.Input({source:new M.BlobSource(blob),formats:M.ALL_FORMATS});
+  try{
+    const a=await input.getPrimaryAudioTrack();
+    /* 안드로이드 크롬에 AAC 인코더가 없으면 내장 인코더(wasm)를 쓴다 */
+    if(a&&a.codec!=="aac"&&!window.MediabunnyAacEncoder&&!(await M.canEncodeAudio("aac"))){
+      await loadScript("lib/mediabunny-aac-encoder.min.js");window.MediabunnyAacEncoder.registerAacEncoder();
+    }
+    const output=new M.Output({format:new M.Mp4OutputFormat({fastStart:"in-memory"}),target:new M.BufferTarget()});
+    const conv=await M.Conversion.init({input,output,video:{codec:"avc",bitrate:8e6},audio:{codec:"aac",bitrate:128e3}});
+    if(!conv.isValid||conv.discardedTracks.length)throw new Error("이 휴대폰에서 변환할 수 없는 영상입니다.");
+    if(onProgress)conv.onProgress=onProgress;
+    await conv.execute();
+    return new Blob([output.target.buffer],{type:"video/mp4"});
+  }finally{input.dispose()}
+}
+/* 변환에 실패해도 만든 영상은 잃지 않도록 원본을 돌려준다 */
+async function finishVideo(blob,status){
+  const show=p=>{status.textContent="휴대폰에서 열리는 MP4로 정리하는 중… "+Math.round(p*100)+"%"};
+  show(0);
+  try{return{blob:await phoneMp4(blob,show),ok:true}}
+  catch(e){console.error("mp4 변환 실패",e);return{blob,ok:false}}
+}
+const FMT_WARN="휴대폰용 MP4로 바꾸지 못해 원본 형식으로 저장됩니다. 갤러리나 인스타그램에서 열리지 않을 수 있으니 인터넷 연결을 확인하고, 크롬을 최신 버전으로 업데이트한 뒤 다시 만들어 주세요.";
 let outBlob=null,bgmBuf=null,bgmLabel="";
 /* 지점장님이 주신 기본 음악 네 곡 */
 const TRACKS={calm:"bgm/calm.mp3",jazz:"bgm/jazz.mp3",upbeat:"bgm/upbeat.mp3",cute:"bgm/cute.mp3"};
@@ -723,12 +757,12 @@ $("#make").addEventListener("click",async()=>{
   });
   items.forEach(i=>i.kind==="video"&&i.el.pause());
   rec.stop();await done;if(ac)ac.close();
-  outBlob=new Blob(chunks,{type:type.split(";")[0]});
+  const fin=await finishVideo(new Blob(chunks,{type:type.split(";")[0]}),$("#status"));outBlob=fin.blob;
   const ov=$("#out");ov.src=URL.createObjectURL(outBlob);ov.classList.remove("hide");cv.classList.add("hide");
   ov.controls=true;ov.playsInline=true;ov.load();
   ov.scrollIntoView({behavior:"smooth",block:"center"});
   $("#prog").style.width="100%";$("#status").textContent=`완성 (${total.toFixed(1)}초, ${(outBlob.size/1048576).toFixed(1)}MB) · 재생 버튼을 눌러 소리까지 확인해 보세요.`;
-  $("#fmt").innerHTML=type.startsWith("video/webm")?'<span class="warn">이 브라우저는 webm 형식으로 저장됩니다. 인스타그램은 mp4가 안전하니 크롬 최신 버전이나 아이폰 사파리를 권장합니다.</span>':"";
+  $("#fmt").innerHTML=fin.ok?"":`<span class="warn">${FMT_WARN}</span>`;
   buildChecks();buildCaption();$("#s4").classList.remove("hide");$("#make").disabled=false;
 });
 
@@ -1325,12 +1359,13 @@ $("#cVidMake").addEventListener("click",async()=>{
       };requestAnimationFrame(tick);
     });
     rec.stop();await done;if(recordingError)throw recordingError;
-    cVidBlob=new Blob(chunks,{type:type.split(";")[0]});
-    if(!cVidBlob.size)throw new Error("영상이 비어 있습니다.");
+    const raw=new Blob(chunks,{type:type.split(";")[0]});
+    if(!raw.size)throw new Error("영상이 비어 있습니다.");
+    const fin=await finishVideo(raw,status);cVidBlob=fin.blob;
     const out=$("#cVidOut");if(out.src.startsWith("blob:"))URL.revokeObjectURL(out.src);
     out.src=URL.createObjectURL(cVidBlob);out.load();out.classList.remove("hide");cv.classList.add("hide");
     $("#cVidProg").style.width="100%";$("#cVidSave").classList.remove("hide");
-    status.textContent="완성 ("+timeline.total.toFixed(1)+"초) · 일레븐랩스 낭독 / 배경음악 없음. 재생해서 음성과 전환을 확인해 주세요."+(type.startsWith("video/webm")?" WebM 형식으로 저장됩니다.":"");
+    status.textContent="완성 ("+timeline.total.toFixed(1)+"초) · 일레븐랩스 낭독 / 배경음악 없음. 재생해서 음성과 전환을 확인해 주세요."+(fin.ok?"":" "+FMT_WARN);
   }catch(e){
     cVidBlob=null;$("#cVidSave").classList.add("hide");status.textContent=e.message||"영상 제작에 실패했습니다.";
   }finally{
