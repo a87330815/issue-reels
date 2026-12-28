@@ -203,15 +203,15 @@ body.locked-out{overflow:hidden}
     <h2><i>1</i>사진·영상 고르기</h2>
     <p class="step-note">위에 적힌 장면들을 찍으셨으면, 그 사진·영상을 한 번에 고르세요. 순서는 신경 쓰지 않으셔도 됩니다.</p>
     <label class="pick"><input id="files" type="file" accept="image/*,video/*" multiple>
-      <span><b id="pickLab">여기를 눌러 오늘 찍은 사진·영상 선택</b><small id="pickHelp">여러 개를 한 번에 고르세요. 다시 눌러 고르면 뒤에 더해집니다. 사진·영상은 장면마다 4초입니다. 짧은 영상은 마지막 화면을 유지합니다.</small></span></label>
+      <span><b>여기를 눌러 오늘 찍은 사진·영상 선택</b><small>여러 개를 한 번에 고르세요. 다시 눌러 고르면 뒤에 더해집니다. 사진·영상은 장면마다 4초입니다. 짧은 영상은 마지막 화면을 유지합니다.</small></span></label>
     <p class="note" id="pickStat" role="status"></p>
-    <p class="note">화면 버전 12월 28일-6</p>
+    <p class="note">화면 버전 12월 28일-7</p>
   </section>
 
   <section id="s2" class="hide">
     <h2><i>2</i>하루 일정 확인</h2>
     <p class="note">촬영 시각 순서로 자동 정렬했습니다. 활동을 한 번 누르거나, 아래 칸에 원하는 문구를 직접 써 넣으시면 그대로 자막이 됩니다. 비워 두면 시각만 나옵니다.</p>
-    <button type="button" class="btn gold" id="pickAgain">＋ 사진 더 넣기</button>
+    <button type="button" class="btn gold" id="pickAgain">＋ 사진·영상 더 넣기</button>
     <div id="list"></div>
     <label class="f" for="title">첫 화면 제목</label>
     <input class="t" id="title">
@@ -569,12 +569,7 @@ async function loadMedia(it){
   }
 }
 
-/* 안드로이드 크롬은 사진·영상을 함께 받으면 갤러리 앱에 따라 한 장만 고를 수 있다.
-   사진만 받으면 여러 장 고르는 화면이 뜨므로 안드로이드에서는 사진만 받고(영상 버튼은 지점장 요청으로 뺌), 고를 때마다 뒤에 더한다. */
-if(/Android/i.test(navigator.userAgent)){
-  $("#files").accept="image/*";$("#pickLab").textContent="여기를 눌러 오늘 찍은 사진 선택";
-  $("#pickHelp").textContent="여러 장을 한 번에 고르세요. 다시 눌러 고르면 뒤에 더해집니다. 사진은 장면마다 4초입니다.";
-}
+/* 한 장씩만 골라지는 휴대폰도 있으므로 고를 때마다 뒤에 더한다 */
 $("#pickAgain").addEventListener("click",()=>$("#files").click());
 let picking=Promise.resolve(),pickRun=0;
 $("#files").addEventListener("change",e=>{
@@ -603,7 +598,7 @@ async function addFiles(all){
     $("#title").value=`${ROUTINE[d.getDay()].v?ROUTINE[d.getDay()].t:"설계사의 하루"} · ${d.getMonth()+1}월 ${d.getDate()}일`;
   }
   $("#pickStat").textContent=`지금 ${items.length}개를 골랐습니다.`+(bad?` 읽지 못한 파일 ${bad}개는 뺐습니다.`:"");
-  $("#pickAgain").textContent=`＋ 사진 더 넣기 (지금 ${items.length}개)`;
+  $("#pickAgain").textContent=`＋ 사진·영상 더 넣기 (지금 ${items.length}개)`;
   draw();if(first)$("#s2").scrollIntoView({behavior:"smooth"});
 }
 
@@ -626,7 +621,7 @@ $("#list").addEventListener("click",e=>{
     syncRow(row,items[i]);tedSync();
   }
   const m=e.target.dataset.m;
-  if(m==="x"){items.splice(i,1);$("#pickStat").textContent=`지금 ${items.length}개를 골랐습니다.`;$("#pickAgain").textContent=`＋ 사진 더 넣기 (지금 ${items.length}개)`;draw()}
+  if(m==="x"){items.splice(i,1);$("#pickStat").textContent=`지금 ${items.length}개를 골랐습니다.`;$("#pickAgain").textContent=`＋ 사진·영상 더 넣기 (지금 ${items.length}개)`;draw()}
   else if(m){const j=i+(+m);if(j>=0&&j<items.length){[items[i],items[j]]=[items[j],items[i]];handOrder=true;draw()}}
 });
 $("#list").addEventListener("input",e=>{
