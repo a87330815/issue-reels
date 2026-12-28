@@ -185,7 +185,7 @@ body.locked-out{overflow:hidden}
   <p>카카오톡 같은 앱 안에서 열려 있습니다. <b>릴스를 만들기 전에</b> 크롬으로 옮겨 주세요. 크롬에서는 초대코드를 한 번 더 넣습니다.</p>
   <button type="button" class="btn gold" id="inAppOpen">크롬으로 열기</button>
   <button type="button" class="btn ghost" id="inAppCopy">주소 복사</button>
-  <p class="note">버튼이 안 되면 화면의 점 세 개(⋮) 메뉴에서 ‘다른 브라우저로 열기’를 누르거나, 복사한 주소를 크롬에 붙여 넣으세요.</p>
+  <p class="note">버튼이 안 되면 카카오톡 화면 오른쪽 위나 아래의 메뉴(⋮)에서 ‘다른 브라우저로 열기’를 누르거나, 복사한 주소를 크롬에 붙여 넣으세요.</p>
 </section>
 <main>
   <div class="work">
@@ -212,11 +212,13 @@ body.locked-out{overflow:hidden}
       <input id="filesAny" type="file" multiple hidden>
     </div>
     <p class="note" id="pickStat" role="status"></p>
+    <p class="note">화면 버전 12월 28일-5</p>
   </section>
 
   <section id="s2" class="hide">
     <h2><i>2</i>하루 일정 확인</h2>
     <p class="note">촬영 시각 순서로 자동 정렬했습니다. 활동을 한 번 누르거나, 아래 칸에 원하는 문구를 직접 써 넣으시면 그대로 자막이 됩니다. 비워 두면 시각만 나옵니다.</p>
+    <button type="button" class="btn gold" id="pickAgain">＋ 사진 더 넣기</button>
     <div id="list"></div>
     <label class="f" for="title">첫 화면 제목</label>
     <input class="t" id="title">
@@ -581,6 +583,7 @@ if(/Android/i.test(navigator.userAgent)){
   $("#pickVid").addEventListener("click",()=>$("#filesVid").click());
   $("#pickAny").addEventListener("click",()=>$("#filesAny").click());
 }
+$("#pickAgain").addEventListener("click",()=>$("#files").click());
 let picking=Promise.resolve(),pickRun=0;
 ["#files","#filesVid","#filesAny"].forEach(s=>$(s).addEventListener("change",e=>{
   const fs=[...e.target.files];e.target.value="";
@@ -608,6 +611,7 @@ async function addFiles(all){
     $("#title").value=`${ROUTINE[d.getDay()].v?ROUTINE[d.getDay()].t:"설계사의 하루"} · ${d.getMonth()+1}월 ${d.getDate()}일`;
   }
   $("#pickStat").textContent=`지금 ${items.length}개를 골랐습니다.`+(bad?` 읽지 못한 파일 ${bad}개는 뺐습니다.`:"");
+  $("#pickAgain").textContent=`＋ 사진 더 넣기 (지금 ${items.length}개)`;
   draw();if(first)$("#s2").scrollIntoView({behavior:"smooth"});
 }
 
@@ -630,7 +634,7 @@ $("#list").addEventListener("click",e=>{
     syncRow(row,items[i]);tedSync();
   }
   const m=e.target.dataset.m;
-  if(m==="x"){items.splice(i,1);$("#pickStat").textContent=`지금 ${items.length}개를 골랐습니다.`;draw()}
+  if(m==="x"){items.splice(i,1);$("#pickStat").textContent=`지금 ${items.length}개를 골랐습니다.`;$("#pickAgain").textContent=`＋ 사진 더 넣기 (지금 ${items.length}개)`;draw()}
   else if(m){const j=i+(+m);if(j>=0&&j<items.length){[items[i],items[j]]=[items[j],items[i]];handOrder=true;draw()}}
 });
 $("#list").addEventListener("input",e=>{
@@ -855,18 +859,24 @@ function pickType(){const c=["video/mp4;codecs=avc1.42E01F,mp4a.40.2","video/mp4
    안드로이드 웹뷰는 blob 내려받기를 못 한다. 카카오톡은 이때 "지원하지 않는 형식의 파일"이라고 띄운다. */
 const UA=navigator.userAgent,IN_APP=/Android/i.test(UA)&&/KAKAOTALK|; wv\)|NAVER\(|DaumApps|Instagram|FBAN|FBAV|\bLine\//i.test(UA);
 if(IN_APP){
-  const here=location.origin+location.pathname+location.hash;
+  const v="?v="+Date.now(),here=location.origin+location.pathname+v+location.hash;
   /* 초대코드 화면이 전체를 덮으므로 그 앞에서도 안내가 보이게 한다 */
   const box=$("#inApp"),gate=$("#gate"),home=box.nextElementSibling.firstElementChild;
   const place=()=>gate.classList.contains("hide")?home.before(box):gate.firstElementChild.prepend(box);
   box.classList.remove("hide");place();
   new MutationObserver(place).observe(gate,{attributes:true,attributeFilter:["class"]});
-  $("#inAppOpen").addEventListener("click",()=>{
+  const goOut=()=>{
     const u=/KAKAOTALK/i.test(UA)?"kakaotalk://web/openExternal?url="+encodeURIComponent(here)
-      :"intent://"+location.host+location.pathname+"#Intent;scheme=https;package=com.android.chrome;end";
+      :"intent://"+location.host+location.pathname+v+"#Intent;scheme=https;package=com.android.chrome;end";
     let w=window;try{if(window.top.location.origin===location.origin)w=window.top}catch(e){}
     w.location.href=u;
-  });
+  };
+  $("#inAppOpen").addEventListener("click",goOut);
+  /* 카카오톡은 처음 한 번 자동으로 기본 브라우저를 연다. 허브 안에 들어 있을 때는 허브가 맡는다 */
+  if(/KAKAOTALK/i.test(UA)&&window.top===window){
+    let went=false;try{went=!!sessionStorage.getItem("ru-went");sessionStorage.setItem("ru-went","1")}catch(e){}
+    if(!went)addEventListener("load",()=>setTimeout(goOut,50));
+  }
   $("#inAppCopy").addEventListener("click",async()=>{
     try{await navigator.clipboard.writeText(here);$("#inAppCopy").textContent="복사했습니다. 크롬에 붙여 넣으세요"}
     catch(e){prompt("이 주소를 길게 눌러 복사하세요",here)}
