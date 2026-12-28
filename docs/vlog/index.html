@@ -78,6 +78,16 @@ input.t,select{width:100%;font:inherit;font-size:16px;padding:12px;border:1px so
 button:focus-visible,input:focus-visible,select:focus-visible,.pick:focus-within{outline:3px solid var(--gold);outline-offset:2px}
 .stage{display:grid;place-items:center;background:#000;border-radius:14px;overflow:hidden}
 .stage canvas,.stage video{width:100%;max-width:360px;aspect-ratio:9/16;display:block}
+.ted{display:grid;gap:14px;margin-top:12px}
+.ted canvas{width:100%;max-width:270px;aspect-ratio:9/16;border-radius:14px;background:#000;display:block;margin:0 auto;cursor:grab}
+@media(min-width:620px){.ted{grid-template-columns:270px minmax(0,1fr);align-items:start}}
+.ted textarea{min-height:168px;font-size:18px}
+.tnav{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:10px}
+.tnav b{text-align:center}
+.tsize{display:flex;gap:10px;align-items:center}
+.tsize input{flex:1;height:40px;accent-color:var(--gold)}
+.emos{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}
+.emos button{border:1px solid var(--line);background:transparent;border-radius:10px;min-height:44px;font-size:24px;line-height:1;padding:0;cursor:pointer}
 .bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:12px}
 .bar b{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}
 .note{font-size:14px;color:var(--mut)}
@@ -191,6 +201,30 @@ body.locked-out{overflow:hidden}
     <div id="list"></div>
     <label class="f" for="title">첫 화면 제목</label>
     <input class="t" id="title">
+    <label class="f" id="tModeLab">화면 글자</label>
+    <div class="chips" id="tMode" role="group" aria-labelledby="tModeLab">
+      <button type="button" class="chip" data-v="big" aria-pressed="true">큰 글자가 주인공</button>
+      <button type="button" class="chip" data-v="pen" aria-pressed="false">작은 손글씨 자막</button>
+    </div>
+    <div class="ted" id="tEd">
+      <div>
+        <canvas id="tCv" width="1080" height="1920" role="img" aria-label="글자 미리보기"></canvas>
+        <div class="tnav"><button type="button" class="mini" id="tPrev" aria-label="이전 화면">◀</button><b id="tNum"></b><button type="button" class="mini" id="tNext" aria-label="다음 화면">▶</button></div>
+      </div>
+      <div>
+        <p class="note" style="margin:0">미리보기의 글자를 손가락으로 끌면 원하는 곳으로 옮겨집니다.</p>
+        <label class="f" for="tText">이 화면에 넣을 글자</label>
+        <textarea id="tText" maxlength="80" placeholder="예: 다시 사무실&#10;일하자!!"></textarea>
+        <button type="button" class="mini hide" id="tAuto" style="padding:0 12px;margin-top:6px">자동 문구로 되돌리기</button>
+        <label class="f" id="tEmoLab">이모티콘 넣기</label>
+        <div class="emos" id="tEmo" role="group" aria-labelledby="tEmoLab"></div>
+        <label class="f" for="tSize">글자 크기</label>
+        <div class="tsize"><button type="button" class="mini" id="tMinus" aria-label="글자 작게">가−</button><input type="range" id="tSize" min="70" max="280" step="5"><button type="button" class="mini" id="tPlus" aria-label="글자 크게">가＋</button></div>
+        <label class="f" id="tPosLab">글자 위치</label>
+        <div class="chips" id="tPos" role="group" aria-labelledby="tPosLab"><button type="button" class="chip" data-y="0.27">위</button><button type="button" class="chip" data-y="0.48">가운데</button><button type="button" class="chip" data-y="0.74">아래</button></div>
+        <button type="button" class="btn ghost" id="tAll" style="font-size:16px;min-height:48px;padding:10px">이 크기·위치를 모든 화면에 적용</button>
+      </div>
+    </div>
     <label class="f" for="sign">하단에 표시되는 이름</label>
     <input class="t" id="sign" autocomplete="off">
     <p class="note">코드 주인 이름이 자동으로 들어갑니다. 바꿀 수 없습니다.</p>
@@ -438,7 +472,9 @@ const W=1080,H=1920,FPS=30,SCENE_SECONDS=4,SAFE_TOP=320,SAFE_BOT=520;
 const LABELS=["교육중","고객과의 상담","이동 하는중","사무실 업무중","회의중","점심 먹는중","출근하는중","퇴근하는중","공부하는중"];
 const KEYS=[["고객과의 상담",["상담","고객","미팅","consult","meeting"]],["교육중",["교육","강의","세미나","조회","edu"]],["이동 하는중",["이동","운전","지하철","drive"]],["점심 먹는중",["점심","lunch"]],["회의중",["회의"]],["사무실 업무중",["사무실","업무","office"]],["출근하는중",["출근"]],["퇴근하는중",["퇴근"]],["공부하는중",["공부","독서","운동"]]];
 const CHECKS=["고객 얼굴이 알아볼 수 있게 나오지 않는다 (나온다면 본인 동의를 받았다)","청약서·증권·화면 속 고객 이름·연락처·주민번호가 보이지 않는다","특정 보험상품명, 보험료, 환급률, 수익률 같은 수치가 나오지 않는다","회사·지점 내부 자료나 화면이 노출되지 않는다"];
-let items=[];
+const EMOJIS=["❤️","😊","😄","🥰","🤩","😎","🫠","😂","🥹","😴","💪","👍","👏","🙏","🙌","✌️","🔥","✨","⭐","🎉","🎄","🎂","☕","🍚","🚗","🏢","💼","💻","📞","📝","📚","📈","⏰","☀️","🌙","🍀"];
+const newTx=()=>({text:null,size:150,x:.5,y:.48});
+let items=[],coverTx=newTx(),tAt=0,textMode="big";
 const DAYS=["일","월","화","수","목","금","토"];
 const ROUTINE=[
  {n:"쉬기 + 주간 점검",v:0,t:"쉬는 날",w:"이번 주 올린 것들 반응만 한번 보고 쉬세요.",shots:[]},
@@ -523,10 +559,10 @@ $("#files").addEventListener("change",async e=>{
   const fs=[...e.target.files].filter(f=>/^(image|video)\//.test(f.type));
   if(!fs.length)return;
   $("#s2").classList.remove("hide");$("#list").innerHTML='<p class="empty">사진을 읽는 중…</p>';
-  items=[];
+  items=[];coverTx=newTx();tAt=0;
   for(const[i,f]of fs.entries()){
     const[t,src]=await shotTime(f);
-    const it={file:f,kind:f.type.startsWith("video")?"video":"photo",time:t,src,order:i,label:guess(f.name)};
+    const it={file:f,kind:f.type.startsWith("video")?"video":"photo",time:t,src,order:i,label:guess(f.name),tx:newTx()};
     try{await loadMedia(it);items.push(it)}catch(err){console.warn("읽기 실패",f.name)}
   }
   items.sort((a,b)=>(a.time&&b.time)?a.time-b.time:a.order-b.order);
@@ -536,6 +572,7 @@ $("#files").addEventListener("change",async e=>{
 });
 
 function draw(){
+  tedSync();
   if(!items.length){$("#list").innerHTML='<p class="empty">선택된 사진이 없습니다.</p>';return}
   $("#list").innerHTML=items.map((it,i)=>`<div class="row" data-i="${i}">
     <div class="tm"><input type="time" value="${hm(it.time)}" data-k="time" aria-label="${i+1}번 시각"><span class="src ${it.src==="추정"||it.src==="없음"?"bad":""}">${esc(it.src)}</span></div>
@@ -550,7 +587,7 @@ $("#list").addEventListener("click",e=>{
   const row=e.target.closest(".row");if(!row)return;const i=+row.dataset.i;
   if(e.target.dataset.l!==undefined){
     items[i].label=items[i].label===e.target.dataset.l?"":e.target.dataset.l;
-    syncRow(row,items[i]);
+    syncRow(row,items[i]);tedSync();
   }
   const m=e.target.dataset.m;
   if(m==="x"){items.splice(i,1);draw()}
@@ -561,6 +598,7 @@ $("#list").addEventListener("input",e=>{
   const row=e.target.closest(".row"),i=+row.dataset.i;
   items[i].label=e.target.value.trim();
   row.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",items[i].label===c.dataset.l));
+  tedSync();
 });
 function syncRow(row,it){
   row.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",it.label===c.dataset.l));
@@ -584,6 +622,7 @@ function scene(g,it,idx,t,opt){
   if(sw/sh<=0.75){cover(g,it.el,W,H,z)}else{
     g.save();g.filter="blur(40px) brightness(0.65)";cover(g,it.el,W,H,1.2);g.restore();contain(g,it.el,W,H,z);
   }
+  const big=textMode==="big";
   // 하단 그라데이션
   const gr=g.createLinearGradient(0,H-900,0,H);gr.addColorStop(0,"rgba(0,0,0,0)");gr.addColorStop(1,"rgba(0,0,0,.6)");g.fillStyle=gr;g.fillRect(0,H-900,W,900);
   const yb=H-SAFE_BOT+120;g.textBaseline="alphabetic";
@@ -593,6 +632,7 @@ function scene(g,it,idx,t,opt){
   g.save();
   g.shadowColor="rgba(0,0,0,.55)";g.shadowBlur=24;g.shadowOffsetY=4;
   let lh=0;
+  if(!big){
   if(it.label){
     const fs=it.label.length>9?130:it.label.length>6?146:162;
     g.font=`${fs}px 'Nanum Pen Script','Noto Sans KR'`;
@@ -603,18 +643,149 @@ function scene(g,it,idx,t,opt){
     g.font="200px 'Nanum Pen Script','Noto Sans KR'";
     g.fillStyle="#fff";g.fillText(tt,90,yb-(lh?lh*0.92:0)+dy);
   }
+  }
   g.restore();
   g.globalAlpha=1;
   // 진행 점
   for(let k=0;k<opt.total;k++){const cx=W/2+(k-(opt.total-1)/2)*34,r=k===idx?9:6;g.fillStyle=k===idx?"rgba(255,255,255,.95)":"rgba(255,255,255,.45)";g.beginPath();g.arc(cx,SAFE_TOP-60,r,0,7);g.fill()}
-  if(idx===0&&opt.title){g.font="900 64px 'Noto Sans KR'";g.textAlign="center";g.fillStyle="rgba(0,0,0,.5)";g.fillText(opt.title,W/2+3,SAFE_TOP+63);g.fillStyle="#fff";g.fillText(opt.title,W/2,SAFE_TOP+60);g.textAlign="left"}
+  if(!big&&idx===0&&opt.title){g.font="900 64px 'Noto Sans KR'";g.textAlign="center";g.fillStyle="rgba(0,0,0,.5)";g.fillText(opt.title,W/2+3,SAFE_TOP+63);g.fillStyle="#fff";g.fillText(opt.title,W/2,SAFE_TOP+60);g.textAlign="left"}
   // 소속·이름은 자막보다 한참 아래에 둔다. 자막과 겹치면 안 된다.
   if(opt.sign){
     g.save();g.shadowColor="rgba(0,0,0,.5)";g.shadowBlur=16;
     g.font="700 38px 'Noto Sans KR'";g.fillStyle="rgba(255,255,255,.9)";
     g.fillText(opt.sign,90,H-210);g.restore();
   }
-  if(t<0.25){g.fillStyle=`rgba(0,0,0,${1-t/0.25})`;g.fillRect(0,0,W,H)}
+  // 첫 화면은 인스타 표지로 잡히므로 큰 글자가 첫 순간부터 다 보이게 한다.
+  if(big&&!opt.noText){const still=idx===0;g.globalAlpha=still?1:a;drawBig(g,idx,still?0:dy);g.globalAlpha=1}
+  if(!(big&&idx===0)&&t<0.25){g.fillStyle=`rgba(0,0,0,${1-t/0.25})`;g.fillRect(0,0,W,H)}
+}
+
+/* ── 3-1. 큰 글자: 화면마다 문구·크기·위치를 따로 갖는다 ── */
+const BIG_FONT="Jua,'Noto Sans KR',sans-serif",BIG_W=W-120,BIG_TOP=300,BIG_BOT=H-290;
+const graphemes=s=>window.Intl&&Intl.Segmenter?[...new Intl.Segmenter("ko",{granularity:"grapheme"}).segment(s)].map(x=>x.segment):Array.from(s);
+const clamp=(v,a,b)=>a>b?(a+b)/2:Math.min(b,Math.max(a,v));
+const txOf=i=>i===0?coverTx:items[i].tx;
+/* 직접 고치기 전에는 날짜·제목, 시각·활동을 따라간다 */
+function autoText(i){
+  if(i===0){
+    const d=items[0].time||items.find(x=>x.time)?.time||new Date();
+    const ti=$("#title").value.trim().replace(/\s*·\s*\d+월 \d+일$/,"");
+    return `${d.getMonth()+1}/${d.getDate()}(${DAYS[d.getDay()]})`+(ti?"\n"+ti:"");
+  }
+  const it=items[i],h=it.time&&it.time.getHours();
+  return [it.time?`${h<12?"AM":"PM"} ${pad(h%12||12)}:${pad(it.time.getMinutes())}`:"",it.label].filter(Boolean).join("\n");
+}
+const bigText=i=>txOf(i).text??autoText(i);
+function bigLines(g,text){
+  const out=[];
+  text.split("\n").forEach(para=>{
+    let cur="";
+    para.split(" ").forEach(w=>{
+      const next=cur?cur+" "+w:w;
+      if(g.measureText(next).width<=BIG_W){cur=next;return}
+      if(cur)out.push(cur);
+      cur="";
+      graphemes(w).forEach(c=>{if(cur&&g.measureText(cur+c).width>BIG_W){out.push(cur);cur=c}else cur+=c});
+    });
+    out.push(cur);
+  });
+  return out;
+}
+/* 글자와 이모티콘을 한 장으로 그린 뒤 그 그림자를 둘러 찍어 테두리와 두께를 만든다.
+   매 장면 프레임마다 다시 그리지 않도록 문구·크기별로 보관한다. */
+const bigCache=new Map();
+function bigBlock(text,size){
+  if(!text.trim())return null;
+  const key=size+"|"+text;if(bigCache.has(key))return bigCache.get(key);
+  const mk=(w,h)=>{const c=document.createElement("canvas");c.width=w;c.height=h;return c};
+  const m=mk(1,1).getContext("2d");let fs=size,lines;
+  for(;;){m.font=`${fs}px ${BIG_FONT}`;lines=bigLines(m,text);if(lines.length*fs*1.3<=BIG_BOT-BIG_TOP-60||fs<=40)break;fs-=5}
+  const lh=fs*1.3,edge=Math.max(5,fs*0.06),deep=fs*0.12,pd=Math.ceil(edge+deep+8);
+  const w=Math.ceil(Math.max(...lines.map(l=>m.measureText(l).width)))+pd*2,h=Math.ceil(lines.length*lh)+pd*2;
+  const face=mk(w,h),f=face.getContext("2d");
+  f.font=m.font;f.textAlign="center";f.textBaseline="middle";f.fillStyle="#fff";
+  lines.forEach((l,i)=>f.fillText(l,w/2,pd+lh*(i+.5)));
+  const sil=mk(w,h),k=sil.getContext("2d");
+  k.drawImage(face,0,0);k.globalCompositeOperation="source-in";k.fillStyle="#000";k.fillRect(0,0,w,h);
+  const ring=mk(w,h),r=ring.getContext("2d");
+  for(let i=0;i<24;i++)r.drawImage(sil,Math.cos(i*Math.PI/12)*edge,Math.sin(i*Math.PI/12)*edge);
+  const c=mk(w,h),o=c.getContext("2d");
+  for(let d=Math.ceil(deep);d>=0;d-=2)o.drawImage(ring,-d*.7,d);
+  o.drawImage(face,0,0);
+  if(bigCache.size>40)bigCache.clear();
+  bigCache.set(key,c);return c;
+}
+function bigBox(i){
+  const tx=txOf(i),c=bigBlock(bigText(i),tx.size);if(!c)return null;
+  return{c,x:clamp(tx.x*W-c.width/2,20,W-20-c.width),y:clamp(tx.y*H-c.height/2,BIG_TOP,BIG_BOT-c.height)};
+}
+function drawBig(g,i,dy){const b=bigBox(i);if(b)g.drawImage(b.c,b.x,b.y+dy)}
+/* 한글 웹폰트는 쓰는 글자 조각만 내려오므로 실제 문구로 불러온다 */
+const bigFont=text=>document.fonts.load(`100px Jua`,text||"가");
+
+let tBg=null,tBgKey="";
+function tedPaint(){
+  if(!items.length||textMode!=="big")return;
+  const it=items[tAt],key=[it.url,tAt,items.length,$("#sign").value].join("|");
+  if(tBgKey!==key){
+    tBg=tBg||Object.assign(document.createElement("canvas"),{width:W,height:H});
+    scene(tBg.getContext("2d"),it,tAt,it.dur/2,{total:items.length,sign:$("#sign").value.trim(),noText:true});tBgKey=key;
+  }
+  const g=$("#tCv").getContext("2d");g.drawImage(tBg,0,0);drawBig(g,tAt,0);
+}
+function tedSync(){
+  const on=textMode==="big"&&items.length>0;
+  $("#tEd").classList.toggle("hide",!on);
+  document.querySelectorAll("#tMode button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===textMode));
+  if(!on)return;
+  tAt=Math.min(tAt,items.length-1);
+  const tx=txOf(tAt),text=bigText(tAt);
+  $("#tNum").textContent=(tAt===0?"첫 화면":"화면")+` ${tAt+1}/${items.length}`;
+  $("#tPrev").disabled=tAt===0;$("#tNext").disabled=tAt===items.length-1;
+  if($("#tText").value!==text)$("#tText").value=text;
+  $("#tAuto").classList.toggle("hide",tx.text===null);
+  $("#tSize").value=tx.size;
+  document.querySelectorAll("#tPos button").forEach(b=>b.setAttribute("aria-pressed",tx.x===.5&&tx.y===+b.dataset.y));
+  tedPaint();
+  if(!document.fonts.check("100px Jua",text||"가"))bigFont(text).then(()=>{bigCache.clear();tedPaint()}).catch(()=>{});
+}
+$("#tEmo").innerHTML=EMOJIS.map(e=>`<button type="button" aria-label="${e} 넣기">${e}</button>`).join("");
+$("#tMode").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;textMode=b.dataset.v;tBgKey="";tedSync()});
+$("#tPrev").addEventListener("click",()=>{tAt--;tedSync()});
+$("#tNext").addEventListener("click",()=>{tAt++;tedSync()});
+$("#title").addEventListener("input",tedSync);
+$("#tText").addEventListener("input",e=>{txOf(tAt).text=e.target.value;tedSync()});
+$("#tAuto").addEventListener("click",()=>{txOf(tAt).text=null;tedSync()});
+$("#tEmo").addEventListener("click",e=>{
+  const b=e.target.closest("button"),ta=$("#tText");if(!b||ta.value.length+b.textContent.length>ta.maxLength)return;
+  ta.setRangeText(b.textContent,ta.selectionStart,ta.selectionEnd,"end");
+  txOf(tAt).text=ta.value;tedSync();
+});
+function setSize(v){const r=$("#tSize");txOf(tAt).size=clamp(v,+r.min,+r.max);tedSync()}
+$("#tSize").addEventListener("input",e=>setSize(+e.target.value));
+$("#tMinus").addEventListener("click",()=>setSize(txOf(tAt).size-15));
+$("#tPlus").addEventListener("click",()=>setSize(txOf(tAt).size+15));
+$("#tPos").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;Object.assign(txOf(tAt),{x:.5,y:+b.dataset.y});tedSync()});
+$("#tAll").addEventListener("click",()=>{
+  const{size,x,y}=txOf(tAt);[coverTx,...items.map(i=>i.tx)].forEach(t=>Object.assign(t,{size,x,y}));
+  $("#tAll").textContent="모든 화면에 적용했습니다";setTimeout(()=>{$("#tAll").textContent="이 크기·위치를 모든 화면에 적용"},1800);
+});
+{
+  const cv=$("#tCv");let drag=null;
+  const at=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height]};
+  const hit=e=>{const b=items.length&&bigBox(tAt);if(!b)return null;const[x,y]=at(e);
+    return x>=b.x-40&&x<=b.x+b.c.width+40&&y>=b.y-40&&y<=b.y+b.c.height+40?{dx:x-b.x-b.c.width/2,dy:y-b.y-b.c.height/2}:null};
+  // 글자를 잡았을 때만 화면 스크롤을 막는다. 빈 곳을 밀면 평소처럼 넘어간다.
+  cv.addEventListener("touchstart",e=>{if(e.touches.length===1&&hit(e.touches[0]))e.preventDefault()},{passive:false});
+  cv.addEventListener("pointerdown",e=>{drag=hit(e);if(drag)cv.setPointerCapture(e.pointerId)});
+  cv.addEventListener("pointermove",e=>{
+    if(!drag)return;const b=bigBox(tAt),[x,y]=at(e),w=b.c.width,h=b.c.height;
+    // 화면 끝에 닿은 값으로 저장해야 다시 끌 때 헛도는 구간이 없다
+    let cx=clamp(x-drag.dx,20+w/2,W-20-w/2);const cy=clamp(y-drag.dy,BIG_TOP+h/2,BIG_BOT-h/2);
+    if(Math.abs(cx-W/2)<28)cx=W/2;
+    Object.assign(txOf(tAt),{x:cx/W,y:cy/H});tedSync();
+  });
+  ["pointerup","pointercancel"].forEach(n=>cv.addEventListener(n,()=>{drag=null}));
 }
 
 /* ── 4. 음악팀: 저작권 없는 자작 배경음악을 즉석에서 연주 ── */
@@ -718,7 +889,9 @@ $("#make").addEventListener("click",async()=>{
   $("#s3").scrollIntoView({behavior:"smooth"});
   await Promise.all([document.fonts.load("900 64px 'Noto Sans KR'"),
   document.fonts.load("200px 'Nanum Pen Script'"),
-  document.fonts.load("162px 'Nanum Pen Script'")]).catch(()=>{});
+  document.fonts.load("162px 'Nanum Pen Script'"),
+  bigFont(items.map((_,i)=>bigText(i)).join(""))]).catch(()=>{});
+  bigCache.clear();
   const cv=$("#cv"),g=cv.getContext("2d");const opt={total:items.length,title:$("#title").value.trim(),sign:$("#sign").value.trim()};
   const total=items.reduce((s,i)=>s+i.dur,0);
   const type=pickType();if(!type){$("#status").textContent="이 브라우저는 영상 저장을 지원하지 않습니다. 크롬이나 사파리 최신 버전에서 열어 주세요.";$("#make").disabled=false;return}
