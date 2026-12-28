@@ -203,16 +203,9 @@ body.locked-out{overflow:hidden}
     <h2><i>1</i>사진·영상 고르기</h2>
     <p class="step-note">위에 적힌 장면들을 찍으셨으면, 그 사진·영상을 한 번에 고르세요. 순서는 신경 쓰지 않으셔도 됩니다.</p>
     <label class="pick"><input id="files" type="file" accept="image/*,video/*" multiple>
-      <span><b id="pickLab">여기를 눌러 오늘 찍은 사진·영상 선택</b><small>여러 개를 한 번에 고르세요. 다시 눌러 고르면 뒤에 더해집니다. 사진·영상은 장면마다 4초입니다. 짧은 영상은 마지막 화면을 유지합니다.</small></span></label>
-    <div id="pickMore" class="hide">
-      <button type="button" class="btn ghost" id="pickVid">영상 고르기</button>
-      <button type="button" class="btn ghost" id="pickAny">한 장씩만 골라지면: 파일 목록에서 고르기</button>
-      <p class="note">파일 목록에서는 첫 사진을 <b>길게 누른 뒤</b> 나머지를 눌러 고르세요.</p>
-      <input id="filesVid" type="file" accept="video/*" multiple hidden>
-      <input id="filesAny" type="file" multiple hidden>
-    </div>
+      <span><b id="pickLab">여기를 눌러 오늘 찍은 사진·영상 선택</b><small id="pickHelp">여러 개를 한 번에 고르세요. 다시 눌러 고르면 뒤에 더해집니다. 사진·영상은 장면마다 4초입니다. 짧은 영상은 마지막 화면을 유지합니다.</small></span></label>
     <p class="note" id="pickStat" role="status"></p>
-    <p class="note">화면 버전 12월 28일-5</p>
+    <p class="note">화면 버전 12월 28일-6</p>
   </section>
 
   <section id="s2" class="hide">
@@ -577,18 +570,17 @@ async function loadMedia(it){
 }
 
 /* 안드로이드 크롬은 사진·영상을 함께 받으면 갤러리 앱에 따라 한 장만 고를 수 있다.
-   사진만 받으면 여러 장 고르는 화면이 뜨므로 사진과 영상을 나누고, 고를 때마다 뒤에 더한다. */
+   사진만 받으면 여러 장 고르는 화면이 뜨므로 안드로이드에서는 사진만 받고(영상 버튼은 지점장 요청으로 뺌), 고를 때마다 뒤에 더한다. */
 if(/Android/i.test(navigator.userAgent)){
-  $("#files").accept="image/*";$("#pickLab").textContent="여기를 눌러 오늘 찍은 사진 선택";$("#pickMore").classList.remove("hide");
-  $("#pickVid").addEventListener("click",()=>$("#filesVid").click());
-  $("#pickAny").addEventListener("click",()=>$("#filesAny").click());
+  $("#files").accept="image/*";$("#pickLab").textContent="여기를 눌러 오늘 찍은 사진 선택";
+  $("#pickHelp").textContent="여러 장을 한 번에 고르세요. 다시 눌러 고르면 뒤에 더해집니다. 사진은 장면마다 4초입니다.";
 }
 $("#pickAgain").addEventListener("click",()=>$("#files").click());
 let picking=Promise.resolve(),pickRun=0;
-["#files","#filesVid","#filesAny"].forEach(s=>$(s).addEventListener("change",e=>{
+$("#files").addEventListener("change",e=>{
   const fs=[...e.target.files];e.target.value="";
   picking=picking.then(()=>addFiles(fs)).catch(err=>{console.error(err);$("#pickStat").textContent="사진을 읽지 못했습니다. 다시 골라 주세요."});
-}));
+});
 async function addFiles(all){
   const run=pickRun,same=(a,b)=>a.name===b.name&&a.size===b.size&&a.lastModified===b.lastModified;
   const fs=all.filter(f=>/^(image|video)\//.test(f.type)&&!items.some(i=>same(i.file,f)));
