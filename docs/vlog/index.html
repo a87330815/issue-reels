@@ -203,7 +203,15 @@ body.locked-out{overflow:hidden}
     <h2><i>1</i>사진·영상 고르기</h2>
     <p class="step-note">위에 적힌 장면들을 찍으셨으면, 그 사진·영상을 한 번에 고르세요. 순서는 신경 쓰지 않으셔도 됩니다.</p>
     <label class="pick"><input id="files" type="file" accept="image/*,video/*" multiple>
-      <span>여기를 눌러 오늘 찍은 사진·영상 선택<small>여러 개를 한 번에 고르세요. 사진·영상은 장면마다 4초입니다. 짧은 영상은 마지막 화면을 유지합니다.</small></span></label>
+      <span><b id="pickLab">여기를 눌러 오늘 찍은 사진·영상 선택</b><small>여러 개를 한 번에 고르세요. 다시 눌러 고르면 뒤에 더해집니다. 사진·영상은 장면마다 4초입니다. 짧은 영상은 마지막 화면을 유지합니다.</small></span></label>
+    <div id="pickMore" class="hide">
+      <button type="button" class="btn ghost" id="pickVid">영상 고르기</button>
+      <button type="button" class="btn ghost" id="pickAny">한 장씩만 골라지면: 파일 목록에서 고르기</button>
+      <p class="note">파일 목록에서는 첫 사진을 <b>길게 누른 뒤</b> 나머지를 눌러 고르세요.</p>
+      <input id="filesVid" type="file" accept="video/*" multiple hidden>
+      <input id="filesAny" type="file" multiple hidden>
+    </div>
+    <p class="note" id="pickStat" role="status"></p>
   </section>
 
   <section id="s2" class="hide">
@@ -485,7 +493,7 @@ const KEYS=[["고객과의 상담",["상담","고객","미팅","consult","meetin
 const CHECKS=["고객 얼굴이 알아볼 수 있게 나오지 않는다 (나온다면 본인 동의를 받았다)","청약서·증권·화면 속 고객 이름·연락처·주민번호가 보이지 않는다","특정 보험상품명, 보험료, 환급률, 수익률 같은 수치가 나오지 않는다","회사·지점 내부 자료나 화면이 노출되지 않는다"];
 const EMOJIS=["❤️","😊","😄","🥰","🤩","😎","🫠","😂","🥹","😴","💪","👍","👏","🙏","🙌","✌️","🔥","✨","⭐","🎉","🎄","🎂","☕","🍚","🚗","🏢","💼","💻","📞","📝","📚","📈","⏰","☀️","🌙","🍀"];
 const newTx=()=>({text:null,size:150,x:.5,y:.48});
-let items=[],coverTx=newTx(),tAt=0,textMode="big";
+let handOrder=false,items=[],coverTx=newTx(),tAt=0,textMode="big";
 const DAYS=["일","월","화","수","목","금","토"];
 const ROUTINE=[
  {n:"쉬기 + 주간 점검",v:0,t:"쉬는 날",w:"이번 주 올린 것들 반응만 한번 보고 쉬세요.",shots:[]},
@@ -566,21 +574,42 @@ async function loadMedia(it){
   }
 }
 
-$("#files").addEventListener("change",async e=>{
-  const fs=[...e.target.files].filter(f=>/^(image|video)\//.test(f.type));
-  if(!fs.length)return;
-  $("#s2").classList.remove("hide");$("#list").innerHTML='<p class="empty">사진을 읽는 중…</p>';
-  items=[];coverTx=newTx();tAt=0;
-  for(const[i,f]of fs.entries()){
+/* 안드로이드 크롬은 사진·영상을 함께 받으면 갤러리 앱에 따라 한 장만 고를 수 있다.
+   사진만 받으면 여러 장 고르는 화면이 뜨므로 사진과 영상을 나누고, 고를 때마다 뒤에 더한다. */
+if(/Android/i.test(navigator.userAgent)){
+  $("#files").accept="image/*";$("#pickLab").textContent="여기를 눌러 오늘 찍은 사진 선택";$("#pickMore").classList.remove("hide");
+  $("#pickVid").addEventListener("click",()=>$("#filesVid").click());
+  $("#pickAny").addEventListener("click",()=>$("#filesAny").click());
+}
+let picking=Promise.resolve(),pickRun=0;
+["#files","#filesVid","#filesAny"].forEach(s=>$(s).addEventListener("change",e=>{
+  const fs=[...e.target.files];e.target.value="";
+  picking=picking.then(()=>addFiles(fs)).catch(err=>{console.error(err);$("#pickStat").textContent="사진을 읽지 못했습니다. 다시 골라 주세요."});
+}));
+async function addFiles(all){
+  const run=pickRun,same=(a,b)=>a.name===b.name&&a.size===b.size&&a.lastModified===b.lastModified;
+  const fs=all.filter(f=>/^(image|video)\//.test(f.type)&&!items.some(i=>same(i.file,f)));
+  if(!fs.length){if(all.length)$("#pickStat").textContent="이미 넣은 사진이거나 사진·영상이 아닙니다.";return}
+  const first=!items.length;
+  $("#s2").classList.remove("hide");$("#pickStat").textContent="사진을 읽는 중…";
+  if(first){coverTx=newTx();tAt=0;$("#list").innerHTML='<p class="empty">사진을 읽는 중…</p>'}
+  const added=[];let bad=0;
+  for(const f of fs){
     const[t,src]=await shotTime(f);
-    const it={file:f,kind:f.type.startsWith("video")?"video":"photo",time:t,src,order:i,label:guess(f.name),tx:newTx()};
-    try{await loadMedia(it);items.push(it)}catch(err){console.warn("읽기 실패",f.name)}
+    const it={file:f,kind:f.type.startsWith("video")?"video":"photo",time:t,src,label:guess(f.name),tx:newTx()};
+    try{await loadMedia(it);added.push(it)}catch(err){bad++;console.warn("읽기 실패",f.name)}
   }
-  items.sort((a,b)=>(a.time&&b.time)?a.time-b.time:a.order-b.order);
-  const d=items.find(i=>i.time)?.time||new Date();
-  $("#title").value=`${ROUTINE[d.getDay()].v?ROUTINE[d.getDay()].t:"설계사의 하루"} · ${d.getMonth()+1}월 ${d.getDate()}일`;
-  draw();$("#s2").scrollIntoView({behavior:"smooth"});
-});
+  if(run!==pickRun)return;
+  items.push(...added);
+  /* 직접 순서를 바꾼 뒤에는 그 순서를 지키고 새 사진만 뒤에 붙인다 */
+  if(!handOrder)items.sort((a,b)=>(a.time&&b.time)?a.time-b.time:0);
+  if(first&&items.length){
+    const d=items.find(i=>i.time)?.time||new Date();
+    $("#title").value=`${ROUTINE[d.getDay()].v?ROUTINE[d.getDay()].t:"설계사의 하루"} · ${d.getMonth()+1}월 ${d.getDate()}일`;
+  }
+  $("#pickStat").textContent=`지금 ${items.length}개를 골랐습니다.`+(bad?` 읽지 못한 파일 ${bad}개는 뺐습니다.`:"");
+  draw();if(first)$("#s2").scrollIntoView({behavior:"smooth"});
+}
 
 function draw(){
   tedSync();
@@ -601,8 +630,8 @@ $("#list").addEventListener("click",e=>{
     syncRow(row,items[i]);tedSync();
   }
   const m=e.target.dataset.m;
-  if(m==="x"){items.splice(i,1);draw()}
-  else if(m){const j=i+(+m);if(j>=0&&j<items.length){[items[i],items[j]]=[items[j],items[i]];draw()}}
+  if(m==="x"){items.splice(i,1);$("#pickStat").textContent=`지금 ${items.length}개를 골랐습니다.`;draw()}
+  else if(m){const j=i+(+m);if(j>=0&&j<items.length){[items[i],items[j]]=[items[j],items[i]];handOrder=true;draw()}}
 });
 $("#list").addEventListener("input",e=>{
   if(e.target.dataset.k!=="label")return;
@@ -1839,7 +1868,7 @@ addEventListener("hashchange",()=>tab(location.hash.slice(1)));
 tab(location.hash.slice(1)||"vlog");
 
 routine();
-$("#again").addEventListener("click",()=>{items=[];outBlob=null;$("#files").value="";["#s2","#s3","#s4"].forEach(s=>$(s).classList.add("hide"));scrollTo({top:0,behavior:"smooth"})});
+$("#again").addEventListener("click",()=>{items=[];handOrder=false;pickRun++;outBlob=null;$("#pickStat").textContent="";["#s2","#s3","#s4"].forEach(s=>$(s).classList.add("hide"));scrollTo({top:0,behavior:"smooth"})});
 }
 </script>
 </body>
