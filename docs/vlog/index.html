@@ -120,6 +120,10 @@ section.locked .pick,section.locked .btn{pointer-events:none}
 .gatebox input{margin:16px 0 0;font-size:18px;text-align:center;letter-spacing:.06em;border-color:#33415f;color:#fff}
 .gatebox input::placeholder{color:#6b7a99}
 .gate .note{color:#9aa6bd}
+#inApp{border:2px solid var(--gold);background:#fff;color:#0f1a33}
+#inApp p,#inApp .btn.ghost{color:#0f1a33}
+#inApp h2{font-size:20px;margin-top:0}
+.gate{overflow:auto}
 body.locked-out{overflow:hidden}
 .who{font-size:13px;color:#c8d0e0;margin:10px 0 0}
 .who b{color:var(--gold)}
@@ -176,6 +180,13 @@ body.locked-out{overflow:hidden}
     <button data-t="card" aria-pressed="false">정보 카드뉴스</button>
   </nav>
 </header>
+<section id="inApp" class="hide">
+  <h2>이 화면에서는 영상이 저장되지 않습니다</h2>
+  <p>카카오톡 같은 앱 안에서 열려 있습니다. <b>릴스를 만들기 전에</b> 크롬으로 옮겨 주세요. 크롬에서는 초대코드를 한 번 더 넣습니다.</p>
+  <button type="button" class="btn gold" id="inAppOpen">크롬으로 열기</button>
+  <button type="button" class="btn ghost" id="inAppCopy">주소 복사</button>
+  <p class="note">버튼이 안 되면 화면의 점 세 개(⋮) 메뉴에서 ‘다른 브라우저로 열기’를 누르거나, 복사한 주소를 크롬에 붙여 넣으세요.</p>
+</section>
 <main>
   <div class="work">
   <div id="tab-vlog">
@@ -811,6 +822,45 @@ function music(ac,dest,mood,len){
 /* ── 조립: 녹화 ── */
 /* 갤럭시 갤러리·인스타그램은 H.264+AAC mp4만 안정적으로 연다. 코덱을 적지 않은 "video/mp4"는 크롬이 VP9·Opus를 넣을 수 있어 H.264 후보를 먼저 찾는다 */
 function pickType(){const c=["video/mp4;codecs=avc1.42E01F,mp4a.40.2","video/mp4;codecs=avc1.42E028,mp4a.40.2","video/mp4;codecs=avc1,mp4a","video/mp4;codecs=avc1.42E028,opus","video/webm;codecs=h264,opus","video/mp4","video/webm;codecs=vp9,opus","video/webm"];return c.find(t=>window.MediaRecorder&&MediaRecorder.isTypeSupported(t))||""}
+/* ── 앱 안 화면(인앱 브라우저) ──
+   안드로이드 웹뷰는 blob 내려받기를 못 한다. 카카오톡은 이때 "지원하지 않는 형식의 파일"이라고 띄운다. */
+const UA=navigator.userAgent,IN_APP=/Android/i.test(UA)&&/KAKAOTALK|; wv\)|NAVER\(|DaumApps|Instagram|FBAN|FBAV|\bLine\//i.test(UA);
+if(IN_APP){
+  const here=location.origin+location.pathname+location.hash;
+  /* 초대코드 화면이 전체를 덮으므로 그 앞에서도 안내가 보이게 한다 */
+  const box=$("#inApp"),gate=$("#gate"),home=box.nextElementSibling.firstElementChild;
+  const place=()=>gate.classList.contains("hide")?home.before(box):gate.firstElementChild.prepend(box);
+  box.classList.remove("hide");place();
+  new MutationObserver(place).observe(gate,{attributes:true,attributeFilter:["class"]});
+  $("#inAppOpen").addEventListener("click",()=>{
+    const u=/KAKAOTALK/i.test(UA)?"kakaotalk://web/openExternal?url="+encodeURIComponent(here)
+      :"intent://"+location.host+location.pathname+"#Intent;scheme=https;package=com.android.chrome;end";
+    let w=window;try{if(window.top.location.origin===location.origin)w=window.top}catch(e){}
+    w.location.href=u;
+  });
+  $("#inAppCopy").addEventListener("click",async()=>{
+    try{await navigator.clipboard.writeText(here);$("#inAppCopy").textContent="복사했습니다. 크롬에 붙여 넣으세요"}
+    catch(e){prompt("이 주소를 길게 눌러 복사하세요",here)}
+  });
+}
+/* 영상 저장. 앱 안 화면이면 실패할 내려받기 대신 안내를 보여 준다 */
+function saveVideo(f,link,status,insta){
+  if(IN_APP){
+    status.textContent="앱 안 화면이라 저장할 수 없습니다. 위쪽 ‘크롬으로 열기’를 눌러 크롬에서 다시 만들어 주세요.";
+    $("#inApp").scrollIntoView({behavior:"smooth"});return;
+  }
+  const url=URL.createObjectURL(f);
+  link.href=url;link.download=f.name;link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  status.textContent="릴스 영상을 휴대폰 다운로드 폴더에 저장했습니다. 게시 문구는 복사했습니다.";
+  insta.classList.remove("hide");
+  /* 내려받기가 막힌 휴대폰을 위한 두 번째 길: 공유 화면 */
+  let b=insta.parentNode.querySelector(".shareAlt");
+  if(navigator.canShare&&navigator.canShare({files:[f]})){
+    if(!b){b=document.createElement("button");b.type="button";b.className="btn ghost shareAlt";b.textContent="저장이 안 되면: 공유로 보내기";insta.after(b)}
+    b.onclick=async()=>{try{await navigator.share({files:[f]})}catch(e){if(e.name!=="AbortError")status.textContent="공유하지 못했습니다. 크롬에서 다시 열어 주세요."}};
+  }else if(b)b.remove();
+}
 /* ── 휴대폰용 mp4로 정리 ──
    녹화 원본은 조각난 mp4(moof)나 webm이라 "지원하지 않는 형식"이 뜬다.
    이미 H.264·AAC인 트랙은 그대로 옮겨 담고, 아닌 트랙만 휴대폰 안에서 변환한다. */
@@ -828,8 +878,11 @@ async function phoneMp4(blob,onProgress){
     if(a&&a.codec!=="aac"&&!window.MediabunnyAacEncoder&&!(await M.canEncodeAudio("aac"))){
       await loadScript("lib/mediabunny-aac-encoder.min.js");window.MediabunnyAacEncoder.registerAacEncoder();
     }
+    /* 1080x1920은 H.264 레벨 4.0 이상이어야 한다. 낮게 적힌 녹화본은 재생기가 거부할 수 있어 다시 만든다 */
+    const v=await input.getPrimaryVideoTrack(),cs=v&&v.codec==="avc"?await v.getCodecParameterString():"";
+    const low=!!cs&&parseInt(cs.slice(-2),16)<40;
     const output=new M.Output({format:new M.Mp4OutputFormat({fastStart:"in-memory"}),target:new M.BufferTarget()});
-    const conv=await M.Conversion.init({input,output,video:{codec:"avc",bitrate:8e6},audio:{codec:"aac",bitrate:128e3}});
+    const conv=await M.Conversion.init({input,output,video:{codec:"avc",bitrate:8e6,forceTranscode:low},audio:{codec:"aac",bitrate:128e3}});
     if(!conv.isValid||conv.discardedTracks.length)throw new Error("이 휴대폰에서 변환할 수 없는 영상입니다.");
     if(onProgress)conv.onProgress=onProgress;
     await conv.execute();
@@ -972,11 +1025,7 @@ $("#share").addEventListener("click",async()=>{
   const ext=outBlob.type.includes("mp4")?"mp4":"webm";
   const f=new File([outBlob],`vlog_${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}.${ext}`,{type:outBlob.type});
   try{await navigator.clipboard.writeText($("#cap").value)}catch(e){}
-  const a=$("#dl"),url=URL.createObjectURL(f);
-  a.href=url;a.download=f.name;a.click();
-  setTimeout(()=>URL.revokeObjectURL(url),10000);
-  $("#status").textContent="릴스 영상을 휴대폰 다운로드 폴더에 저장했습니다. 게시 문구는 복사했습니다.";
-  $("#instaOpen").classList.remove("hide");
+  saveVideo(f,$("#dl"),$("#status"),$("#instaOpen"));
 });
 $("#instaOpen").addEventListener("click",()=>{
   window.location.href="instagram://app";
@@ -1559,11 +1608,7 @@ $("#cVidSave").addEventListener("click",async()=>{
   const d=new Date(),ext=cVidBlob.type.includes("mp4")?"mp4":"webm";
   const f=new File([cVidBlob],`cardreel_${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}.${ext}`,{type:cVidBlob.type});
   try{await navigator.clipboard.writeText($("#cCap").value)}catch(e){}
-  const a=$("#cDl"),url=URL.createObjectURL(f);
-  a.href=url;a.download=f.name;a.click();
-  setTimeout(()=>URL.revokeObjectURL(url),10000);
-  $("#cVidStatus").textContent="릴스 영상을 휴대폰 다운로드 폴더에 저장했습니다. 게시 문구는 복사했습니다.";
-  $("#cInstaOpen").classList.remove("hide");
+  saveVideo(f,$("#cDl"),$("#cVidStatus"),$("#cInstaOpen"));
 });
 
 const CCHECKS=["사실과 다른 내용이 없고, 확인할 수 있는 근거가 있다","특정 보험상품을 권하거나 상품명을 쓰지 않았다","보험료·환급률·수익률·보장금액 같은 수치를 단정해 쓰지 않았다","고객 개인정보나 내부 자료가 들어가지 않았다"];
@@ -1624,6 +1669,7 @@ $("#cMake").addEventListener("click",async()=>{
 $("#cChecks").addEventListener("change",()=>{});
 $("#cSave").addEventListener("click",async()=>{
   if(!cardImgs.length)return;
+  if(IN_APP){$("#cStatus").textContent="앱 안 화면이라 저장할 수 없습니다. ‘크롬으로 열기’를 눌러 주세요.";$("#inApp").scrollIntoView({behavior:"smooth"});return}
   const d=new Date();const stamp=`${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}`;
   const files=cardImgs.map((b,i)=>new File([b],`card_${stamp}_${i+1}.png`,{type:"image/png"}));
   try{await navigator.clipboard.writeText($("#cCap").value)}catch(e){}
