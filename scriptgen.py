@@ -1733,8 +1733,7 @@ def main():
             continue
         normalized_queries = [re.sub(r"[^a-z]+", " ", q.lower()).strip() for q in photo_queries]
         if len(set(normalized_queries)) != len(normalized_queries):
-            print("  [제외] 카드뉴스 장면 사이에 중복 photo_query가 있습니다")
-            continue
+            print("  [경고] 카드뉴스 장면 사이에 중복 photo_query가 있습니다 — 대본 유지")
         # 한국 맥락 검증은 재테크 니치에서 글로벌 투자 주제를 불필요하게 차단하므로 제거
 
         v = validate_cover(script["cover"]["lines"])
