@@ -293,15 +293,7 @@ def trends_to_angles(trend_items):
             "summary": summary,
             "source": "google_trends",
             "category": category,
-            # 트렌드도 수치·사실 검수를 통과할 수 있도록 뉴스 원문 URL을 승계한다.
-            "items": [{
-                "title": news_title or keyword,
-                "summary": snippet,
-                "url": item.get("url", ""),
-                "source": item.get("source_type", "google_trends"),
-                "category": category,
-                "attribution": "Google Trends",
-            }],
+            "items": [],  # 트렌드는 원본 데이터가 없음 — LLM이 사실을 직접 구성
             "trend_keyword": keyword,
             "trend_snippet": snippet,
             "trend_news_title": news_title,
@@ -1741,7 +1733,8 @@ def main():
             continue
         normalized_queries = [re.sub(r"[^a-z]+", " ", q.lower()).strip() for q in photo_queries]
         if len(set(normalized_queries)) != len(normalized_queries):
-            print("  [경고] 카드뉴스 장면 사이에 중복 photo_query가 있습니다 — 대본 유지")
+            print("  [제외] 카드뉴스 장면 사이에 중복 photo_query가 있습니다")
+            continue
         # 한국 맥락 검증은 재테크 니치에서 글로벌 투자 주제를 불필요하게 차단하므로 제거
 
         v = validate_cover(script["cover"]["lines"])
