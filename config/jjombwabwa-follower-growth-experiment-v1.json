@@ -1,0 +1,37 @@
+{
+  "account": "쫌봐봐",
+  "experiment": "follower-growth-v1",
+  "status": "draft_for_review",
+  "preserve_existing_settings": true,
+  "content_ratio": {
+    "화제_이슈": 30,
+    "재미_공감": 35,
+    "생활_꿀팁": 25,
+    "경제_돈": 10,
+    "일반_사회뉴스": 0
+  },
+  "publishing_test": {
+    "posts": 3,
+    "time_slots": ["11:30", "18:00"],
+    "duration_seconds": "25-35",
+    "first_2_seconds": "결론 또는 강한 숫자 제시",
+    "cover_text_length": "8-12자",
+    "cta": "이런 정보가 필요하면 팔로우하세요"
+  },
+  "exclusions": [
+    "연속 증시 급락 소재",
+    "출처 불명 돈·건강 정보",
+    "반복 배경과 동일 문장 구조",
+    "자극적인 사망·범죄 제목",
+    "팔로워 구매와 맞팔 작업"
+  ],
+  "evaluation": [
+    "비팔로워 도달률",
+    "평균 시청 지속시간",
+    "완주율",
+    "공유 수",
+    "저장 수",
+    "조회수 대비 팔로우 전환"
+  ],
+  "publishing_approval_required": true
+}
