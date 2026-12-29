@@ -1,19 +1,28 @@
 {
-  "generated_at": "2026-12-29T00:14:27.958461+00:00",
+  "generated_at": "2026-12-29T21:52:02.952704+00:00",
   "channel": {
     "channel_id": "UCLtQFtfFE1KE7Ed5pVCbscQ",
     "title": "쫌봐봐",
     "subscribers": 15,
-    "videos": 48,
-    "views": 17326
+    "videos": 49,
+    "views": 17332
   },
   "recent_videos": [
+    {
+      "video_id": "Ht7TrH0Paho",
+      "title": "5억 모아도 85세면 0원…노후 자금 얼마나 모아야 할까",
+      "published_at": "2026-12-29T09:49:02Z",
+      "privacy": "public",
+      "views": 84,
+      "likes": 0,
+      "comments": 0
+    },
     {
       "video_id": "n-BPALZ2iCA",
       "title": "금 투자자들 올해 -24% 손실, 환율까지 겹쳤다",
       "published_at": "2026-12-27T14:21:50Z",
       "privacy": "public",
-      "views": 1148,
+      "views": 1151,
       "likes": 5,
       "comments": 0
     },
@@ -256,7 +265,7 @@
       "title": "200조 자산가가 맥도날드에서 3달러 아침식사한 이유",
       "published_at": "2026-12-05T11:18:19Z",
       "privacy": "public",
-      "views": 478,
+      "views": 480,
       "likes": 5,
       "comments": 0
     },
