@@ -1,45 +1,5 @@
 [
   {
-    "time": "2026-12-11T18:44:03Z",
-    "stem": "20261205_01_체크리스트",
-    "slot": "scene5",
-    "query": "senior man reviewing financial plan at home",
-    "url": "https://images.unsplash.com/photo-1698059087157-fca3b1a1bc75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8c2VuaW9yJTIwbWFuJTIwcmV2aWV3aW5nJTIwZmluYW5jaWFsJTIwcGxhbiUyMGF0JTIwaG9tZXxlbnwxfDF8fHwxNzk3MDE0NjQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-man-sitting-at-a-table-reading-a-book-prC7cY1_-sE"
-  },
-  {
-    "time": "2026-12-12T12:01:32Z",
-    "stem": "20261205_01_오해정정",
-    "slot": "cover",
-    "query": "worried middle aged man korean office desk documents",
-    "url": "https://images.unsplash.com/photo-1781364812613-ff74c44417ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8d29ycmllZCUyMG1pZGRsZSUyMGFnZWQlMjBtYW4lMjBrb3JlYW4lMjBvZmZpY2UlMjBkZXNrJTIwZG9jdW1lbnRzfGVufDF8MXx8fDE3OTcwNzY4OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/man-focused-on-work-at-his-office-desk-C5VMlp02KkM"
-  },
-  {
-    "time": "2026-12-12T12:01:36Z",
-    "stem": "20261205_01_오해정정",
-    "slot": "scene1",
-    "query": "korean government pension document guidebook 2026",
-    "url": "https://images.unsplash.com/photo-1762499802161-eed9f19af8fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8a29yZWFuJTIwZ292ZXJubWVudCUyMHBlbnNpb24lMjBkb2N1bWVudCUyMGd1aWRlYm9vayUyMDIwMjZ8ZW58MXwxfHx8MTc5NzA3Njg5NHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/people-walking-near-traditional-korean-building-G3vWBDCwLDE"
-  },
-  {
-    "time": "2026-12-12T12:01:39Z",
-    "stem": "20261205_01_오해정정",
-    "slot": "scene2",
-    "query": "investment growth chart arrows upward increasing",
-    "url": "https://images.unsplash.com/photo-1635850967683-17df1f33e749?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTF8fGludmVzdG1lbnQlMjBncm93dGglMjBjaGFydCUyMGFycm93cyUyMHVwd2FyZCUyMGluY3JlYXNpbmd8ZW58MXwxfHx8MTc5NzA3Njg5OHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/gold-arrow-above-white-arrows-klidkegqfoo"
-  },
-  {
-    "time": "2026-12-12T12:01:41Z",
-    "stem": "20261205_01_오해정정",
-    "slot": "scene3",
-    "query": "tax calculation percentage money korean won bills",
-    "url": "https://images.unsplash.com/photo-1711437757492-d32d660495db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8dGF4JTIwY2FsY3VsYXRpb24lMjBwZXJjZW50YWdlJTIwbW9uZXklMjBrb3JlYW4lMjB3b24lMjBiaWxsc3xlbnwxfDF8fHwxNzk3MDc2OTAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-red-calculator-sitting-on-top-of-a-pile-of-money-_YlnD940kZw"
-  },
-  {
     "time": "2026-12-12T12:01:46Z",
     "stem": "20261205_01_오해정정",
     "slot": "scene5",
@@ -1278,5 +1238,45 @@
     "query": "hand holding gold coin contemplating decision",
     "url": "https://images.unsplash.com/photo-1587997713651-cbfb6257fab8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8aGFuZCUyMGhvbGRpbmclMjBnb2xkJTIwY29pbiUyMGNvbnRlbXBsYXRpbmclMjBkZWNpc2lvbnxlbnwxfDF8fHwxNzk4MzgxMTI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/gold-round-coin-on-persons-hand-4_AeUVte-Fc"
+  },
+  {
+    "time": "2026-12-29T09:44:57Z",
+    "stem": "20261229_01_숫자훅",
+    "slot": "cover",
+    "query": "bank consultation Korean customer elderly person counting money worried savings",
+    "url": "https://images.unsplash.com/photo-1769268273545-b5eb3fbe391b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8YmFuayUyMGNvbnN1bHRhdGlvbiUyMEtvcmVhbiUyMGN1c3RvbWVyJTIwZWxkZXJseSUyMHBlcnNvbiUyMGNvdW50aW5nJTIwbW9uZXklMjB3b3JyaWVkJTIwc2F2aW5nc3xlbnwxfDF8fHwxNzk4NTM3NDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/man-counting-banknotes-at-table-0jN67HQHjoQ"
+  },
+  {
+    "time": "2026-12-29T09:44:59Z",
+    "stem": "20261229_01_숫자훅",
+    "slot": "scene1",
+    "query": "calendar aging timeline years passing",
+    "url": "https://images.unsplash.com/photo-1578625155481-7bc40a6481b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8M3x8Y2FsZW5kYXIlMjBhZ2luZyUyMHRpbWVsaW5lJTIweWVhcnMlMjBwYXNzaW5nfGVufDF8MXx8fDE3OTg1Mzc0OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/white-calendar-tG4waP7YiAg"
+  },
+  {
+    "time": "2026-12-29T09:45:03Z",
+    "stem": "20261229_01_숫자훅",
+    "slot": "scene2",
+    "query": "inflation calculator percentage decline purchasing power",
+    "url": "https://images.unsplash.com/photo-1757207445614-d1e12b8f753e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8aW5mbGF0aW9uJTIwY2FsY3VsYXRvciUyMHBlcmNlbnRhZ2UlMjBkZWNsaW5lJTIwcHVyY2hhc2luZyUyMHBvd2VyfGVufDF8MXx8fDE3OTg1Mzc1MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-white-percentage-sign-logo-surrounded-by-green-leaves-HDuabVTejQc"
+  },
+  {
+    "time": "2026-12-29T09:45:06Z",
+    "stem": "20261229_01_숫자훅",
+    "slot": "scene3",
+    "query": "mature professional working laptop freelance income",
+    "url": "https://images.unsplash.com/photo-1764084052074-be067f5fedd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8bWF0dXJlJTIwcHJvZmVzc2lvbmFsJTIwd29ya2luZyUyMGxhcHRvcCUyMGZyZWVsYW5jZSUyMGluY29tZXxlbnwxfDF8fHwxNzk4NTM3NTA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/man-working-on-a-laptop-with-city-lights-in-background-cub821w6Z0s"
+  },
+  {
+    "time": "2026-12-29T09:45:08Z",
+    "stem": "20261229_01_숫자훅",
+    "slot": "scene4",
+    "query": "notebook planning future income career transition",
+    "url": "https://images.unsplash.com/photo-1620275765334-4ed948bb4502?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bm90ZWJvb2slMjBwbGFubmluZyUyMGZ1dHVyZSUyMGluY29tZSUyMGNhcmVlciUyMHRyYW5zaXRpb258ZW58MXwxfHx8MTc5ODUzNzUwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/black-pen-on-white-notebook-Hx-4TbpsoIw"
   }
 ]
