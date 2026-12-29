@@ -293,7 +293,15 @@ def trends_to_angles(trend_items):
             "summary": summary,
             "source": "google_trends",
             "category": category,
-            "items": [],  # 트렌드는 원본 데이터가 없음 — LLM이 사실을 직접 구성
+            # 트렌드도 수치·사실 검수를 통과할 수 있도록 뉴스 원문 URL을 승계한다.
+            "items": [{
+                "title": news_title or keyword,
+                "summary": snippet,
+                "url": item.get("url", ""),
+                "source": item.get("source_type", "google_trends"),
+                "category": category,
+                "attribution": "Google Trends",
+            }],
             "trend_keyword": keyword,
             "trend_snippet": snippet,
             "trend_news_title": news_title,
