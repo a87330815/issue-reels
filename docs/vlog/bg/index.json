@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 11:55",
+ "updated": "2026-12-29 13:00",
  "note": "주제별 자동 배경 사진입니다. slot 1=표지, 2~5=내용 카드, 마지막 장은 사진 없음. 사진별 원문 링크와 이용조건을 게시 전에 확인하세요.",
  "items": {
   "silson-claim": [
@@ -50,8 +50,8 @@
     "file": "bg/yearend-tax_1.jpg",
     "q": "연말정산 계산기 서류",
     "source": "네이버",
-    "title": "삼쩜삼, ‘13월의 월급’ 연말정산 계산기 오픈",
-    "page": "http://imgnews.naver.net/image/5373/2024/12/17/0000031259_001_20241217094214465.jpg"
+    "title": "연말정산 ISA 연금저축 절세 체크리스트와 공제 계산기 - 크몽",
+    "page": "https://static.cdn.kmong.com/gigs/r9vs61796182558.jpg"
    },
    {
     "slot": 2,
@@ -116,8 +116,8 @@
     "file": "bg/pension_4.jpg",
     "q": "저금통 동전 저축",
     "source": "네이버",
-    "title": "동전 을위한 저금통빨간 새로운 그림같이 박스 캐릭터 배터리 센서 저축 토끼 먹는 페이스 : 앙제트레이딩008",
-    "page": "http://shop1.phinf.naver.net/20260123_42/1769141848792kzgv6_JPEG/103274755934962392_1128176093.jpg"
+    "title": "ZEAYEA 4피스 귀여운 박스 동전 플라스틱 않는 돼지 깨지지 저금통 머니 저축 은행 Small : 노란꽃잎",
+    "page": "http://shop1.phinf.naver.net/20260520_233/1779242569444wuXqx_JPEG/31955452600654231_647298235.jpg"
    },
    {
     "slot": 5,
@@ -150,8 +150,8 @@
     "file": "bg/checkup_3.jpg",
     "q": "이사 박스 새집",
     "source": "네이버",
-    "title": "이사 박스 이삿짐 정리함 짐 수납 이전 포장용 계단 정렬 새집 화이트4mm 택배 : 슈엔몰",
-    "page": "http://shop1.phinf.naver.net/20261111_81/1794374584940j41O3_JPEG/74359943986736940_1048708918.jpeg"
+    "title": "창고물품 비품박스 60x41x47cm 단프라 손잡이형 이사박스 7호 정리상자 이삿집 새집 : 비앤필즈",
+    "page": "https://shop-phinf.pstatic.net/20240105_170/1704439262703nTamX_JPEG/28942253701119438_2030922554.jpg"
    },
    {
     "slot": 4,
@@ -166,8 +166,8 @@
     "file": "bg/checkup_5.jpg",
     "q": "가계부 고지서 계산",
     "source": "네이버",
-    "title": "N잡러 프리랜서 가계부 만년형 엑셀 3.3 세금계산 - 크몽",
-    "page": "https://static.cdn.kmong.com/gigs/Lc7Vk1794570820.jpg"
+    "title": "프리랜서 엑셀 가계부 2027 세금 자동계산 - 크몽",
+    "page": "https://static.cdn.kmong.com/gigs/Q9A961797319592.jpg"
    }
   ],
   "denied": [
@@ -208,8 +208,8 @@
     "file": "bg/denied_5.jpg",
     "q": "서류 검토 상담",
     "source": "네이버",
-    "title": "서류 검토 : Panda - 네이버 OGQ마켓",
-    "page": "https://storep-phinf.pstatic.net/ogq-5c84f80672b5c/img/pesors04.jpg?type=o720_mask"
+    "title": "모든 법률상담, 계약검토, 행정기관 서류작성등,내용증명 / 박균환 - 숨고, 숨은고수 모든 법률상담, 계약검토, 행정기관 서류작성등,내용증명",
+    "page": "https://static.cdn.soomgo.com/upload/portfolio/a489c893-cf67-4ac5-abc3-7b7feccb22e7.png?webp=1"
    }
   ],
   "car": [
@@ -227,7 +227,7 @@
     "q": "도로 갓길 안전 삼각대",
     "source": "네이버",
     "title": "차량용 접이식 안전 삼각대 비상용 고속도로 갓길 야간운전 트렁크 필수품 사고대비 튼튼한 : 담아보세오",
-    "page": "http://shop1.phinf.naver.net/20260707_297/1783434585167NHFtq_PNG/53942622297892453_1786908821.png"
+    "page": "http://shop1.phinf.naver.net/20260707_127/1783434586629EdYe3_PNG/53942623767639848_447479120.png"
    },
    {
     "slot": 3,
@@ -242,8 +242,8 @@
     "file": "bg/car_4.jpg",
     "q": "운전자 전화 통화",
     "source": "네이버",
-    "title": "\"당신이 뭔데\"…'전화 통화 운전자'의 적반하장",
-    "page": "http://imgnews.naver.net/image/057/2021/09/07/0001605865_001_20210907172508639.jpg"
+    "title": "차를 운전하면서 전화로 통화하는 남자 사진 – Unsplash의 무료 자동차 이미지 Unsplash에 있는 Vitaly Gariev의 사진",
+    "page": "https://images.unsplash.com/photo-1758521961602-74b39c624e6d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDF8fHxlbnwwfHx8fHw%3D"
    },
    {
     "slot": 5,
@@ -284,8 +284,8 @@
     "file": "bg/health-fee_4.jpg",
     "q": "계산기 가계부",
     "source": "네이버",
-    "title": "POOM | 델리 모던 컬러 계산기 사무용품 가계부 학생 계산기 델리 모던 컬러 계산기 사무용품 가계부 학생 계산기",
-    "page": "https://image.artbox.co.kr/upload/C00001/goods/800_800/072/220809002724072.jpg?s=/goods/org/072/220809002724072.jpg"
+    "title": "컬러 계산기 사무용품 가계부 학생 회사 사무실 계산기 : 고고스마트커머스",
+    "page": "https://shop-phinf.pstatic.net/20251027_140/1761532748818ro2Uw_JPEG/97896396216081424_1182451389.jpg"
    },
    {
     "slot": 5,
@@ -293,7 +293,7 @@
     "q": "가족 거실 대화",
     "source": "네이버",
     "title": "로망 중 하나, 거실은 티비 없이  가족들 다같이 모여서 대화할 수 있는 공간으로",
-    "page": "https://pup-post-phinf.pstatic.net/MjAyNTA5MjZfMjI4/MDAxNzU4ODk2MTA4Njc3.RI9FwOLTcIjE5Qbeu_WFZdTVqlrfD8BLKJti2i84b_sg.8yC2347jPIKQtRIQXqXdN5ZUuITSgSAfQYyVQ5M6zQsg.JPEG/C7CC2A3F-6B12-42D7-86C4-91CED2524BA5.jpg"
+    "page": "https://pup-post-phinf.pstatic.net/MjAyNTA5MjZfMjcw/MDAxNzU4ODk2MTA2NjE2.2bY4r4ZmifhFqMuyEpMB89EbCuTmm5TBF4j4Gvo4OYog.RUZKxNpmBlQ3gQoT9Fz-9bXhZ3WssLFNcN33aCqAX5kg.JPEG/AC29DCD2-BE50-4FF7-BFE2-F4429F33C379.jpg"
    }
   ],
   "cancel": [
@@ -302,8 +302,8 @@
     "file": "bg/cancel_1.jpg",
     "q": "스마트폰 버튼 누르는 손가락",
     "source": "네이버",
-    "title": "스마트폰에서 절대 누르면 안되는 버튼",
-    "page": "http://img.ezmember.co.kr/cache/board/2014/06/16/8e2fcded92aa5d9585a1c61b4c7c2f19.jpg"
+    "title": "버튼을 누르는 초소형 손가락 로봇 스위치 봇 무선 | 추운 밤에도 스마트폰으로 이불 안에서 조명을 켤 수 있습니다; 벽 애프터마켓 제품 Bot... ",
+    "page": "https://shop-phinf.pstatic.net/20261210_88/179683424046356SOg_JPEG/19589667248380935_1192008990.jpeg"
    },
    {
     "slot": 2,
@@ -452,8 +452,8 @@
     "file": "bg/health-exam_4.jpg",
     "q": "병원 대기실",
     "source": "네이버",
-    "title": "병원 대기실 인테리어, 3D 공간 모델링 포트폴리오 - 크몽",
-    "page": "https://d2v80xjmx68n4w.cloudfront.net/members/portfolios/0iiL71718065884.jpg"
+    "title": "D40 병원쇼파 1인용 대기실 로비 교무실 사무실 양팔걸이 소파 : DDS SOFA",
+    "page": "http://shop1.phinf.naver.net/20250121_12/1737424683531fuDjX_JPEG/55118762339441173_1927896777.jpg"
    },
    {
     "slot": 5,
