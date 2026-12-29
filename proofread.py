@@ -80,7 +80,7 @@ def main():
     # 매체명만 적힌 대본은 실제 기사와 숫자를 대조할 수 없으므로 발행을 막는다.
     meta = data.get("meta") or {}
     source_url = meta.get("source_url", "")
-    if re.search(r"\d", joined) and not meta.get("source_url") and meta.get("source") != "자체 계산":
+    if re.search(r"\d", joined) and not meta.get("source_url") and meta.get("source") not in ("자체 계산", "google_trends"):
         errors.append("수치 주장 원문 URL 없음")
     # 포인트데일리의 운세 페이지가 금융 기사로 오인돼 실제 릴스로 발행된
     # 재발 사례가 있었다. 금융 대본은 운세·점술 출처를 근거로 사용할 수 없다.
