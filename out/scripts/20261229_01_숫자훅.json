@@ -1,0 +1,54 @@
+{
+  "title": "배당락 뚫고 오른 개인의 선택",
+  "cover": {
+    "image": null,
+    "lines": [
+      "배당락인데",
+      "주가는 <r>올랐다</r>"
+    ],
+    "summary": "",
+    "badge": "2026.12.29",
+    "photo_query": "person holding stock certificate smiling confident"
+  },
+  "scenes": [
+    {
+      "image": null,
+      "narration": "배당락일에는 배당금만큼 주가가 내려가는 게 정상입니다. 그런데 올해 삼성전자·키움證는 배당락에도 오른 겁니다.",
+      "subtitle": "배당락 = 배당금만큼 주가 하락",
+      "photo_query": "stock market graph rising upward trend"
+    },
+    {
+      "image": null,
+      "narration": "이유는 간단합니다. 개인투자자들이 연말 저가 매수에 나섰거든요.",
+      "subtitle": "개인투자자의 연말 저가 매수",
+      "photo_query": "korean investor trading on mobile phone determined"
+    },
+    {
+      "image": null,
+      "narration": "올해 실적이 좋고 내년 배당 확대가 예상되는 기업들을 중심으로 개인들이 사들인 겁니다.",
+      "subtitle": "실적 호조 + 배당 확대 기대 = 매수",
+      "photo_query": "financial report documents with positive numbers highlighted"
+    },
+    {
+      "image": null,
+      "narration": "결국 주가는 배당금보다 개인의 판단이 더 크다는 뜻입니다. 당신은 내년 배당을 받을 기업에 투자했습니까?",
+      "subtitle": "배당 기업, 당신의 선택은?",
+      "photo_query": "person at desk reviewing investment portfolio documents"
+    }
+  ],
+  "meta": {
+    "format": "숫자훅",
+    "source": "매경 재테크",
+    "category": "재테크",
+    "attribution": "",
+    "source_url": "https://www.mk.co.kr/news/stock/12245298",
+    "chart": null,
+    "generated_at": "2026-12-29T12:40:13.664405+00:00",
+    "dialect_applied": true,
+    "dialect_policy": "standard_korean_only",
+    "dialect_count": 0,
+    "dialect_scene_count": 0,
+    "copy_proofread": true,
+    "proofread_notes": "오탈자·금칙 표현·사투리 어미·장면 수·수치 출처 자동 검수"
+  }
+}
