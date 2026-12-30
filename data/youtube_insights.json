@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T21:52:02.952704+00:00",
+  "generated_at": "2026-12-30T21:28:56.855231+00:00",
   "channel": {
     "channel_id": "UCLtQFtfFE1KE7Ed5pVCbscQ",
     "title": "쫌봐봐",
     "subscribers": 15,
     "videos": 49,
-    "views": 17332
+    "views": 17424
   },
   "recent_videos": [
     {
@@ -13,16 +13,16 @@
       "title": "5억 모아도 85세면 0원…노후 자금 얼마나 모아야 할까",
       "published_at": "2026-12-29T09:49:02Z",
       "privacy": "public",
-      "views": 84,
-      "likes": 0,
-      "comments": 0
+      "views": 89,
+      "likes": 1,
+      "comments": 1
     },
     {
       "video_id": "n-BPALZ2iCA",
       "title": "금 투자자들 올해 -24% 손실, 환율까지 겹쳤다",
       "published_at": "2026-12-27T14:21:50Z",
       "privacy": "public",
-      "views": 1151,
+      "views": 1161,
       "likes": 5,
       "comments": 0
     },
@@ -184,7 +184,7 @@
       "title": "57세, 퇴직금 운용 방법 모르면 노후자금 반 토막",
       "published_at": "2026-12-18T06:40:15Z",
       "privacy": "public",
-      "views": 9,
+      "views": 10,
       "likes": 0,
       "comments": 0
     },
@@ -427,7 +427,7 @@
       "title": "적금 vs 채권, 연 4% 이상이면 채권이 답",
       "published_at": "2026-11-25T05:11:11Z",
       "privacy": "public",
-      "views": 86,
+      "views": 89,
       "likes": 1,
       "comments": 0
     },
