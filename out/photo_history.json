@@ -1,45 +1,5 @@
 [
   {
-    "time": "2026-12-12T12:01:46Z",
-    "stem": "20261205_01_오해정정",
-    "slot": "scene5",
-    "query": "korean man calculator notebook planning financial future",
-    "url": "https://images.unsplash.com/photo-1616325629750-65545267f2d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8a29yZWFuJTIwbWFuJTIwY2FsY3VsYXRvciUyMG5vdGVib29rJTIwcGxhbm5pbmclMjBmaW5hbmNpYWwlMjBmdXR1cmV8ZW58MXwxfHx8MTc5NzA3NjkwNXww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/man-in-white-crew-neck-t-shirt-holding-white-ipad-Y4fdsqJNUMA"
-  },
-  {
-    "time": "2026-12-12T17:24:32Z",
-    "stem": "20261204_04_숫자훅",
-    "slot": "cover",
-    "query": "worried investor checking phone portfolio loss",
-    "url": "https://d2v80xjmx68n4w.cloudfront.net/gigs/nGpkR1554166142.jpg",
-    "page": "https://d2v80xjmx68n4w.cloudfront.net/gigs/nGpkR1554166142.jpg"
-  },
-  {
-    "time": "2026-12-12T17:24:34Z",
-    "stem": "20261204_04_숫자훅",
-    "slot": "scene1",
-    "query": "downward stock chart red decline desktop",
-    "url": "https://images.unsplash.com/photo-1642097817523-619e43483c20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8OXx8ZG93bndhcmQlMjBzdG9jayUyMGNoYXJ0JTIwcmVkJTIwZGVjbGluZSUyMGRlc2t0b3B8ZW58MXwxfHx8MTc5NzA5NjI3NHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-desk-k3MiCzyOWQ8"
-  },
-  {
-    "time": "2026-12-12T17:24:36Z",
-    "stem": "20261204_04_숫자훅",
-    "slot": "scene2",
-    "query": "frozen trading screen candlestick chart stagnant",
-    "url": "https://images.unsplash.com/photo-1714846201700-35b42d937158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTF8fGZyb3plbiUyMHRyYWRpbmclMjBzY3JlZW4lMjBjYW5kbGVzdGljayUyMGNoYXJ0JTIwc3RhZ25hbnR8ZW58MXwxfHx8MTc5NzA5NjI3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-close-up-of-a-computer-screen-with-a-lot-of-data-on-it-ktmQBr5hNd8"
-  },
-  {
-    "time": "2026-12-12T17:24:41Z",
-    "stem": "20261204_04_숫자훅",
-    "slot": "scene4",
-    "query": "notebook pen financial planning checklist writing",
-    "url": "https://images.unsplash.com/photo-1780535393597-922070f9a9cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MTF8fG5vdGVib29rJTIwcGVuJTIwZmluYW5jaWFsJTIwcGxhbm5pbmclMjBjaGVja2xpc3QlMjB3cml0aW5nfGVufDF8MXx8fDE3OTcwOTYyODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "page": "https://unsplash.com/photos/a-white-notepad-and-gold-pen-on-a-purple-background-P81gvKJq2fk"
-  },
-  {
     "time": "2026-12-12T17:24:43Z",
     "stem": "20261204_04_숫자훅",
     "slot": "scene5",
@@ -1278,5 +1238,45 @@
     "query": "notebook planning future income career transition",
     "url": "https://images.unsplash.com/photo-1620275765334-4ed948bb4502?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bm90ZWJvb2slMjBwbGFubmluZyUyMGZ1dHVyZSUyMGluY29tZSUyMGNhcmVlciUyMHRyYW5zaXRpb258ZW58MXwxfHx8MTc5ODUzNzUwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
     "page": "https://unsplash.com/photos/black-pen-on-white-notebook-Hx-4TbpsoIw"
+  },
+  {
+    "time": "2026-12-30T18:21:50Z",
+    "stem": "20261230_01_오해정정",
+    "slot": "cover",
+    "query": "Seoul street consumer daily life frustrated person looking at phone stock market loss",
+    "url": "https://images.unsplash.com/photo-1682783432407-75b14dd288d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NHx8U2VvdWwlMjBzdHJlZXQlMjBjb25zdW1lciUyMGRhaWx5JTIwbGlmZSUyMGZydXN0cmF0ZWQlMjBwZXJzb24lMjBsb29raW5nJTIwYXQlMjBwaG9uZSUyMHN0b2NrJTIwbWFya2V0JTIwbG9zc3xlbnwxfDF8fHwxNzk4NjU0OTA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/a-boy-standing-on-a-street-holding-a-bag-J0H6-figtzY"
+  },
+  {
+    "time": "2026-12-30T18:21:52Z",
+    "stem": "20261230_01_오해정정",
+    "slot": "scene1",
+    "query": "research analysts team meeting discussing mistakes",
+    "url": "https://images.unsplash.com/photo-1759310610480-48649b55fbdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Mnx8cmVzZWFyY2glMjBhbmFseXN0cyUyMHRlYW0lMjBtZWV0aW5nJTIwZGlzY3Vzc2luZyUyMG1pc3Rha2VzfGVufDF8MXx8fDE3OTg2NTQ5MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/diverse-group-of-people-in-a-business-meeting-I-YvZzFmxVk"
+  },
+  {
+    "time": "2026-12-30T18:21:54Z",
+    "stem": "20261230_01_오해정정",
+    "slot": "scene2",
+    "query": "calendar years repeated pattern notebook",
+    "url": "https://images.unsplash.com/photo-1578609060249-f8a918872580?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8NXx8Y2FsZW5kYXIlMjB5ZWFycyUyMHJlcGVhdGVkJTIwcGF0dGVybiUyMG5vdGVib29rfGVufDF8MXx8fDE3OTg2NTQ5MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/2020-book-on-top-of-two-books-G1mahEFKvLg"
+  },
+  {
+    "time": "2026-12-30T18:21:56Z",
+    "stem": "20261230_01_오해정정",
+    "slot": "scene3",
+    "query": "portfolio diversification coins stocks bonds mixed",
+    "url": "https://images.unsplash.com/photo-1512075135822-67cdd9dd7314?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cG9ydGZvbGlvJTIwZGl2ZXJzaWZpY2F0aW9uJTIwY29pbnMlMjBzdG9ja3MlMjBib25kcyUyMG1peGVkfGVufDF8MXx8fDE3OTg2NTQ5MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/assorted-coin-lot-Sw2XNTgA-wc"
+  },
+  {
+    "time": "2026-12-30T18:21:59Z",
+    "stem": "20261230_01_오해정정",
+    "slot": "scene4",
+    "query": "person checking investment portfolio smartphone calm",
+    "url": "https://images.unsplash.com/photo-1612696874005-d015469bc660?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8Nnx8cGVyc29uJTIwY2hlY2tpbmclMjBpbnZlc3RtZW50JTIwcG9ydGZvbGlvJTIwc21hcnRwaG9uZSUyMGNhbG18ZW58MXwxfHx8MTc5ODY1NDkxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "page": "https://unsplash.com/photos/person-holding-black-android-smartphone-Jp_s8xBOBR4"
   }
 ]
