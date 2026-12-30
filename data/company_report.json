@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:53:32.543135+09:00",
+  "generated_at": "2026-12-31T06:32:28.738965+09:00",
   "analysis_priority": [
     "views",
     "saves",
@@ -14,7 +14,7 @@
       "name": "쫌봐봐",
       "repository": "a87330815/issue-reels",
       "status": "active",
-      "avg_views": 259,
+      "avg_views": 262,
       "avg_engagement_rate": 0.53,
       "followers_growth": 0,
       "best_hours_kst": [
@@ -26,22 +26,22 @@
         {
           "name": "재테크",
           "count": 41,
-          "avg_views": 283,
+          "avg_views": 284,
           "save_rate": 0.21,
           "share_rate": 0.03
+        },
+        {
+          "name": "저축·투자",
+          "count": 1,
+          "avg_views": 219,
+          "save_rate": 0.0,
+          "share_rate": 0.0
         },
         {
           "name": "경제상식",
           "count": 4,
           "avg_views": 211,
           "save_rate": 0.0,
-          "share_rate": 0.0
-        },
-        {
-          "name": "보험·연금",
-          "count": 4,
-          "avg_views": 184,
-          "save_rate": 0.3,
           "share_rate": 0.0
         }
       ],
@@ -61,10 +61,10 @@
           "share_rate": 0.0
         },
         {
-          "name": "체크리스트",
-          "count": 4,
-          "avg_views": 195,
-          "save_rate": 0.42,
+          "name": "비교분석",
+          "count": 3,
+          "avg_views": 217,
+          "save_rate": 0.0,
           "share_rate": 0.0
         }
       ],
@@ -74,7 +74,7 @@
         "버핏의 60년 투자 기록, 핵심은 무엇일까  · 1965~2024 연평균"
       ],
       "snapshot_available": false,
-      "generated_at": "2026-12-29T21:46:04+00:00"
+      "generated_at": "2026-12-30T21:06:21+00:00"
     },
     {
       "id": "richup",

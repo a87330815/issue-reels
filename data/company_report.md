@@ -1,18 +1,18 @@
 # AI 콘텐츠 자동화 회사 일일 성과보고
 
-- 기준시각: 2026-12-30 06:53 KST
+- 기준시각: 2026-12-31 06:32 KST
 - 분석 우선순위: 조회수 → 저장 → 공유 → 팔로워 증가 → 우수 주제/형식
 
 | 계정 | 상태 | 평균 조회수 | 참여율 | 팔로워 증감 | 최고 시간(KST) |
 |---|---:|---:|---:|---:|---|
-| 쫌봐봐 | active | 259 | 0.53% | +0 | 19, 16, 20 |
+| 쫌봐봐 | active | 262 | 0.53% | +0 | 19, 16, 20 |
 | 굿리치 리치업지점 | waiting | 0 | 0.00% | +0 | 수집 중 |
 
 ## 계정별 성과가 좋은 콘텐츠 유형
 
 ### 쫌봐봐
-- 우수 주제: {'name': '재테크', 'count': 41, 'avg_views': 283, 'save_rate': 0.21, 'share_rate': 0.03}, {'name': '경제상식', 'count': 4, 'avg_views': 211, 'save_rate': 0.0, 'share_rate': 0.0}, {'name': '보험·연금', 'count': 4, 'avg_views': 184, 'save_rate': 0.3, 'share_rate': 0.0}
-- 우수 형식: {'name': '숫자훅', 'count': 36, 'avg_views': 291, 'save_rate': 0.18, 'share_rate': 0.03}, {'name': '오해정정', 'count': 5, 'avg_views': 245, 'save_rate': 0.36, 'share_rate': 0.0}, {'name': '체크리스트', 'count': 4, 'avg_views': 195, 'save_rate': 0.42, 'share_rate': 0.0}
+- 우수 주제: {'name': '재테크', 'count': 41, 'avg_views': 284, 'save_rate': 0.21, 'share_rate': 0.03}, {'name': '저축·투자', 'count': 1, 'avg_views': 219, 'save_rate': 0.0, 'share_rate': 0.0}, {'name': '경제상식', 'count': 4, 'avg_views': 211, 'save_rate': 0.0, 'share_rate': 0.0}
+- 우수 형식: {'name': '숫자훅', 'count': 36, 'avg_views': 291, 'save_rate': 0.18, 'share_rate': 0.03}, {'name': '오해정정', 'count': 5, 'avg_views': 245, 'save_rate': 0.36, 'share_rate': 0.0}, {'name': '비교분석', 'count': 3, 'avg_views': 217, 'save_rate': 0.0, 'share_rate': 0.0}
 - 상위 콘텐츠: 비트코인 반토막 났을 때 사람들이 한 실수  · 급등할 때 사고 급락할  / 12월 증시 반등 신호, 지금 사야 할까 말아야 할까  · 12월 증시  / 버핏의 60년 투자 기록, 핵심은 무엇일까  · 1965~2024 연평균
 
 ### 굿리치 리치업지점
