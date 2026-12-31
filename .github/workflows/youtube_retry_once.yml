@@ -1,57 +1,46 @@
 name: YouTube 실패 영상 수동 재게시
 
+# 목록 파일에 적힌 영상을 YouTube Shorts로 재게시한다(채널에 같은 제목이 있으면 건너뜀).
+# 결과는 아티팩트와 로그에 남긴다. main에 직접 커밋하지 않는다.
 on:
   workflow_dispatch:
+    inputs:
+      list:
+        description: "재게시 목록 JSON 경로"
+        required: true
+        default: data/youtube_retry/2026-12-18_list.json
+      privacy:
+        description: "공개 범위"
+        required: true
+        default: public
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: youtube-retry
+  cancel-in-progress: false
 
 jobs:
   youtube-retry:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    env:
-      STEM: 20261204_02_숫자훅
-      VIDEO_URL: https://github.com/a87330815/issue-reels/releases/download/reels-2026-12-04/20261204_02.mp4
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: 준비
-        run: |
-          pip install -q google-api-python-client google-auth google-auth-oauthlib
-          mkdir -p out/reels out/scripts
-          curl -fL --retry 3 "$VIDEO_URL" -o "out/reels/$STEM.mp4"
-          python - <<'PY'
-          import json, os
-          stem = os.environ["STEM"]
-          data = {
-            "title": "실손보험 세대별 의료비 차이",
-            "scenes": [
-              {"subtitle": "실손보험은 세대마다 보장 구조가 다릅니다"},
-              {"subtitle": "병원비 부담도 가입 시기에 따라 달라집니다"},
-              {"subtitle": "내 실손이 몇 세대인지 먼저 확인하세요"}
-            ],
-            "meta": {"category": "보험정보"}
-          }
-          with open(f"out/scripts/{stem}.json", "w", encoding="utf-8") as f:
-              json.dump(data, f, ensure_ascii=False, indent=2)
-          PY
-      - name: 유튜브 쇼츠 공개 게시
+      - run: pip install -q google-api-python-client google-auth google-auth-oauthlib
+      - name: 유튜브 쇼츠 재게시
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
         run: |
-          python -u publish_youtube.py             --video "out/reels/$STEM.mp4"             --script "out/scripts/$STEM.json"             --privacy public
-      - name: 발행 기록 저장
+          python -u scripts/youtube_retry.py --list "${{ inputs.list }}" \
+            --out out/youtube_retry_result.json --privacy "${{ inputs.privacy }}"
+      - uses: actions/upload-artifact@v4
         if: always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f out/published_youtube.json 2>/dev/null || true
-          git diff --cached --quiet && exit 0
-          git commit -m "YouTube 실패 영상 수동 재게시 기록"
-          git pull --rebase --autostash origin main
-          git push origin main
+        with:
+          name: youtube-retry-result
+          path: out/youtube_retry_result.json

@@ -1,0 +1,19 @@
+{
+  "run": "https://github.com/a87330815/issue-reels/actions/runs/50241685978",
+  "published": [
+    {"stem": "20261205_01_체크리스트", "ig_date": "2026-12-11", "url": "https://youtu.be/xyP3OnC2p9A"},
+    {"stem": "20261205_01_오해정정", "ig_date": "2026-12-12", "url": "https://youtu.be/R1ZUV8z5pys"},
+    {"stem": "20261204_04_숫자훅", "ig_date": "2026-12-12", "url": "https://youtu.be/mPRNFrbPxXE"},
+    {"stem": "20261204_03_숫자훅", "ig_date": "2026-12-13", "url": "https://youtu.be/fPHnbpX-jzU"},
+    {"stem": "20261204_01_오해정정", "ig_date": "2026-12-13", "url": "https://youtu.be/p3Z3eijEQo0"}
+  ],
+  "held": [
+    {"stem": "20261205_03_숫자훅", "reason": "같은 주제(AI 보안주 134%)가 2026-12-06 YouTube에 이미 게시됨"},
+    {"stem": "0000_fallback_tax_receipt", "reason": "비상 대본(품질 저하로 PR 45에서 제거된 대본)"},
+    {"stem": "0000_fallback_subscription", "reason": "비상 대본"},
+    {"stem": "0000_fallback_pension", "reason": "비상 대본"},
+    {"stem": "0000_fallback_insurance", "reason": "비상 대본"},
+    {"stem": "0000_fallback_fx", "reason": "비상 대본"},
+    {"stem": "0000_fallback_fund_fee", "reason": "비상 대본"}
+  ]
+}
