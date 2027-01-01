@@ -849,7 +849,7 @@ def template_generate(angle):
         "title": angle.get("hook", "재테크"),
         "cover": {
             "image": None,
-            "photo_query": _scene_image_keyword(angle, "intro"),
+            "photo_query": cover_keyword,
             "lines": cover_lines,
             "summary": angle.get("summary") or narration_intro,
             "badge": badge,
