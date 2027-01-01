@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:14:13+00:00",
+  "generated_at": "2027-01-01T21:37:37+00:00",
   "avg_views": 262,
   "avg_engagement_rate": 0.53,
   "best_hours_kst": [
@@ -15,10 +15,10 @@
   "follower_growth": {
     "available": true,
     "username": "jjombwabwa",
-    "start_followers": 1199,
+    "start_followers": 1194,
     "end_followers": 1184,
-    "net_followers": -15,
-    "growth_rate": -1.25,
+    "net_followers": -10,
+    "growth_rate": -0.84,
     "snapshot_count": 6
   },
   "best_categories": [
