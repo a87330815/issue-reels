@@ -205,7 +205,7 @@ body.locked-out{overflow:hidden}
     <label class="pick"><input id="files" type="file" accept="image/*,video/*" multiple>
       <span><b>여기를 눌러 오늘 찍은 사진·영상 선택</b><small>여러 개를 한 번에 고르세요. 다시 눌러 고르면 뒤에 더해집니다. 사진·영상은 장면마다 4초입니다. 짧은 영상은 마지막 화면을 유지합니다.</small></span></label>
     <p class="note" id="pickStat" role="status"></p>
-    <p class="note">화면 버전 1월 1일-9</p>
+    <p class="note">화면 버전 1월 1일-10</p>
   </section>
 
   <section id="s2" class="hide">
@@ -240,8 +240,9 @@ body.locked-out{overflow:hidden}
       </div>
     </div>
     <label class="f" for="sign">하단에 표시되는 이름</label>
-    <input class="t" id="sign" autocomplete="off">
-    <p class="note">코드 주인 이름이 자동으로 들어갑니다. 바꿀 수 없습니다.</p>
+    <input class="t" id="sign" autocomplete="off" maxlength="30" placeholder="비어 있음 · 영상에 이름이 나오지 않습니다">
+    <div class="chips" style="margin-top:8px"><button type="button" class="chip" id="signClear">이름 지우기</button><button type="button" class="chip" id="signReset">내 이름으로 되돌리기</button></div>
+    <p class="note">칸을 눌러 원하는 이름이나 문구로 고치실 수 있습니다. 고친 내용은 이 기기에 저장되어 다음에도 그대로 나옵니다.</p>
     <label class="f" for="mood">배경음악</label>
     <select id="mood">
       <option value="calm">차분한 (기본)</option>
@@ -464,8 +465,18 @@ function enter(c){
   promoLoad();
   $("#who").innerHTML=`<b>${esc(c.name)} ${esc(c.role)}</b>님 전용 · <button type="button" id="codeReset">코드 바꾸기</button>`;
   $("#codeReset").addEventListener("click",()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()});
-  const sg=$("#sign");if(sg){sg.value=`리치업 ${c.name} ${c.role}`;sg.readOnly=true}
+  const sg=$("#sign");if(sg){let v=null;try{v=localStorage.getItem(signKey())}catch(e){}sg.value=v??signDefault()}
 }
+/* 하단 이름: 코드 주인 이름이 기본이고, 고치거나 지운 내용은 사람별로 이 기기에 기억한다 */
+const signKey=()=>"vlog.sign."+holder.h,signDefault=()=>`리치업 ${holder.name} ${holder.role}`;
+function setSign(v,keep){
+  $("#sign").value=v;
+  try{keep?localStorage.setItem(signKey(),v):localStorage.removeItem(signKey())}catch(e){}
+  tedSync();
+}
+$("#sign").addEventListener("input",e=>{if(holder)setSign(e.target.value,true)});
+$("#signClear").addEventListener("click",()=>{if(holder)setSign("",true)});
+$("#signReset").addEventListener("click",()=>{if(holder)setSign(signDefault(),false)});
 (async()=>{
   document.body.classList.add("locked-out");
   let saved=null;try{saved=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}
@@ -791,7 +802,7 @@ function scene(g,it,idx,t,opt){
   if(opt.sign){
     g.save();g.shadowColor="rgba(0,0,0,.5)";g.shadowBlur=16;
     g.font="700 38px 'Noto Sans KR'";g.fillStyle="rgba(255,255,255,.9)";
-    g.fillText(opt.sign,90,H-210);g.restore();
+    g.fillText(opt.sign,90,H-210,W-180);g.restore();
   }
   // 첫 화면은 인스타 표지로 잡히므로 큰 글자가 첫 순간부터 다 보이게 한다.
   if(big&&!opt.noText){const still=idx===0;g.globalAlpha=still?1:a;drawBig(g,idx,still?0:dy);g.globalAlpha=1}
