@@ -205,7 +205,7 @@ body.locked-out{overflow:hidden}
     <label class="pick"><input id="files" type="file" accept="image/*,video/*" multiple>
       <span><b>여기를 눌러 오늘 찍은 사진·영상 선택</b><small>여러 개를 한 번에 고르세요. 다시 눌러 고르면 뒤에 더해집니다. 사진·영상은 장면마다 4초입니다. 짧은 영상은 마지막 화면을 유지합니다.</small></span></label>
     <p class="note" id="pickStat" role="status"></p>
-    <p class="note">화면 버전 12월 28일-7</p>
+    <p class="note">화면 버전 1월 1일-8</p>
   </section>
 
   <section id="s2" class="hide">
@@ -546,9 +546,14 @@ async function mp4Time(f){
     return d.getFullYear()>2010?d:null;
   }catch(e){return null}
 }
-async function shotTime(f){
-  if(f.type.startsWith("image")){
+async function shotTime(f,kind){
+  if(kind!=="video"){
     try{if(!window.exifr)throw 0;const e=await exifr.parse(f,["DateTimeOriginal","CreateDate"]);const d=e&&(e.DateTimeOriginal||e.CreateDate);if(d instanceof Date&&!isNaN(d))return[d,"사진 정보"]}catch(e){}
+    if(kind==="heic")try{
+      /* 구조를 못 읽는 HEIC는 안에 든 촬영 정보만 찾아서 읽는다 */
+      const b=await readU8(f,0,f.size),i=new TextDecoder("latin1").decode(b).search(/Exif\0\0(II\*\0|MM\0\*)/);
+      if(i>=0){const e=await exifr.parse(b.slice(i+6,i+6+65536).buffer,["DateTimeOriginal","CreateDate"]);const d=e&&(e.DateTimeOriginal||e.CreateDate);if(d instanceof Date&&!isNaN(d))return[d,"사진 정보"]}
+    }catch(e){}
   }else{const d=await mp4Time(f);if(d)return[d,"영상 정보"]}
   const n=fromName(f.name);if(n)return[n,"파일 이름"];
   if(f.lastModified)return[new Date(f.lastModified),"추정"];
@@ -556,15 +561,61 @@ async function shotTime(f){
 }
 const guess=n=>{const l=n.toLowerCase();for(const[k,ws]of KEYS)if(ws.some(w=>l.includes(w)))return k;return""};
 
+/* ── 사진 읽기 (하루 릴스·카드뉴스 공용) ──
+   갤럭시 '고효율 사진'·아이폰의 HEIC는 크롬이 열지 못해 이 안에서 변환하고,
+   종류 표시가 없는 파일은 내용으로 알아보며, 큰 사진은 영상에 필요한 크기로 줄여 메모리 부족을 막는다. */
+const PHOTO_MAX=2400;
+async function fileKind(f){
+  const b=await readU8(f,0,16).catch(()=>new Uint8Array(0)),tx=(a,z)=>String.fromCharCode(...b.slice(a,z));
+  if(tx(4,8)==="ftyp"){
+    const br=tx(8,12);
+    if(/^(heic|heix|heim|heis|hevc|hevx|mif1|msf1)$/.test(br))return"heic";
+    return/^avi[fs]$/.test(br)?"photo":"video";
+  }
+  if((b[0]===0xff&&b[1]===0xd8)||tx(1,4)==="PNG"||tx(0,3)==="GIF"||tx(0,2)==="BM"||(tx(0,4)==="RIFF"&&tx(8,12)==="WEBP"))return"photo";
+  if((b[0]===0x1a&&b[1]===0x45)||tx(4,8)==="moov"||tx(4,8)==="mdat")return"video";
+  if(/^image\/hei[cf]/.test(f.type)||/\.hei[cf]$/i.test(f.name))return"heic";
+  if(f.type.startsWith("image/")||/\.(jpe?g|png|webp|gif|bmp|avif)$/i.test(f.name))return"photo";
+  if(f.type.startsWith("video/")||/\.(mp4|mov|m4v|webm|3gp|mkv)$/i.test(f.name))return"video";
+  return"";
+}
+const why=m=>Object.assign(new Error(m),{why:m});
+const viaImg=b=>new Promise((ok,no)=>{const u=URL.createObjectURL(b),im=new Image();im.onload=()=>ok(im);im.onerror=()=>{URL.revokeObjectURL(u);no(new Error("img"))};im.src=u});
+const openPhoto=b=>createImageBitmap(b,{imageOrientation:"from-image"}).catch(()=>viaImg(b));
+let heicLib=null;
+function loadHeic(){if(!heicLib)heicLib=loadScript("lib/heic-to.iife.js").catch(e=>{heicLib=null;throw e});return heicLib}
+async function readPhoto(f,kind){
+  /* 휴대폰 밖(클라우드)에만 있는 사진은 처음 읽을 때 실패할 수 있어 한 번 더 해 본다 */
+  const buf=await f.arrayBuffer().catch(()=>new Promise(r=>setTimeout(r,700)).then(()=>f.arrayBuffer())).catch(()=>{throw why("휴대폰에 내려받지 않은 사진일 수 있습니다. 갤러리에서 한 번 열어 본 뒤 다시 골라 주세요")});
+  const blob=new Blob([buf],{type:kind==="heic"?"image/heic":f.type});
+  let src=null;
+  try{src=await openPhoto(blob)}catch(e){
+    if(kind!=="heic")throw why("사진 파일이 손상되었거나 열 수 없는 형식입니다");
+    await loadHeic().catch(()=>{throw why("고효율(HEIC) 사진 변환 기능을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요")});
+    src=await window.HeicTo({blob,type:"bitmap"}).catch(()=>{throw why("고효율(HEIC) 사진을 변환하지 못했습니다. 갤러리에서 화면 캡처한 사진으로 넣어 주세요")});
+  }
+  const[w,h]=srcSize(src),k=Math.min(1,PHOTO_MAX/Math.max(w,h)),c=document.createElement("canvas");
+  c.width=Math.max(1,Math.round(w*k));c.height=Math.max(1,Math.round(h*k));
+  const g=c.getContext("2d");if(!g)throw why("휴대폰 메모리가 부족합니다. 다른 앱을 닫고 다시 해 주세요");
+  g.imageSmoothingQuality="high";g.drawImage(src,0,0,c.width,c.height);
+  if(src.close)src.close();else if(src.src)URL.revokeObjectURL(src.src);
+  return c;
+}
+/* 못 읽은 파일을 까닭과 함께 알려 준다 */
+const badText=bad=>bad.length?` 넣지 못한 파일 ${bad.length}개: `+bad.slice(0,3).map(b=>`${b.name} (${b.why})`).join(", ")+(bad.length>3?" 외":""):"";
+
 async function loadMedia(it){
-  it.url=URL.createObjectURL(it.file);
-  if(it.kind==="photo"){
-    let src=it.file;
-    it.el=await createImageBitmap(src,{imageOrientation:"from-image"}).catch(()=>new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=it.url}));
-    it.dur=SCENE_SECONDS;
+  if(it.kind!=="video"){
+    it.el=await readPhoto(it.file,it.kind);it.kind="photo";it.dur=SCENE_SECONDS;
+    /* 목록의 작은 그림. HEIC 원본은 크롬이 보여 주지 못하므로 변환한 사진으로 만든다 */
+    const b=await new Promise(ok=>{const c=document.createElement("canvas");c.width=152;c.height=200;cover(c.getContext("2d"),it.el,152,200,1);c.toBlob(ok,"image/jpeg",.8)});
+    it.url=URL.createObjectURL(b||it.file);
   }else{
+    it.url=URL.createObjectURL(it.file);
     const v=document.createElement("video");v.muted=true;v.playsInline=true;v.preload="auto";v.src=it.url;
-    await new Promise((ok,no)=>{v.onloadeddata=ok;v.onerror=no;setTimeout(ok,8000)});
+    const no=why("이 휴대폰의 크롬이 열지 못하는 영상입니다. 카메라 설정에서 고효율 영상(HEVC)을 끄고 찍어 주세요");
+    await new Promise((ok,bad)=>{v.onloadeddata=ok;v.onerror=()=>bad(no);setTimeout(ok,8000)});
+    if(!v.videoWidth)throw no;
     it.el=v;it.dur=SCENE_SECONDS;
   }
 }
@@ -578,18 +629,23 @@ $("#files").addEventListener("change",e=>{
 });
 async function addFiles(all){
   const run=pickRun,same=(a,b)=>a.name===b.name&&a.size===b.size&&a.lastModified===b.lastModified;
-  const fs=all.filter(f=>/^(image|video)\//.test(f.type)&&!items.some(i=>same(i.file,f)));
-  if(!fs.length){if(all.length)$("#pickStat").textContent="이미 넣은 사진이거나 사진·영상이 아닙니다.";return}
+  const fs=all.filter(f=>!items.some(i=>same(i.file,f)));
+  if(!fs.length){if(all.length)$("#pickStat").textContent="이미 넣은 사진입니다.";return}
   const first=!items.length;
   $("#s2").classList.remove("hide");$("#pickStat").textContent="사진을 읽는 중…";
   if(first){coverTx=newTx();tAt=0;$("#list").innerHTML='<p class="empty">사진을 읽는 중…</p>'}
-  const added=[];let bad=0;
+  const added=[],bad=[];let n=0;
   for(const f of fs){
-    const[t,src]=await shotTime(f);
-    const it={file:f,kind:f.type.startsWith("video")?"video":"photo",time:t,src,label:guess(f.name),tx:newTx()};
-    try{await loadMedia(it);added.push(it)}catch(err){bad++;console.warn("읽기 실패",f.name)}
+    const kind=await fileKind(f);
+    $("#pickStat").textContent=`사진을 읽는 중… (${++n}/${fs.length})`+(kind==="heic"?" 고효율(HEIC) 사진은 조금 더 걸립니다.":"");
+    if(!kind){bad.push({name:f.name,why:"사진·영상이 아닙니다"});continue}
+    const[t,src]=await shotTime(f,kind);
+    const it={file:f,kind,time:t,src,label:guess(f.name),tx:newTx()};
+    try{await loadMedia(it);added.push(it)}catch(err){bad.push({name:f.name,why:err.why||"읽지 못했습니다"});console.warn("읽기 실패",f.name,err)}
   }
   if(run!==pickRun)return;
+  /* 하나도 못 넣었으면 까닭이 보이는 이 자리에 머문다 */
+  if(!items.length&&!added.length){$("#s2").classList.add("hide");$("#pickStat").textContent=badText(bad).trim();return}
   items.push(...added);
   /* 직접 순서를 바꾼 뒤에는 그 순서를 지키고 새 사진만 뒤에 붙인다 */
   if(!handOrder)items.sort((a,b)=>(a.time&&b.time)?a.time-b.time:0);
@@ -597,7 +653,7 @@ async function addFiles(all){
     const d=items.find(i=>i.time)?.time||new Date();
     $("#title").value=`${ROUTINE[d.getDay()].v?ROUTINE[d.getDay()].t:"설계사의 하루"} · ${d.getMonth()+1}월 ${d.getDate()}일`;
   }
-  $("#pickStat").textContent=`지금 ${items.length}개를 골랐습니다.`+(bad?` 읽지 못한 파일 ${bad}개는 뺐습니다.`:"");
+  $("#pickStat").textContent=`지금 ${items.length}개를 골랐습니다.`+badText(bad);
   $("#pickAgain").textContent=`＋ 사진·영상 더 넣기 (지금 ${items.length}개)`;
   draw();if(first)$("#s2").scrollIntoView({behavior:"smooth"});
 }
@@ -1380,11 +1436,17 @@ $("#cAutoOn").addEventListener("change",()=>remake());
 $("#cPhoto").addEventListener("change",async e=>{
   const fs=[...e.target.files].slice(0,7);if(!fs.length)return;
   $("#cPhotoName").textContent="사진을 읽는 중…";
-  const got=[];let bad=0;
-  for(const f of fs){try{got.push(await createImageBitmap(f))}catch(err){bad++}}
+  const got=[],bad=[];let n=0;
+  for(const f of fs){
+    const kind=await fileKind(f);
+    $("#cPhotoName").textContent=`사진을 읽는 중… (${++n}/${fs.length})`+(kind==="heic"?" 고효율(HEIC) 사진은 조금 더 걸립니다.":"");
+    try{if(kind!=="photo"&&kind!=="heic")throw why("사진이 아닙니다");got.push(await readPhoto(f,kind))}
+    catch(err){bad.push({name:f.name,why:err.why||"읽지 못했습니다"});console.warn("읽기 실패",f.name,err)}
+  }
+  e.target.value="";
   cardPhotos=got;
-  if(!got.length){$("#cPhotoName").textContent="이 사진은 읽지 못했습니다. 다른 사진으로 올려 주세요.";return}
-  $("#cPhotoName").textContent=`사진 ${got.length}장 넣음`+(bad?` (${bad}장은 읽지 못했습니다)`:"")+(got.length>1?" · 첫 사진은 표지, 나머지는 내용 카드에 깔립니다(마지막 장은 사진 없음)":" · 마지막 장 빼고 모두 깔립니다");
+  if(!got.length){$("#cPhotoName").textContent=badText(bad).trim();$("#cPhotoClear").classList.add("hide");return}
+  $("#cPhotoName").textContent=`사진 ${got.length}장 넣음`+(got.length>1?" · 첫 사진은 표지, 나머지는 내용 카드에 깔립니다(마지막 장은 사진 없음)":" · 마지막 장 빼고 모두 깔립니다")+(bad.length?" ·"+badText(bad):"");
   $("#cPhotoClear").classList.remove("hide");
 });
 $("#cPhotoClear").addEventListener("click",()=>{
