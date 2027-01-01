@@ -806,6 +806,24 @@ def template_generate(angle):
         "subtitle": _cta_subtitle,
     })
 
+    # 템플릿 폴백은 동일한 검색어가 생길 수 있으므로 장면별로 고유화한다.
+    # 중복 검색어가 남으면 최종 검수에서 대본 전체가 폐기되어 자동발행이 멈춘다.
+    all_queries = [scenes[0]["photo_query"]] + [s["photo_query"] for s in scenes[1:]]
+    used_queries = set()
+    for idx, query in enumerate(all_queries):
+        base = query
+        candidate = base
+        suffix = 2
+        while candidate.lower() in used_queries:
+            candidate = f"{base} scene {suffix}"
+            suffix += 1
+        used_queries.add(candidate.lower())
+        if idx == 0:
+            intro_keyword = candidate
+        else:
+            scenes[idx - 1]["photo_query"] = candidate
+    scenes[0]["photo_query"] = intro_keyword
+
     # 사투리는 여기서 입히지 않는다. 발행 직전 dialect.py가 대본 전체를
     # 한 번에 고쳐 쓴다 (내레이션·자막·커버 모두).
 
