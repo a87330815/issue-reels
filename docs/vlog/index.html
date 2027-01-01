@@ -205,7 +205,7 @@ body.locked-out{overflow:hidden}
     <label class="pick"><input id="files" type="file" accept="image/*,video/*" multiple>
       <span><b>여기를 눌러 오늘 찍은 사진·영상 선택</b><small>여러 개를 한 번에 고르세요. 다시 눌러 고르면 뒤에 더해집니다. 사진·영상은 장면마다 4초입니다. 짧은 영상은 마지막 화면을 유지합니다.</small></span></label>
     <p class="note" id="pickStat" role="status"></p>
-    <p class="note">화면 버전 1월 1일-8</p>
+    <p class="note">화면 버전 1월 1일-9</p>
   </section>
 
   <section id="s2" class="hide">
@@ -584,6 +584,11 @@ const viaImg=b=>new Promise((ok,no)=>{const u=URL.createObjectURL(b),im=new Imag
 const openPhoto=b=>createImageBitmap(b,{imageOrientation:"from-image"}).catch(()=>viaImg(b));
 let heicLib=null;
 function loadHeic(){if(!heicLib)heicLib=loadScript("lib/heic-to.iife.js").catch(e=>{heicLib=null;throw e});return heicLib}
+/* 휴대폰이 그림을 못 펼치면 오류 없이 까만 화면만 나온다 */
+function isDark(c){
+  const t=document.createElement("canvas");t.width=t.height=16;const q=t.getContext("2d",{willReadFrequently:true});q.drawImage(c,0,0,16,16);
+  return!q.getImageData(0,0,16,16).data.some((x,i)=>i%4<3&&x>24);
+}
 async function readPhoto(f,kind){
   /* 휴대폰 밖(클라우드)에만 있는 사진은 처음 읽을 때 실패할 수 있어 한 번 더 해 본다 */
   const buf=await f.arrayBuffer().catch(()=>new Promise(r=>setTimeout(r,700)).then(()=>f.arrayBuffer())).catch(()=>{throw why("휴대폰에 내려받지 않은 사진일 수 있습니다. 갤러리에서 한 번 열어 본 뒤 다시 골라 주세요")});
@@ -596,27 +601,73 @@ async function readPhoto(f,kind){
   }
   const[w,h]=srcSize(src),k=Math.min(1,PHOTO_MAX/Math.max(w,h)),c=document.createElement("canvas");
   c.width=Math.max(1,Math.round(w*k));c.height=Math.max(1,Math.round(h*k));
-  const g=c.getContext("2d");if(!g)throw why("휴대폰 메모리가 부족합니다. 다른 앱을 닫고 다시 해 주세요");
+  const g=c.getContext("2d",{willReadFrequently:true});if(!g)throw why("휴대폰 메모리가 부족합니다. 다른 앱을 닫고 다시 해 주세요");
   g.imageSmoothingQuality="high";g.drawImage(src,0,0,c.width,c.height);
+  let dark=isDark(c);
+  if(dark&&src.close){const im=await viaImg(blob).catch(()=>null);if(im){g.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(im.src);dark=isDark(c)}}
   if(src.close)src.close();else if(src.src)URL.revokeObjectURL(src.src);
-  return c;
+  const im=await frozen(c);im.dark=dark;return im;
 }
+/* 큰 캔버스를 여러 장 들고 있으면 휴대폰이 메모리를 비울 때 그림이 지워져 영상에 검게 나온다.
+   압축한 사진으로 바꿔 두면 브라우저가 필요할 때 언제든 다시 펼친다. */
+async function frozen(c){
+  const b=await new Promise(ok=>c.toBlob(ok,"image/jpeg",.92));c.width=c.height=1;
+  if(!b)throw why("휴대폰 메모리가 부족합니다. 다른 앱을 닫고 다시 해 주세요");
+  const im=await viaImg(b);await im.decode().catch(()=>{});return im;
+}
+/* ── 영상 읽기 ──
+   휴대폰은 동시에 열 수 있는 영상 수가 적다. 고를 때는 첫 장면만 사진으로 떠 두고 바로 닫았다가,
+   릴스를 만들 때 차례가 된 영상만 다시 연다. */
+const VBAD="이 휴대폰의 크롬이 열지 못하는 영상입니다. 카메라 설정에서 고효율 영상(HEVC)을 끄고 찍어 주세요";
+async function openVideo(url){
+  const v=document.createElement("video");v.muted=true;v.playsInline=true;v.preload="auto";
+  /* 화면에 붙어 있지 않은 영상은 장면을 그려 주지 않는 휴대폰이 있다 */
+  v.style.cssText="position:fixed;left:0;bottom:0;width:2px;height:2px;opacity:.01;pointer-events:none";
+  document.body.appendChild(v);v.src=url;
+  try{
+    await new Promise((ok,bad)=>{v.onloadeddata=ok;v.onerror=()=>bad(why(VBAD));setTimeout(ok,8000);v.load()});
+    if(!v.videoWidth)throw why(VBAD);
+  }catch(e){closeVideo(v);throw e}
+  return v;
+}
+function closeVideo(v){v.onerror=null;v.pause();v.removeAttribute("src");v.load();v.remove()}
+/* 실제로 장면이 그려질 때까지 기다린다 */
+const shown=(v,ms)=>new Promise(ok=>{if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(()=>ok());else v.addEventListener("timeupdate",()=>ok(),{once:true});setTimeout(ok,ms)});
+async function videoStill(v){
+  const k=Math.min(1,1920/Math.max(v.videoWidth,v.videoHeight)),c=document.createElement("canvas");
+  c.width=Math.round(v.videoWidth*k);c.height=Math.round(v.videoHeight*k);
+  const g=c.getContext("2d",{willReadFrequently:true});
+  let dark=true;
+  for(let n=0;n<4;n++){
+    const s=shown(v,1500);await v.play().catch(()=>{});await s;
+    g.drawImage(v,0,0,c.width,c.height);v.pause();
+    /* 아직 까만 화면이면 조금 더 재생한 뒤 다시 뜬다 */
+    dark=isDark(c);if(!dark)break;
+    await new Promise(r=>setTimeout(r,200));
+  }
+  const im=await frozen(c);im.dark=dark;return im;
+}
+/* 다음 장면을 미리 준비한다. 준비가 늦으면 떠 둔 첫 장면이 대신 나온다 */
+async function readyScene(it){
+  if(it.kind!=="video"){await it.el.decode?.().catch(()=>{});return}
+  if(it.live)return;
+  it.opening=it.opening||openVideo(it.url).catch(e=>{console.warn("영상 다시 열기 실패",e);return null});
+  const op=it.opening,v=await op;
+  if(it.opening===op)it.live=v;else if(v&&it.live!==v)closeVideo(v);
+}
+function startScene(it){const v=it.live;if(!v)return;it.on=false;shown(v,4000).then(()=>{it.on=v.readyState>=2});v.play().catch(()=>{})}
+function endScene(it){if(it.live)closeVideo(it.live);it.live=it.opening=null;it.on=false}
 /* 못 읽은 파일을 까닭과 함께 알려 준다 */
 const badText=bad=>bad.length?` 넣지 못한 파일 ${bad.length}개: `+bad.slice(0,3).map(b=>`${b.name} (${b.why})`).join(", ")+(bad.length>3?" 외":""):"";
 
 async function loadMedia(it){
   if(it.kind!=="video"){
     it.el=await readPhoto(it.file,it.kind);it.kind="photo";it.dur=SCENE_SECONDS;
-    /* 목록의 작은 그림. HEIC 원본은 크롬이 보여 주지 못하므로 변환한 사진으로 만든다 */
-    const b=await new Promise(ok=>{const c=document.createElement("canvas");c.width=152;c.height=200;cover(c.getContext("2d"),it.el,152,200,1);c.toBlob(ok,"image/jpeg",.8)});
-    it.url=URL.createObjectURL(b||it.file);
+    it.url=it.el.src;
   }else{
-    it.url=URL.createObjectURL(it.file);
-    const v=document.createElement("video");v.muted=true;v.playsInline=true;v.preload="auto";v.src=it.url;
-    const no=why("이 휴대폰의 크롬이 열지 못하는 영상입니다. 카메라 설정에서 고효율 영상(HEVC)을 끄고 찍어 주세요");
-    await new Promise((ok,bad)=>{v.onloadeddata=ok;v.onerror=()=>bad(no);setTimeout(ok,8000)});
-    if(!v.videoWidth)throw no;
-    it.el=v;it.dur=SCENE_SECONDS;
+    it.url=URL.createObjectURL(it.file);it.dur=SCENE_SECONDS;
+    const v=await openVideo(it.url);
+    try{it.el=await videoStill(v)}finally{closeVideo(v)}
   }
 }
 
@@ -653,7 +704,7 @@ async function addFiles(all){
     const d=items.find(i=>i.time)?.time||new Date();
     $("#title").value=`${ROUTINE[d.getDay()].v?ROUTINE[d.getDay()].t:"설계사의 하루"} · ${d.getMonth()+1}월 ${d.getDate()}일`;
   }
-  $("#pickStat").textContent=`지금 ${items.length}개를 골랐습니다.`+badText(bad);
+  $("#pickStat").textContent=`지금 ${items.length}개를 골랐습니다.`+badText(bad)+(added.some(i=>i.el.dark)?" 까맣게 읽힌 파일이 있습니다: "+added.filter(i=>i.el.dark).map(i=>i.file.name).join(", ")+". 영상에 검게 나올 수 있으니 아래 작은 그림을 확인해 주세요.":"");
   $("#pickAgain").textContent=`＋ 사진·영상 더 넣기 (지금 ${items.length}개)`;
   draw();if(first)$("#s2").scrollIntoView({behavior:"smooth"});
 }
@@ -663,11 +714,10 @@ function draw(){
   if(!items.length){$("#list").innerHTML='<p class="empty">선택된 사진이 없습니다.</p>';return}
   $("#list").innerHTML=items.map((it,i)=>`<div class="row" data-i="${i}">
     <div class="tm"><input type="time" value="${hm(it.time)}" data-k="time" aria-label="${i+1}번 시각"><span class="src ${it.src==="추정"||it.src==="없음"?"bad":""}">${esc(it.src)}</span></div>
-    <img class="th" alt="" src="${it.kind==="photo"?it.url:""}" ${it.kind==="video"?'data-v="1"':""}>
+    <img class="th" alt="" src="${it.el.src}">
     <div><div class="chips">${LABELS.map(l=>`<button class="chip" data-l="${esc(l)}" aria-pressed="${it.label===l}">${esc(l)}</button>`).join("")}</div>
     <input class="t lab" data-k="label" maxlength="12" placeholder="직접 쓰기 (예: 신입 교육)" value="${esc(it.label||"")}" aria-label="${i+1}번 자막 문구">
     <div class="ctl"><button class="mini" data-m="-1" aria-label="위로">▲</button><button class="mini" data-m="1" aria-label="아래로">▼</button><button class="mini" data-m="x" aria-label="빼기">빼기</button></div></div></div>`).join("");
-  document.querySelectorAll("img[data-v]").forEach(im=>{const i=+im.closest(".row").dataset.i;const c=document.createElement("canvas");c.width=152;c.height=200;cover(c.getContext("2d"),items[i].el,152,200,1);im.src=c.toDataURL("image/jpeg",.7)});
   if(items.length<4)$("#list").insertAdjacentHTML("beforeend",'<p class="note warn">4개 이상 고르시면 더 자연스럽습니다.</p>');
 }
 $("#list").addEventListener("click",e=>{
@@ -703,11 +753,12 @@ function cover(g,el,w,h,z){const[sw,sh]=srcSize(el);const s=Math.max(w/sw,h/sh)*
 function contain(g,el,w,h,z){const[sw,sh]=srcSize(el);const s=Math.min(w/sw,h/sh)*z;const dw=sw*s,dh=sh*s;g.drawImage(el,(w-dw)/2,(h-dh)/2,dw,dh)}
 function capText(it){return it.time?pad(it.time.getHours())+":"+pad(it.time.getMinutes()):""}
 function scene(g,it,idx,t,opt){
-  const[sw,sh]=srcSize(it.el);const p=Math.min(1,t/it.dur);
+  const pic=it.on&&it.live?it.live:it.el;
+  const[sw,sh]=srcSize(pic);const p=Math.min(1,t/it.dur);
   const z=it.kind==="photo"?(idx%2?1.10-0.10*p:1+0.10*p):1;
   g.fillStyle="#000";g.fillRect(0,0,W,H);
-  if(sw/sh<=0.75){cover(g,it.el,W,H,z)}else{
-    g.save();g.filter="blur(40px) brightness(0.65)";cover(g,it.el,W,H,1.2);g.restore();contain(g,it.el,W,H,z);
+  if(sw/sh<=0.75){cover(g,pic,W,H,z)}else{
+    g.save();g.filter="blur(40px) brightness(0.65)";cover(g,pic,W,H,1.2);g.restore();contain(g,pic,W,H,z);
   }
   const big=textMode==="big";
   // 하단 그라데이션
@@ -1033,6 +1084,7 @@ $("#make").addEventListener("click",async()=>{
   const stream=cv.captureStream(FPS);let ac=null;
   const mood=$("#mood").value;
   if(mood==="file"&&!bgmBuf){$("#status").textContent="음악 파일을 먼저 올려 주세요.";$("#make").disabled=false;return}
+  await readyScene(items[0]);
   if(mood!=="none"){
     ac=new (window.AudioContext||window.webkitAudioContext)();await ac.resume();
     const dest=ac.createMediaStreamDestination();
@@ -1056,18 +1108,21 @@ $("#make").addEventListener("click",async()=>{
       if(el>=total){fin();return}
       let j=0;while(j<items.length-1&&el>=starts[j+1])j++;
       if(j!==idx){
-        if(idx>=0&&items[idx].kind==="video")items[idx].el.pause();
-        idx=j;if(items[idx].kind==="video"){const v=items[idx].el;v.currentTime=0;v.play().catch(()=>{})}
+        if(idx>=0)endScene(items[idx]);
+        idx=j;const cur=items[j];readyScene(cur).then(()=>{if(items[idx]===cur)startScene(cur);else endScene(cur)});
+        if(items[j+1])readyScene(items[j+1]);
       }
       scene(g,items[idx],idx,el-starts[idx],opt);$("#prog").style.width=(100*el/total)+"%";
       requestAnimationFrame(tick);
     };requestAnimationFrame(tick);
   });
-  items.forEach(i=>i.kind==="video"&&i.el.pause());
+  items.forEach(endScene);
   rec.stop();await done;if(ac)ac.close();
   const fin=await finishVideo(new Blob(chunks,{type:type.split(";")[0]}),$("#status"));outBlob=fin.blob;
   const ov=$("#out");ov.src=URL.createObjectURL(outBlob);ov.classList.remove("hide");cv.classList.add("hide");
-  ov.controls=true;ov.playsInline=true;ov.load();
+  ov.controls=true;ov.playsInline=true;
+  /* 재생을 누르기 전에도 까만 화면 대신 첫 화면이 보이게 한다 */
+  scene(g,items[0],0,1,opt);ov.poster=cv.toDataURL("image/jpeg",.85);ov.load();
   ov.scrollIntoView({behavior:"smooth",block:"center"});
   $("#prog").style.width="100%";$("#status").textContent=`완성 (${total.toFixed(1)}초, ${(outBlob.size/1048576).toFixed(1)}MB) · 재생 버튼을 눌러 소리까지 확인해 보세요.`;
   $("#fmt").innerHTML=fin.ok?"":`<span class="warn">${FMT_WARN}</span>`;
